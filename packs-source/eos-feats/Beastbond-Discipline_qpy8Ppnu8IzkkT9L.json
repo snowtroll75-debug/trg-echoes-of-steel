@@ -1,0 +1,49 @@
+{
+  "_id": "qpy8Ppnu8IzkkT9L",
+  "name": "Beastbond Discipline",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Racial",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Greathorned Heritage",
+    "active": true,
+    "description": "<p><strong>DRAZHKARIN FOCUS</strong></p>\n<p><em>To command a beast, you must be fiercer than it. Your will is the leash—and the lash.</em></p>\n<p><strong>Prerequisites</strong> Greathorned Heritage</p>\n<p><strong>Action</strong> 1 AP</p>\n<p>You grant an animal companion or mount a +2-circumstance bonus to its next attack or skill check (which must be made before the end of its next turn).</p>\n<p><em>Use (1 AP, Focus): target your animal companion or mount; its next attack or skill check before the end of its next turn gains +2 circumstance.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "Drazhkarin",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Focus",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosRacialFeat": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!qpy8Ppnu8IzkkT9L"
+}

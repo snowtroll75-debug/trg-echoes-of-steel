@@ -1,0 +1,49 @@
+{
+  "_id": "r5VJUbR0pADr5CaK",
+  "name": "Echoing Howl",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Meditation 5 ranks",
+    "active": true,
+    "description": "<p><strong>AUDITORY BEASTWALKER FEAR</strong></p>\n<p><strong>Prerequisites</strong> Meditation 5 ranks</p>\n<p>You can unleash a primal howl or roar. All allies within 30 feet regain 1 Conviction Point, and enemies within the same range must succeed a level based Will save or be Frightened 1.</p>\n<p>Using this ability requires a Shifting (Meditation) check.</p>\n<p><em>Use: a Shifting (Meditation) check against your Level DC (the Shifting action's cost). On a success: allies within 30 feet regain 1 Conviction; each enemy within 30 feet makes a Will save against your Level DC and is Frightened 1 on a Partial or worse (Graham, 4 December 2026).</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "Beastwalker",
+    "sourceArchetype": "",
+    "traits": "Auditory, Beastwalker, Fear",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosClassFeat": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!r5VJUbR0pADr5CaK"
+}

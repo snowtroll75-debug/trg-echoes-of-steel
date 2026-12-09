@@ -1,0 +1,49 @@
+{
+  "_id": "vllt8p46t9Q5GGHq",
+  "name": "Clawed Grapple",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "BAB +5",
+    "active": true,
+    "description": "<p><strong>BEASTWALKER</strong></p>\n<p><strong>Prerequisites</strong> BAB +5</p>\n<p>When in Animal Shift, if you hit with a claw or bite attack, you may attempt a Grapple as a 0 AP action. Furthermore, a fumble result on the Grapple action is treated as a failure.</p>\n<p><em>Offered on screen: in Animal Shift, after a claw or bite hits, a Grapple for 0 AP; a fumble on it is read as a failure.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "Beastwalker",
+    "sourceArchetype": "",
+    "traits": "Beastwalker",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosClassFeat": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!vllt8p46t9Q5GGHq"
+}

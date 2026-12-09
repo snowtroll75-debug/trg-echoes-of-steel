@@ -1,0 +1,76 @@
+{
+  "_id": "Ls2xmubcWo6lCEHu",
+  "name": "Iron Discipline",
+  "img": "icons/svg/aura.svg",
+  "type": "ability",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Racial",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "",
+    "active": true,
+    "description": "<p><strong>Iron Discipline:</strong> You gain advantage on saving throws against charm, fear, and effects with the emotion trait.</p>\n<p><em>Applied automatically: advantage on saving throws against effects with the Emotion or Fear trait.</em></p>\n<p><em>Offered as a tick box on other saving throws, for a charm effect that carries neither trait.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "Drazhkarin",
+    "sourceClass": "",
+    "traits": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "conditionals": [
+        {
+          "kind": "advantage",
+          "label": "Iron Discipline",
+          "scope": "Saving throws against fear and emotion effects",
+          "auto": true,
+          "when": {
+            "checkTypes": [
+              "save"
+            ],
+            "traits": [
+              "emotion",
+              "fear"
+            ]
+          }
+        },
+        {
+          "kind": "advantage",
+          "label": "Iron Discipline",
+          "scope": "Saving throws against a charm effect",
+          "auto": false,
+          "when": {
+            "checkTypes": [
+              "save"
+            ],
+            "not": {
+              "traits": [
+                "emotion",
+                "fear"
+              ]
+            }
+          }
+        }
+      ]
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!Ls2xmubcWo6lCEHu"
+}

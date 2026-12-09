@@ -1,0 +1,49 @@
+{
+  "_id": "yFBt5NVb9c4fU9B7",
+  "name": "Giant's Reach",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Racial",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Titan's Grip, Level 5",
+    "active": true,
+    "description": "<p><strong>MITHGARIM</strong></p>\n<p><em>You can step forward and strike creatures that are further away when using larger weapons.</em></p>\n<p><strong>Prerequisites</strong> Titan's Grip, Level 5</p>\n<p>Any huge weapon that you attack with gains the Reach trait.</p>\n<p><em>Applied automatically: a Huge weapon you attack with has the Reach trait for that Strike.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "Mithgarim",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosRacialFeat": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!yFBt5NVb9c4fU9B7"
+}

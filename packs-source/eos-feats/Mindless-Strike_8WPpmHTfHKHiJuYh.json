@@ -1,0 +1,49 @@
+{
+  "_id": "8WPpmHTfHKHiJuYh",
+  "name": "Mindless Strike",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "BAB +6",
+    "active": true,
+    "description": "<p><strong>ATTACK BERSERKER FLOURISH RAGE</strong></p>\n<p><strong>Prerequisites</strong> BAB +6</p>\n<p><strong>Action</strong> 3 AP</p>\n<p>You focus your rage into two more powerful strikes. When using this action, you may attack twice without multiple attack penalty. Both attacks that you make must be made against the same target.</p>\n<p><em>Use: 3 AP, while raging: two Strikes at one target, neither taking a multiple attack penalty.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "Berserker",
+    "sourceArchetype": "",
+    "traits": "Attack, Berserker, Flourish, Rage",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosClassFeat": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!8WPpmHTfHKHiJuYh"
+}

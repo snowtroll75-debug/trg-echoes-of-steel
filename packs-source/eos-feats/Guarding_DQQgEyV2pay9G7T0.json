@@ -1,0 +1,49 @@
+{
+  "_id": "DQQgEyV2pay9G7T0",
+  "name": "Guarding",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Warfare Lore",
+    "active": true,
+    "description": "<p><strong>MARTIAL</strong></p>\n<p><strong>Prerequisites</strong> Warfare Lore</p>\n<p>When adjacent to an ally, you can use a reaction to take the hit for them when they are targeted by a melee or ranged attack. The attack roll is resolved against your DB instead of your ally's, and you take the damage if it hits. You also gain a +1-circumstance bonus to your DB against this attack.</p>\n<p><em>Granted by the Royal Guard background.</em></p>\n<p><em>Offered on screen: when an adjacent ally is targeted by an attack, your reaction takes it: the attack is made against your DB +1 and you take any damage.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Martial",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosClassFeat": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!DQQgEyV2pay9G7T0"
+}

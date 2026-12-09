@@ -1,0 +1,49 @@
+{
+  "_id": "4ORh71pDDdN2jj64",
+  "name": "Tactical Presence",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "BAB +4",
+    "active": true,
+    "description": "<p><strong>AUDITORY WARLORD</strong></p>\n<p><strong>Prerequisites</strong> BAB +4</p>\n<p>Those who fight alongside you are inspired by your mere presence. You add the following action to the list of those available to you when using conviction:</p>\n<p>-   <strong>Tactical Presence</strong>: You may use a conviction point when you roll initiative to grant all allies within 30 feet, an amount of temporary hit points equal to your Charisma ability score x5.</p>\n<p><em>Offered on screen: when you roll initiative, a Conviction point: allies within 30 feet gain five times your Charisma in temporary HP.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "Warlord",
+    "sourceArchetype": "",
+    "traits": "Auditory, Warlord",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosClassFeat": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!4ORh71pDDdN2jj64"
+}

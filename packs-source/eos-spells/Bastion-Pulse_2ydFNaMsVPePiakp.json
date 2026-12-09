@@ -1,0 +1,107 @@
+{
+  "_id": "2ydFNaMsVPePiakp",
+  "name": "Bastion Pulse",
+  "img": "icons/svg/holy-symbol.svg",
+  "type": "spell",
+  "system": {
+    "tradition": "arcane",
+    "category": "utility",
+    "level": 0,
+    "ppCost": 7,
+    "castAP": 2,
+    "range": "",
+    "area": "15-foot emanation",
+    "targets": "you and willing allies within the area",
+    "duration": "until the end of your next turn",
+    "defence": "",
+    "baseDamage": "",
+    "damage": {
+      "formula": "",
+      "type": "",
+      "persistent": ""
+    },
+    "casterLevelMods": [],
+    "effects": [
+      {
+        "kind": "tempHP",
+        "target": "targets",
+        "formula": "10"
+      },
+      {
+        "kind": "bonus",
+        "target": "targets",
+        "slot": "defence",
+        "bonusType": "status",
+        "value": 1,
+        "freezeMembership": true
+      }
+    ],
+    "warps": [
+      {
+        "ppCost": 2,
+        "text": "increase the temporary HP by 5",
+        "mods": {
+          "tempHPBonus": 5
+        }
+      },
+      {
+        "ppCost": 4,
+        "text": "increase the DB bonus by +1 (max +3)",
+        "mods": {
+          "bonusValue": 1,
+          "bonusMax": 3
+        },
+        "maxTimes": 2
+      },
+      {
+        "ppCost": 2,
+        "text": "increase the radius by 5 feet (max 30 feet)",
+        "mods": {
+          "areaGrowth": 5,
+          "areaMax": 30
+        }
+      }
+    ],
+    "apOptions": [],
+    "prepared": false,
+    "sustained": false,
+    "sustainType": "",
+    "areaTargeting": "allies",
+    "specialist": true,
+    "specialistClass": "Warmage",
+    "innate": false,
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "components": {
+      "somatic": true,
+      "verbal": true,
+      "material": false,
+      "focus": false
+    },
+    "traits": "Utility, Warding, Warmage",
+    "description": "<p><strong>BASTION PULSE</strong> PP 7</p>\n<p><strong>UTILITY WARDING WARMAGE</strong></p>\n<p><strong>Cast</strong> 2 AP (somatic, verbal)</p>\n<p><strong>Area</strong> 15-foot emanation; <strong>Targets</strong> you and willing allies within the area</p>\n<p><strong>Duration</strong> until the end of your next turn</p>\n<p>You drive a wave of protective magic into the warriors around you. Each target gains 10 temporary HP and a +1-status bonus to DB. The temporary HP and DB bonus expire when the spell ends. A creature must be within the area when the spell is cast, but may subsequently leave it without losing the benefits.</p>\n<p><strong>WARPING OPTIONS</strong></p>\n<p><strong>+2 PP:</strong> increase the temporary HP by 5.</p>\n<p><strong>+4 PP:</strong> increase the DB bonus by +1 (max +3).</p>\n<p><strong>+2 PP:</strong> increase the radius by 5 feet (max 30 feet).</p>\n<p><em>In Foundry:</em> the system grants the temporary HP and the status bonus to DB to you and the allies in the emanation, until the end of your next turn, with the warps. Those in the area at the cast keep both if they leave it (core 3.721.11, D30). The DB warp can be bought twice (+1 to +3).</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosSpell": "bastionPulse"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!2ydFNaMsVPePiakp"
+}

@@ -1,0 +1,52 @@
+{
+  "_id": "pqFdVZ2QOW1XCd24",
+  "name": "Ashen Glaive",
+  "img": "systems/trg-prime/assets/weapons/glaive.png",
+  "type": "weapon",
+  "system": {
+    "quantity": 1,
+    "weight": 9,
+    "price": 40,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "traits": "Reach, Brace, Sweep, Rigid",
+    "description": "The Ashen Glaive is forged in volcanic forges and etched with grooves to channel heat away from the blade. It is favoured in Drazhkarin formations, where long sweeping strokes and braced ranks form a wall of steel and discipline.",
+    "attackBonus": 0,
+    "damage": "1d10",
+    "damageType": "slashing",
+    "baseDamage": 0,
+    "hands": 1,
+    "range": "",
+    "armourRending": 0,
+    "proficiency": "",
+    "fumbleDC": 20,
+    "attackMode": "melee",
+    "rangeIncrement": 0,
+    "group": "Polearm",
+    "category": "Martial",
+    "size": "large",
+    "itemLevel": 0
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!pqFdVZ2QOW1XCd24"
+}

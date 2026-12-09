@@ -1,0 +1,49 @@
+{
+  "_id": "03i4qCxKIUObFNLg",
+  "name": "Roll With It",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "General",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Acrobatics 4 ranks",
+    "active": true,
+    "description": "<p><em>You know how to turn a fall into momentum.</em></p>\n<p><strong>Prerequisites</strong> Acrobatics 4 ranks</p>\n<p>When you use the Rolling Out (Acrobatics) action, if you succeed, you may immediately move 10 feet without provoking reaction attacks. On a critical success, you may instead use a Jump (Athletics) or Tumble (Acrobatics) as a free action.</p>\n<p><em>In Foundry: on a Success with Rolling Out you may move 10 feet, provoking nothing. On a Critical (or Heroic), you may instead take a High Jump, a Long Jump or a Tumble at 0 AP, with its own check (R13).</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosBlock": "13"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!03i4qCxKIUObFNLg"
+}

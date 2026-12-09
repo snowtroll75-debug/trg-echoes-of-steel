@@ -1,0 +1,49 @@
+{
+  "_id": "LCGaTIPgu45rAEd0",
+  "name": "Divine Spark",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Racial",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Lightwoven or Seraphel",
+    "active": true,
+    "description": "<p><em>Your mental, physical or spiritual potential is much higher than mere mortals.</em></p>\n<p><strong>Prerequisites</strong> Lightwoven or Seraphel</p>\n<p>You may select any one ability score. This ability score is granted a +1 racial bonus.</p>\n<p><em>When the feat is added (or with Use): choose an ability score; it gains +1 racial.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "Lightwoven, Seraphel",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosRacialFeat": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!LCGaTIPgu45rAEd0"
+}

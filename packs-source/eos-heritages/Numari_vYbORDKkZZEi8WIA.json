@@ -1,0 +1,130 @@
+{
+  "_id": "vYbORDKkZZEi8WIA",
+  "name": "Numari",
+  "img": "icons/svg/mystery-man.svg",
+  "type": "heritage",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Heritage",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "",
+    "active": true,
+    "description": "<p>You are a civilized traditionalist ruling mighty empires; skilled in statecraft, theology and warfare.</p>\n<p>You gain a +2 racial bonus to all Culture skill checks and also gain a +1 racial bonus to Wisdom. Furthermore, you may select either Legal Lore, Theology or Warfare as a specialist skill.</p>\n<p>Finally, you may speak Low-Tongue, the language of the common man.</p>\n<p><em>Applied automatically: +2 racial Culture, +1 racial Wisdom and the Low Tongue language.</em></p>\n<p><em>Chosen with the heritage's Use button: your specialist skill (Legal Lore, Theology or Warfare).</em></p>",
+    "sourceRace": "Astoriath",
+    "abilityModifiers": "Wis +1",
+    "grantedFeats": "",
+    "grantedSpells": "",
+    "grantedWeapons": "",
+    "racialAbilities": "",
+    "removedAbilities": "",
+    "loyalties": "",
+    "specialistSkills": "",
+    "coreLanguages": "Low Tongue",
+    "additionalLanguages": "",
+    "languageChoices": ""
+  },
+  "effects": [
+    {
+      "_id": "BCESTnuZMWenAmIh",
+      "name": "Numari: racial adjustments",
+      "img": "icons/svg/upgrade.svg",
+      "transfer": true,
+      "disabled": false,
+      "changes": [
+        {
+          "key": "system.attributes.wisdom.racial",
+          "mode": 2,
+          "value": "1",
+          "priority": 20
+        }
+      ],
+      "flags": {
+        "trg-prime": {
+          "featPassive": true
+        }
+      },
+      "type": "base",
+      "system": {},
+      "origin": null,
+      "duration": {},
+      "statuses": [],
+      "description": "Wis +1",
+      "tint": "#ffffff",
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "trg-prime",
+        "systemVersion": "3.721.2",
+        "createdTime": 1789000000000,
+        "modifiedTime": 1789000000000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!items.effects!vYbORDKkZZEi8WIA.BCESTnuZMWenAmIh"
+    },
+    {
+      "_id": "WzcRJldLKEoEwCnP",
+      "name": "Numari: skill bonuses",
+      "img": "icons/svg/upgrade.svg",
+      "transfer": true,
+      "disabled": false,
+      "changes": [
+        {
+          "key": "system.skills.culture.racial",
+          "mode": 2,
+          "value": "2",
+          "priority": 20
+        }
+      ],
+      "flags": {
+        "trg-prime": {
+          "featPassive": true
+        }
+      },
+      "type": "base",
+      "system": {},
+      "origin": null,
+      "duration": {},
+      "statuses": [],
+      "description": "+2 racial bonus to Culture checks.",
+      "tint": "#ffffff",
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "trg-prime",
+        "systemVersion": "3.721.2",
+        "createdTime": 1789000000000,
+        "modifiedTime": 1789000000000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!items.effects!vYbORDKkZZEi8WIA.WzcRJldLKEoEwCnP"
+    }
+  ],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "specialistChoice": {
+        "label": "Legal Lore, Theology or Warfare",
+        "prompt": "Your Numari specialist skill",
+        "placeholder": "Legal Lore, Theology or Warfare"
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!vYbORDKkZZEi8WIA"
+}

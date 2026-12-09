@@ -1,0 +1,55 @@
+{
+  "_id": "nqGx91eNCWkpUAr9",
+  "name": "Rifle Slug (10)",
+  "type": "ammunition",
+  "img": "icons/svg/item-bag.svg",
+  "system": {
+    "quantity": 10,
+    "weight": 2,
+    "price": 10,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "traits": "",
+    "description": "<p>Heavier than conventional handgun ammunition, rifle slugs are designed for use with long-barrelled firearms and support weapons. Rifle slugs use the standard statistics of the firearm and provide no additional benefits or penalties.</p>\n<p><em>Never recovered after a fight: \"it is impossible to recover working ammunition\".</em></p>",
+    "damage": "",
+    "armourRending": 0,
+    "compatibleWeaponGroup": "Rifle",
+    "itemLevel": 0,
+    "damageTypeOverride": "",
+    "rangeIncrementBonus": 0,
+    "damageModifier": 0,
+    "extraDamage": "",
+    "extraDamageType": "",
+    "splashDamage": 0,
+    "allowsSubdual": false,
+    "batchSize": 10
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "noRecovery": true,
+      "eosRound": "standard"
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.28",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "exportSource": null
+  },
+  "_key": "!items!nqGx91eNCWkpUAr9"
+}

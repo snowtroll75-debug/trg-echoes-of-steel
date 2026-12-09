@@ -1,0 +1,71 @@
+{
+  "_id": "0NLPG64VakPNxAQA",
+  "name": "Unshaken Resolve",
+  "img": "icons/svg/aura.svg",
+  "type": "ability",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Racial",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "",
+    "active": true,
+    "description": "<p><strong>Unshaken Resolve:</strong> The Astoriath carry themselves with a certainty that borders on divine. Whenever you roll a saving throw against a fear or mental effect, treat any partial failure as a success instead.</p>\n<p><em>By hand: when a saving throw against a fear or mental effect comes up Partial, read it as a Success. The save card does not change the result itself.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "Astoriath",
+    "sourceClass": "",
+    "traits": ""
+  },
+  "effects": [
+    {
+      "_id": "vN2FPKmQQw2Wknuh",
+      "name": "Unshaken Resolve: fear and mental saves",
+      "img": "icons/svg/book.svg",
+      "transfer": true,
+      "disabled": false,
+      "changes": [],
+      "flags": {
+        "trg-prime": {
+          "featNote": true
+        }
+      },
+      "type": "base",
+      "system": {},
+      "origin": null,
+      "duration": {},
+      "statuses": [],
+      "description": "A Partial on a saving throw against a fear or mental effect counts as a Success.",
+      "tint": "#ffffff",
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "trg-prime",
+        "systemVersion": "3.721.2",
+        "createdTime": 1789000000000,
+        "modifiedTime": 1789000000000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!items.effects!0NLPG64VakPNxAQA.vN2FPKmQQw2Wknuh"
+    }
+  ],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!0NLPG64VakPNxAQA"
+}

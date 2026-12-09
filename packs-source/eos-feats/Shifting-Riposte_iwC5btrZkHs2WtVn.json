@@ -1,0 +1,49 @@
+{
+  "_id": "iwC5btrZkHs2WtVn",
+  "name": "Shifting Riposte",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Meditation 10 ranks",
+    "active": true,
+    "description": "<p><strong>BEASTWALKER</strong></p>\n<p><strong>Prerequisites</strong> Meditation 10 ranks</p>\n<p>When you inflict a critical hit on a Strike, you may immediately use Natural Aspect as a 0 AP action, even if you're already transformed, replacing your current aspect.</p>\n<p><em>Offered on screen: after you score a critical on a Strike, Natural Aspect for 0 AP, replacing your current aspect.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "Beastwalker",
+    "sourceArchetype": "",
+    "traits": "Beastwalker",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosClassFeat": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!iwC5btrZkHs2WtVn"
+}

@@ -1,0 +1,49 @@
+{
+  "_id": "A4mNQjKx2RaubsmI",
+  "name": "Vigilant Stance",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "BAB +8",
+    "active": true,
+    "description": "<p><strong>FIGHTER STANCE WARLORD</strong></p>\n<p><strong>Prerequisites</strong> BAB +8</p>\n<p>You fight in a high-guarded position, reacting to threats from all angles. Gain a +2-circumstance bonus to Reflex saves and DB against Flanking or unseen attackers. You may make Attacks of Opportunity even against foes that move into your threatened area (not just those leaving).</p>\n<p><em>Use: enter the stance: +2 circumstance to Reflex saves against flanking or unseen attackers (a tick box; the DB's by hand), and an attack of opportunity offered against a foe that moves adjacent to you (TRG Prime's approach opportunity).</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "Warlord",
+    "sourceArchetype": "",
+    "traits": "Fighter, Stance, Warlord",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosClassFeat": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!A4mNQjKx2RaubsmI"
+}

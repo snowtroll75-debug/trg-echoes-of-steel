@@ -1,0 +1,114 @@
+{
+  "_id": "ppE39fr72U58HT5V",
+  "name": "Cure (Celestial Resonance)",
+  "img": "systems/trg-prime/assets/spells/soul.svg",
+  "type": "spell",
+  "system": {
+    "tradition": "divinity, verdant",
+    "category": "utility",
+    "level": 0,
+    "ppCost": 2,
+    "castAP": 3,
+    "range": "",
+    "area": "30-foot radius",
+    "targets": "1 willing creature",
+    "duration": "",
+    "defence": "",
+    "baseDamage": "1d8",
+    "damage": {
+      "formula": "",
+      "type": "",
+      "persistent": ""
+    },
+    "casterLevelMods": [],
+    "effects": [
+      {
+        "kind": "heal",
+        "target": "targets",
+        "formula": "1d8",
+        "bleedAlternative": 1
+      }
+    ],
+    "warps": [
+      {
+        "ppCost": 2,
+        "text": "stop an additional point of bleeding",
+        "mods": {
+          "bleedPoints": 1
+        }
+      },
+      {
+        "ppCost": 2,
+        "text": "the spell heals both HP and bleed",
+        "mods": {
+          "bleedAndHeal": true
+        }
+      },
+      {
+        "ppCost": 2,
+        "text": "the amount of healing increases by 1d8 and the extra healing for the 2-action version increases by 8",
+        "mods": {
+          "damageDice": "1d8",
+          "rowExtra": 1
+        }
+      }
+    ],
+    "apOptions": [
+      {
+        "ap": 3,
+        "label": "3 AP — 30-ft radius, heal all within 1d8",
+        "range": "",
+        "area": "30-foot radius",
+        "effects": [
+          {
+            "kind": "heal",
+            "target": "targets",
+            "formula": "1d8",
+            "bleedAlternative": 1
+          }
+        ]
+      }
+    ],
+    "prepared": false,
+    "sustained": false,
+    "sustainType": "",
+    "areaTargeting": "all",
+    "specialist": false,
+    "specialistClass": "",
+    "innate": false,
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "components": {
+      "somatic": false,
+      "verbal": true,
+      "material": false,
+      "focus": false
+    },
+    "traits": "Healing, Essence, Soul",
+    "description": "At its simplest, Cure allows you to channel healing energy directly into a single individual, restoring their vitality.\nCure heals 1d8 HP or stops 1 point of ongoing bleed damage. The spell’s application depends upon how many AP you expend when casting.\n1 AP (somatic) The spell has a range of touch.\n2 AP (somatic, verbal) The spell has a range of 30 feet and restores an additional 8 HP (if using the HP healing option).\n3 AP (material, somatic, verbal) A surge of restorative energy spreads outward in a 30-foot radius, healing all creatures within its range.\n\nWarping Options:\n+2 PP: stop an additional point of bleeding.\n+2 PP: the spell heals both HP and bleed.\n+2 PP: the amount of healing increases by 1d8 and the extra healing for the 2-action version increases by 8.\n<p><em>Celestial Resonance: \"This acts as an innate Cure spell which uses only the 3 AP option … the components are purely verbal.\"</em></p>\n<p><em>The core's Cure, copied for Celestial Resonance and granted only by it.</em></p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosVariantOf": "Cure",
+      "eosVariantFor": "Celestial Resonance"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!ppE39fr72U58HT5V"
+}

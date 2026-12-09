@@ -1,0 +1,91 @@
+{
+  "_id": "8eaLEgUh74BjXCaY",
+  "name": "Siegehammer",
+  "img": "icons/svg/holy-symbol.svg",
+  "type": "spell",
+  "system": {
+    "tradition": "arcane",
+    "category": "attack",
+    "level": 0,
+    "ppCost": 8,
+    "castAP": 3,
+    "range": "60 feet",
+    "area": "",
+    "targets": "1 unattended object or section of a structure",
+    "duration": "",
+    "defence": "",
+    "baseDamage": "1d10",
+    "damage": {
+      "formula": "6d10",
+      "type": "force",
+      "persistent": ""
+    },
+    "casterLevelMods": [],
+    "effects": [
+      {
+        "kind": "note",
+        "text": "Not a creature, an item worn or carried by one, or a magical barrier without HP. It ignores the first 5 points of the target's DR. The GM applies the damage; it does not automatically destroy a fortification."
+      }
+    ],
+    "warps": [
+      {
+        "ppCost": 2,
+        "text": "increase the damage by 1d10",
+        "mods": {
+          "damageDice": "1d10"
+        }
+      },
+      {
+        "ppCost": 4,
+        "text": "increase the amount of DR ignored by 5 (max 15)",
+        "mods": {
+          "bonusValue": 5,
+          "bonusMax": 15
+        },
+        "maxTimes": 2
+      }
+    ],
+    "apOptions": [],
+    "prepared": false,
+    "sustained": false,
+    "sustainType": "",
+    "areaTargeting": "all",
+    "specialist": false,
+    "specialistClass": "",
+    "innate": false,
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "components": {
+      "somatic": true,
+      "verbal": true,
+      "material": false,
+      "focus": false
+    },
+    "traits": "Attack, Force, Invocation",
+    "description": "<p><strong>SIEGEHAMMER</strong> PP 8</p>\n<p><strong>ATTACK FORCE INVOCATION</strong></p>\n<p><strong>Tradition</strong> arcane</p>\n<p><strong>Cast</strong> 3 AP (somatic, verbal)</p>\n<p><strong>Range</strong> 60 feet; <strong>Targets</strong> 1 unattended object or section of a structure</p>\n<p><strong>Base Damage</strong> 1d10</p>\n<p>You unleash a concentrated mass of force against a physical obstacle. On a successful spell attack, it inflicts 6d10 force damage, ignoring the first 5 points of the target's DR. The spell cannot target a creature, an item worn or carried by a creature, or a magical barrier without HP. It follows the normal rules for damaging objects and structures; it does not automatically destroy a fortification.</p>\n<p><strong>WARPING OPTIONS</strong></p>\n<p><strong>+2 PP:</strong> increase the damage by 1d10.</p>\n<p><strong>+4 PP:</strong> increase the amount of DR ignored by 5 (max 15).</p>\n<p><em>In Foundry:</em> it is cast at an unattended object or a section of a structure, with no creature targeted (Graham, 6 December 2026). On a successful cast the card gives your spell attack total, for the GM to set against the object, the force damage rolled (6d10, +1d10 for each +2 PP warp), and how much of the target's DR it ignores (5, +5 for each +4 PP warp, to 15). The GM applies the damage under the rules for objects and structures.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosSpell": "siegehammer",
+      "targetsObject": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!8eaLEgUh74BjXCaY"
+}

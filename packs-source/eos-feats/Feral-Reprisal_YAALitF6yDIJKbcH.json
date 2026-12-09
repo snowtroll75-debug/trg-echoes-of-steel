@@ -1,0 +1,50 @@
+{
+  "_id": "YAALitF6yDIJKbcH",
+  "name": "Feral Reprisal",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Archetype",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Level 2",
+    "active": true,
+    "description": "<p><strong>BEASTWALKER</strong></p>\n<p><em>You have learned to let the beast strike through you, especially when you're under threat. In your animal form, rage simmers beneath the surface, and when harm comes your way, the creature within lashes out with primal force.</em></p>\n<p><strong>Prerequisites</strong> Level 2</p>\n<p>While under the effect of Animal Shift, you gain the following Reaction:</p>\n<p>If you critically hit with this reaction, you may Refocus your Natural Aspect without making a Meditation check.</p>\n<p><strong>Progression Requirements</strong> Perform & Religion +10 ranks each.</p>\n<p><strong>Feral Reprisal</strong> (Attack, Focus)</p>\n<p>Action Reaction; Trigger You are struck for HP damage.</p>\n<p>Requirements You are in animal form.</p>\n<p>You respond to pain with primal fury. Make a melee attack with your Natural Weapon (claw or bite) against the triggering creature.</p>\n<p>If the attack hits, it deals +1d6 base damage.</p>\n<p>If the triggering creature is Flat-Footed, you may also attempt a Trip or Shove as a free action after the attack resolves.</p>\n<p><em>Progression read as \"Perform and Religion both +10 ranks\". +10 ranks in each of the two skills (Graham, 5 December 2026).</em></p>\n<p><em>Offered on screen: in an Animal Shift form, when a Strike deals you HP damage: your reaction for a Strike with a natural weapon at the attacker, +1 die of base damage on a hit; a Trip or a Shove at no AP if the attacker is Flat-Footed; a critical refocuses your Natural Aspect.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Beastwalker",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": "",
+    "progressionRequirements": "Perform and Religion both +10 ranks"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosArchetype": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!YAALitF6yDIJKbcH"
+}

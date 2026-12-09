@@ -1,0 +1,52 @@
+{
+  "_id": "10DXEFjyWoUmlcFR",
+  "name": "Valdyran",
+  "img": "systems/trg-prime/assets/weapons/battle-axe.png",
+  "type": "weapon",
+  "system": {
+    "quantity": 1,
+    "weight": 5,
+    "price": 80,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "traits": "Exotic, Undgar, AR 2, Sweep, Versatile B",
+    "description": "The Valdyran is a powerful weapon forged in the rugged forges of the Undgar. Combining the artistry of Numari craftsmanship with the raw strength of the Akindri, this axe is as versatile as it is deadly. The blade is designed for cleaving through both wood and flesh, while its heavy head allows it to deliver powerful blows. In the hands of an Undgar warrior, the Valdyran Axe is more than just a weapon; it is a symbol of the harsh mountain life, where survival depends on strength, skill, and resilience. The intricate carvings along the handle reflect the warrior's connection to their homeland and its unforgiving nature.",
+    "attackBonus": 0,
+    "damage": "1d10",
+    "damageType": "slashing",
+    "baseDamage": 0,
+    "hands": 1,
+    "range": "",
+    "armourRending": 2,
+    "proficiency": "",
+    "fumbleDC": 18,
+    "attackMode": "melee",
+    "rangeIncrement": 0,
+    "group": "Axe",
+    "category": "Exotic",
+    "size": "medium",
+    "itemLevel": 1
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!10DXEFjyWoUmlcFR"
+}

@@ -1,0 +1,69 @@
+{
+  "_id": "0ws3wTYSOSGYsNga",
+  "name": "Ironspike Pitons",
+  "img": "icons/containers/bags/pack-leather-brown.webp",
+  "type": "gear",
+  "system": {
+    "quantity": 5,
+    "weight": 0.2,
+    "price": 1,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "traits": "",
+    "description": "Forged from tempered iron, these pitons are designed to anchor ropes and climbing gear securely to rocky surfaces or walls. Ironspike Pitons are an essential tool for mountaineers and explorers who often need to climb treacherous cliffs or scale fortress walls.\n\n+10 to climbing checks when used to secure a rope",
+    "slot": "",
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "itemSize": "T",
+    "itemLevel": 0,
+    "heldHands": 0,
+    "formulae": "",
+    "gearCategory": "Goods",
+    "gearCategoryInferred": false
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "conditionals": [
+        {
+          "kind": "modifier",
+          "label": "Ironspike Pitons",
+          "scope": "Climbing with a rope secured by pitons — tick if it is",
+          "auto": false,
+          "when": {
+            "checkTypes": [
+              "skill"
+            ],
+            "subjects": [
+              "climbing"
+            ]
+          },
+          "value": 10,
+          "type": "item"
+        }
+      ]
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!0ws3wTYSOSGYsNga"
+}

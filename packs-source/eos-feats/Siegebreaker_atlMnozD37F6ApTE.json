@@ -1,0 +1,81 @@
+{
+  "_id": "atlMnozD37F6ApTE",
+  "name": "Siegebreaker",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Racial",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Level 15, Athletics 12 ranks",
+    "active": true,
+    "description": "<p><strong>ORC ATTACK</strong></p>\n<p><em>Your people have spent generations tearing down gates and the symbols of their enemies' power.</em></p>\n<p><strong>Prerequisites</strong> Level 15, Athletics 12 ranks</p>\n<p>When making a melee Strike against an unattended object, barricade, gate or nonmagical structure, ignore 3 points of its Damage Reduction. On a critical hit against an unattended structure, deal additional damage equal to your Strength modifier (minimum 1). This feat does not bypass magical protection, special immunities or the rules governing attacks against creatures and constructs.</p>\n<p><em>By hand: against unattended objects, barricades, gates and structures, ignore 3 DR; a critical adds your Strength (minimum 1).</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "Orc",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Attack",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [
+    {
+      "_id": "IuAJ9cKcPCSTm0gn",
+      "name": "Siegebreaker: structures",
+      "img": "icons/svg/book.svg",
+      "transfer": true,
+      "disabled": false,
+      "changes": [],
+      "flags": {
+        "trg-prime": {
+          "featNote": true
+        }
+      },
+      "type": "base",
+      "system": {},
+      "origin": null,
+      "duration": {},
+      "statuses": [],
+      "description": "Melee Strikes against unattended objects and structures ignore 3 DR; on a critical, +Strength damage (minimum 1).",
+      "tint": "#ffffff",
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "trg-prime",
+        "systemVersion": "3.721.2",
+        "createdTime": 1789000000000,
+        "modifiedTime": 1789000000000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!items.effects!atlMnozD37F6ApTE.IuAJ9cKcPCSTm0gn"
+    }
+  ],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosRacialFeat": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!atlMnozD37F6ApTE"
+}

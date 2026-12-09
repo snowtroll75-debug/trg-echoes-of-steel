@@ -1,0 +1,71 @@
+{
+  "_id": "NGGVyhUg7F1guDjV",
+  "name": "Valis",
+  "img": "systems/trg-prime/assets/armour/full-platemail.png",
+  "type": "armour",
+  "system": {
+    "quantity": 1,
+    "weight": 50,
+    "price": 1250,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 120,
+      "max": 120
+    },
+    "traits": "Numari, Full, Metal, Rigid",
+    "description": "Valis is a majestic full plate armour crafted by the master smiths of the Numari, embodying the ideals of strength and elegance. Its polished surface gleams in the sunlight, reflecting the status and honour of its wearer. Intricate designs etched into the plates tell the stories of past battles and noble houses. Though heavy, it moves with surprising grace, a symbol of Numari excellence in both diplomacy and warfare. Worn by elite knights, this armour is as much a shield of authority as it is of defence.\n\n+1 fortitude (an item bonus).",
+    "category": "Heavy",
+    "material": "Metal",
+    "isHelmet": false,
+    "dr": 7,
+    "hardness": 0,
+    "penalty": -7,
+    "proficiency": "",
+    "maxDexBonus": 1,
+    "speedPenalty": -5,
+    "itemLevel": 5,
+    "coversTorso": true,
+    "coversArms": true,
+    "coversLegs": true
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "conditionals": [
+        {
+          "kind": "modifier",
+          "label": "Valis",
+          "scope": "Fortitude saves",
+          "auto": true,
+          "when": {
+            "checkTypes": [
+              "save"
+            ],
+            "subjects": [
+              "fortitude"
+            ]
+          },
+          "value": 1,
+          "type": "item"
+        }
+      ]
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.26",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!NGGVyhUg7F1guDjV"
+}

@@ -1,0 +1,51 @@
+{
+  "_id": "gsix9lilNL7HV4v6",
+  "name": "Blade Diversion",
+  "img": "icons/svg/book.svg",
+  "type": "ability",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Class",
+    "tier": "",
+    "level": 9,
+    "prerequisites": "Bravo 9th level",
+    "active": true,
+    "description": "<p><em>Who needs a shield when your sword hand never rests?</em></p>\n<p><strong>Action</strong> R; <strong>Trigger</strong> You are targeted by a melee or missile attack</p>\n<p>You spin your weapon to intercept an incoming blow. Make an opposed weapon attack roll (Very Hard DC +5 against missile). If your result equals or exceeds the attacker's, the attack is deflected and misses.</p>\n<p><em>In Foundry:</em> offered when a melee or missile attack is made against you, before it is rolled, if you have a melee weapon in hand. It spends your reaction and your Signature Act's use and rolls your opposed weapon attack with that weapon (the best, if more than one; at −5 against a missile); if the attack would hit and your total equals or exceeds the attacker's, it misses.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "Bravo",
+    "traits": "",
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "classAbility": {
+        "class": "Bravo",
+        "level": 9
+      },
+      "eosSignatureActOf": "Blade Diversion",
+      "eosAutomation": "signatureActUse"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!gsix9lilNL7HV4v6"
+}

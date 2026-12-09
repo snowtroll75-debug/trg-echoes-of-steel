@@ -1,0 +1,43 @@
+{
+  "_id": "WICcEtRRj0GDUoh4",
+  "name": "Reactive Rage",
+  "img": "icons/svg/aura.svg",
+  "type": "ability",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Racial",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "",
+    "active": true,
+    "description": "<p><strong>Reactive Rage</strong> (Concentrate, Emotion, Mental, Rage)</p>\n<p>Action Reaction; Trigger You are struck for HP damage.</p>\n<p>Requirements You aren't fatigued or raging.</p>\n<p>Your anger flares as you are struck for damage. Make a level based Mental Focus check:</p>\n<p>Critical You rage as described in the CRB (page 87) but your circumstance bonus is +3 instead of +2 (Strength checks, Constitution checks and Will Saving Throws).</p>\n<p>Success You rage as described in the CRB (page 87).</p>\n<p>Partial You rage as described in the CRB (page 87).</p>\n<p>Failure You fail to rage</p>\n<p>Fumble As the fumble result in the CRB (page 87), except that your rage is immediate.</p>\n<p>Be aware that you must have reactions to be able to use this action.</p>\n<p><em>Offered on screen: when a Strike deals you HP damage and you are neither fatigued nor raging: your reaction for a Mental Focus check against your Level DC. Trained, as Invoke Rage is: it needs at least 1 rank in Mental Focus (Graham, 5 December 2026). Critical: you rage with +3 in place of +2. Success or Partial: you rage. Failure: you do not. Fumble: you rage at once, Confused, as the core's fumbled Invoke Rage.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "traits": "Concentrate, Emotion, Mental, Rage"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosGranted": "Furious Rager"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!WICcEtRRj0GDUoh4"
+}

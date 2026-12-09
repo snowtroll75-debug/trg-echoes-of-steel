@@ -1,0 +1,52 @@
+{
+  "_id": "TbkgRBrxpW94AhjK",
+  "name": "Stonefang",
+  "img": "systems/trg-prime/assets/weapons/club.png",
+  "type": "weapon",
+  "system": {
+    "quantity": 1,
+    "weight": 5,
+    "price": 8,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "traits": "Brutal, Shove",
+    "description": "Carved from a single slab of heavy stone or horn and bound to a wooden haft, the Stonefang Club is as basic as it is effective. Used by both Mithgarim miners and Minoth hunters, its crude force makes it a favoured weapon for those with raw strength.",
+    "attackBonus": 0,
+    "damage": "1d6",
+    "damageType": "bludgeoning",
+    "baseDamage": 0,
+    "hands": 1,
+    "range": "",
+    "armourRending": 0,
+    "proficiency": "",
+    "fumbleDC": 16,
+    "attackMode": "melee",
+    "rangeIncrement": 0,
+    "group": "Club",
+    "category": "Simple",
+    "size": "medium",
+    "itemLevel": 0
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!TbkgRBrxpW94AhjK"
+}

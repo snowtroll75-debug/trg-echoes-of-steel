@@ -1,0 +1,58 @@
+{
+  "_id": "Gx41uvshIoGH1uQP",
+  "name": "Spellshot III",
+  "img": "icons/svg/book.svg",
+  "type": "gear",
+  "system": {
+    "quantity": 1,
+    "weight": 0,
+    "price": 25000,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "traits": "Invested, Invocation",
+    "description": "Usage any ranged weapon\n\nActivate Free; Trigger you make an attack action with the weapon\n\nSparkles with the residual magic of a legendary elven bowman, enhancing arrows with mystical precision.\n\nYou may expend PP to increase the base damage of the weapons attack based upon its level.\n\nSpellshot III. You may expend 8 PP to increase the damage of the attack by three base die.\n\nAsked before each attack roll with the weapon when the wielder has the PP: spend them for the extra base dice on that attack.",
+    "slot": "",
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "itemSize": "medium",
+    "itemLevel": 14,
+    "heldHands": 0,
+    "formulae": "",
+    "gearCategory": "Rune",
+    "gearCategoryInferred": false
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "rune": {
+        "key": "eosSpellshot",
+        "tier": 3,
+        "on": [
+          "weapon"
+        ]
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!Gx41uvshIoGH1uQP"
+}

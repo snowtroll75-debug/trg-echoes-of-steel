@@ -1,0 +1,68 @@
+{
+  "_id": "L3zk4LrII8LZ0U5c",
+  "name": "Celestial Navigator",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Racial",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Akindri and Bodachi heritage",
+    "active": true,
+    "description": "<p><strong>ASTORIATH</strong></p>\n<p><em>You know the stars and the sky so well that you can always find your way home.</em></p>\n<p><strong>Prerequisites</strong> Akindri and Bodachi heritage</p>\n<p>You gain advantage on all Sense Direction (Survival) skill checks.</p>\n<p><em>Applied automatically: advantage on Sense Direction (Survival) checks.</em></p>\n<p><em>Prerequisite: Akindri or Bodachi heritage (Graham: \"either or\").</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "Astoriath",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosRacialFeat": true,
+      "conditionals": [
+        {
+          "kind": "advantage",
+          "label": "Celestial Navigator",
+          "scope": "Sense Direction (Survival) checks",
+          "auto": true,
+          "when": {
+            "checkTypes": [
+              "skill"
+            ],
+            "subjects": [
+              "survival"
+            ],
+            "actions": [
+              "senseDirection"
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!L3zk4LrII8LZ0U5c"
+}

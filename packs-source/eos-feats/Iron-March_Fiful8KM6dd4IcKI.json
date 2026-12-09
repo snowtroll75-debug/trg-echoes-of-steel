@@ -1,0 +1,81 @@
+{
+  "_id": "Fiful8KM6dd4IcKI",
+  "name": "Iron March",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Racial",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Skuldiran Heritage",
+    "active": true,
+    "description": "<p><strong>DRAZHKARIN</strong></p>\n<p><em>You were taught that terrain is no excuse. A soldier marches, even though ash, mud, or bone.</em></p>\n<p><strong>Prerequisites</strong> Skuldiran Heritage</p>\n<p>You treat all terrain as one step less difficult while wearing medium or heavy armour.</p>\n<p><em>By hand: terrain is one step less difficult for you in medium or heavy armour.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "Drazhkarin",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [
+    {
+      "_id": "WqdQjfHQTY5Zws1n",
+      "name": "Iron March: terrain",
+      "img": "icons/svg/book.svg",
+      "transfer": true,
+      "disabled": false,
+      "changes": [],
+      "flags": {
+        "trg-prime": {
+          "featNote": true
+        }
+      },
+      "type": "base",
+      "system": {},
+      "origin": null,
+      "duration": {},
+      "statuses": [],
+      "description": "All terrain is one step less difficult for you while wearing medium or heavy armour.",
+      "tint": "#ffffff",
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "trg-prime",
+        "systemVersion": "3.721.2",
+        "createdTime": 1789000000000,
+        "modifiedTime": 1789000000000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!items.effects!Fiful8KM6dd4IcKI.WqdQjfHQTY5Zws1n"
+    }
+  ],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosRacialFeat": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!Fiful8KM6dd4IcKI"
+}

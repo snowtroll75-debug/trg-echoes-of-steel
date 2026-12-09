@@ -1,0 +1,69 @@
+{
+  "_id": "NX6KNCVZPfoDEhgO",
+  "name": "Iron Wind Compass",
+  "img": "icons/containers/bags/pack-leather-brown.webp",
+  "type": "gear",
+  "system": {
+    "quantity": 1,
+    "weight": 1,
+    "price": 60,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "traits": "",
+    "description": "This sturdy compass is made from iron and set with a crystal dial that always points true north, unaffected by magnetic interference. The Iron wind Compass is essential for explorers, navigators, and travellers who venture into the wilderness or unfamiliar territory.\n\nSense Direction +15",
+    "slot": "",
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "itemSize": "T",
+    "itemLevel": 1,
+    "heldHands": 0,
+    "formulae": "",
+    "gearCategory": "Goods",
+    "gearCategoryInferred": false
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "conditionals": [
+        {
+          "kind": "modifier",
+          "label": "Iron Wind Compass",
+          "scope": "Sense Direction",
+          "auto": false,
+          "when": {
+            "checkTypes": [
+              "skill"
+            ],
+            "actions": [
+              "senseDirection"
+            ]
+          },
+          "value": 15,
+          "type": "item"
+        }
+      ]
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!NX6KNCVZPfoDEhgO"
+}

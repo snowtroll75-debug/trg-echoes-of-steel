@@ -1,0 +1,77 @@
+{
+  "_id": "ncBbkvxxIygnB33N",
+  "name": "Ambush Mastery",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "General",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Stealth 5 ranks",
+    "active": true,
+    "description": "<p><em>You are skilled at setting up and executing surprise attacks, gaining a tactical edge when catching your enemies off guard.</em></p>\n<p><strong>Prerequisites</strong> Stealth 5 ranks.</p>\n<p>When using the Ambush or Sniping (Stealth) actions, you increase any positive modifier to critical results by +5.</p>\n<p><em>By hand: on an Ambush or Sniping, raise any positive modifier to the critical result by +5.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [
+    {
+      "_id": "W0Uhg8DpFed93BxI",
+      "name": "Ambush Mastery: ambush criticals",
+      "img": "icons/svg/book.svg",
+      "transfer": true,
+      "disabled": false,
+      "changes": [],
+      "flags": {
+        "trg-prime": {
+          "featNote": true
+        }
+      },
+      "type": "base",
+      "system": {},
+      "origin": null,
+      "duration": {},
+      "statuses": [],
+      "description": "When using Ambush or Sniping, any positive modifier to critical results is increased by +5.",
+      "tint": "#ffffff",
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "trg-prime",
+        "systemVersion": "3.721.2",
+        "createdTime": 1789000000000,
+        "modifiedTime": 1789000000000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!items.effects!ncBbkvxxIygnB33N.W0Uhg8DpFed93BxI"
+    }
+  ],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!ncBbkvxxIygnB33N"
+}

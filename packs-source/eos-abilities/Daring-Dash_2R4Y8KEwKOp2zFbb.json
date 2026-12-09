@@ -1,0 +1,51 @@
+{
+  "_id": "2R4Y8KEwKOp2zFbb",
+  "name": "Daring Dash",
+  "img": "icons/svg/book.svg",
+  "type": "ability",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Class",
+    "tier": "",
+    "level": 1,
+    "prerequisites": "Bravo 1st level",
+    "active": true,
+    "description": "<p><strong>MOVEMENT</strong></p>\n<p><em>Sometimes a well-timed flourish is all it takes to dance past danger and into the spotlight.</em></p>\n<p><strong>Action</strong> 1 AP</p>\n<p>You throw caution to the wind and surge forward with exhilarating flair. As an action, move up to your speed and ignore movement penalties from difficult terrain and enemies threatened areas. If you pass adjacent to an enemy during this movement, you gain a +1-circumstance bonus to DB until the start of your next turn. If you end this movement adjacent to an enemy, you may draw a weapon as part of this action.</p>\n<p><em>In Foundry:</em> press Use (1 AP, and your Signature Act's use). Your move this turn does not provoke attacks of opportunity and ignores difficult terrain: move your token up to your Speed. You are then asked whether you passed an enemy, for +1 circumstance to DB until your next turn begins. If you end beside an enemy you may draw a weapon without spending an action.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "Bravo",
+    "traits": "Movement",
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "classAbility": {
+        "class": "Bravo",
+        "level": 1
+      },
+      "eosSignatureActOf": "Daring Dash",
+      "eosAutomation": "signatureActUse"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!2R4Y8KEwKOp2zFbb"
+}

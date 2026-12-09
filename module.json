@@ -1,0 +1,249 @@
+{
+  "id": "trg-echoes-of-steel",
+  "title": "TRG Prime: Echoes of Steel",
+  "description": "The Echoes of Steel sourcebook for TRG Prime. Block 1 (0.1.0): the five races (Astoriath, Drazhkarin, Kyraxi, Minoth, Mithgarim), their twenty-two heritages and racial abilities, the fourteen backgrounds and the feats they grant. Classes, the remaining feats, gear, firearms, the Grimoire, magic items and Mass Combat follow in later blocks.",
+  "version": "0.20.0",
+  "compatibility": {
+    "minimum": "14",
+    "verified": "14.367"
+  },
+  "authors": [
+    {
+      "name": "Traris Games",
+      "url": "https://www.trarisgames.co.uk/"
+    }
+  ],
+  "relationships": {
+    "systems": [
+      {
+        "id": "trg-prime",
+        "type": "system",
+        "compatibility": {
+          "minimum": "3.721.33"
+        }
+      }
+    ]
+  },
+  "socket": true,
+  "esmodules": [
+    "scripts/echoes-of-steel.mjs"
+  ],
+  "packs": [
+    {
+      "name": "eos-races",
+      "label": "Echoes of Steel: Races",
+      "path": "packs/eos-races",
+      "type": "Item",
+      "system": "trg-prime",
+      "flags": {
+        "trg-prime": {
+          "extends": "races"
+        }
+      }
+    },
+    {
+      "name": "eos-heritages",
+      "label": "Echoes of Steel: Heritages",
+      "path": "packs/eos-heritages",
+      "type": "Item",
+      "system": "trg-prime",
+      "flags": {
+        "trg-prime": {
+          "extends": "heritages"
+        }
+      }
+    },
+    {
+      "name": "eos-backgrounds",
+      "label": "Echoes of Steel: Backgrounds",
+      "path": "packs/eos-backgrounds",
+      "type": "Item",
+      "system": "trg-prime",
+      "flags": {
+        "trg-prime": {
+          "extends": "backgrounds"
+        }
+      }
+    },
+    {
+      "name": "eos-abilities",
+      "label": "Echoes of Steel: Abilities",
+      "path": "packs/eos-abilities",
+      "type": "Item",
+      "system": "trg-prime",
+      "flags": {
+        "trg-prime": {
+          "extends": "abilities"
+        }
+      }
+    },
+    {
+      "name": "eos-feats",
+      "label": "Echoes of Steel: Feats",
+      "path": "packs/eos-feats",
+      "type": "Item",
+      "system": "trg-prime",
+      "flags": {
+        "trg-prime": {
+          "extends": "feats"
+        }
+      }
+    },
+    {
+      "name": "eos-classes",
+      "label": "Echoes of Steel: Classes",
+      "path": "packs/eos-classes",
+      "type": "Item",
+      "system": "trg-prime",
+      "flags": {
+        "trg-prime": {
+          "extends": "classes"
+        }
+      }
+    },
+    {
+      "name": "eos-spells",
+      "label": "Echoes of Steel: Spells",
+      "path": "packs/eos-spells",
+      "type": "Item",
+      "system": "trg-prime",
+      "flags": {
+        "trg-prime": {
+          "extends": "spells"
+        }
+      }
+    },
+    {
+      "name": "eos-companions",
+      "label": "Echoes of Steel: Natural Attacks",
+      "path": "packs/eos-companions",
+      "type": "Item",
+      "system": "trg-prime",
+      "flags": {
+        "trg-prime": {
+          "extends": "companions"
+        }
+      }
+    },
+    {
+      "name": "eos-weapons",
+      "label": "Echoes of Steel: Weapons",
+      "path": "packs/eos-weapons",
+      "type": "Item",
+      "system": "trg-prime",
+      "flags": {
+        "trg-prime": {
+          "extends": "weapons"
+        }
+      }
+    },
+    {
+      "name": "eos-armour",
+      "label": "Echoes of Steel: Armour",
+      "path": "packs/eos-armour",
+      "type": "Item",
+      "system": "trg-prime",
+      "flags": {
+        "trg-prime": {
+          "extends": "armour"
+        }
+      }
+    },
+    {
+      "name": "eos-shields",
+      "label": "Echoes of Steel: Shields",
+      "path": "packs/eos-shields",
+      "type": "Item",
+      "system": "trg-prime",
+      "flags": {
+        "trg-prime": {
+          "extends": "shields"
+        }
+      }
+    },
+    {
+      "name": "eos-gear",
+      "label": "Echoes of Steel: Goods & Tools",
+      "path": "packs/eos-gear",
+      "type": "Item",
+      "system": "trg-prime",
+      "flags": {
+        "trg-prime": {
+          "extends": "gear"
+        }
+      }
+    },
+    {
+      "name": "eos-firearms",
+      "label": "Echoes of Steel: Firearms",
+      "path": "packs/eos-firearms",
+      "type": "Item",
+      "system": "trg-prime",
+      "flags": {
+        "trg-prime": {
+          "extends": "weapons"
+        }
+      }
+    },
+    {
+      "name": "eos-ammunition",
+      "label": "Echoes of Steel: Ammunition & Propellant",
+      "path": "packs/eos-ammunition",
+      "type": "Item",
+      "system": "trg-prime",
+      "flags": {
+        "trg-prime": {
+          "extends": "ammunition"
+        }
+      }
+    },
+    {
+      "name": "eos-runes",
+      "label": "Echoes of Steel: Runes",
+      "path": "packs/eos-runes",
+      "type": "Item",
+      "system": "trg-prime",
+      "flags": {
+        "trg-prime": {
+          "extends": "runes"
+        }
+      }
+    },
+    {
+      "name": "eos-wondrous",
+      "label": "Echoes of Steel: Wondrous Items",
+      "path": "packs/eos-wondrous",
+      "type": "Item",
+      "system": "trg-prime",
+      "flags": {
+        "trg-prime": {
+          "extends": "wondrous"
+        }
+      }
+    },
+    {
+      "name": "eos-specific-items",
+      "label": "Echoes of Steel: Specific Armour & Weapons",
+      "path": "packs/eos-specific-items",
+      "type": "Item",
+      "system": "trg-prime",
+      "flags": {
+        "trg-prime": {
+          "extends": "specific-items"
+        }
+      }
+    },
+    {
+      "name": "eos-siege-weapons",
+      "label": "Echoes of Steel: Siege Weapons",
+      "path": "packs/eos-siege-weapons",
+      "type": "Item",
+      "system": "trg-prime",
+      "flags": {
+        "trg-prime": {
+          "extends": "gear"
+        }
+      }
+    }
+  ]
+}

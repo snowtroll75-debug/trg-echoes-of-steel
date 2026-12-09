@@ -1,0 +1,51 @@
+{
+  "_id": "cnTjH1ixHgNUaRPU",
+  "name": "Strategic Mind",
+  "img": "icons/svg/book.svg",
+  "type": "ability",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Class",
+    "tier": "",
+    "level": 2,
+    "prerequisites": "Warlord 2nd level",
+    "active": true,
+    "description": "<p>You can see the battlefield with exceptional clarity but have a special affinity with your closest allies. At 2nd level, when making Aid checks to assist an ally that you have studied (using Study Target), you may use an Encourage (Diplomacy) check in place of the usual skill required by the Aid check.</p>\n<p>Be aware that you may not be able to use this ability in certain circumstances (Aid with a Sneak check for example).</p>\n<p>Furthermore, you gain the Warfare Lore specialist skill.</p>\n<p><em>In Foundry:</em> the Warfare Lore specialist skill is added to your sheet by the module. To aid a studied ally, target them and press Use: Diplomacy is rolled against the DC the ally faces, which the GM sets (Graham, 4 December 2026): in the roll dialog, or on the card when a player rolls. The Bonus Check Table result is then given to the ally's next check. Only an ally on your Study Target list can be aided this way.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "Warlord",
+    "traits": "",
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "classAbility": {
+        "class": "Warlord",
+        "level": 2
+      },
+      "eosStrategicMind": true,
+      "eosAutomation": "strategicMind"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!cnTjH1ixHgNUaRPU"
+}

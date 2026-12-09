@@ -1,0 +1,49 @@
+{
+  "_id": "vBPQk0uswYVVgUEw",
+  "name": "Shielding Cape",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Acrobatics 2 ranks",
+    "active": true,
+    "description": "<p><strong>BRAVO</strong></p>\n<p><strong>Prerequisites</strong> Acrobatics 2 ranks</p>\n<p><strong>Requirements</strong> must be wearing a cape or cloak.</p>\n<p>You have learnt to move your cape with a flourish, confounding your foes. You may treat your cape (or other such item of clothing such as a cloak) as a buckler. Using your cape in this way does not require the use of a hand.</p>\n<p><em>Use: your cape or cloak becomes a buckler that needs no hand; press again to put it away.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "Bravo",
+    "sourceArchetype": "",
+    "traits": "Bravo",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosClassFeat": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!vBPQk0uswYVVgUEw"
+}

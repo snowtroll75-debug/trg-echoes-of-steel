@@ -1,0 +1,81 @@
+{
+  "_id": "tBwyXwf4LsgCKmT7",
+  "name": "Animal Friends",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "BAB +6, Handle Animal 6 ranks",
+    "active": true,
+    "description": "<p><strong>BEASTWALKER</strong></p>\n<p><strong>Prerequisites</strong> BAB +6, Handle Animal 6 ranks</p>\n<p>You are considered to be under the effects of a constant innate Charm Animal spell when dealing with animals for which you shift into.</p>\n<p><em>By hand: you are under a constant innate Charm Animal with the animals you can shift into.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "Beastwalker",
+    "sourceArchetype": "",
+    "traits": "Beastwalker",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [
+    {
+      "_id": "Jl3MsL3tmjoqFEsR",
+      "name": "Animal Friends: animals",
+      "img": "icons/svg/book.svg",
+      "transfer": true,
+      "disabled": false,
+      "changes": [],
+      "flags": {
+        "trg-prime": {
+          "featNote": true
+        }
+      },
+      "type": "base",
+      "system": {},
+      "origin": null,
+      "duration": {},
+      "statuses": [],
+      "description": "A constant innate Charm Animal with animals you can shift into.",
+      "tint": "#ffffff",
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "trg-prime",
+        "systemVersion": "3.721.2",
+        "createdTime": 1789000000000,
+        "modifiedTime": 1789000000000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!items.effects!tBwyXwf4LsgCKmT7.Jl3MsL3tmjoqFEsR"
+    }
+  ],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosClassFeat": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!tBwyXwf4LsgCKmT7"
+}

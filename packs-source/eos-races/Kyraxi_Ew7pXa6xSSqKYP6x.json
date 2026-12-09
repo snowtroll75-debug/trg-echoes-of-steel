@@ -1,0 +1,139 @@
+{
+  "_id": "Ew7pXa6xSSqKYP6x",
+  "name": "Kyraxi",
+  "img": "icons/svg/mystery-man.svg",
+  "type": "race",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Race",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "",
+    "active": true,
+    "description": "<p><em>Forged in the waning age of a forgotten civilization, the Kyraxi are living relics of an era when alchemy and machine craft reached their zenith. Neither wholly flesh nor construct, they were designed as instruments of logic and precision---perfect soldiers built to endure when empires could not. Their makers harnessed the secrets of alchemical metallurgy, crystallised thought-engines, and fluid-reactive musculature to create beings capable of adapting to any theatre of war. The wars that required them are long gone, yet the Kyraxi remain---wandering fragments of an extinct design philosophy, seeking purpose in a world that no longer understands the science that birthed them.</em></p>\n<p>Kyraxi do not reproduce in the mortal sense. Instead, they awaken from dormant vault-pods---alchemic birthing chambers scattered across ruined strongholds or beneath the sands of desolate lands. Each emerges with fragmented directives and half-memories of battles fought centuries ago. Bereft of a unifying culture, Kyraxi gather into purpose-clades: pragmatic bands defined not by kinship, but by role---guardians, tacticians, scouts, and engineers. Some cling to their original protocols, while others defy them, becoming mercenaries, philosophers, or gun wrights chasing echoes of lost genius.</p>\n<p>Precision, endurance, and adaptability define Kyraxi philosophy. Their thoughts run like clockwork through structured logic, yet many develop emotion and belief over time---questioning their origins, forging loyalties, and seeking the spark of individuality within their engineered existence. Some even see their own mechanical hearts as proof of a soul born not from faith, but from function refined beyond understanding.</p>\n<p><strong>DESCRIPTION</strong></p>\n<p>Kyraxi stand between six and seven feet tall, built from a seamless blend of organic musculature and advanced alloys whose composition eludes modern smiths. Their skin ranges from dull iron to polished bronze, veined with faintly luminous fluid conduits that pulse in rhythm with their internal cores. Their faces resemble masks---smooth, emotionless, yet capable of subtle movement; their eyes, multifaceted lenses that shift hue with power flow or emotion. Despite their rigid appearance, Kyraxi move with fluid grace and surprising silence, their voices carrying a precise, clipped tone that betrays both calculation and restraint.</p>\n<p><strong>RACIAL MECHANICS</strong></p>\n<p><strong>Ability Modifiers</strong> Str +1, Con +1, Cha -1; <strong>Size:</strong> Medium; <strong>Speed:</strong> 30 feet</p>\n<p><strong>LANGUAGES</strong></p>\n<p><strong>Core Languages:</strong> Low Tongue, Kyraxic <strong>Additional Languages:</strong> Choose from any common or regional language.</p>\n<p><strong>SPECIALIST SKILLS</strong></p>\n<p>You gain Artifice Lore as a specialist skill.</p>\n<p><strong>OTHER ABILITIES</strong></p>\n<p><strong>Living Construct:</strong> You count as both a humanoid and a construct. You are immune to sleep, disease, and poison effects that target organic physiology but may still be as both a living creature and construct.</p>\n<p><strong>Darkvision:</strong> You can see in darkness without the need of a light source, though your vision in darkness is in black and white.</p>\n<p><strong>Reinforced Frame:</strong> You gain a natural base rigid DR of 1. You do not need to eat, sleep, or breathe, but must enter a powered-down \"rest mode\" for 4 hours to gain the benefits a night's sleep.</p>\n<p><em>Granted when the race is added: Artifice Lore as a specialist skill; Living Construct, Darkvision and Reinforced Frame (Base DR 1) as ability items. Kyraxic is an uncommon language in the language manager.</em></p>",
+    "abilityModifiers": "Str +1, Con +1, Cha -1",
+    "maximumSize": "",
+    "languages": "Core: Low Tongue, Kyraxic. Additional: common, regional.",
+    "coreLanguages": "Low Tongue, Kyraxic",
+    "additionalLanguages": "common, regional",
+    "languageChoices": "",
+    "grantedFeats": "",
+    "racialAbilities": "Living Construct, Darkvision, Reinforced Frame",
+    "grantedWeapons": "",
+    "grantedSpells": "",
+    "specialistSkills": "Artifice Lore"
+  },
+  "effects": [
+    {
+      "_id": "9y08rn5dL8gRrlCd",
+      "name": "Kyraxi: ability modifiers",
+      "img": "icons/svg/upgrade.svg",
+      "transfer": true,
+      "disabled": false,
+      "changes": [
+        {
+          "key": "system.attributes.strength.racial",
+          "mode": 2,
+          "value": "1",
+          "priority": 20
+        },
+        {
+          "key": "system.attributes.constitution.racial",
+          "mode": 2,
+          "value": "1",
+          "priority": 20
+        },
+        {
+          "key": "system.attributes.charisma.racial",
+          "mode": 2,
+          "value": "-1",
+          "priority": 20
+        }
+      ],
+      "flags": {
+        "trg-prime": {
+          "featPassive": true
+        }
+      },
+      "type": "base",
+      "system": {},
+      "origin": null,
+      "duration": {},
+      "statuses": [],
+      "description": "Str +1, Con +1, Cha -1",
+      "tint": "#ffffff",
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "trg-prime",
+        "systemVersion": "3.721.2",
+        "createdTime": 1789000000000,
+        "modifiedTime": 1789000000000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!items.effects!Ew7pXa6xSSqKYP6x.9y08rn5dL8gRrlCd"
+    },
+    {
+      "_id": "u02Wkc44WAH2QcYo",
+      "name": "Kyraxi: size and speed",
+      "img": "icons/svg/upgrade.svg",
+      "transfer": true,
+      "disabled": false,
+      "changes": [
+        {
+          "key": "system.identity.size",
+          "mode": 5,
+          "value": "medium",
+          "priority": 10
+        },
+        {
+          "key": "system.combat.movement.land",
+          "mode": 5,
+          "value": "30",
+          "priority": 10
+        }
+      ],
+      "flags": {
+        "trg-prime": {
+          "featPassive": true
+        }
+      },
+      "type": "base",
+      "system": {},
+      "origin": null,
+      "duration": {},
+      "statuses": [],
+      "description": "Medium size and a base land speed of 30 feet.",
+      "tint": "#ffffff",
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "trg-prime",
+        "systemVersion": "3.721.2",
+        "createdTime": 1789000000000,
+        "modifiedTime": 1789000000000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!items.effects!Ew7pXa6xSSqKYP6x.u02Wkc44WAH2QcYo"
+    }
+  ],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!Ew7pXa6xSSqKYP6x"
+}

@@ -1,0 +1,49 @@
+{
+  "_id": "TVXobmWawl0ZxLuB",
+  "name": "Gunforge Resonance",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Racial",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Gunwright heritage",
+    "active": true,
+    "description": "<p><strong>KYRAXI</strong></p>\n<p><em>Your frame is tuned to the firing cycle of engineered firearms; you read pressure, timing, and wear at a glance.</em></p>\n<p><strong>Prerequisites</strong> Gunwright heritage</p>\n<p>When you perform a full reload of a firearm you wield, reduce its total Load by 1 (minimum 1). Furthermore, once per day you may automatically succeed one FDC check when using a firearm weapon.</p>\n<p><em>Applied automatically: a full reload of a firearm you wield costs 1 AP less (never less than 1). Not half a reload.</em></p>\n<p><em>By hand: once a day, pass one Fumble DC check with a firearm without rolling. Spend the use on this entry and ignore the fumble check.</em></p>",
+    "usesPerDay": "1",
+    "bonusUses": 0,
+    "usesValue": 1,
+    "sourceRace": "Kyraxi",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosRacialFeat": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!TVXobmWawl0ZxLuB"
+}

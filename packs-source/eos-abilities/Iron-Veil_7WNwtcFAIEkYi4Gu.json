@@ -1,0 +1,43 @@
+{
+  "_id": "7WNwtcFAIEkYi4Gu",
+  "name": "Iron Veil",
+  "img": "icons/svg/aura.svg",
+  "type": "ability",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Racial",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "",
+    "active": true,
+    "description": "<p><strong>Iron Veil</strong> (Open, Stance)</p>\n<p>While in this stance, you gain a +1-class bonus to Reflex saves, and a +1-class bonus to DB.</p>\n<p>Unlike other stances, you may enter this stance as a 0 AP action.</p>\n<p><em>Use: enter the stance at 0 AP (otherwise by the core's stance rules): +1 class to Reflex saves and to DB.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "traits": "Open, Stance"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosGranted": "Iron Veil Disciple"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!7WNwtcFAIEkYi4Gu"
+}

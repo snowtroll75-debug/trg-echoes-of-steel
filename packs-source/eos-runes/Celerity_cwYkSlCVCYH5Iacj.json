@@ -1,0 +1,58 @@
+{
+  "_id": "cwYkSlCVCYH5Iacj",
+  "name": "Celerity",
+  "img": "icons/svg/book.svg",
+  "type": "gear",
+  "system": {
+    "quantity": 1,
+    "weight": 0,
+    "price": 80000,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "traits": "Alteration, Invested",
+    "description": "Usage inscribed onto armour\n\nActivate Free; Trigger the wearer rolls initiative\n\nEtched with the fleeting patterns of shooting stars, this rune imbues the wearer with bursts of celestial swiftness.\n\nThe armour imbues its wearer with hidden speed granting them the Quickened condition for 1 minute.\n\nApplied for you: Quickened for 1 minute each time the wearer rolls initiative (ruled 8 December 2026).",
+    "slot": "",
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "itemSize": "medium",
+    "itemLevel": 16,
+    "heldHands": 0,
+    "formulae": "",
+    "gearCategory": "Rune",
+    "gearCategoryInferred": false
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "rune": {
+        "key": "eosCelerity",
+        "tier": 1,
+        "on": [
+          "armour"
+        ]
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!cwYkSlCVCYH5Iacj"
+}

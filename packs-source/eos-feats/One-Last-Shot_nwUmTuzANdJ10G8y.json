@@ -1,0 +1,51 @@
+{
+  "_id": "nwUmTuzANdJ10G8y",
+  "name": "One Last Shot",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "BAB +12, Deadeye's Discipline",
+    "active": true,
+    "description": "<p><strong>FOCUS GUNSLINGER</strong></p>\n<p><strong>Prerequisites</strong> BAB +12, Deadeye's Discipline</p>\n<p><strong>Action</strong> 0 AP; <strong>Trigger</strong> You take damage or suffer from an attack that would give you the dying condition</p>\n<p>You may make a single firearm attack against the creature that attacked you. If this attack hits and drops the enemy, you instead remain at 1 HP and become Fatigued 1.</p>\n<p><em>Use: 0 AP, when you take damage or an attack that would leave you dying. Target the creature that attacked you: one firearm Strike at it. Focus: one use, restored by Refocus (the core spends it).</em></p>\n<p><em>By hand: if the Strike hits and drops the enemy, you stay at 1 HP and become Fatigued 1 (the GM sets your HP).</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Focus, Gunslinger",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosClassFeat": true,
+      "eosArchetypeFeat": true,
+      "eosBlock10b": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!nwUmTuzANdJ10G8y"
+}

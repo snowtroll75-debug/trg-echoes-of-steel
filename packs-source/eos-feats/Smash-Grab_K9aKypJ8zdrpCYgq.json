@@ -1,0 +1,51 @@
+{
+  "_id": "K9aKypJ8zdrpCYgq",
+  "name": "Smash & Grab",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Athletics 4 ranks",
+    "active": true,
+    "description": "<p><strong>BRUISER</strong></p>\n<p><strong>Prerequisites</strong> Athletics 4 ranks</p>\n<p><strong>Action</strong> R; <strong>Trigger</strong> You inflict a critical hit with a weapon from the Brawling group</p>\n<p>You may immediately attempt a Grapple or Disarm against the target using your current Multiple Attack Penalty (MAP).</p>\n<p><em>Offered on screen: when your Strike with a Brawling weapon (or an improvised one) is a critical: your reaction for the core's Grapple or Disarm against the target at 0 AP, at your multiple attack penalty as it stands.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Bruiser",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosClassFeat": true,
+      "eosArchetypeFeat": true,
+      "eosBlock8b": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!K9aKypJ8zdrpCYgq"
+}

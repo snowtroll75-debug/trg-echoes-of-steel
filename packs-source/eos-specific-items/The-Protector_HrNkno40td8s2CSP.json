@@ -1,0 +1,103 @@
+{
+  "_id": "HrNkno40td8s2CSP",
+  "name": "The Protector",
+  "img": "systems/trg-prime/assets/weapons/glaive.png",
+  "type": "weapon",
+  "system": {
+    "quantity": 1,
+    "price": 37000,
+    "equipped": false,
+    "invested": false,
+    "traits": "Eaog, Keen, Deadly, Reach, Balanced, Potency IV, Guardian",
+    "description": "<p><strong>Invested, Warding</strong></p>\n<p>Usage held weapon; Weight 10 lbs</p>\n<p><em>This glaive serves dual purposes, either as a deadly weapon or as a beacon of protection, defending those within its reach.</em></p>\n<p>The weapon has the following statistics:</p>\n<p>AB +4; Damage 1d10+2 (+1 die) S; Size L; FDC 17</p>\n<p>Traits Eaog, Keen, Deadly, Reach, Balanced, Potency IV, Guardian</p>\n<p>No quality is printed: its +2 damage is a Master weapon's, and it is built as one. \"(+1 die)\" is Eaog's. A glaive's Clumsy is not in the printed trait line and is read as dropped on purpose.</p>",
+    "proficiency": "",
+    "itemLevel": 14,
+    "superiorTraits": "",
+    "runes": "Potency IV, Guardian",
+    "weight": 10,
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "attackBonus": 0,
+    "baseDamage": "1d10",
+    "damageTypeOverride": "",
+    "hands": 1,
+    "twoHandedGrip": false,
+    "range": "",
+    "attackMode": "melee",
+    "rangeIncrement": 0,
+    "loaded": false,
+    "magazine": 0,
+    "reloadProgress": 0,
+    "usedQuickLoadThisRound": false,
+    "spinBonus": 0,
+    "attackedThisTurn": false,
+    "natural": false,
+    "damage": "1d10",
+    "damageType": "slashing",
+    "size": "large",
+    "fumbleDC": 17,
+    "group": "Polearm",
+    "category": "Martial",
+    "armourRending": 0,
+    "quality": "master",
+    "material": "eaog"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "specificItem": {
+        "runes": [
+          {
+            "key": "potency",
+            "label": "Potency",
+            "tier": 4,
+            "printed": "Potency IV"
+          },
+          {
+            "key": "eosGuardian",
+            "label": "Guardian",
+            "tier": 1,
+            "printed": "Guardian"
+          }
+        ],
+        "runeText": "Potency IV, Guardian",
+        "traits": [
+          "Eaog",
+          "Keen",
+          "Deadly",
+          "Reach",
+          "Balanced",
+          "Potency IV",
+          "Guardian"
+        ],
+        "quality": "master",
+        "material": "eaog",
+        "printedItemBonus": 4
+      }
+    },
+    "trg-echoes-of-steel": {
+      "b11b": {
+        "kind": "theProtector"
+      },
+      "magicTraits": "Invested, Warding"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.32",
+    "createdTime": 1796688000000,
+    "modifiedTime": 1796688000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!HrNkno40td8s2CSP"
+}

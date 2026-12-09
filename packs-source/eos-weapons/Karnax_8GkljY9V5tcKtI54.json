@@ -1,0 +1,52 @@
+{
+  "_id": "8GkljY9V5tcKtI54",
+  "name": "Karnax",
+  "img": "systems/trg-prime/assets/weapons/mattock.png",
+  "type": "weapon",
+  "system": {
+    "quantity": 1,
+    "weight": 22,
+    "price": 70,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "traits": "Exotic, Mithgarim, AR 2, Mighty +2, Shove, Sweep",
+    "description": "This heavy war maul is forged from mountain ironwood bound with bands of steel, capped with a head that fuses metal and stone. It embodies the blunt, unyielding strength of the Mithgarim. In their halls, the Karnax Maul is both a weapon of war and a tool of construction---used to break stone, drive supports or defend against invaders with unstoppable force.",
+    "attackBonus": 0,
+    "damage": "1d12",
+    "damageType": "bludgeoning",
+    "baseDamage": 0,
+    "hands": 1,
+    "range": "",
+    "armourRending": 2,
+    "proficiency": "",
+    "fumbleDC": 20,
+    "attackMode": "melee",
+    "rangeIncrement": 0,
+    "group": "Hammer",
+    "category": "Exotic",
+    "size": "large",
+    "itemLevel": 1
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!8GkljY9V5tcKtI54"
+}

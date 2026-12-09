@@ -1,0 +1,49 @@
+{
+  "_id": "U925jfYtHlnS6zqZ",
+  "name": "Still As Stone",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "General",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Mental Focus 10 ranks",
+    "active": true,
+    "description": "<p><em>Stillness becomes a shield when your discipline is absolute.</em></p>\n<p><strong>Prerequisites</strong> Mental Focus 10 ranks.</p>\n<p>When you benefit from Be Still, you also gain resistance to mental effects until the start of your next turn.</p>\n<p><em>In Foundry: whenever Be Still applies, you also have advantage on saves against mental effects and resistance to mental damage, until the start of your next turn (Graham, 9 December 2026: \"a and c\").</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosBlock": "13"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!U925jfYtHlnS6zqZ"
+}

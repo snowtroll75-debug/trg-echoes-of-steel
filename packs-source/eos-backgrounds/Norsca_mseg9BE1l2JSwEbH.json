@@ -1,0 +1,97 @@
+{
+  "_id": "mseg9BE1l2JSwEbH",
+  "name": "Norsca",
+  "img": "icons/svg/book.svg",
+  "type": "background",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Background",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "",
+    "active": true,
+    "description": "<p>From the icy north, where the cold bites as fiercely as the blade, you fight with a primal rage. In the heat of battle, you unleash an ancient fury that can turn the tide against even overwhelming odds. Your enemies fear your wrath and your allies rally to your roar.</p>\n<p><strong>BONUS FEAT</strong></p>\n<p>Frenzied Attack</p>\n<p><strong>SKILL BONUSES</strong></p>\n<p>Athletics, Intimidate, Mental Focus</p>\n<p><strong>SPECIALIST SKILL</strong></p>\n<p>Tundra Lore</p>\n<p><em>Granted when the background is added: the Frenzied Attack feat, +1 class bonus to Athletics, Intimidate, Mental Focus, the Tundra Lore specialist skill, and a wealth modifier of -1 (Chapter 6).</em></p>",
+    "grantedFeats": "Frenzied Attack",
+    "grantedSpells": "",
+    "skillBonuses": "Athletics, Intimidate, Mental Focus",
+    "specialistSkill": "Tundra Lore",
+    "special": "",
+    "coreLanguages": "",
+    "additionalLanguages": "",
+    "languageChoices": "",
+    "wealth": "-1"
+  },
+  "effects": [
+    {
+      "_id": "fgAR1nEf0qi7cK7F",
+      "name": "Norsca: skill bonuses",
+      "img": "icons/svg/upgrade.svg",
+      "transfer": true,
+      "disabled": false,
+      "changes": [
+        {
+          "key": "system.skills.athletics.class",
+          "mode": 0,
+          "value": "1",
+          "priority": 20
+        },
+        {
+          "key": "system.skills.intimidate.class",
+          "mode": 0,
+          "value": "1",
+          "priority": 20
+        },
+        {
+          "key": "system.skills.mentalFocus.class",
+          "mode": 0,
+          "value": "1",
+          "priority": 20
+        }
+      ],
+      "flags": {
+        "trg-prime": {
+          "featPassive": true
+        }
+      },
+      "type": "base",
+      "system": {},
+      "origin": null,
+      "duration": {},
+      "statuses": [],
+      "description": "+1 class bonus to Athletics, Intimidate, Mental Focus.",
+      "tint": "#ffffff",
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "trg-prime",
+        "systemVersion": "3.721.2",
+        "createdTime": 1789000000000,
+        "modifiedTime": 1789000000000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!items.effects!mseg9BE1l2JSwEbH.fgAR1nEf0qi7cK7F"
+    }
+  ],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "grantedSpecialistSkills": "Tundra Lore"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!mseg9BE1l2JSwEbH"
+}

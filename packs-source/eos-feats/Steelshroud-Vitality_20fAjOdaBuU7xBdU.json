@@ -1,0 +1,50 @@
+{
+  "_id": "20fAjOdaBuU7xBdU",
+  "name": "Steelshroud Vitality",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "BAB +14, Hardened by Experience",
+    "active": true,
+    "description": "<p><strong>ARMOUR MASTER</strong></p>\n<p><em>Even the gods have trouble cracking your shell—you are as durable as the mountain and twice as mean.</em></p>\n<p><strong>Prerequisites</strong> BAB +14, Hardened by Experience</p>\n<p>You gain Fast Healing 1 while wearing medium or heavy armour (does not function if Flat-Footed).</p>\n<p>Your armour's DR increases by +2, and Critical Resistance increases to 2.</p>\n<p>Once per rest, when reduced to 0 HP by a physical attack, your armour intercepts the final blow. You instead remain at 1 HP and become Immobilized for 1 round.</p>\n<p><em>Applied automatically: in medium or heavy armour: Fast Healing 1 at the start of your turn (not while Flat-Footed); +2 armour DR; your CR raised by 1 (Armour Master's 1 to 2); once a rest, a blow of physical damage that would reduce you to 0 HP leaves you at 1 HP, Immobilized for 1 round.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Armour Master",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosClassFeat": true,
+      "eosArchetypeFeat": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!20fAjOdaBuU7xBdU"
+}

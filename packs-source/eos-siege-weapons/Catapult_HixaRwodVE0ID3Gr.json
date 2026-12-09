@@ -1,0 +1,64 @@
+{
+  "_id": "HixaRwodVE0ID3Gr",
+  "name": "Catapult",
+  "img": "icons/svg/target.svg",
+  "type": "gear",
+  "system": {
+    "quantity": 1,
+    "weight": 2000,
+    "price": 750,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "traits": "",
+    "description": "<p><strong>Catapult</strong> — 750 gp; level 4; damage 5d10; Large; 2,000 lbs; crew 8; setup 1 hour; range 150 feet.</p>\n<p>The Catapult is a tension-powered siege engine designed to hurl stones and other projectiles over medium distances. It consists of a sturdy wooden base and a long arm, with a sling at the end for holding the projectile. The tension is generated using twisted ropes or sinew. This catapult is valued for its ability to deliver projectiles with significant force, making it effective against fortifications and enemy troop formations alike. Its range and power can vary based on the tension and the angle of release.</p>\n<p><em>Carried by its crew unit in mass combat (Echoes of Steel's unit sheet): the crew leader's ranged attack, Warfare, Siegecraft Lore or Crafting against the target's DB (a fortification: DB 10 + its bonus, and its Hardness off the damage once). Under-crewed −2; an untrained Exotic crew −4 and no Volley / Focus Fire. Fired once a battle turn, then reloaded in the Recovery Phase.</em></p>",
+    "slot": "",
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "itemSize": "L",
+    "itemLevel": 4,
+    "heldHands": 0,
+    "formulae": "",
+    "gearCategory": "Siege engine",
+    "gearCategoryInferred": false
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-echoes-of-steel": {
+      "siege": {
+        "damage": "5d10",
+        "damageType": "bludgeoning",
+        "rangeFeet": 150,
+        "crew": 8,
+        "setup": "1 hour",
+        "setupMinutes": 60,
+        "exotic": false,
+        "magical": false,
+        "traits": "",
+        "size": "L",
+        "level": 4
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!HixaRwodVE0ID3Gr"
+}

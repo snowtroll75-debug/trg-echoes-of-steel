@@ -1,0 +1,43 @@
+{
+  "_id": "ZrJ0OuOGuEV7p5sR",
+  "name": "Ancestral Guidance",
+  "img": "icons/svg/aura.svg",
+  "type": "ability",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Racial",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "",
+    "active": true,
+    "description": "<p><strong>Ancestral Guidance:</strong> It is believed that every Minoth is guided by an ancestral guardian. This guidance increases both their conviction pool and maximum conviction by 1 point.</p>\n<p><em>Applied automatically: your Conviction Pool's maximum rises by 1; the point is given when the race is added and taken back if it is removed.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "Minoth",
+    "sourceClass": "",
+    "traits": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "convictionPool": 1
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!ZrJ0OuOGuEV7p5sR"
+}

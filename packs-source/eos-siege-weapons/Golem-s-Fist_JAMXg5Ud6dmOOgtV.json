@@ -1,0 +1,64 @@
+{
+  "_id": "JAMXg5Ud6dmOOgtV",
+  "name": "Golem's Fist",
+  "img": "icons/svg/explosion.svg",
+  "type": "gear",
+  "system": {
+    "quantity": 1,
+    "weight": 10000,
+    "price": 12000,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "traits": "Exotic, Magical",
+    "description": "<p><strong>Golem's Fist</strong> — 12,000 gp; level 12; damage —; Colossal; 10,000 lbs; crew 15; setup 6 hours; range —; Exotic, Magical.</p>\n<p>The Golem's Fist is an innovative siege weapon that operates through a unique blend of mechanical engineering and elemental magic, designed to physically manipulate and dismantle fortifications. Its primary mechanism resembles a giant articulated mechanical hand, powered by a combination of clockwork gears and controlled magical energies, typically earth and force magic. When deployed, the Golem's Fist can extend towards a wall or gate, grasp onto the structure, and either pull away individual stones or apply a crushing force to create a breach. This operation involves a game mechanic where the operator rolls a d20 with a DC equal to the fortification's hardness. A successful roll means the Golem's Fist successfully alters the fortification, potentially removing a section of the wall or creating a large enough gap for troops to pass through. Each use of the Golem's Fist requires its crew to expend 30 Power Points (PP), which are pooled from the collective magical energy resources of the crew members, reflecting their concerted effort to activate its powerful, magic-infused mechanical systems.</p>\n<p><em>On the unit sheet: d20 + the operator's Siegecraft Lore or Warfare against the fortification's Hardness (Graham, 9 December 2026); a success pulls away one 10-foot section. Each use costs 30 PP from the crew, spent by hand.</em></p>",
+    "slot": "",
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "itemSize": "C",
+    "itemLevel": 12,
+    "heldHands": 0,
+    "formulae": "",
+    "gearCategory": "Siege engine",
+    "gearCategoryInferred": false
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-echoes-of-steel": {
+      "siege": {
+        "damage": "",
+        "damageType": "",
+        "rangeFeet": 0,
+        "crew": 15,
+        "setup": "6 hours",
+        "setupMinutes": 360,
+        "exotic": true,
+        "magical": true,
+        "traits": "Exotic, Magical",
+        "size": "C",
+        "level": 12
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!JAMXg5Ud6dmOOgtV"
+}

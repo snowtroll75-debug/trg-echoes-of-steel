@@ -1,0 +1,73 @@
+{
+  "_id": "qnGp6y2ENj1ATZuT",
+  "name": "Conviction Cloak I",
+  "img": "icons/svg/book.svg",
+  "type": "gear",
+  "system": {
+    "quantity": 1,
+    "weight": 2,
+    "price": 3000,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "traits": "Enchantment, Invested",
+    "description": "Usage worn; Weight 2 lbs\n\nWoven from the threads of fate by a mystical seamstress, this cloak is said to change the course of battles and bring victory to those who wear it.\n\nThis cloak shifts colours subtly to match the environment and situation, symbolizing the wearer's adaptability and leadership.\n\nIncreases the wearers conviction pool maximum by an amount based upon its level.\n\nConviction Cloak I. +1 conviction.\n\nApplied for you while worn and invested: the conviction maximum is raised. It does not add conviction points: they are regained as usual.",
+    "slot": "shoulders",
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "itemSize": "medium",
+    "itemLevel": 7,
+    "heldHands": 0,
+    "formulae": "",
+    "gearCategory": "Wondrous Item",
+    "gearCategoryInferred": false
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "wondrous": {
+        "base": "Conviction Cloak",
+        "tier": "I",
+        "slotInferred": true,
+        "activate": "",
+        "frequency": "",
+        "abilities": [
+          {
+            "kind": "note",
+            "value": 0,
+            "reported": true,
+            "label": "Conviction Cloak",
+            "note": "+1 to your conviction maximum."
+          }
+        ]
+      }
+    },
+    "trg-echoes-of-steel": {
+      "b11": {
+        "kind": "convictionCloak",
+        "value": 1
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!qnGp6y2ENj1ATZuT"
+}

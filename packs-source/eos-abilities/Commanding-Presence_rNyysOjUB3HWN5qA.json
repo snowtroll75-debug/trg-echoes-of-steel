@@ -1,0 +1,50 @@
+{
+  "_id": "rNyysOjUB3HWN5qA",
+  "name": "Commanding Presence",
+  "img": "icons/svg/book.svg",
+  "type": "ability",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Class",
+    "tier": "",
+    "level": 1,
+    "prerequisites": "Warlord 1st level",
+    "active": true,
+    "description": "<p>As a Warlord, your authoritative presence empowers and inspires those around you. You add the following two actions to the list of those available to you when using conviction:</p>\n<p>Rallying Cry: You may use a conviction point to grant all allies that you can hear you within 30 feet, a status bonus to their next attack roll or saving throw equal to your Class Bonus -1.</p>\n<p>Tactical Manoeuvre: You may use a conviction point to allow any one ally that can hear you within 30 feet to take a single Move action as a Reaction (which still potentially provokes).</p>\n<p>You may only use Commanding Presence when taking an action that has either the Attack or Auditory traits.</p>\n<p><em>In Foundry:</em> press Use and choose Rallying Cry or Tactical Manoeuvre; it spends one conviction point and no AP. Target the allies before you press Use. Rallying Cry: each gains the status bonus on whichever comes first, an attack roll or a saving throw (it lapses when the encounter ends). Tactical Manoeuvre: the one ally targeted is told they may take one Move action as a Reaction. The Attack-or-Auditory restriction is a reminder on the prompt, not a block (ruled 3 December 2026).</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "Warlord",
+    "traits": "",
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "classAbility": {
+        "class": "Warlord",
+        "level": 1
+      },
+      "eosAutomation": "commandingPresence"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!rNyysOjUB3HWN5qA"
+}

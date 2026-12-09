@@ -1,0 +1,65 @@
+{
+  "_id": "57PsOXfq3vqCpMIj",
+  "name": "Pathfinder's Instinct",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "General",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Survival 4 ranks",
+    "active": true,
+    "description": "<p><em>You have a near-supernatural sense for paths, hazards, and routes, even in unfamiliar wilds.</em></p>\n<p><strong>Prerequisites</strong> Survival 4 ranks</p>\n<p>You gain advantage to all Sense Direction and Track (Survival) checks.</p>\n<p><em>Applied automatically: advantage on Sense Direction and Track (Survival) checks.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "conditionals": [
+        {
+          "kind": "advantage",
+          "label": "Pathfinder's Instinct",
+          "scope": "Sense Direction and Track (Survival) checks",
+          "auto": true,
+          "when": {
+            "checkTypes": [
+              "skill"
+            ],
+            "actions": [
+              "senseDirection",
+              "track"
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!57PsOXfq3vqCpMIj"
+}

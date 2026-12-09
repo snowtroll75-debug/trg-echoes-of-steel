@@ -1,0 +1,58 @@
+{
+  "_id": "N33JLIgvjq2gIKNU",
+  "name": "Feral Fury",
+  "img": "icons/svg/book.svg",
+  "type": "gear",
+  "system": {
+    "quantity": 1,
+    "weight": 0,
+    "price": 6000,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "traits": "Invested, Invocation",
+    "description": "Usage inscribed onto a slashing melee weapon.\n\nActivate Free; Trigger the weapon strikes a bleeding target; Frequency 1/round\n\nBears the spirit of a wild wolf pack, its primal essence invigorating the wielder in the heat of battle.\n\nYou may immediately make an additional strike with the same MAP against the same target.\n\nOffered to the wielder when the weapon hits a Bleeding target, once a round: another Strike against it at the same multiple attack penalty.",
+    "slot": "",
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "itemSize": "medium",
+    "itemLevel": 10,
+    "heldHands": 0,
+    "formulae": "",
+    "gearCategory": "Rune",
+    "gearCategoryInferred": false
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "rune": {
+        "key": "eosFeralFury",
+        "tier": 1,
+        "on": [
+          "weapon"
+        ]
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!N33JLIgvjq2gIKNU"
+}

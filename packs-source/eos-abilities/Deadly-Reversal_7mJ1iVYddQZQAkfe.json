@@ -1,0 +1,51 @@
+{
+  "_id": "7mJ1iVYddQZQAkfe",
+  "name": "Deadly Reversal",
+  "img": "icons/svg/book.svg",
+  "type": "ability",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Class",
+    "tier": "",
+    "level": 17,
+    "prerequisites": "Bravo 17th level",
+    "active": true,
+    "description": "<p><strong>ATTACK MOVEMENT</strong></p>\n<p><em>You don't just defend, you punish.</em></p>\n<p><strong>Action</strong> R; <strong>Trigger</strong> A melee attack against you has been resolved</p>\n<p>You turn your enemy's aggression into their downfall. After the targets attack is resolved, make an immediate melee attack against them. A normal hit is treated as Minor critical, a Minor critical as a Serious and a Serious as a Deadly. A deadly crit gains a +10 modifier.</p>\n<p><em>In Foundry:</em> offered when a melee attack against you has been resolved, if you have a melee weapon in hand. It spends your reaction and your Signature Act's use. Your melee Strike at that attacker is then rolled for you, and its result is raised a step: a hit is a Minor critical, a Minor a Serious, a Serious a Deadly, and a Deadly adds +10 to its injury roll.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "Bravo",
+    "traits": "Attack, Movement",
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "classAbility": {
+        "class": "Bravo",
+        "level": 17
+      },
+      "eosSignatureActOf": "Deadly Reversal",
+      "eosAutomation": "signatureActUse"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!7mJ1iVYddQZQAkfe"
+}

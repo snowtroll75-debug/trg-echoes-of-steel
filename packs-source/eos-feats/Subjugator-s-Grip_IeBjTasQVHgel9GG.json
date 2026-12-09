@@ -1,0 +1,64 @@
+{
+  "_id": "IeBjTasQVHgel9GG",
+  "name": "Subjugator's Grip",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Racial",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Blackiron Heritage",
+    "active": true,
+    "description": "<p><strong>DRAZHKARIN</strong></p>\n<p><em>Fear weakens the spine—and you know how to break what remains.</em></p>\n<p><strong>Prerequisites</strong> Blackiron Heritage</p>\n<p>When grappling a creature affected by a fear effect, you gain a +2 racial bonus to your Grapple checks against them.</p>\n<p><em>Offered as a tick box on Grapple: +2 racial against a creature under a fear effect.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "Drazhkarin",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosRacialFeat": true,
+      "conditionals": [
+        {
+          "kind": "modifier",
+          "label": "Subjugator's Grip",
+          "scope": "Grappling a creature affected by a fear effect",
+          "auto": false,
+          "when": {
+            "actions": [
+              "grappleAttack"
+            ]
+          },
+          "value": 2,
+          "type": "race"
+        }
+      ]
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!IeBjTasQVHgel9GG"
+}

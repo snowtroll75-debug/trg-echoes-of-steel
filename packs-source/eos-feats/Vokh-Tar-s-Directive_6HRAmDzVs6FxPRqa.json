@@ -1,0 +1,49 @@
+{
+  "_id": "6HRAmDzVs6FxPRqa",
+  "name": "Vokh-Tar's Directive",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Racial",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Vokh-Tar Heritage",
+    "active": true,
+    "description": "<p><strong>DRAZHKARIN</strong></p>\n<p><em>A true Vokh-Tar speaks, and the field moves as one. Even spells become orders.</em></p>\n<p><strong>Prerequisites</strong> Vokh-Tar Heritage</p>\n<p>When you cast Battle Calls, choose one affected ally. That ally may take a 5-foot step as a free action, at any point before the end of their next turn.</p>\n<p><em>Applied by the module: when you cast Battle Calls you choose one affected ally, whose next move is armed as a free 5-foot step until the end of its next turn.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "Drazhkarin",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosRacialFeat": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!6HRAmDzVs6FxPRqa"
+}

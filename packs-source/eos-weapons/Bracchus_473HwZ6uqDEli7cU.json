@@ -1,0 +1,52 @@
+{
+  "_id": "473HwZ6uqDEli7cU",
+  "name": "Bracchus",
+  "img": "systems/trg-prime/assets/weapons/warhammer.png",
+  "type": "weapon",
+  "system": {
+    "quantity": 1,
+    "weight": 20,
+    "price": 80,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "traits": "Exotic, Akindri, AR 2, Mighty +1, Sweep",
+    "description": "The Bracchus is a massive hammer that embodies the brute strength and endurance of the Akindri warriors. Forged from steel and bound in sturdy leather, this weapon is designed to break bones and shatter shields. Akindri warriors favour the weapon in battle, especially in brutal, head-on assaults where the goal is to overwhelm opponents with sheer power. It's simple, rugged design reflects the resilience of its creators, who thrive in the harsh climates of the north.",
+    "attackBonus": 0,
+    "damage": "1d12",
+    "damageType": "bludgeoning",
+    "baseDamage": 0,
+    "hands": 1,
+    "range": "",
+    "armourRending": 2,
+    "proficiency": "",
+    "fumbleDC": 20,
+    "attackMode": "melee",
+    "rangeIncrement": 0,
+    "group": "Hammer",
+    "category": "Exotic",
+    "size": "large",
+    "itemLevel": 1
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!473HwZ6uqDEli7cU"
+}

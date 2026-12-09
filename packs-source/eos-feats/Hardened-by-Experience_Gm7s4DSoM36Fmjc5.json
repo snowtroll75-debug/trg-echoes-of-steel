@@ -1,0 +1,50 @@
+{
+  "_id": "Gm7s4DSoM36Fmjc5",
+  "name": "Hardened by Experience",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "BAB +8",
+    "active": true,
+    "description": "<p><strong>ARMOUR MASTER</strong></p>\n<p><em>You've trained your mind and muscles to ignore the discomforts and weight of even the heaviest gear.</em></p>\n<p><strong>Prerequisites</strong> BAB +8</p>\n<p><strong>Requirements</strong> wearing any medium or heavy armour</p>\n<p>You reduce the Speed penalty from armour by 5.</p>\n<p>Furthermore, you gain a +2-item bonus to Fortitude saving throws made to resist Fatigue, Poison and Environmental effects.</p>\n<p>Finally, any armour damage you take from reducing the effects of a critical hit are lowered by 25%.</p>\n<p><em>Applied automatically: in medium or heavy armour: its Speed penalty 5 feet less; +2 item to Fortitude saves against poison (a tick box for fatigue and environmental effects); the armour's damage for reducing a critical 25% lower (TRG Prime 3.721.16).</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Armour Master",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosClassFeat": true,
+      "eosArchetypeFeat": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!Gm7s4DSoM36Fmjc5"
+}

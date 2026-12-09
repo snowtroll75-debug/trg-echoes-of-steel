@@ -1,0 +1,50 @@
+{
+  "_id": "cYXI8ngXyUTmnZsh",
+  "name": "Primal Rager",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Archetype",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "BAB +2, Verdant Tradition",
+    "active": true,
+    "description": "<p><strong>BERSERKER</strong></p>\n<p><em>Deep in the untamed wilderness, where the laws of civilization hold no sway, you embody the raw essence of nature's wrath. As a Primal Rager, you tap into the primal forces of the earth itself, allowing the ferocity of the wild to surge through your veins and unleash devastation upon your foes.</em></p>\n<p><strong>Prerequisites</strong> BAB +2, Verdant Tradition</p>\n<p>As a Primal Rager you harness the elemental and untamed aspects of nature, integrating these forces into your rage and combat style. This archetype feat enriches your connection to the wild, giving you powerful, nature-themed abilities:</p>\n<p>-   <strong>Elemental Fury:</strong> When you enter a rage, choose an element (acid, cold, electricity or fire). While raging, your melee attacks deal 1d6 secondary damage of the chosen type. This damage increases in line with your BAB (2d6 at BAB +6, 3d6 at BAB +12 etc).</p>\n<p>-   <strong>Nature's Resilience:</strong> You gain Resistance to your chosen element type whilst raging.</p>\n<p><strong>Progression Requirements</strong> BAB +10.</p>\n<p><em>Prerequisites read as \"BAB +2, Verdant Tradition\". Verdant must be your tradition, from your class or as your tradition pick if you are not a caster (Graham, 5 December 2026); checked by the module.</em></p>\n<p><em>Offered on screen: when you begin to rage: choose acid, cold, electricity or fire. While that rage lasts your melee Strikes deal 1d6 more of it (2d6 at BAB +6, 3d6 at BAB +12, 4d6 at BAB +18) and you resist it.</em></p>\n<p><em>Use: choose or change the element while raging, if the offer was missed.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Berserker",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": "",
+    "progressionRequirements": "BAB +10"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosArchetype": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!cYXI8ngXyUTmnZsh"
+}

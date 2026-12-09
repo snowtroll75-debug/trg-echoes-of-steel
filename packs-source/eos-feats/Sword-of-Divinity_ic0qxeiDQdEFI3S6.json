@@ -1,0 +1,53 @@
+{
+  "_id": "ic0qxeiDQdEFI3S6",
+  "name": "Sword of Divinity",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Racial",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "",
+    "active": true,
+    "description": "<p><strong>ASTORIATH</strong></p>\n<p><em>You carry the bloodline of the ancestors and can use this to enhance your attacks in times of need.</em></p>\n<p>You may cast Divine Favour once per day as an innate spell.</p>\n<p><em>Granted: Divine Favour, an innate spell, once a day.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "Astoriath",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "Divine Favour",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosRacialFeat": true,
+      "grantInnate": true,
+      "grantedSpellUses": {
+        "Divine Favour": "1"
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!ic0qxeiDQdEFI3S6"
+}

@@ -1,0 +1,67 @@
+{
+  "_id": "61qPYSrQFd5nq0dB",
+  "name": "Stormweave Cloak",
+  "img": "icons/containers/bags/pack-leather-brown.webp",
+  "type": "gear",
+  "system": {
+    "quantity": 1,
+    "weight": 2,
+    "price": 40,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "traits": "",
+    "description": "Woven from a rare, waterproof fabric, the Stormweave Cloak provides excellent protection from the elements. Its reinforced seams and hooded design keep wearers dry even in torrential rain or snow, making it a favourite among travellers and outdoor adventurers.\n\nProvides advantage on Survival checks related to enduring harsh weather conditions.",
+    "slot": "",
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "itemSize": "M",
+    "itemLevel": 0,
+    "heldHands": 0,
+    "formulae": "",
+    "gearCategory": "Clothing",
+    "gearCategoryInferred": false
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "conditionals": [
+        {
+          "kind": "advantage",
+          "label": "Stormweave Cloak",
+          "scope": "Survival checks to endure harsh weather — tick if this is one",
+          "auto": false,
+          "when": {
+            "checkTypes": [
+              "skill"
+            ],
+            "subjects": [
+              "survival"
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!61qPYSrQFd5nq0dB"
+}

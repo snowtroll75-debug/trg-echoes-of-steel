@@ -1,0 +1,69 @@
+{
+  "_id": "SywmynTsnQGtMuq9",
+  "name": "Titan Gauntlets IV",
+  "img": "icons/svg/book.svg",
+  "type": "gear",
+  "system": {
+    "quantity": 1,
+    "weight": 3,
+    "price": 120000,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "traits": "Alteration, Invested",
+    "description": "Usage worn; Weight 3 lbs\n\nThese heavy gauntlets are fashioned from overlapping plates of darkened steel, their surfaces engraved with images of giants wrestling beasts and uprooting ancient trees. Once invested, their weight seems to vanish, while every movement of the wearer's hands carries unnatural strength.\n\nWhen you invest the gauntlets, you gain a status bonus to your Strength ability score based upon the item's level.\n\nAfter wearing the gauntlets (invested) for 24 hours, they become difficult to remove. If you remove them, you gain a status penalty to your Strength ability score for the next 24 hours equal to the item's bonus. This penalty cannot be removed by any means short of a PP 20+ spell.\n\nTitan Gauntlets IV. The status bonus is +4.\n\nApplied for you: the status bonus to Strength, and the 24-hour penalty for removing them after a day's wear.",
+    "slot": "hands",
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "itemSize": "medium",
+    "itemLevel": 17,
+    "heldHands": 0,
+    "formulae": "",
+    "gearCategory": "Wondrous Item",
+    "gearCategoryInferred": false
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "wondrous": {
+        "base": "Titan Gauntlets",
+        "tier": "IV",
+        "slotInferred": true,
+        "activate": "",
+        "frequency": "",
+        "abilities": [
+          {
+            "kind": "stat",
+            "value": 4,
+            "bonusType": "status",
+            "stat": "strength",
+            "target": "system.attributes.strength",
+            "label": "Titan Gauntlets",
+            "removalPenalty": true
+          }
+        ]
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!SywmynTsnQGtMuq9"
+}

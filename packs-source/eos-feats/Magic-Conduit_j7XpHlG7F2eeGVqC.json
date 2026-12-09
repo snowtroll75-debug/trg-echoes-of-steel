@@ -1,0 +1,49 @@
+{
+  "_id": "j7XpHlG7F2eeGVqC",
+  "name": "Magic Conduit",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Racial",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Level 5",
+    "active": true,
+    "description": "<p><strong>ASTORIATH METAMAGIC</strong></p>\n<p><em>You can draw upon the forces around you to enhance your spellcasting.</em></p>\n<p><strong>Prerequisites</strong> Level 5</p>\n<p>When casting a spell, you may draw upon the natural forces around to enhance its power. For each additional AP you expend in your casting, you gain a +1 racial bonus to the Spellcraft check.</p>\n<p>Be aware that you may only use this feat when casting a spell that has a casting time of either 1 or 2 AP and the maximum AP that you use to cast the spell cannot be more than 3. Furthermore, you cannot carry the actions for casting spell from one round to the next using this feat.</p>\n<p><em>Offered on the Casting Conditions prompt for a 1 or 2 AP spell: spend 1 more AP (or 2 more on a 1 AP spell) for +1 racial per AP on the Spell Casting check (taken off its DC). Never more than 3 AP; in an encounter only; the AP cannot carry into the next round.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "Astoriath",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Metamagic",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosRacialFeat": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!j7XpHlG7F2eeGVqC"
+}

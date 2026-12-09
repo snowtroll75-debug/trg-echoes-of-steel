@@ -1,0 +1,50 @@
+{
+  "_id": "n1NNyryqDWSYZEZy",
+  "name": "Encircled Guard",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "BAB +4",
+    "active": true,
+    "description": "<p><strong>VANGUARD</strong></p>\n<p><strong>Prerequisites</strong> BAB +4</p>\n<p><strong>Requirements</strong> you are wielding a two-handed melee weapon.</p>\n<p>Other warriors fear being surrounded. You simply shorten your grip and give yourself more targets. While at least two enemy creatures are within your melee reach, you gain a +1-dodge bonus to DB.</p>\n<p>If at least four enemy creatures are within your melee reach, this bonus increases to +2. You gain no benefit from Encircled Guard while Flat-Footed. This bonus may be used alongside the defensive benefits granted by the Vanguard archetype.</p>\n<p><em>Applied automatically: with a two-handed melee weapon: +1 dodge DB while two enemies are within your melee reach, +2 with four; none while Flat-Footed.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Vanguard",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosClassFeat": true,
+      "eosArchetypeFeat": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!n1NNyryqDWSYZEZy"
+}

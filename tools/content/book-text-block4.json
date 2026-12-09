@@ -1,0 +1,661 @@
+{
+ "Bravo": {
+  "sections": {
+   "CLASS TYPE": [
+    "Martial"
+   ],
+   "DESCRIPTION": [
+    "As a Bravo, you are the embodiment of elegance under pressure—a combatant who thrives on flair, rhythm, and finesse. Your weapon is as much a tool of artistry as of war, and your every strike is a calculated flourish meant to dazzle and devastate. You command the battlefield with grace, weaving between opponents, using momentum, poise, and wit to control the flow of combat.",
+    "Rather than relying on brute strength or overwhelming power, you rely on instinct, timing, and the unpredictability of your movements. Each duel is a performance, and every enemy is both audience and adversary. You sharpen not only your blade, but your reflexes, presence, and panache.",
+    "You may want to play a Bravo if you enjoy precise, mobile, and reactive combat, turning close-quarters engagements into dazzling displays of martial skill and battlefield control."
+   ],
+   "KEY ABILITY SCORES": [
+    "Charisma (min +2), Dexterity, Constitution"
+   ],
+   "PROFICIENCIES": [
+    "You are proficient with all simple and martial weapons. You are proficient with all light armour and bucklers."
+   ],
+   "CLASS SKILLS": [
+    "Acrobatics, Artistry, Athletics, Climbing, Culture, Deception, Diplomacy, Intimidate, Linguistics, Perception, Perform, Sense Motive"
+   ],
+   "SKILL POINTS": [
+    "6 + Int per level"
+   ],
+   "HIT POINTS": [
+    "10 + Con per level"
+   ],
+   "CLASS ABILITIES": [
+    "You gain the following abilities as a Bravo as you advance in levels."
+   ],
+   "BONUS FEATS": [
+    "At 1st level you gain the Weapon Finesse feat and any one class feat. At 4th level and then every 4 levels thereafter you may select an additional class feat. You must match the appropriate class traits (Martial or Bravo) for these feats."
+   ],
+   "MAGICAL TRADITION": [
+    "You have no spell casting abilities but must select a magical tradition at 1st level."
+   ]
+  },
+  "abilities": {
+   "Signature Act": {
+    "traitsLine": "FOCUS",
+    "text": [
+     "As a Bravo, you possess a unique set of dynamic manoeuvres known as Signature Acts, flourishes of movement, defiance, or daring strikes that define your dramatic fighting style. You may use any Signature Act that you meet the level requirement of but must Refocus before using another.",
+     "Due to your elaborate and sometimes lucky way of life, you refocus in a number of different ways (rather than using the Mental Focus skill). The first, is by using the Battle Performer class ability below. Additionally, you may Refocus as a 0 AP action in one of the following ways:",
+     "Critical Hit: Each time you inflict a critical hit with a minimum severity of serious using an Agile or Finesse weapon. If the target is helpless, unaware or a creature that is 3 or more levels lower than you, then this method is unavailable.",
+     "Killing Blow: You kill or disable a creature with an Agile or Finesse weapon. If the target is helpless, unaware or a creature that is 3 or more levels lower than you, then this method is unavailable.",
+     "Bravado: You achieve a critical result on a specific action which is deemed by the GM to have a certain level of bravado."
+    ]
+   },
+   "Bravo's Luck": {
+    "traitsLine": "",
+    "text": [
+     "You have always been lucky and may increase your conviction pool and conviction points by 1."
+    ]
+   },
+   "Battle Performer": {
+    "traitsLine": "",
+    "text": [
+     "You may use the Perform skill in place of Mental Focus to Refocus. This allows you to recharge your Signature Acts using a display of combat flair, musical rhythm, or improvisational brilliance.",
+     "Be aware that this ability only allows you to refocus your Signature Act not other Focus abilities."
+    ]
+   },
+   "Nimble": {
+    "traitsLine": "",
+    "text": [
+     "You are quick on your feet and have a knack for avoiding trouble. You may add your class bonus as a dodge bonus to DB while wearing light or no armour."
+    ]
+   },
+   "Bravo Weapon Training": {
+    "traitsLine": "",
+    "text": [
+     "At 5th level, you gain a +1-class bonus on attack and damage rolls with Agile or Finesse melee weapons. At 5th level and then every four levels thereafter, the bonuses increase by +1.",
+     "Additionally, any Agile or Finesse weapon that you wield gains the Keen trait (if it does not already have it)."
+    ]
+   }
+  },
+  "abilityOrder": [
+   "Signature Act",
+   "Bravo's Luck",
+   "Battle Performer",
+   "Nimble",
+   "Bravo Weapon Training"
+  ],
+  "table": [
+   [
+    1,
+    1,
+    3,
+    6,
+    0,
+    1
+   ],
+   [
+    2,
+    2,
+    4,
+    7,
+    1,
+    1
+   ],
+   [
+    3,
+    3,
+    5,
+    8,
+    2,
+    1
+   ],
+   [
+    4,
+    4,
+    6,
+    9,
+    3,
+    2
+   ],
+   [
+    5,
+    5,
+    7,
+    10,
+    4,
+    2
+   ],
+   [
+    6,
+    6,
+    8,
+    11,
+    5,
+    2
+   ],
+   [
+    7,
+    7,
+    9,
+    12,
+    6,
+    2
+   ],
+   [
+    8,
+    8,
+    10,
+    13,
+    7,
+    3
+   ],
+   [
+    9,
+    9,
+    11,
+    14,
+    8,
+    3
+   ],
+   [
+    10,
+    10,
+    12,
+    15,
+    9,
+    3
+   ],
+   [
+    11,
+    11,
+    13,
+    16,
+    10,
+    3
+   ],
+   [
+    12,
+    12,
+    14,
+    17,
+    11,
+    4
+   ],
+   [
+    13,
+    13,
+    15,
+    18,
+    12,
+    4
+   ],
+   [
+    14,
+    14,
+    16,
+    19,
+    13,
+    4
+   ],
+   [
+    15,
+    15,
+    17,
+    20,
+    14,
+    4
+   ],
+   [
+    16,
+    16,
+    18,
+    21,
+    15,
+    5
+   ],
+   [
+    17,
+    17,
+    19,
+    22,
+    16,
+    5
+   ],
+   [
+    18,
+    18,
+    20,
+    23,
+    17,
+    5
+   ],
+   [
+    19,
+    19,
+    21,
+    24,
+    18,
+    5
+   ],
+   [
+    20,
+    20,
+    22,
+    25,
+    19,
+    6
+   ]
+  ]
+ },
+ "Warlord": {
+  "sections": {
+   "CLASS TYPE": [
+    "Martial"
+   ],
+   "DESCRIPTION": [
+    "As a Warlord, you are the master of battlefield control, strategy, and command. You lead from the front—not necessarily through brute strength, but through clarity of vision, tactical brilliance, and unwavering presence. Whether rallying allies with stirring commands or breaking enemy ranks with perfectly timed orders, your influence shifts the tide of combat.",
+    "You are trained in the arts of warfare, diplomacy, and leadership. Every decision you make carries weight, every call to action inspires courage, and every battlefield becomes a canvas for your tactical genius. While others fight with weapons alone, you wield morale, positioning, and synergy as your most devastating tools.",
+    "You may want to play a Warlord if you enjoy commanding from the front lines, supporting your allies through intelligent decision-making, and reshaping the flow of combat with decisive, inspiring action."
+   ],
+   "KEY ABILITY SCORES": [
+    "Charisma (min +2), Strength, Wisdom"
+   ],
+   "PROFICIENCIES": [
+    "You are proficient in the use of all armour and shields (except tower shields). You may use all simple and martial weapons."
+   ],
+   "CLASS SKILLS": [
+    "Artistry, Athletics, Climbing, Culture, Deception, Diplomacy, Handle Animal, Intimidate, Linguistics, Medicine, Mental Focus, Perception, Sense Motive, Survival"
+   ],
+   "SKILL POINTS": [
+    "6 + Int per level"
+   ],
+   "HIT POINTS": [
+    "10 + Con per level"
+   ],
+   "CLASS ABILITIES": [
+    "You gain the following abilities as a Warlord as you advance in levels."
+   ],
+   "BONUS FEATS": [
+    "At 1st level you gain the Bravery feat and any one class feat. At 4th level and then every 4 levels thereafter you may select an additional class feat. You must meet the prerequisites or match the appropriate class traits (Warlord or Martial) for these feats."
+   ],
+   "MAGICAL TRADITION": [
+    "You have no spell casting abilities but must select a magical tradition at 1st level."
+   ]
+  },
+  "abilities": {
+   "Warlord's Resolve": {
+    "traitsLine": "",
+    "text": [
+     "You have a far greater pool of conviction than other characters which you may use beyond its core uses. You increase both your conviction pool and conviction points by an amount equal to your Charisma.",
+     "Due to your strategic nature of character, you regain a point of conviction each time you enter a strategic situation (usually combat GM discretion)."
+    ]
+   },
+   "Commanding Skill": {
+    "traitsLine": "",
+    "text": [
+     "You have a powerful presence and can impose yourself upon many social and tactical environments. You gain a +2-class bonus when making checks using the following actions:",
+     "Aid Defensive (Basic), Aid Offensive (Basic), Command (Diplomacy), Demoralise (Intimidate), Encourage (Diplomacy), Rally (Diplomacy) and Tactics (General)."
+    ]
+   },
+   "Commanding Presence": {
+    "traitsLine": "",
+    "text": [
+     "As a Warlord, your authoritative presence empowers and inspires those around you. You add the following two actions to the list of those available to you when using conviction:",
+     "Rallying Cry: You may use a conviction point to grant all allies that you can hear you within 30 feet, a status bonus to their next attack roll or saving throw equal to your Class Bonus -1.",
+     "Tactical Manoeuvre: You may use a conviction point to allow any one ally that can hear you within 30 feet to take a single Move action as a Reaction (which still potentially provokes).",
+     "You may only use Commanding Presence when taking an action that has either the Attack or Auditory traits."
+    ]
+   },
+   "Strategic Mind": {
+    "traitsLine": "",
+    "text": [
+     "You can see the battlefield with exceptional clarity but have a special affinity with your closest allies. At 2nd level, when making Aid checks to assist an ally that you have studied (using Study Target), you may use an Encourage (Diplomacy) check in place of the usual skill required by the Aid check.",
+     "Be aware that you may not be able to use this ability in certain circumstances (Aid with a Sneak check for example).",
+     "Furthermore, you gain the Warfare Lore specialist skill."
+    ]
+   }
+  },
+  "abilityOrder": [
+   "Warlord's Resolve",
+   "Commanding Skill",
+   "Commanding Presence",
+   "Strategic Mind"
+  ],
+  "table": [
+   [
+    1,
+    1,
+    6,
+    0,
+    6,
+    1
+   ],
+   [
+    2,
+    2,
+    7,
+    1,
+    7,
+    1
+   ],
+   [
+    3,
+    3,
+    8,
+    2,
+    8,
+    1
+   ],
+   [
+    4,
+    4,
+    9,
+    3,
+    9,
+    2
+   ],
+   [
+    5,
+    5,
+    10,
+    4,
+    10,
+    2
+   ],
+   [
+    6,
+    6,
+    11,
+    5,
+    11,
+    2
+   ],
+   [
+    7,
+    7,
+    12,
+    6,
+    12,
+    2
+   ],
+   [
+    8,
+    8,
+    13,
+    7,
+    13,
+    3
+   ],
+   [
+    9,
+    9,
+    14,
+    8,
+    14,
+    3
+   ],
+   [
+    10,
+    10,
+    15,
+    9,
+    15,
+    3
+   ],
+   [
+    11,
+    11,
+    16,
+    10,
+    16,
+    3
+   ],
+   [
+    12,
+    12,
+    17,
+    11,
+    17,
+    4
+   ],
+   [
+    13,
+    13,
+    18,
+    12,
+    18,
+    4
+   ],
+   [
+    14,
+    14,
+    19,
+    13,
+    19,
+    4
+   ],
+   [
+    15,
+    15,
+    20,
+    14,
+    20,
+    4
+   ],
+   [
+    16,
+    16,
+    21,
+    15,
+    21,
+    5
+   ],
+   [
+    17,
+    17,
+    22,
+    16,
+    22,
+    5
+   ],
+   [
+    18,
+    18,
+    23,
+    17,
+    23,
+    5
+   ],
+   [
+    19,
+    19,
+    24,
+    18,
+    24,
+    5
+   ],
+   [
+    20,
+    20,
+    25,
+    19,
+    25,
+    6
+   ]
+  ]
+ },
+ "acts": {
+  "intro": [
+   "Signature Acts are the defining abilities of the Bravo, flourishes of style, precision, and bravado that set them apart from other warriors. Unlike rigid techniques or disciplined forms, Signature Acts are improvisational feats of flair and agility, performed in the heat of battle or under the scrutiny of a captivated audience.",
+   "Signature Acts are categorized by level; Basic Acts (1st level), Greater Acts (9th level) and Heroic Acts (17th level). Each offers unique tactical advantages and stylish effects. You have access to all Signature Acts for which you meet the level requirement, giving you a dynamic and ever-expanding toolkit to match your flair and ingenuity.",
+   "Whether you're disarming a foe mid-duel, flipping through a rain of arrows, or making a dazzling escape from a deadly strike, Signature Acts ensure that the Bravo always has a dramatic move waiting in the wings."
+  ],
+  "tiers": {
+   "Basic": {
+    "line": "At 1st level you may use all of the following signature acts:",
+    "acts": [
+     "Daring Dash",
+     "Dramatic Flare",
+     "En Garde",
+     "Riposte Flourish",
+     "Showstopper"
+    ]
+   },
+   "Greater": {
+    "line": "At 9th level you may use all of the following signature acts:",
+    "acts": [
+     "Acrobatic Blitz",
+     "Blade Diversion",
+     "Mocking Feint"
+    ]
+   },
+   "Heroic": {
+    "line": "At 17th level you may use all of the following signature acts:",
+    "acts": [
+     "Bravura Surge",
+     "Deadly Reversal",
+     "Perfect Parry"
+    ]
+   }
+  },
+  "acts": {
+   "Daring Dash": {
+    "tier": "Basic",
+    "traitsLine": "MOVEMENT",
+    "flavour": "Sometimes a well-timed flourish is all it takes to dance past danger and into the spotlight.",
+    "meta": "Action 1 AP",
+    "text": [
+     "You throw caution to the wind and surge forward with exhilarating flair. As an action, move up to your speed and ignore movement penalties from difficult terrain and enemies threatened areas. If you pass adjacent to an enemy during this movement, you gain a +1-circumstance bonus to DB until the start of your next turn. If you end this movement adjacent to an enemy, you may draw a weapon as part of this action."
+    ],
+    "outcomes": {}
+   },
+   "Dramatic Flare": {
+    "tier": "Basic",
+    "traitsLine": "",
+    "flavour": "Every moment is a performance, and you never miss a chance to steal the show.",
+    "meta": "Action R; Trigger You make one of the below listed checks",
+    "text": [
+     "You seize the moment with flourish and flair, turning even the simplest movement into a performance worth applause. When you make a Climbing, Escape, Tumble (Acrobatics), Swim (Athletics) or any check that involves riding an animal, you may activate this Signature Act to roll an additional 1d6 and add the result to your check. You may activate this ability after seeing the result of your check but before the final outcome is determined.",
+     "This is a Top Ended D6 roll, so if a 6 is rolled, you continue to roll until a result other than a 6 is rolled and all of the additional rolls together."
+    ],
+    "outcomes": {}
+   },
+   "En Garde": {
+    "tier": "Basic",
+    "traitsLine": "DEFENCE",
+    "flavour": "You meet your foes with steel, poise, and the promise of pain.",
+    "meta": "Action 1 AP",
+    "text": [
+     "You shift into a perfectly poised duelling stance. Until the start of your next turn, you gain a +2-circumstance bonus to DB and Reflex saves. Additionally, if a creature moves into a square adjacent to you during this time, you may make an attack of opportunity against them (which uses a reaction normally)."
+    ],
+    "outcomes": {}
+   },
+   "Riposte Flourish": {
+    "tier": "Basic",
+    "traitsLine": "",
+    "flavour": "You twist away from the blow, then strike with a grin and a flick of the wrist.",
+    "meta": "Action R; Trigger You are missed by a melee attack",
+    "text": [
+     "You may immediately make a melee attack in return as a Reaction. If your attack hits, it deals an additional +1d6 precision damage."
+    ],
+    "outcomes": {}
+   },
+   "Showstopper": {
+    "tier": "Basic",
+    "traitsLine": "AUDITORY MENTAL VISUAL",
+    "flavour": "Theatrics and misdirection aren't just for the stage; they're for the battlefield.",
+    "meta": "Action 1 AP",
+    "text": [
+     "With a dramatic twirl, witty remark, or perfectly timed manoeuvre, you draw attention in spectacular fashion. Choose one creature within 30 feet that can see or hear you (the ability gains the appropriate traits). Make a Perform check vs. their Will DC with the following results:"
+    ],
+    "outcomes": {
+     "heroic": "The target is flat-footed against your attacks until the end of your next turn and also gains the Distracted condition.",
+     "critical": "The target is flat-footed against your attacks until the beginning of your next turn and also gains the Distracted condition.",
+     "success": "The target is flat-footed against your attacks until the beginning of your next turn.",
+     "fumble": "The target ignores your buffoonery and gains a +1-circumstance bonus to all attacks made against you until the combat ends.",
+     "blunder": "As fumble but also roll an appropriate attack fumble."
+    }
+   },
+   "Acrobatic Blitz": {
+    "tier": "Greater",
+    "traitsLine": "ATTACK MOVEMENT",
+    "flavour": "You are a blur of blade and brilliance.",
+    "meta": "Action 2 AP",
+    "text": [
+     "You cartwheel, flip, and vault through the fray. Move up to your speed and make a single melee attack at any point during this movement. This movement does not provoke attacks of opportunity."
+    ],
+    "outcomes": {}
+   },
+   "Blade Diversion": {
+    "tier": "Greater",
+    "traitsLine": "",
+    "flavour": "Who needs a shield when your sword hand never rests?",
+    "meta": "Action R; Trigger You are targeted by a melee or missile attack",
+    "text": [
+     "You spin your weapon to intercept an incoming blow. Make an opposed weapon attack roll (Very Hard DC +5 against missile). If your result equals or exceeds the attacker's, the attack is deflected and misses."
+    ],
+    "outcomes": {}
+   },
+   "Mocking Feint": {
+    "tier": "Greater",
+    "traitsLine": "MENTAL",
+    "flavour": "Taunt, twist, and strike, such is the rhythm of the duel.",
+    "meta": "Action 1 AP",
+    "text": [
+     "With a cutting remark and a flick of your blade, you bait your opponent into a careless mistake. Make a Feint (Deception) check against one creature within melee range. The results of this check are considered to be one step higher. Furthermore, if you get a heroic (after modification), the target also provokes an attack of opportunity from you."
+    ],
+    "outcomes": {}
+   },
+   "Bravura Surge": {
+    "tier": "Heroic",
+    "traitsLine": "AUDITORY MENTAL VISUAL",
+    "flavour": "When you shine, your allies shine with you.",
+    "meta": "Action 1 AP",
+    "text": [
+     "You unleash a display of bravado so intense that it electrifies your allies. Make a level based Perform check with the following results:"
+    ],
+    "outcomes": {
+     "heroic": "Allies that can see or hear you (GM discretion) gain a +3-luck bonus to all checks until the end of your next turn.",
+     "critical": "Allies that can see or hear you (GM discretion) gain a +2-luck bonus to all checks until the end of your next turn.",
+     "success": "Allies that can see or hear you (GM discretion) gain a +1-luck bonus to all checks until the end of your next turn."
+    }
+   },
+   "Deadly Reversal": {
+    "tier": "Heroic",
+    "traitsLine": "ATTACK MOVEMENT",
+    "flavour": "You don't just defend, you punish.",
+    "meta": "Action R; Trigger A melee attack against you has been resolved",
+    "text": [
+     "You turn your enemy's aggression into their downfall. After the targets attack is resolved, make an immediate melee attack against them. A normal hit is treated as Minor critical, a Minor critical as a Serious and a Serious as a Deadly. A deadly crit gains a +10 modifier."
+    ],
+    "outcomes": {}
+   },
+   "Perfect Parry": {
+    "tier": "Heroic",
+    "traitsLine": "ATTACK MOVEMENT",
+    "flavour": "Not even fate lays a finger on you.",
+    "meta": "Action R; Trigger A melee attack hits you.",
+    "text": [
+     "You are untouchable in your element. Use this act to automatically negate one melee attack made against you. This act may only be used once per minute."
+    ],
+    "outcomes": {}
+   }
+  },
+  "order": [
+   "Daring Dash",
+   "Dramatic Flare",
+   "En Garde",
+   "Riposte Flourish",
+   "Showstopper",
+   "Acrobatic Blitz",
+   "Blade Diversion",
+   "Mocking Feint",
+   "Bravura Surge",
+   "Deadly Reversal",
+   "Perfect Parry"
+  ]
+ },
+ "wealth": {
+  "Beastwalker": -1,
+  "Warlord": 2,
+  "Berserker": 0,
+  "Warmage": 1,
+  "Bravo": 1
+ },
+ "distracted": "While you are Distracted, you suffer a –2 penalty to all Will saving throws. This condition usually lasts until the end of your next turn, unless otherwise specified."
+}

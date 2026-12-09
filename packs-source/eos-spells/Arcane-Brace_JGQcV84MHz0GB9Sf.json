@@ -1,0 +1,95 @@
+{
+  "_id": "JGQcV84MHz0GB9Sf",
+  "name": "Arcane Brace",
+  "img": "icons/svg/holy-symbol.svg",
+  "type": "spell",
+  "system": {
+    "tradition": "arcane",
+    "category": "utility",
+    "level": 0,
+    "ppCost": 1,
+    "castAP": "Reaction",
+    "range": "",
+    "area": "",
+    "targets": "",
+    "duration": "",
+    "defence": "",
+    "baseDamage": "",
+    "damage": {
+      "formula": "",
+      "type": "",
+      "persistent": ""
+    },
+    "casterLevelMods": [],
+    "effects": [
+      {
+        "kind": "declare",
+        "target": "self",
+        "label": "Arcane Brace",
+        "flags": {
+          "damageReduction": {
+            "amount": 4,
+            "label": "Arcane Brace"
+          }
+        },
+        "rounds": 1,
+        "noStack": true
+      },
+      {
+        "kind": "note",
+        "text": "This does not prevent any critical injury or other effect of the attack."
+      }
+    ],
+    "warps": [
+      {
+        "ppCost": 1,
+        "text": "increase the damage reduction by 2",
+        "mods": {
+          "bonusValue": 2
+        },
+        "maxTimes": "unlimited"
+      }
+    ],
+    "apOptions": [],
+    "prepared": false,
+    "sustained": false,
+    "sustainType": "",
+    "areaTargeting": "all",
+    "specialist": true,
+    "specialistClass": "Warmage",
+    "innate": false,
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "components": {
+      "somatic": true,
+      "verbal": false,
+      "material": false,
+      "focus": false
+    },
+    "traits": "Utility, Warding, Warmage",
+    "description": "<p><strong>ARCANE BRACE</strong> PP 1</p>\n<p><strong>UTILITY WARDING WARMAGE</strong></p>\n<p><strong>Cast</strong> R (somatic); <strong>Trigger</strong> you are hit by a physical weapon attack</p>\n<p>You draw raw arcane energy around your body, hardening your defences at the moment of impact. Reduce the HP damage from the triggering attack by 4, after all normal damage mitigation but before applying temporary HP. This does not prevent any critical injury or other effect of the attack.</p>\n<p><strong>WARPING OPTIONS</strong></p>\n<p><strong>+1 PP:</strong> increase the damage reduction by 2.</p>\n<p><em>In Foundry:</em> offered on screen when a physical weapon attack hits you, before its damage: cast it with your reaction. The HP damage of that attack is reduced by 4 (+2 per +1 PP warp, bought as many times as you like) after its defences and before your temporary HP (core 3.721.11, D29). A critical injury and the attack's other effects are unchanged.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosSpell": "arcaneBrace"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!JGQcV84MHz0GB9Sf"
+}

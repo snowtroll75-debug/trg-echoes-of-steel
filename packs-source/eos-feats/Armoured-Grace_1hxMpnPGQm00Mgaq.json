@@ -1,0 +1,89 @@
+{
+  "_id": "1hxMpnPGQm00Mgaq",
+  "name": "Armoured Grace",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Racial",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "",
+    "active": true,
+    "description": "<p><strong>KYRAXI</strong></p>\n<p><em>Your alloy limbs move with practiced exactness, your bulk honed rather than hindered.</em></p>\n<p>You reduce your Armour Check Penalty (ACP) by 1 when wearing medium or heavy armour.</p>\n<p><em>Applied automatically: your armour check penalty is 1 lower while you wear medium or heavy armour (once, Graham).</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "Kyraxi",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [
+    {
+      "_id": "toCjXWuALmQrXwkc",
+      "name": "Armoured Grace: ACP",
+      "img": "icons/svg/upgrade.svg",
+      "transfer": true,
+      "disabled": false,
+      "changes": [],
+      "flags": {
+        "trg-prime": {
+          "featPassive": true,
+          "acpReduction": {
+            "amount": 1,
+            "categories": [
+              "medium",
+              "heavy"
+            ],
+            "label": "Armoured Grace"
+          }
+        }
+      },
+      "type": "base",
+      "system": {},
+      "origin": null,
+      "duration": {},
+      "statuses": [],
+      "description": "-1 armour check penalty in medium or heavy armour.",
+      "tint": "#ffffff",
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "trg-prime",
+        "systemVersion": "3.721.2",
+        "createdTime": 1789000000000,
+        "modifiedTime": 1789000000000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!items.effects!1hxMpnPGQm00Mgaq.toCjXWuALmQrXwkc"
+    }
+  ],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosRacialFeat": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!1hxMpnPGQm00Mgaq"
+}

@@ -1,0 +1,56 @@
+{
+  "_id": "vrWPHtjrJbCSrovO",
+  "name": "Skyrun Hauberk",
+  "img": "systems/trg-prime/assets/armour/chain.png",
+  "type": "armour",
+  "system": {
+    "quantity": 1,
+    "weight": 25,
+    "price": 350,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 40,
+      "max": 40
+    },
+    "traits": "Akindri, Metal, Insulated",
+    "description": "Crafted by the Akindri, the Skyrun Hauberk consists of finely interlocking metal rings layered over an insulated lining, offering protection against both physical attacks and the biting cold of exposed mountain peaks. Its flexible construction distributes weight evenly across the wearer’s body, allowing for freedom of movement without sacrificing protection. Favoured by Akindri warriors and travellers, the hauberk is particularly suited to combat in harsh, windswept environments where heavier, more restrictive armour would prove cumbersome.\n\nInsulated: +1 DR against electricity damage.",
+    "category": "Medium",
+    "material": "Metal",
+    "isHelmet": false,
+    "dr": 4,
+    "hardness": 0,
+    "penalty": -2,
+    "proficiency": "",
+    "maxDexBonus": 4,
+    "speedPenalty": 0,
+    "itemLevel": 2,
+    "coversTorso": true,
+    "coversArms": false,
+    "coversLegs": false
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "drByType": {
+        "electricity": 1
+      }
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.26",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!vrWPHtjrJbCSrovO"
+}

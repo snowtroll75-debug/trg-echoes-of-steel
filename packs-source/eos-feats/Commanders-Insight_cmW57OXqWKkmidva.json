@@ -1,0 +1,49 @@
+{
+  "_id": "cmW57OXqWKkmidva",
+  "name": "Commanders Insight",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "BAB +8; Requirements Must have witnessed the target take at least one action with the Attack trait",
+    "active": true,
+    "description": "<p><strong>WARLORD</strong></p>\n<p><strong>Prerequisites</strong> BAB +8; Requirements Must have witnessed the target take at least one action with the Attack trait.</p>\n<p>You can locate weaknesses in your targets defences by observing their combat techniques. You add the following action to the list of those available to you when using conviction:</p>\n<p>-   <strong>Commanders Insight</strong>: You may use a conviction point to grant all allies that you can hear you within 30 feet, advantage to their next attack roll made against the target.</p>\n<p><em>Use: a Conviction point: allies within 30 feet who hear you gain advantage on their next attack roll against your target (it must have taken an Attack action in your sight).</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "Warlord",
+    "sourceArchetype": "",
+    "traits": "Warlord",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosClassFeat": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!cmW57OXqWKkmidva"
+}

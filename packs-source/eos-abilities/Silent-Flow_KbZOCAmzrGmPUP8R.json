@@ -1,0 +1,43 @@
+{
+  "_id": "KbZOCAmzrGmPUP8R",
+  "name": "Silent Flow",
+  "img": "icons/svg/aura.svg",
+  "type": "ability",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Racial",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "",
+    "active": true,
+    "description": "<p><strong>Silent Flow</strong> (Flourish)</p>\n<p>Requirements You are in Iron Veil stance</p>\n<p>When you get a critical result on an Athletics, Acrobatics, or Perception check during combat, you may immediately Step 5 ft. as a 0 AP action.</p>\n<p><em>Offered on screen: in Iron Veil, in an encounter, on a critical Athletics, Acrobatics or Perception check: a 5-foot Step at 0 AP. Asked too when the GM sets the check's DC after the roll (TRG Prime 3.721.21).</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "traits": "Flourish"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosGranted": "Iron Veil Disciple"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!KbZOCAmzrGmPUP8R"
+}

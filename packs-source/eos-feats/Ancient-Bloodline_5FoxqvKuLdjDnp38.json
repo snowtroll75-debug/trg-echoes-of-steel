@@ -1,0 +1,49 @@
+{
+  "_id": "5FoxqvKuLdjDnp38",
+  "name": "Ancient Bloodline",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Racial",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Lightwoven or Seraphel",
+    "active": true,
+    "description": "<p><strong>ASTORIATH</strong></p>\n<p><em>You can tap into your celestial heritage to gain an edge when carrying out an action.</em></p>\n<p><strong>Prerequisites</strong> Lightwoven or Seraphel</p>\n<p>Once per day you may make any one skill check with advantage.</p>\n<p><em>Use (once a day): advantage on your next skill check. With Celestial Bloodline the Use also offers an attack check or a saving throw, and with Godly Bloodline a critical injury roll when you score a critical; each of those feats adds a use.</em></p>",
+    "usesPerDay": "1",
+    "bonusUses": 0,
+    "usesValue": 1,
+    "sourceRace": "Astoriath",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosRacialFeat": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!5FoxqvKuLdjDnp38"
+}

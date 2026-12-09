@@ -1,0 +1,49 @@
+{
+  "_id": "MLDPB1uhmS3OA14U",
+  "name": "Blade Waltz",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Level 10, Momentum Dancer",
+    "active": true,
+    "description": "<p><strong>BRAVO</strong></p>\n<p><strong>Prerequisites</strong> Level 10, Momentum Dancer</p>\n<p><strong>Action</strong> 0 AP; <strong>Trigger</strong> You inflict a critical with an agile or finesse weapon.</p>\n<p>You may immediately move 10 ft. without provoking attacks of opportunity.</p>\n<p><em>Offered on screen: after a critical with an agile or finesse weapon, a 10-foot move that provokes no attacks of opportunity.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "Bravo",
+    "sourceArchetype": "",
+    "traits": "Bravo",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosClassFeat": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!MLDPB1uhmS3OA14U"
+}

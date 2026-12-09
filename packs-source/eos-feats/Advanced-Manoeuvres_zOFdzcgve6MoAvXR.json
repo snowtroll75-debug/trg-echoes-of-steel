@@ -1,0 +1,49 @@
+{
+  "_id": "zOFdzcgve6MoAvXR",
+  "name": "Advanced Manoeuvres",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Leadership",
+    "active": true,
+    "description": "<p><strong>MARTIAL</strong></p>\n<p><strong>Prerequisites</strong> Leadership</p>\n<p>Your advanced understanding of battlefield dynamics allows you to orchestrate movements that keep the enemy guessing and your forces always at an advantage. You may use a conviction point at any point during \"The Flow of Battle\" to change your issued orders for the current turn. The change comes into play with immediate effect, and your unit loses any benefits from its previous order.</p>\n<p><em>On the unit sheet: giving the unit a second order in the same turn spends one of your conviction points (the core's one a round) and replaces the first order; its modifiers are removed and the new order's laid.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Martial",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosMassCombat": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!zOFdzcgve6MoAvXR"
+}

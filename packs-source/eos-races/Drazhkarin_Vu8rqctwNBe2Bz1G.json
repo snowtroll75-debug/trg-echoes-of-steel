@@ -1,0 +1,133 @@
+{
+  "_id": "Vu8rqctwNBe2Bz1G",
+  "name": "Drazhkarin",
+  "img": "icons/svg/mystery-man.svg",
+  "type": "race",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Race",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "",
+    "active": true,
+    "description": "<p><em>The Drazhkarin are a race of militant goblinoids bred for conquest, strategy, and control. Taller and broader than their goblin kin, they are known for their discipline, cunning, and martial excellence. Born into rigid castes and drilled from youth in tactics and obedience, Drazhkarin are master organizers---of armies, cities, and subjugated peoples. While many see them as cruel overlords, they see themselves as bringers of purpose to a chaotic world.</em></p>\n<p>Drazhkarin society is structured around a strict hierarchical meritocracy with military rank, achievement, and lineage defining one's place. Every citizen is trained in both combat and statecraft. Children are raised communally in martial academies where loyalty and order are beaten into bone. Individualism is frowned upon unless it strengthens the unit. Drazhkarin value strength, discipline, and control, and view mercy as weakness unless it serves a greater goal. Though often ruthless, their governance is efficient, and their armies are terrifyingly coordinated.</p>\n<p>Despite their dark reputation, they are not mindless tyrants. They respect honour, reward competence, and even elevate conquered people who prove themselves useful. Their evil lies not in mindless malice, but in their belief that freedom is inefficient, and domination is the only true peace.</p>\n<p><strong>DESCRIPTION</strong></p>\n<p>Drazhkarin are tall and imposing goblinoids, standing between 5'10\" and 6'5\" with broad shoulders and long, powerful limbs. Their skin ranges from dark grey to muted crimson or ochre, often marked with battle tattoos or clan sigils. Their faces are angular, with sharp tusks, slitted eyes, and prominent brows. Drazhkarin hair is typically black or dark brown, worn in topknots, braids, or shorn military styles. Their armour and attire are always functional, favouring metal-inlaid leather, segmented plating, or uniform garb denoting caste and rank.</p>\n<p><strong>RACIAL MECHANICS</strong></p>\n<p><strong>Ability Modifiers</strong> Str +1, Wis +1; <strong>Size:</strong> Medium; <strong>Speed:</strong> 25 feet</p>\n<p><strong>LANGUAGES</strong></p>\n<p><strong>Core Languages:</strong> Low Tongue, Wargle <strong>Additional Languages:</strong> Choose from any common or regional language.</p>\n<p><strong>SPECIALIST SKILLS</strong></p>\n<p>You gain Drazhkarin Lore and Warfare as specialist skills.</p>\n<p><strong>OTHER ABILITIES</strong></p>\n<p><strong>Iron Discipline:</strong> You gain advantage on saving throws against charm, fear, and effects with the emotion trait.</p>\n<p><strong>Darkvision:</strong> You can see in darkness without the need of a light source, though your vision in darkness is in black and white.</p>\n<p><strong>Combat Hardened:</strong> You gain +1 racial bonus to DB when wearing medium or heavy armour.</p>\n<p><em>Granted when the race is added: Drazhkarin Lore and Warfare as specialist skills; Iron Discipline, Darkvision and Combat Hardened as ability items.</em></p>",
+    "abilityModifiers": "Str +1, Wis +1",
+    "maximumSize": "",
+    "languages": "Core: Low Tongue, Wargle. Additional: common, regional.",
+    "coreLanguages": "Low Tongue, Wargle",
+    "additionalLanguages": "common, regional",
+    "languageChoices": "",
+    "grantedFeats": "",
+    "racialAbilities": "Iron Discipline, Darkvision, Combat Hardened",
+    "grantedWeapons": "",
+    "grantedSpells": "",
+    "specialistSkills": "Drazhkarin Lore, Warfare"
+  },
+  "effects": [
+    {
+      "_id": "nNwwT98ECfuS76jb",
+      "name": "Drazhkarin: ability modifiers",
+      "img": "icons/svg/upgrade.svg",
+      "transfer": true,
+      "disabled": false,
+      "changes": [
+        {
+          "key": "system.attributes.strength.racial",
+          "mode": 2,
+          "value": "1",
+          "priority": 20
+        },
+        {
+          "key": "system.attributes.wisdom.racial",
+          "mode": 2,
+          "value": "1",
+          "priority": 20
+        }
+      ],
+      "flags": {
+        "trg-prime": {
+          "featPassive": true
+        }
+      },
+      "type": "base",
+      "system": {},
+      "origin": null,
+      "duration": {},
+      "statuses": [],
+      "description": "Str +1, Wis +1",
+      "tint": "#ffffff",
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "trg-prime",
+        "systemVersion": "3.721.2",
+        "createdTime": 1789000000000,
+        "modifiedTime": 1789000000000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!items.effects!Vu8rqctwNBe2Bz1G.nNwwT98ECfuS76jb"
+    },
+    {
+      "_id": "F7KkPRQW7OIsAfN3",
+      "name": "Drazhkarin: size and speed",
+      "img": "icons/svg/upgrade.svg",
+      "transfer": true,
+      "disabled": false,
+      "changes": [
+        {
+          "key": "system.identity.size",
+          "mode": 5,
+          "value": "medium",
+          "priority": 10
+        },
+        {
+          "key": "system.combat.movement.land",
+          "mode": 5,
+          "value": "25",
+          "priority": 10
+        }
+      ],
+      "flags": {
+        "trg-prime": {
+          "featPassive": true
+        }
+      },
+      "type": "base",
+      "system": {},
+      "origin": null,
+      "duration": {},
+      "statuses": [],
+      "description": "Medium size and a base land speed of 25 feet.",
+      "tint": "#ffffff",
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "trg-prime",
+        "systemVersion": "3.721.2",
+        "createdTime": 1789000000000,
+        "modifiedTime": 1789000000000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!items.effects!Vu8rqctwNBe2Bz1G.F7KkPRQW7OIsAfN3"
+    }
+  ],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!Vu8rqctwNBe2Bz1G"
+}

@@ -1,0 +1,55 @@
+{
+  "_id": "xe1GlxhcP9B5cUYo",
+  "name": "Piercing Core Rounds (Handgun) (10)",
+  "type": "ammunition",
+  "img": "icons/svg/item-bag.svg",
+  "system": {
+    "quantity": 10,
+    "weight": 2,
+    "price": 25,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "traits": "",
+    "description": "<p>These specialist rounds contain a hardened core of exceptionally dense material, designed to penetrate armour and the natural defences of heavily protected creatures. Attacks made using piercing core rounds gain AR 2, which is added to any Armour Rending value already possessed by the firearm. The combined value is subject to the normal rules for the Ballistic trait.</p>\n<p><em>Made for handguns: specialist ammunition \"must be purchased or crafted for the appropriate weapon type and calibre\".</em></p>\n<p><em>Applied automatically: AR +2, added to the firearm's before Ballistic doubles it.</em></p>\n<p><em>Never recovered after a fight: \"it is impossible to recover working ammunition\".</em></p>",
+    "damage": "",
+    "armourRending": 2,
+    "compatibleWeaponGroup": "Handgun",
+    "itemLevel": 0,
+    "damageTypeOverride": "",
+    "rangeIncrementBonus": 0,
+    "damageModifier": 0,
+    "extraDamage": "",
+    "extraDamageType": "",
+    "splashDamage": 0,
+    "allowsSubdual": false,
+    "batchSize": 10
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "noRecovery": true,
+      "eosRound": "piercingCore"
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.28",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "exportSource": null
+  },
+  "_key": "!items!xe1GlxhcP9B5cUYo"
+}

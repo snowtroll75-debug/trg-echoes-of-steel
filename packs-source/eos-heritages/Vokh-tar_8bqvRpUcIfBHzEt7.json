@@ -1,0 +1,103 @@
+{
+  "_id": "8bqvRpUcIfBHzEt7",
+  "name": "Vokh-tar",
+  "img": "icons/svg/mystery-man.svg",
+  "type": "heritage",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Heritage",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "",
+    "active": true,
+    "description": "<p>Vokh-tar are officers and tactical casters, trained to blend martial presence with arcane command.</p>\n<p>You gain the Battle Calls specialist spell which you may cast as an innate spell with the focus trait. Furthermore, you gain a +1 racial bonus to all Mental Focus checks and Concentration checks.</p>\n<p><em>Granted: Battle Calls (Chapter 9) as an innate spell with the Focus trait.</em></p>\n<p><em>Applied automatically: +1 racial Mental Focus.</em></p>\n<p><em>Offered as a tick box on Spellcraft checks: +1 racial on a Concentration check.</em></p>",
+    "sourceRace": "Drazhkarin",
+    "abilityModifiers": "",
+    "grantedFeats": "",
+    "grantedSpells": "Battle Calls",
+    "grantedWeapons": "",
+    "racialAbilities": "",
+    "removedAbilities": "",
+    "loyalties": "",
+    "specialistSkills": "",
+    "coreLanguages": "",
+    "additionalLanguages": "",
+    "languageChoices": ""
+  },
+  "effects": [
+    {
+      "_id": "m9FKHtGkFF7k0gnr",
+      "name": "Vokh-tar: skill bonuses",
+      "img": "icons/svg/upgrade.svg",
+      "transfer": true,
+      "disabled": false,
+      "changes": [
+        {
+          "key": "system.skills.mentalFocus.racial",
+          "mode": 2,
+          "value": "1",
+          "priority": 20
+        }
+      ],
+      "flags": {
+        "trg-prime": {
+          "featPassive": true
+        }
+      },
+      "type": "base",
+      "system": {},
+      "origin": null,
+      "duration": {},
+      "statuses": [],
+      "description": "+1 racial bonus to Mental Focus checks.",
+      "tint": "#ffffff",
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "trg-prime",
+        "systemVersion": "3.721.2",
+        "createdTime": 1789000000000,
+        "modifiedTime": 1789000000000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!items.effects!8bqvRpUcIfBHzEt7.m9FKHtGkFF7k0gnr"
+    }
+  ],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "grantInnate": true,
+      "conditionals": [
+        {
+          "kind": "modifier",
+          "label": "Vokh-tar",
+          "scope": "Concentration checks",
+          "auto": false,
+          "when": {
+            "checkTypes": [
+              "spellcraft"
+            ]
+          },
+          "value": 1,
+          "type": "race"
+        }
+      ]
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!8bqvRpUcIfBHzEt7"
+}

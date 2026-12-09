@@ -1,0 +1,67 @@
+{
+  "_id": "KWC8I9LsouA50LkI",
+  "name": "Cunning Observer",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "General",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Culture 4 ranks",
+    "active": true,
+    "description": "<p><em>You're trained in watching from the wings.</em></p>\n<p><strong>Prerequisites</strong> Culture 4 ranks</p>\n<p>You gain a +2-circumstance bonus on Social Leverage checks. Additionally, after making such a check and gaining a success result or higher, you may ask the GM one question about the NPC dynamics in the room (such as \"Who seems most in control?\"), which is answered honestly.</p>\n<p><em>In Foundry: +2 circumstance on Social Leverage, applied. After a Success or better, the card reminds you of your question to the GM.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosBlock": "13",
+      "conditionals": [
+        {
+          "kind": "modifier",
+          "label": "Cunning Observer",
+          "scope": "Social Leverage checks",
+          "auto": true,
+          "when": {
+            "checkTypes": [
+              "skill"
+            ],
+            "actions": [
+              "socialLeverage"
+            ]
+          },
+          "value": 2,
+          "type": "circumstance"
+        }
+      ]
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!KWC8I9LsouA50LkI"
+}

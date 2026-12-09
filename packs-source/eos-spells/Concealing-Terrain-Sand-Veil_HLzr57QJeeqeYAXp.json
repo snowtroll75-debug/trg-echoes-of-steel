@@ -1,0 +1,95 @@
+{
+  "_id": "HLzr57QJeeqeYAXp",
+  "name": "Concealing Terrain (Sand Veil)",
+  "img": "systems/trg-prime/assets/spells/shadow.svg",
+  "type": "spell",
+  "system": {
+    "tradition": "verdant",
+    "category": "utility",
+    "level": 0,
+    "ppCost": 2,
+    "castAP": 2,
+    "range": "",
+    "area": "",
+    "targets": "",
+    "duration": "10 minutes",
+    "defence": "",
+    "baseDamage": "",
+    "damage": {
+      "formula": "",
+      "type": "",
+      "persistent": ""
+    },
+    "casterLevelMods": [],
+    "effects": [
+      {
+        "kind": "conditional",
+        "label": "Concealing Terrain",
+        "target": "self",
+        "grants": [
+          {
+            "kind": "modifier",
+            "value": 4,
+            "label": "Concealing Terrain",
+            "scope": "Hide and Sneak checks",
+            "when": {
+              "actions": [
+                "hide",
+                "sneak"
+              ]
+            },
+            "auto": true,
+            "bonusType": "circumstance"
+          }
+        ]
+      },
+      {
+        "kind": "note",
+        "text": "Sand Veil: yourself only, and only in a desert or similar environment (GM discretion)."
+      }
+    ],
+    "warps": [],
+    "apOptions": [],
+    "prepared": false,
+    "sustained": false,
+    "sustainType": "",
+    "areaTargeting": "all",
+    "specialist": false,
+    "specialistClass": "",
+    "innate": false,
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "components": {
+      "somatic": true,
+      "verbal": true,
+      "material": false,
+      "focus": false
+    },
+    "traits": "Shadow, Visual",
+    "description": "Your surroundings bend and weave, conspiring to mask your presence from others and granting you a +4 circumstance bonus with Hide & Sneak checks. This spell may only be cast in areas with significant plant life.\n\nWarping Options:\n+3 PP: the spell gains a 15-foot radius area of effect centred on you.\n<p><em>Sand Veil: \"You can only effect yourself and the spell can only be used if you are in a desert or similar environment (GM discretion).\"</em></p>\n<p><em>The core's Concealing Terrain, copied for Sand Veil and granted only by it.</em></p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosVariantOf": "Concealing Terrain",
+      "eosVariantFor": "Sand Veil"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!HLzr57QJeeqeYAXp"
+}

@@ -1,0 +1,65 @@
+{
+  "_id": "NiAVjeltTPXA1kn4",
+  "name": "Archive Access",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Racial",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Level 5",
+    "active": true,
+    "description": "<p><strong>CONCENTRATE KYRAXI</strong></p>\n<p><em>Fragments of lost eras whisper in your mind. You were not made to forget.</em></p>\n<p><strong>Prerequisites</strong> Level 5</p>\n<p>You gain a +2 racial bonus on all checks related to constructs.</p>\n<p><em>Offered as a tick box on your checks: +2 racial when the check relates to constructs.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "Kyraxi",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Concentrate",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosRacialFeat": true,
+      "conditionals": [
+        {
+          "kind": "modifier",
+          "label": "Archive Access",
+          "scope": "Checks related to constructs",
+          "auto": false,
+          "when": {
+            "checkTypes": [
+              "skill",
+              "specialist"
+            ]
+          },
+          "value": 2,
+          "type": "race"
+        }
+      ]
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!NiAVjeltTPXA1kn4"
+}

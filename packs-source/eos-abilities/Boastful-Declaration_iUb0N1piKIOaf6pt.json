@@ -1,0 +1,43 @@
+{
+  "_id": "iUb0N1piKIOaf6pt",
+  "name": "Boastful Declaration",
+  "img": "icons/svg/aura.svg",
+  "type": "ability",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Racial",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "",
+    "active": true,
+    "description": "<p><strong>Boastful Declaration</strong> (Concentrate, Emotion, Linguistic, Mental)</p>\n<p>Action 1 AP; Trigger You are struck for HP damage.</p>\n<p>Choose a target that is within 30 feet of you that can hear your words. The target must make a Will Saving throw against your Perform DC:</p>\n<p>Critical The target is so angered by your words that they gain advantage on their next attack check.</p>\n<p>Success The target realises that you are simply full of hot air and ignores you.</p>\n<p>Failure The target is suitably unsettled by your antics and suffers disadvantage on their next attack check.</p>\n<p>Fumble As failure, but the target has disadvantage on all attack checks until the end of their next turn.</p>\n<p>You may increase the DC of the check in increments of +4, each time affecting an additional target.</p>\n<p><em>A reaction (Graham, 5 December 2026; printed \"Action 1 AP; Trigger …\").</em></p>\n<p><em>Offered on screen: when a Strike deals you HP damage: your reaction. The creatures you have targeted within 30 feet (the attacker, if you have targeted none) each make a Will save against your Perform DC, +4 for each target after the first. Critical: advantage on its next attack. Failure: disadvantage on its next attack. Fumble: disadvantage on all attacks until the end of its next turn.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "traits": "Concentrate, Emotion, Linguistic, Mental"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosGranted": "Demagogue"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!iUb0N1piKIOaf6pt"
+}

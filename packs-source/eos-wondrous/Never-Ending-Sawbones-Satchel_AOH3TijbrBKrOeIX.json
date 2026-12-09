@@ -1,0 +1,86 @@
+{
+  "_id": "AOH3TijbrBKrOeIX",
+  "name": "Never Ending Sawbones Satchel",
+  "img": "icons/svg/book.svg",
+  "type": "gear",
+  "system": {
+    "quantity": 1,
+    "weight": 4,
+    "price": 16500,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "traits": "Invested, Magical",
+    "description": "Usage worn; Weight 4 lbs\n\nCrafted by the legendary healer Althea Mender's Hand, this satchel was her companion through wars and plagues. Althea's spirit of compassion and readiness is said to imbue the satchel, guiding the hands of those who carry it now. Its detailed depictions of anatomy are not only artistic but serve as quick references for treatments, making it invaluable in emergency scenarios.\n\nThe Never-Ending Sawbones Satchel is a compact, expertly crafted medical kit made from supple, dark leather embossed with silver-threaded illustrations of human and mythical anatomies. It is designed to be an essential tool for healers, medics, and adventurers alike. The satchel has the following properties:\n\nHealer's Bounty: The main compartment of the satchel is lined with magically preserved moss that enhances the potency of the stored medical supplies. It provides a +3-circumstance bonus on Medicine checks, crucial for treating wounds and ailments effectively. This compartment automatically replenishes its supplies of bandages, herbs, and other consumables every 24 hours up to 10 uses.\n\nElixir Cache: The secondary, enchanted pouch is specifically tailored for storing up to 30 potions, vials, or elixirs. The magical nature of this pouch ensures that it remains lightweight and that the contents are arranged efficiently, so the desired item is always readily accessible at the top upon opening.\n\nAdaptive Weight: Regardless of the number and nature of the items placed within, the satchel maintains a constant weight, thanks to a weight normalization enchantment, making it easy to carry without strain.\n\nMystery Concoction: Should the satchel find itself devoid of potions for more than 24 hours, it spontaneously generates a random level 1 or 2 potion or elixir to replenish its stock, ensuring that its bearer is never without aid.\n\nApplied for you while worn and invested: the +3 on Medicine is offered as a tick box, since it is the supplies that give it. Its 10 uses are a counter on the item, set back to 10 by hand each day. What is kept in the Elixir Cache, and the Mystery Concoction, are the table's.",
+    "slot": "waist",
+    "uses": {
+      "value": 10,
+      "max": 10
+    },
+    "itemSize": "medium",
+    "itemLevel": 12,
+    "heldHands": 0,
+    "formulae": "",
+    "gearCategory": "Wondrous Item",
+    "gearCategoryInferred": false
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "wondrous": {
+        "base": "",
+        "tier": "",
+        "slotInferred": true,
+        "activate": "",
+        "frequency": "",
+        "abilities": [
+          {
+            "kind": "note",
+            "value": 0,
+            "reported": true,
+            "label": "Healer's Bounty",
+            "note": "+3 circumstance bonus on Medicine checks made with its supplies (a tick box on the check). 10 uses of supplies, replenished every 24 hours."
+          },
+          {
+            "kind": "note",
+            "value": 0,
+            "reported": true,
+            "label": "Elixir Cache",
+            "note": "Holds up to 30 potions, vials or elixirs; the satchel always weighs the same."
+          },
+          {
+            "kind": "note",
+            "value": 0,
+            "reported": true,
+            "label": "Mystery Concoction",
+            "note": "Empty of potions for more than 24 hours, it makes a random level 1 or 2 potion or elixir: the GM's to choose."
+          }
+        ]
+      }
+    },
+    "trg-echoes-of-steel": {
+      "b11": {
+        "kind": "satchel"
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!AOH3TijbrBKrOeIX"
+}

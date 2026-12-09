@@ -1,0 +1,49 @@
+{
+  "_id": "JZA9s1kW5BYh4Wir",
+  "name": "Furious Counter",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "BAB +15",
+    "active": true,
+    "description": "<p><strong>BERSERKER FLOURISH RAGE</strong></p>\n<p><strong>Prerequisites</strong> BAB +15</p>\n<p><strong>Action</strong> R; <strong>Trigger</strong> An enemy strikes you with a melee attack.</p>\n<p>If a creature strikes you whilst you are raging, you may make an attack of opportunity against them.</p>\n<p><em>Offered on screen: while raging, when an enemy strikes you with a melee attack, an attack of opportunity against it with your reaction.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "Berserker",
+    "sourceArchetype": "",
+    "traits": "Berserker, Flourish, Rage",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosClassFeat": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!JZA9s1kW5BYh4Wir"
+}

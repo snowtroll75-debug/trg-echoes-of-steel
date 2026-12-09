@@ -1,0 +1,1401 @@
+{
+ "source": "TRG_Prime_Echoes_of_Steel_V1_5.docx",
+ "order": [
+  "ADAPTIVE GREAT WEAPON",
+  "ADVANCED MANOEUVRES",
+  "AEGIS OF LEGEND",
+  "AMBUSH PREDATOR",
+  "ANCHOR THE ADVANCE",
+  "ANIMAL FRIENDS",
+  "ANIMAL TONGUE",
+  "ARCANE BULWARK",
+  "ARTERIAL WOUND",
+  "BATTLE RHYTHM",
+  "BEAST SHIFT",
+  "BLADE WALTZ",
+  "BLOODLUST",
+  "BRAWL KING",
+  "BULWARK STANCE",
+  "CAGE OF IRON",
+  "CATACLYSMIC FOLLOW-THROUGH",
+  "CLAWED GRAPPLE",
+  "CLOAK & BLADE",
+  "COMMANDERS INSIGHT",
+  "COMMANDERS ORDERS",
+  "CRITICAL RAGER",
+  "CRUSHING LEVERAGE",
+  "DECEPTIVE THROW",
+  "DEADEYE'S DISCIPLINE",
+  "DEFENDER",
+  "DEFENDER'S BOND",
+  "DETERMINED RAGER",
+  "DISTANCE THROWER",
+  "DODGING PANACHE",
+  "DREAD STANCE",
+  "DRUNKEN FOOTWORK",
+  "DUELLIST'S SWAGGER",
+  "ECHOING HOWL",
+  "ELEMENTAL IMPACT",
+  "ENCIRCLED GUARD",
+  "EVASIVE LAYERING",
+  "EYE OF THE STORM",
+  "FAN THE HAMMER",
+  "FAST THROW",
+  "FINESSE THROWER",
+  "FLOURISH OF STEEL",
+  "FLYING BLADE",
+  "FORCEFUL SHOT",
+  "FORTRESS ADVANCE",
+  "FORTUNATE ONE",
+  "FRENZIED ATTACK",
+  "FRENZIED ENDURANCE",
+  "FURIOUS COUNTER",
+  "FURIOUS RESILIENCE",
+  "GUARDING",
+  "HAMMERING CHARGE",
+  "HAMPERING STRIKE",
+  "HARDENED BY EXPERIENCE",
+  "HOLD THE LINE",
+  "INSPIRED BRAVERY",
+  "INSPIRING STANCE",
+  "INTEGRATED ARMOURIST",
+  "INSTINCTIVE THROW",
+  "IRON CROSSGUARD",
+  "IRONWALL STANCE",
+  "KNIGHT'S CHALLENGE",
+  "KNIGHT'S RALLY",
+  "LEADERSHIP",
+  "LEVERAGE THE BLADE",
+  "MENACING SWORDPLAY",
+  "MINDLESS STRIKE",
+  "MOBILE THROWER",
+  "MOCKING COUNTER",
+  "MOMENTUM CHARGE",
+  "MOMENTUM DANCER",
+  "NEGOTIATOR",
+  "ONE LAST SHOT",
+  "PACK INSTINCT",
+  "PERFECT HUNTER",
+  "PIERCING STEP",
+  "PITFIGHTER'S PRECISION",
+  "PLATE REBOUND",
+  "POINT BLANK DEVASTATION",
+  "PRESSURE POINT MASTERY",
+  "PRIMAL ENDURANCE",
+  "RAGING RECOVERY",
+  "RAGING WILL",
+  "RAMPAGING ASSAULT",
+  "REACTIVE BASH",
+  "RESOLUTE WARD",
+  "RETURNING STANCE",
+  "RETURNING STRIKE",
+  "RIDE BY ATTACK",
+  "RIDE LIKE THE WIND",
+  "SACRED SMITE",
+  "SHATTER THE GUARD",
+  "SHIELDED INTERPOSE",
+  "SHIELDING CAPE",
+  "SHIELD WALL DOCTRINE",
+  "SHIFTING RIPOSTE",
+  "SILENT PURSUIT",
+  "SMASH & GRAB",
+  "STEELSHROUD VITALITY",
+  "STEEL ADVANCE",
+  "SUDDEN REPOSITION",
+  "SWEEPING REPRISAL",
+  "TACTICAL FORTUNE",
+  "TACTICAL PRESENCE",
+  "TACTICAL SKILL",
+  "TACTICAL WITHDRAWAL",
+  "TARGETED STRIKE",
+  "TRICK SHOT EXPANSION",
+  "TWIN THROW",
+  "VALOR STANCE",
+  "VEIL COUNTER",
+  "VERY TOUGH MUDDER",
+  "VIGILANT STANCE",
+  "WARDED ADVANCE",
+  "WARDING TIP",
+  "WEIGHT BEHIND THE BLOW",
+  "WILD LUNGE",
+  "WOUND THE ADVANCE"
+ ],
+ "feats": {
+  "ADAPTIVE GREAT WEAPON": {
+   "printedName": "ADAPTIVE GREAT WEAPON",
+   "traitsLine": "VANGUARD",
+   "prerequisites": "BAB +4",
+   "flavour": "",
+   "text": [
+    "In your hands, a great weapon is not a single tool but an entire armoury of techniques. During your daily preparation, you may select two weapon traits from those granted by the Vanguard archetype instead of one:",
+    "*Backswing, Disarm, Reach, Shove, Thrown (10'), Versatile.*",
+    "If you wield a different two-handed weapon, your selected Vanguard traits apply to that weapon normally."
+   ]
+  },
+  "ADVANCED MANOEUVRES": {
+   "printedName": "ADVANCED MANOEUVRES",
+   "traitsLine": "MARTIAL",
+   "prerequisites": "Leadership",
+   "flavour": "",
+   "text": [
+    "Your advanced understanding of battlefield dynamics allows you to orchestrate movements that keep the enemy guessing and your forces always at an advantage. You may use a conviction point at any point during \"The Flow of Battle\" to change your issued orders for the current turn. The change comes into play with immediate effect, and your unit loses any benefits from its previous order."
+   ]
+  },
+  "AEGIS OF LEGEND": {
+   "printedName": "AEGIS OF LEGEND",
+   "traitsLine": "AEGIS CLASS",
+   "prerequisites": "BAB +16, Resolute Ward, Shielded Stride",
+   "flavour": "Your defence has become the stuff of legend—foes falter at your approach, and the world itself seems to bend around your shield.",
+   "text": [
+    "While wielding a shield you gain the following benefits:",
+    "-   +1 Base DR",
+    "-   CR +1",
+    "-   You gain advantage on all checks to resist being moved against your will (or disadvantage to the attacker if appropriate).",
+    "-   You also gain the Legendary Defender action (see below)"
+   ]
+  },
+  "AMBUSH PREDATOR": {
+   "printedName": "AMBUSH PREDATOR",
+   "traitsLine": "GHOSTWOOD-STALKER",
+   "prerequisites": "Stealth & Survival 10 ranks, Silent Pursuit",
+   "flavour": "",
+   "text": [
+    "When you Strike a hunted prey you were undetected by at the start of your turn, increase the critical severity of your first successful weapon critical Strike by one step (to a maximum of Deadly). Additionally, if your attack inflicts a Deadly critical (before modification), the target becomes Flat-Footed until the end of your next turn."
+   ]
+  },
+  "ANCHOR THE ADVANCE": {
+   "printedName": "ANCHOR THE ADVANCE",
+   "traitsLine": "FIGHTER WARLORD",
+   "prerequisites": "BAB +12, Hampering Strike",
+   "flavour": "",
+   "text": [
+    "Your precision disrupts both momentum and morale. When you use Hold the Line, the triggering Attack of Opportunity now inflicts normal damage on a hit (including any criticals), and the target's movement is still halved until the end of their next turn."
+   ]
+  },
+  "ANIMAL FRIENDS": {
+   "printedName": "ANIMAL FRIENDS",
+   "traitsLine": "BEASTWALKER",
+   "prerequisites": "BAB +6, Handle Animal 6 ranks",
+   "flavour": "",
+   "text": [
+    "You are considered to be under the effects of a constant innate Charm Animal spell when dealing with animals for which you shift into."
+   ]
+  },
+  "ANIMAL TONGUE": {
+   "printedName": "ANIMAL TONGUE",
+   "traitsLine": "CLASS BEASTWALKER",
+   "prerequisites": "BAB +4, Nature 4 ranks",
+   "flavour": "",
+   "text": [
+    "You can converse with any animals that you have the ability to shift into. This is classed as an innate Speak with Animals spell with a constant effect."
+   ]
+  },
+  "ARCANE BULWARK": {
+   "printedName": "ARCANE BULWARK",
+   "traitsLine": "WARMAGE",
+   "prerequisites": "BAB +14, Warded Advance",
+   "flavour": "",
+   "text": [
+    "While you are under the effects of a Warding spell that you cast upon yourself, you gain:",
+    "-   +1 Base DR",
+    "-   CR 1",
+    "-   Advantage on checks and saving throws made to resist being Shoved, Tripped, Grappled, or otherwise moved against your will",
+    "These benefits end immediately if the Warding spell affecting you ends.",
+    "Be aware that if you are affected by more than one Warding spell, the benefits of Arcane Bulwark do not stack."
+   ]
+  },
+  "ARTERIAL WOUND": {
+   "printedName": "ARTERIAL WOUND",
+   "traitsLine": "BRAVO",
+   "prerequisites": "BAB +12",
+   "flavour": "",
+   "text": [
+    "**Requirements** You inflict a critical hit which results in bleed damage",
+    "When you inflict bleed damage to a target, you may expend a point of conviction to increase the bleed by an amount equal to the severity level of the critical as detailed below:",
+    "Minor +1, Serious +2, Deadly +3"
+   ]
+  },
+  "BATTLE RHYTHM": {
+   "printedName": "BATTLE RHYTHM",
+   "traitsLine": "WARMAGE",
+   "prerequisites": "BAB +6",
+   "flavour": "",
+   "text": [
+    "Your Arcane Momentum becomes considerably more potent when your attacks are particularly effective. When the weapon Strike that triggers Arcane Momentum inflicts a critical hit, the circumstance bonus to your next Cast a Spell check increases from +1 to +2. Likewise, if your Warmage spell achieves a Critical or Heroic casting result, the circumstance bonus granted to your next weapon attack increases from +1 to +2.",
+    "These bonuses otherwise follow the normal rules for Arcane Momentum."
+   ]
+  },
+  "BEAST SHIFT": {
+   "printedName": "BEAST SHIFT",
+   "traitsLine": "BEASTWALKER",
+   "prerequisites": "BAB +12, Nature 12 ranks",
+   "flavour": "",
+   "text": [
+    "You may use your Animal Shift ability to transform into a beast as if using the Shape of the Beast spell."
+   ]
+  },
+  "BLADE WALTZ": {
+   "printedName": "BLADE WALTZ",
+   "traitsLine": "BRAVO",
+   "prerequisites": "Level 10, Momentum Dancer",
+   "flavour": "",
+   "text": [
+    "**Action** 0 AP; **Trigger** You inflict a critical with an agile or finesse weapon.",
+    "You may immediately move 10 ft. without provoking attacks of opportunity."
+   ]
+  },
+  "BLOODLUST": {
+   "printedName": "BLOODLUST",
+   "traitsLine": "BERSERKER FLOURISH RAGE",
+   "prerequisites": "BAB +6",
+   "flavour": "",
+   "text": [
+    "**Action** 0 AP; **Trigger** Your melee Strike incapacitates a target and there is another within your melee range.",
+    "You can make one additional melee attack as a free 0 AP action. This strike uses your current multiple attack penalty but does not count towards increasing it further."
+   ]
+  },
+  "BRAWL KING": {
+   "printedName": "BRAWL KING",
+   "traitsLine": "BRUISER STANCE",
+   "prerequisites": "Acrobatics & Athletics 12 ranks, Smash & Grab",
+   "flavour": "",
+   "text": [
+    "You adopt a dominant stance in melee, where chaos is your element. While making attacks with a weapon from the Brawling group:",
+    "-   You gain +1 AB with melee attacks.",
+    "-   You may Refocus once per combat when you critically hit with a Brawling attack.",
+    "-   The first enemy you strike each turn cannot take Reactions until the start of their next turn."
+   ]
+  },
+  "BULWARK STANCE": {
+   "printedName": "BULWARK STANCE",
+   "traitsLine": "AEGIS CLASS STANCE",
+   "prerequisites": "BAB +6",
+   "flavour": "Rooted like an ancient stone, you adopt a stance of immovable defence, shielding yourself and those around you.",
+   "text": [
+    "**Action** 1 AP",
+    "While in this stance you gain the following benefits:",
+    "-   Your Shield DB increases by +1",
+    "-   Your Shield CR increases by +1",
+    "-   Allies adjacent to you gain a +2-dodge bonus to DB as long as they remain adjacent and you are not flat-footed",
+    "This stance ends if you are knocked prone, drop your shield, or choose to exit it (free action)."
+   ]
+  },
+  "CAGE OF IRON": {
+   "printedName": "CAGE OF IRON",
+   "traitsLine": "FIGHTER WARLORD",
+   "prerequisites": "BAB +2",
+   "flavour": "",
+   "text": [
+    "You turn your armour into a battlefield anchor, punishing those who underestimate your presence. Enemies that fumble a melee attack against you become Off-Target until the end of their next turn."
+   ]
+  },
+  "CATACLYSMIC FOLLOW-THROUGH": {
+   "printedName": "CATACLYSMIC FOLLOW-THROUGH",
+   "traitsLine": "ATTACK FLOURISH WARMAGE",
+   "prerequisites": "BAB +14, Point Blank Devastation",
+   "flavour": "",
+   "text": [
+    "**Requirements** you are wielding your Arcane Armament.",
+    "**Action** Free (0 AP); **Trigger** an Invocation spell that you cast inflicts HP damage upon an enemy within the melee reach of your Arcane Armament.",
+    "You may make a melee Strike with your Arcane Armament against one creature damaged by the triggering spell and currently within your reach. This Strike uses your current Multiple Attack Penalty normally. The Strike may trigger Arcane Impact normally.",
+    "Be aware that Cataclysmic Follow-Through cannot be combined with another ability that grants additional weapon Strikes as part of the same triggering spell."
+   ]
+  },
+  "CLAWED GRAPPLE": {
+   "printedName": "CLAWED GRAPPLE",
+   "traitsLine": "BEASTWALKER",
+   "prerequisites": "BAB +5",
+   "flavour": "",
+   "text": [
+    "When in Animal Shift, if you hit with a claw or bite attack, you may attempt a Grapple as a 0 AP action. Furthermore, a fumble result on the Grapple action is treated as a failure."
+   ]
+  },
+  "CLOAK & BLADE": {
+   "printedName": "CLOAK & BLADE",
+   "traitsLine": "BRAVO",
+   "prerequisites": "BAB +3",
+   "flavour": "",
+   "text": [
+    "When wielding a buckler or using a cloak as an improvised shield (with the Shielding Cape feat)), your Shield bonus to DB is increased by 1. Additionally, when you use En Garde, this bonus increases to +2 for the duration."
+   ]
+  },
+  "COMMANDERS INSIGHT": {
+   "printedName": "COMMANDERS INSIGHT",
+   "traitsLine": "WARLORD",
+   "prerequisites": "BAB +8; Requirements Must have witnessed the target take at least one action with the Attack trait.",
+   "flavour": "",
+   "text": [
+    "You can locate weaknesses in your targets defences by observing their combat techniques. You add the following action to the list of those available to you when using conviction:",
+    "-   **Commanders Insight**: You may use a conviction point to grant all allies that you can hear you within 30 feet, advantage to their next attack roll made against the target."
+   ]
+  },
+  "COMMANDERS ORDERS": {
+   "printedName": "COMMANDERS ORDERS",
+   "traitsLine": "WARLORD",
+   "prerequisites": "",
+   "flavour": "",
+   "text": [
+    "You have developed a specialist tactical action. When you select this feat you may add any one of the following actions to the list of those available to you when using conviction:",
+    "-   **Order of Aid**: You expend a conviction point which allows you to make an Aid Defensive or Aid Offensive check against any one target that can hear you within 30 feet.",
+    "-   **Order of Celerity**: You expend a conviction point which allows you to grant any one target that can hear you within 30 feet a bonus to their speed equal to your Charisma ability score. This bonus lasts until the end of their next turn.",
+    "-   **Order of Striking**: You make a Strike action but instead of attacking, you expend a conviction point to allow an ally that you can hear you within 30 feet, to make any one action that has the Attack trait and which costs no more than 1 AP. This action uses your multiple attack penalty. This action is still considered an attack for your and increases your multiple attack penalty normally.",
+    "-   **Order of Violence**: You expend a conviction point which allows you to grant any one target that can hear you within 30 feet an additional die of base damage to all of their attacks until the end of their next turn.",
+    "-   **Unselfish Order**: You use a conviction point to grant any one ally that can hear you within 30 feet a core conviction use. This is treated as a 1 AP action with the Auditory trait for you."
+   ]
+  },
+  "CRITICAL RAGER": {
+   "printedName": "CRITICAL RAGER",
+   "traitsLine": "BERSERKER RAGE",
+   "prerequisites": "BAB +10",
+   "flavour": "",
+   "text": [
+    "Whilst raging you really know how to make those attacks hurt. You add a +5 bonus to all critical rolls. At BAB +20 this increases to +10."
+   ]
+  },
+  "CRUSHING LEVERAGE": {
+   "printedName": "CRUSHING LEVERAGE",
+   "traitsLine": "VANGUARD",
+   "prerequisites": "BAB +8",
+   "flavour": "",
+   "text": [
+    "**Requirements** you are wielding a two-handed melee weapon that has the disarm or shove trait.",
+    "The length, weight, and momentum of your weapon allow you to wrench weapons aside and throw opponents from their feet. When using a two-handed melee weapon to make a Disarm or Shove attack, you gain a +2-class bonus to the check.",
+    "If the manoeuvre achieves a critical result, the target also becomes Flat-Footed until the beginning of their next turn.",
+    "Be aware, if your weapon does not normally possess the appropriate trait, you must have gained it through Vanguard or another ability before receiving these benefits."
+   ]
+  },
+  "DECEPTIVE THROW": {
+   "printedName": "DECEPTIVE THROW",
+   "traitsLine": "HURLING MASTER",
+   "prerequisites": "Returning Stance, BAB +10",
+   "flavour": "",
+   "text": [
+    "Whilst in the Returning Stance, you may use the Feint (Deception) action against targets within your first range increment.",
+    "Be aware that you do not actually have to throw the weapon to use this feat."
+   ]
+  },
+  "DEADEYE'S DISCIPLINE": {
+   "printedName": "DEADEYE'S DISCIPLINE",
+   "traitsLine": "GUNSLINGER",
+   "prerequisites": "BAB +4",
+   "flavour": "",
+   "text": [
+    "You gain a +1-circumstance bonus to attack rolls made with firearms against targets that are Flat-Footed, Distracted, or in Partial Cover.",
+    "Additionally, you may use Mental Focus instead of Attack for Trick Shot saving throw DCs."
+   ]
+  },
+  "DEFENDER": {
+   "printedName": "DEFENDER",
+   "traitsLine": "WARLORD",
+   "prerequisites": "BAB +10",
+   "flavour": "",
+   "text": [
+    "**Action** R; **Trigger** A creature that you can see hits you or an adjacent ally with a melee strike.",
+    "You add your class bonus to the targets DB as circumstance bonus. The attack is recalculated with the new DB."
+   ]
+  },
+  "DEFENDER'S BOND": {
+   "printedName": "DEFENDER'S BOND",
+   "traitsLine": "CAVALIER CLASS",
+   "prerequisites": "Handle Animal 6 ranks",
+   "flavour": "You and your steed are battle-bonded, protecting one another instinctively in the midst of combat.",
+   "text": [
+    "While you are mounted you gain the following benefits:",
+    "-   When you use Fight Defensively, your mount also gains the same DB bonus.",
+    "-   When your mount would be targeted by an attack, you may spend your Reaction to grant it +2 Dodge bonus to DB against that attack.",
+    "-   If you use Aid Defence targeting your mount, the bonus granted increases by +2."
+   ]
+  },
+  "DETERMINED RAGER": {
+   "printedName": "DETERMINED RAGER",
+   "traitsLine": "BERSERKER",
+   "prerequisites": "BAB +8",
+   "flavour": "",
+   "text": [
+    "You have learnt to control your rage better than most. You treat all rage checks as one degree better (so a failure becomes a partial etc)."
+   ]
+  },
+  "DISTANCE THROWER": {
+   "printedName": "DISTANCE THROWER",
+   "traitsLine": "EXPERT MARTIAL",
+   "prerequisites": "Str 1",
+   "flavour": "You possess exceptional accuracy when it comes to hurling weapons over extended distances.",
+   "text": [
+    "When making a thrown weapon attack, reduce the range increment penalty by half. Normally, a thrown weapon attack takes a −4 penalty for each range increment beyond the first. With this feat, that penalty is reduced to −2 per range increment beyond the first."
+   ]
+  },
+  "DODGING PANACHE": {
+   "printedName": "DODGING PANACHE",
+   "traitsLine": "BRAVO SIGNATURE-ACT",
+   "prerequisites": "BAB +5",
+   "flavour": "",
+   "text": [
+    "**Action** R; **Trigger** You are the target of a melee attack.",
+    "**Requirements** You're aware of the attack and are not flat-footed against it.",
+    "When an opponent attempts a melee attack against you, you can move 5-feet; doing so grants you a dodge bonus to DB equal to your Charisma against the triggering attack. This movement doesn't negate the attack, which is still resolved as if you had not moved from your original square. This movement is not a Step action; it provokes attacks of opportunity from creatures other than the one who triggered this feat. You can only perform this action while wearing light or no armour, and while carrying no heavier than a light load."
+   ]
+  },
+  "DREAD STANCE": {
+   "printedName": "DREAD STANCE",
+   "traitsLine": "OPEN STANCE WARLORD",
+   "prerequisites": "Intimidate 4 ranks",
+   "flavour": "",
+   "text": [
+    "You encourage all allies within the range of your Commanding Presence to strike fear into their foes with vicious attacks. When you enter this stance, attempt a level based Demoralise (Intimidate) check. The effect depends on the result of your check:",
+    "**Critical** All attacks made by your affected allies gain the Deadly quality Furthermore, any affected ally that inflicts a critical injury with a severity off serious or higher causes their target to become frightened 5 or frightened 10 on a deadly.",
+    "**Success** Any affected ally that inflicts a critical injury with a severity off serious or higher causes their target to become frightened 5 or frightened 10 on a deadly.",
+    "**Failure** You fail to enter the stance.",
+    "**Fumble** You fail to enter the stance and can't take this action again for 1 minute."
+   ]
+  },
+  "DRUNKEN FOOTWORK": {
+   "printedName": "DRUNKEN FOOTWORK",
+   "traitsLine": "BRUISER FLOURISH",
+   "prerequisites": "Acrobatics 8 ranks",
+   "flavour": "",
+   "text": [
+    "**Action** R; **Trigger** A creature misses you with a melee attack.",
+    "You may take an immediate Step action."
+   ]
+  },
+  "DUELLIST'S SWAGGER": {
+   "printedName": "DUELLIST'S SWAGGER",
+   "traitsLine": "BRAVO",
+   "prerequisites": "",
+   "flavour": "",
+   "text": [
+    "You gain a +2-circumstance bonus to all Perform and Deception checks made during combat. Furthermore, if you succeed at a Perform check to Refocus via Battle Performer, you regain 1 lost Hit Point per level. You may use the latter part of this feat an amount of times per day equal to your Charisma ability score."
+   ]
+  },
+  "ECHOING HOWL": {
+   "printedName": "ECHOING HOWL",
+   "traitsLine": "AUDITORY BEASTWALKER FEAR",
+   "prerequisites": "Meditation 5 ranks",
+   "flavour": "",
+   "text": [
+    "You can unleash a primal howl or roar. All allies within 30 feet regain 1 Conviction Point, and enemies within the same range must succeed a level based Will save or be Frightened 1.",
+    "Using this ability requires a Shifting (Meditation) check."
+   ]
+  },
+  "ELEMENTAL IMPACT": {
+   "printedName": "ELEMENTAL IMPACT",
+   "traitsLine": "ATTACK FLOURISH WARMAGE",
+   "prerequisites": "BAB +4",
+   "flavour": "",
+   "text": [
+    "When using Arcane Impact, you may change its force damage to acid, cold, electricity, or fire, provided that you have at least one Invocation spell in your Warmage repertoire capable of inflicting that type of damage. When you change the damage type in this way, each Arcane Impact damage die inflicts +1 additional damage. You choose the damage type each time you use Arcane Impact."
+   ]
+  },
+  "ENCIRCLED GUARD": {
+   "printedName": "ENCIRCLED GUARD",
+   "traitsLine": "VANGUARD",
+   "prerequisites": "BAB +4",
+   "flavour": "",
+   "text": [
+    "**Requirements** you are wielding a two-handed melee weapon.",
+    "Other warriors fear being surrounded. You simply shorten your grip and give yourself more targets. While at least two enemy creatures are within your melee reach, you gain a +1-dodge bonus to DB.",
+    "If at least four enemy creatures are within your melee reach, this bonus increases to +2. You gain no benefit from Encircled Guard while Flat-Footed. This bonus may be used alongside the defensive benefits granted by the Vanguard archetype."
+   ]
+  },
+  "EVASIVE LAYERING": {
+   "printedName": "EVASIVE LAYERING",
+   "traitsLine": "ARMOUR MASTER",
+   "prerequisites": "BAB +6",
+   "flavour": "You've refined your movement within light protection to such a degree that you can flow around danger as easily as a leaf rides the wind.",
+   "text": [
+    "**Requirements** wearing light armour",
+    "You gain +1 item DB vs ranged and spell attacks. Furthermore, you gain Advantage on Reflex saves to avoid traps, hazards, and AoE spells."
+   ]
+  },
+  "EYE OF THE STORM": {
+   "printedName": "EYE OF THE STORM",
+   "traitsLine": "ATTACK FLOURISH VANGUARD",
+   "prerequisites": "BAB +14, Sweeping Reprisal",
+   "flavour": "",
+   "text": [
+    "**Requirements** you are wielding a two-handed melee weapon and at least one other enemy creature is within your melee reach.",
+    "**Action** 3 AP",
+    "Make a melee Strike against up to four different enemy creatures within your reach. You may only attack each creature once as part of this action. Resolve each Strike separately and apply your Multiple Attack Penalty normally. However, reduce any Multiple Attack Penalty suffered by attacks made as part of Eye of the Storm by 2.",
+    "For example, with a standard weapon your attacks would normally be made at 0, −5, −10 and −10. Eye of the Storm instead resolves them at 0, −3, −8 and −8.",
+    "These attacks still count normally when determining your Multiple Attack Penalty after the action has been completed.",
+    "Be aware that you may not combine Eye of the Storm with Cleave, Great Cleave, Power Attack, or another ability that grants additional Strikes as part of the same action."
+   ]
+  },
+  "FAN THE HAMMER": {
+   "printedName": "FAN THE HAMMER",
+   "traitsLine": "FLOURISH GUNSLINGER",
+   "prerequisites": "BAB +8, Deadeye's Discipline",
+   "flavour": "",
+   "text": [
+    "When wielding a one-handed firearm, you may make two Strikes as part of a single 2 AP action against the same target. Each attack takes a −3 penalty but only one piece of ammunition is used.",
+    "If both attacks hit, apply 1d6 base precision damage to the second shot."
+   ]
+  },
+  "FAST THROW": {
+   "printedName": "FAST THROW",
+   "traitsLine": "HURLING MASTER",
+   "prerequisites": "Dex 4, BAB +6, Twin Throw",
+   "flavour": "Thrown blades leave your hand in the blink of an eye.",
+   "text": [
+    "Using the Double Slice action with Twin Throw now only costs you 2 AP."
+   ]
+  },
+  "FINESSE THROWER": {
+   "printedName": "FINESSE THROWER",
+   "traitsLine": "EXPERT MARTIAL",
+   "prerequisites": "Dex at least 1 higher than Str",
+   "flavour": "You have honed your aim with thrown weapons.",
+   "text": [
+    "When you attack with a thrown weapon that is your size or smaller, you can add your Dex to damage rolls instead of Str."
+   ]
+  },
+  "FLOURISH OF STEEL": {
+   "printedName": "FLOURISH OF STEEL",
+   "traitsLine": "BRAVO FLOURISH",
+   "prerequisites": "",
+   "flavour": "",
+   "text": [
+    "**Action** 0 AP; **Trigger** You successfully hit a target when using Riposte Flourish.",
+    "You may immediately Step 5 ft. as part of the reaction. If your movement places you adjacent to a different enemy than the original attacker, you gain a +1-circumstance bonus to your next attack roll against that creature before the end of your next turn."
+   ]
+  },
+  "FLYING BLADE": {
+   "printedName": "FLYING BLADE",
+   "traitsLine": "BRAVO",
+   "prerequisites": "BAB +3",
+   "flavour": "",
+   "text": [
+    "**Requirements** You have at least 1 conviction",
+    "You have learnt to apply your flashy combat techniques to thrown weapons as well as melee. Any benefits that you gain for melee attacks may also be applied when using thrown weapons."
+   ]
+  },
+  "FORCEFUL SHOT": {
+   "printedName": "FORCEFUL SHOT",
+   "traitsLine": "ARCHER MARTIAL",
+   "prerequisites": "BAB +8, Strongbow",
+   "flavour": "",
+   "text": [
+    "All bow weapons that you use are considered to have the shove trait."
+   ]
+  },
+  "FORTRESS ADVANCE": {
+   "printedName": "FORTRESS ADVANCE",
+   "traitsLine": "ARMOUR MASTER MOVE",
+   "prerequisites": "BAB +10, Ironwall Stance",
+   "flavour": "You are a mobile bastion, striding forward with purpose through storms of arrows and blades.",
+   "text": [
+    "**Requirements** wearing any medium or heavy armour",
+    "**Action** 2 AP",
+    "Stride up to your speed. Until the start of your next turn, you gain the following benefits:",
+    "-   You gain Lesser Cover (+2 DB) against attacks.",
+    "-   Allies who follow your path (same squares) gain +1 DR until the start of their next turn.",
+    "If you are wielding a heavy or tower shield, instead gain Standard Cover (+4 DB) and all allies who follow gain Lesser Cover (+2 DB)."
+   ]
+  },
+  "FORTUNATE ONE": {
+   "printedName": "FORTUNATE ONE",
+   "traitsLine": "CONVICTION BRAVO",
+   "prerequisites": "BAB +10",
+   "flavour": "",
+   "text": [
+    "**Requirements** You have at least 1 conviction",
+    "You can use a point of conviction to reroll a check that results in an UM 01, 66 or 100."
+   ]
+  },
+  "FRENZIED ATTACK": {
+   "printedName": "FRENZIED ATTACK",
+   "traitsLine": "BERSERKER FOCUS",
+   "prerequisites": "BAB +5",
+   "flavour": "You throw caution to the wind, delivering a series of wild strikes.",
+   "text": [
+    "When you make a Strike action (melee), you can choose to make an additional attack as part of the same action. Both attacks suffer a -2 penalty to hit, but if both hit, you deal an additional die of base damage with each attack. After using Frenzied Attack, you cannot take any reactions until the start of your next turn."
+   ]
+  },
+  "FRENZIED ENDURANCE": {
+   "printedName": "FRENZIED ENDURANCE",
+   "traitsLine": "BERSERKER RAGE",
+   "prerequisites": "",
+   "flavour": "",
+   "text": [
+    "**Action** R; **Trigger** You drop below 25% of your HP.",
+    "Even as your energy wanes, your sheer willpower fuels your rampaging spirit, driving you on to fight with relentless ferocity. Once per day, you may regain an amount of HP equal to your class bonus and Wisdom ability score x5."
+   ]
+  },
+  "FURIOUS COUNTER": {
+   "printedName": "FURIOUS COUNTER",
+   "traitsLine": "BERSERKER FLOURISH RAGE",
+   "prerequisites": "BAB +15",
+   "flavour": "",
+   "text": [
+    "**Action** R; **Trigger** An enemy strikes you with a melee attack.",
+    "If a creature strikes you whilst you are raging, you may make an attack of opportunity against them."
+   ]
+  },
+  "FURIOUS RESILIENCE": {
+   "printedName": "FURIOUS RESILIENCE",
+   "traitsLine": "BERSERKER RAGE",
+   "prerequisites": "BAB +8",
+   "flavour": "",
+   "text": [
+    "You may use your Furious Resolve ability to force an opponent to reroll a critical check against you."
+   ]
+  },
+  "GUARDING": {
+   "printedName": "GUARDING",
+   "traitsLine": "MARTIAL",
+   "prerequisites": "Warfare Lore",
+   "flavour": "",
+   "text": [
+    "When adjacent to an ally, you can use a reaction to take the hit for them when they are targeted by a melee or ranged attack. The attack roll is resolved against your DB instead of your ally's, and you take the damage if it hits. You also gain a +1-circumstance bonus to your DB against this attack."
+   ]
+  },
+  "HAMMERING CHARGE": {
+   "printedName": "HAMMERING CHARGE",
+   "traitsLine": "CAVALIER CLASS",
+   "prerequisites": "BAB +6, Ride by Attack",
+   "flavour": "You harness every galloping stride into raw force and guided precision. Your lance is not just a weapon—it's the blade of a charging storm.",
+   "text": [
+    "After using either, the Charge (whilst mounted) or Ride by Attack actions, any target that you inflict HP damage to is subject to a Trip attack using your AV as the check."
+   ]
+  },
+  "HAMPERING STRIKE": {
+   "printedName": "HAMPERING STRIKE",
+   "traitsLine": "FIGHTER WARLORD",
+   "prerequisites": "BAB +8, Hold the Line",
+   "flavour": "",
+   "text": [
+    "When you use Hold the Line, and the triggering Attack of Opportunity critically hits, the target suffers normal damage and also has their movement halved until the end of their turn."
+   ]
+  },
+  "HARDENED BY EXPERIENCE": {
+   "printedName": "HARDENED BY EXPERIENCE",
+   "traitsLine": "ARMOUR MASTER",
+   "prerequisites": "BAB +8",
+   "flavour": "You've trained your mind and muscles to ignore the discomforts and weight of even the heaviest gear.",
+   "text": [
+    "**Requirements** wearing any medium or heavy armour",
+    "You reduce the Speed penalty from armour by 5.",
+    "Furthermore, you gain a +2-item bonus to Fortitude saving throws made to resist Fatigue, Poison and Environmental effects.",
+    "Finally, any armour damage you take from reducing the effects of a critical hit are lowered by 25%."
+   ]
+  },
+  "HOLD THE LINE": {
+   "printedName": "HOLD THE LINE",
+   "traitsLine": "FIGHTER WARLORD",
+   "prerequisites": "BAB +4",
+   "flavour": "",
+   "text": [
+    "**Action** R; **Trigger** A creature within your reach attempts any action with the Movement trait (including those that normally do not provoke reactions).",
+    "You may make an Attack of Opportunity against the creature. If your attack hits, instead of inflicting damage, the target's movement is reduced by half until the end of their turn."
+   ]
+  },
+  "INSPIRED BRAVERY": {
+   "printedName": "INSPIRED BRAVERY",
+   "traitsLine": "WARLORD",
+   "prerequisites": "Bravery",
+   "flavour": "",
+   "text": [
+    "Very little unnerves you and this bravado rubs off on your allies. All studied targets that can see you within 30 feet, gain the benefit of your Bravery feat."
+   ]
+  },
+  "INSPIRING STANCE": {
+   "printedName": "INSPIRING STANCE",
+   "traitsLine": "AUDITORY OPEN STANCE WARLORD",
+   "prerequisites": "Diplomacy 4 ranks",
+   "flavour": "",
+   "text": [
+    "You become a brilliant example of dedication and poise in battle, encouraging all allies within the range of your Commanding Presence to follow suit. When you enter this stance, attempt a level based Encourage (Diplomacy) check. The effect depends on the result of your check:",
+    "**Critical** You grant yourself and your allies a +2-status bonus to attack rolls and saves against mental effects.",
+    "**Success** You grant yourself and your allies a +1-status bonus to attack rolls and saves against mental effects.",
+    "**Failure** You fail to enter the stance.",
+    "**Fumble** You fail to enter the stance and can't take this action again for 1 minute."
+   ]
+  },
+  "INTEGRATED ARMOURIST": {
+   "printedName": "INTEGRATED ARMOURIST",
+   "traitsLine": "ARMOUR MASTER",
+   "prerequisites": "BAB +8, Crafting 8 ranks",
+   "flavour": "You've modified your armour with embedded components, slots, and reinforcements no one else dares attempt.",
+   "text": [
+    "You may embed one alchemical item or tool into your armour and activate it as a 1 AP (manipulate) action.",
+    "Your embedded item cannot be disarmed or destroyed unless the armour is Broken.",
+    "You can maintain two such slots at BAB +12 and three at BAB +16."
+   ]
+  },
+  "INSTINCTIVE THROW": {
+   "printedName": "INSTINCTIVE THROW",
+   "traitsLine": "HURLING MASTER",
+   "prerequisites": "Combat Awareness, Surprise Attack, Quick Draw, BAB +10",
+   "flavour": "You can launch a thrown weapon at the first sign of danger.",
+   "text": [
+    "**Action** Free; **Trigger** you roll initiative.",
+    "You may make a thrown attack against any one target you are aware before the combat begins."
+   ]
+  },
+  "IRON CROSSGUARD": {
+   "printedName": "IRON CROSSGUARD",
+   "traitsLine": "DEFENCE VANGUARD",
+   "prerequisites": "BAB +6",
+   "flavour": "",
+   "text": [
+    "**Requirements** you are wielding a two-handed melee weapon.",
+    "Your weapon is too large to be called a shield, but a wall of steel between yourself and death serves much the same purpose. When using Fight Defensively or Full Defence, the additional +1 dodge bonus to DB granted by Vanguard increases to +2.",
+    "Furthermore, while using Full Defence with a two-handed melee weapon, you gain CR 1 against melee attacks.",
+    "Be aware that you lose these benefits if you cease wielding the weapon in two hands."
+   ]
+  },
+  "IRONWALL STANCE": {
+   "printedName": "IRONWALL STANCE",
+   "traitsLine": "ARMOUR MASTER STANCE",
+   "prerequisites": "BAB +6",
+   "flavour": "You root yourself like an immovable bulwark—enemies strike at you in vain.",
+   "text": [
+    "**Requirements** base DR 4+ from worn armour",
+    "While in this stance:",
+    "-   You gain Stability (+4 bonus to checks and saves to resist being moved, shoved, or tripped).",
+    "-   You gain +2 base DR against the first melee attack made against you each round.",
+    "-   You may not take the Stride or Tumble actions while in this stance."
+   ]
+  },
+  "KNIGHT'S CHALLENGE": {
+   "printedName": "KNIGHT'S CHALLENGE",
+   "traitsLine": "CAVALIER CLASS",
+   "prerequisites": "BAB +4, Diplomacy or Intimidate 4 ranks",
+   "flavour": "You call out your foe with blade or word, demanding honour in blood.",
+   "text": [
+    "**Action** 1 AP",
+    "You challenge one target who can see or hear you within 30 ft. The target is Marked by your challenge for 1 minute or until either of you is rendered unconscious or killed.",
+    "While a target is marked:",
+    "-   You gain +1 luck bonus to attack and damage rolls against them.",
+    "-   They suffer −2 luck bonus to attack rolls made against any creature other than you.",
+    "-   If they move away from you willingly, they provoke an attack of opportunity (even if they normally wouldn't).",
+    "Be aware that you may only have one Knight's Challenge active at any one time."
+   ]
+  },
+  "KNIGHT'S RALLY": {
+   "printedName": "KNIGHT'S RALLY",
+   "traitsLine": "CAVALIER CLASS CONCCENTRATE FOCUS",
+   "prerequisites": "Diplomacy 12 ranks",
+   "flavour": "Your presence on the battlefield inspires your allies and reinforces your steed's courage alike.",
+   "text": [
+    "**Action** 1 AP",
+    "All allies within 30 feet who can see or hear you may immediately:",
+    "-   Reroll a failed saving throw vs Fear or Morale effects.",
+    "-   Gain +1 luck bonus to DB until the beginning of your next turn.",
+    "-   Gain +1 luck bonus to AB until the beginning of your next turn.",
+    "Furthermore, if an affected ally is mounted, their mount also gains the bonus and a +10 ft. bonus to speed until the beginning of your next turn."
+   ]
+  },
+  "LEADERSHIP": {
+   "printedName": "LEADERSHIP",
+   "traitsLine": "MARTIAL",
+   "prerequisites": "Diplomacy or Intimidate, 5 ranks, Charisma 3+",
+   "flavour": "",
+   "text": [
+    "A true leader on the battlefield, you inspire unwavering loyalty and discipline, guiding your troops with charisma, strategy, and determination, even in the face of overwhelming odds. You have the ability to command and inspire units in battle. Your strategic insight, charismatic presence, or intimidating demeanour boosts the morale and combat effectiveness of your troops. You can issue orders that rally faltering units and improve the performance of your soldiers, giving them the edge in mass combat.",
+    "Leadership is applied and utilised during Mass Combat (see chapter 7)."
+   ]
+  },
+  "LEVERAGE THE BLADE": {
+   "printedName": "LEVERAGE THE BLADE",
+   "traitsLine": "ATTACK FLOURISH LONGARM-DISCIPLE",
+   "prerequisites": "BAB +2",
+   "flavour": "",
+   "text": [
+    "**Action** R; **Trigger** You hit a creature with a melee weapon that has the Reach trait.",
+    "You've learned to apply force and timing to disrupt your opponent's stance using your weapon alone. You may attempt a Trip or Shove action against that creature, using your current MAP."
+   ]
+  },
+  "MENACING SWORDPLAY": {
+   "printedName": "MENACING SWORDPLAY",
+   "traitsLine": "BRAVO FIGHTER FLOURISH",
+   "prerequisites": "Intimidate 3 ranks",
+   "flavour": "",
+   "text": [
+    "**Action** R; **Trigger** You inflict damage to an opponent with a melee weapon.",
+    "You can attempt a Demoralise action against the target as a reaction."
+   ]
+  },
+  "MINDLESS STRIKE": {
+   "printedName": "MINDLESS STRIKE",
+   "traitsLine": "ATTACK BERSERKER FLOURISH RAGE",
+   "prerequisites": "BAB +6",
+   "flavour": "",
+   "text": [
+    "**Action** 3 AP",
+    "You focus your rage into two more powerful strikes. When using this action, you may attack twice without multiple attack penalty. Both attacks that you make must be made against the same target."
+   ]
+  },
+  "MOBILE THROWER": {
+   "printedName": "MOBILE THROWER",
+   "traitsLine": "HURLING MASTER",
+   "prerequisites": "BAB +8",
+   "flavour": "Your opponent just cannot react quickly enough when your throw a weapon.",
+   "text": [
+    "**Requirements** You are wielding a thrown weapon.",
+    "Whilst in this stance, your thrown Strikes no longer provoke Attacks of Opportunity or trigger any other reactions triggered with ranged attacks. Furthermore, you have the ability to make an Attack of Opportunity while holding a thrown weapon as long as your target is within a 5-foot."
+   ]
+  },
+  "MOCKING COUNTER": {
+   "printedName": "MOCKING COUNTER",
+   "traitsLine": "BRAVO",
+   "prerequisites": "BAB +8, Flourish of Steel",
+   "flavour": "",
+   "text": [
+    "**Action** R; **Trigger** An enemy misses you with a melee attack.",
+    "You may immediately attempt a Showstopper against them (no AP cost). If the target was already Flat-Footed to you, you also regain 1 Conviction Point (once per encounter)."
+   ]
+  },
+  "MOMENTUM CHARGE": {
+   "printedName": "MOMENTUM CHARGE",
+   "traitsLine": "CLASS MARTIAL",
+   "prerequisites": "BAB +8, Handle Animal 8 ranks, Ride by Attack",
+   "flavour": "You harness every galloping stride into raw force and guided precision. Your lance is not just a weapon—it's the blade of a charging storm.",
+   "text": [
+    "When using Ride by Attack for every 10 feet your mount moves before the attack you gain a +1-circumstance bonus to the attack roll and base damage (max +3).",
+    "Furthermore, if your attack inflicts a critical injury, your target is flat-footed until the beginning of your next turn."
+   ]
+  },
+  "MOMENTUM DANCER": {
+   "printedName": "MOMENTUM DANCER",
+   "traitsLine": "BRAVO",
+   "prerequisites": "",
+   "flavour": "",
+   "text": [
+    "When you move at least 10 feet on your turn, you gain a +1-status bonus to AB with your next melee attack that round. If you moved through an enemy's threatened square during that movement, you also gain +1d4 precision damage on your next melee Strike."
+   ]
+  },
+  "NEGOTIATOR": {
+   "printedName": "NEGOTIATOR",
+   "traitsLine": "WARLORD",
+   "prerequisites": "Diplomacy 2 ranks, Commanding Skill",
+   "flavour": "",
+   "text": [
+    "You can impose yourself on many more social situations. Your Commanding Skill bonus extends to the following actions:",
+    "Aggravate (Deception or Intimidate), Barter (Diplomacy), Detect Deception (Sense Motive), Make an Impression (Diplomacy)."
+   ]
+  },
+  "ONE LAST SHOT": {
+   "printedName": "ONE LAST SHOT",
+   "traitsLine": "FOCUS GUNSLINGER",
+   "prerequisites": "BAB +12, Deadeye's Discipline",
+   "flavour": "",
+   "text": [
+    "**Action** 0 AP; **Trigger** You take damage or suffer from an attack that would give you the dying condition",
+    "You may make a single firearm attack against the creature that attacked you. If this attack hits and drops the enemy, you instead remain at 1 HP and become Fatigued 1."
+   ]
+  },
+  "PACK INSTINCT": {
+   "printedName": "PACK INSTINCT",
+   "traitsLine": "BEASTWALKER",
+   "prerequisites": "Echoing Howl",
+   "flavour": "",
+   "text": [
+    "When an ally flanks the same enemy as you, both of you gain +1 AB and deal +2 damage on melee attacks against that enemy. This effect only applies if you are in Animal Shift or using Natural Aspect."
+   ]
+  },
+  "PERFECT HUNTER": {
+   "printedName": "PERFECT HUNTER",
+   "traitsLine": "FLOURISH GHOSTWOOD-STALKER",
+   "prerequisites": "Stealth 18 ranks, Ambush Predator, Precise Shot",
+   "flavour": "",
+   "text": [
+    "If you hit your Hunted Prey with a ranged weapon Strike while you are undetected, and the target is Flat-Footed, the target must make a Fortitude saving throw with the following results against your Attack DC:",
+    "**Success** The attack is resolved normally.",
+    "**Partial** The damage of your attack is increased by 50%.",
+    "**Failure** The target is immediately reduced to 0 HP and gains the dying condition.",
+    "**Fumble** The target is immediately reduced to an amount of negative HP which takes it to Death's Door.",
+    "**Blunder** The attack kills the target instantly. Treat as an UM 100 on the critical roll."
+   ]
+  },
+  "PIERCING STEP": {
+   "printedName": "PIERCING STEP",
+   "traitsLine": "ATTACK FLOURISH LONGARM-DISCIPLE",
+   "prerequisites": "BAB +10, Warding Tip",
+   "flavour": "",
+   "text": [
+    "**Action** 0 AP; **Trigger** You make a melee strike with a reach weapon.",
+    "You may take a Step action either before or after the attack has been resolved."
+   ]
+  },
+  "PITFIGHTER'S PRECISION": {
+   "printedName": "PITFIGHTER'S PRECISION",
+   "traitsLine": "BRUISER FLOURISH",
+   "prerequisites": "Athletics 6 ranks",
+   "flavour": "",
+   "text": [
+    "You know how to strike where it counts. When you critically hit with an attack from the Brawling group, you may choose one of the following effects (before rolling damage):",
+    "-   The target becomes Flat-Footed until the beginning of their next turn.",
+    "-   The target takes a −2 circumstance penalty to its next attack roll before the start of your next turn."
+   ]
+  },
+  "PLATE REBOUND": {
+   "printedName": "PLATE REBOUND",
+   "traitsLine": "ARMOUR MASTER",
+   "prerequisites": "BAB +4",
+   "flavour": "Your armour doesn't just absorb hits—it redirects force back at your attacker.",
+   "text": [
+    "**Requirements** wearing medium or heavy rigid armour",
+    "**Action** R; **Trigger** A creature misses you with a melee attack.",
+    "The attacker takes base damage equal to your Strength (min 1), as their weapon or body rebounds awkwardly off your plate.",
+    "On a fumble, they are also Flat-Footed until the end of their next turn."
+   ]
+  },
+  "POINT BLANK DEVASTATION": {
+   "printedName": "POINT BLANK DEVASTATION",
+   "traitsLine": "WARMAGE",
+   "prerequisites": "BAB +8",
+   "flavour": "",
+   "text": [
+    "When you cast an Invocation spell whilst benefiting from the Cast a Spell bonus granted by Arcane Momentum, select one creature affected by the spell that is within 30 feet of you.",
+    "Against that creature:",
+    "-   The casting does not trigger reactions caused by spellcasting.",
+    "-   The spell inflicts +1 damage per damage die.",
+    "If the spell affects several creatures, only the selected creature receives the additional damage."
+   ]
+  },
+  "PRESSURE POINT MASTERY": {
+   "printedName": "PRESSURE POINT MASTERY",
+   "traitsLine": "IRON-VEIL-DISCIPLE MARTIAL",
+   "prerequisites": "BAB +12, Vital Strike",
+   "flavour": "",
+   "text": [
+    "Your strikes disrupt the body more than they harm it. When you inflict a critical with a melee attack, you may choose to forgo weapon damage and instead increase the severity of the critical by one step."
+   ]
+  },
+  "PRIMAL ENDURANCE": {
+   "printedName": "PRIMAL ENDURANCE",
+   "traitsLine": "BEASTWALKER",
+   "prerequisites": "",
+   "flavour": "",
+   "text": [
+    "You gain resistance against environmental damage (heat, cold, suffocation, etc.). You also reduce the DC of exhaustion checks by 2."
+   ]
+  },
+  "RAGING RECOVERY": {
+   "printedName": "RAGING RECOVERY",
+   "traitsLine": "MARTIAL",
+   "prerequisites": "Frenzy",
+   "flavour": "",
+   "text": [
+    "You are only fatigued for 10 minutes after the rage action ends. If you are a Berserker, then you are only fatigued for 1 minute when your rage ends."
+   ]
+  },
+  "RAGING WILL": {
+   "printedName": "RAGING WILL",
+   "traitsLine": "BERSERKER",
+   "prerequisites": "BAB +10",
+   "flavour": "",
+   "text": [
+    "You've honed your mental discipline, allowing you to end your rage for one less AP. Furthermore, you can use this feat to immediately end your rage if you are subjected to an effect with the mental trait."
+   ]
+  },
+  "RAMPAGING ASSAULT": {
+   "printedName": "RAMPAGING ASSAULT",
+   "traitsLine": "BERSERKER RAGE",
+   "prerequisites": "BAB +12",
+   "flavour": "",
+   "text": [
+    "Your brutal attacks in a rage become even more devastating. When you use the Careless Strike ability, you can make one additional melee weapon per turn ay your maximum attack bonus (not affected by multiple attack penalty)."
+   ]
+  },
+  "REACTIVE BASH": {
+   "printedName": "REACTIVE BASH",
+   "traitsLine": "AEGIS CLASS",
+   "prerequisites": "BAB +8, Shielded Interpose",
+   "flavour": "Your shield is not just for defence—it strikes with punishing force when least expected.",
+   "text": [
+    "**Action** R; **Trigger** An attack fails to inflict damage to you due to missing by your Shield DB.",
+    "You may make a shield bash against the triggering creature. This attack does not provoke and deals 1d6 bludgeoning damage + your Strength modifier. If the target is Medium or smaller, your bash is also treated as a Shove action."
+   ]
+  },
+  "RESOLUTE WARD": {
+   "printedName": "RESOLUTE WARD",
+   "traitsLine": "AEGIS CLASS",
+   "prerequisites": "BAB +10, Bulwark Stance",
+   "flavour": "Your unshakable presence radiates calm amidst chaos, fortifying allies when they most need it.",
+   "text": [
+    "While using Bulwark Stance, you and adjacent allies gain the following additional benefits:",
+    "-   Advantage to all saving throws against effects with the fear trait",
+    "-   CR 1",
+    "-   Allies need to be within 10 feet instead of adjacent to gain the Stances benefits",
+    "The stance no longer ends if you are knocked prone as long as you regain your feet before the end of your next turn."
+   ]
+  },
+  "RETURNING STANCE": {
+   "printedName": "RETURNING STANCE",
+   "traitsLine": "HURLING MASTER STANCE",
+   "prerequisites": "Dex 4, Returning Strike, BAB +6",
+   "flavour": "Your mastery of thrown weapons is not just a skill; it is an art form.",
+   "text": [
+    "**Action** 1 AP",
+    "When you enter this stance, all attacks that you make with thrown weapons are treated as if you were using the Returning Strike feat."
+   ]
+  },
+  "RETURNING STRIKE": {
+   "printedName": "RETURNING STRIKE",
+   "traitsLine": "ATTACK FLOURISH HURLING MASTER",
+   "prerequisites": "Dex 3, Quick Draw",
+   "flavour": "You've mastered the art of throwing and recalling your weapons with precision.",
+   "text": [
+    "**Action** 1 AP",
+    "You can make an attack with a thrown weapon within its first range increment, and it returns to your hand immediately after the attack.",
+    "Be aware that the weapon can only return if it is free to do so."
+   ]
+  },
+  "RIDE BY ATTACK": {
+   "printedName": "RIDE BY ATTACK",
+   "traitsLine": "ATTACK CLASS MARTIAL MOVEMENT",
+   "prerequisites": "BAB +4, Handle Animal 6 ranks",
+   "flavour": "You've trained your mount and your weapon-hand to operate in perfect unison. With precise timing and balance, you can deliver a powerful blow mid-charge without sacrificing speed.",
+   "text": [
+    "**Action** 2 AP",
+    "As part of this action, you may make a Command an Animal (Handle Animal) check to command your mount to charge past your enemies whilst you take a swing at them. Your mount may move up to its speed (min 10 feet) in a straight line. At any time during that movement, you may make a single melee Strike action against one target within reach.",
+    "This action does not provoke reactions, and your mount may continue moving after the strike.",
+    "Be aware that you cannot use this action if your mount is subject to any kind of terrain movement penalties."
+   ]
+  },
+  "RIDE LIKE THE WIND": {
+   "printedName": "RIDE LIKE THE WIND",
+   "traitsLine": "CAVALIER CLASS",
+   "prerequisites": "Handle Animal 8 ranks",
+   "flavour": "You and your steed surge through chaos like a storm wind—unmatched in speed and unity.",
+   "text": [
+    "You are granted the following benefits:",
+    "-   Your mount gains +10 ft. speed while you're mounted.",
+    "-   You and your mount may use 4 AP during the round but either one of you may use no more than 3 AP.",
+    "-   You gain Advantage on Stay in Saddle checks while moving more than 30 ft. per turn."
+   ]
+  },
+  "SACRED SMITE": {
+   "printedName": "SACRED SMITE",
+   "traitsLine": "FOCUS MARTIAL POSITIVE",
+   "prerequisites": "Religion 5 ranks, ability to cast PP 2 divinity spells.",
+   "flavour": "",
+   "text": [
+    "**Action** 0 AP; **Trigger** You declare a melee or ranged attack.",
+    "Your weapon glows with sacred energy. If your attack is successful it inflicts 1d10 base secondary good aligned essence damage to your target. Any critical inflicted (and critical damage) by this attack is resolved on the essence critical table."
+   ]
+  },
+  "SHATTER THE GUARD": {
+   "printedName": "SHATTER THE GUARD",
+   "traitsLine": "FIGHTER",
+   "prerequisites": "Intimidate 2 ranks",
+   "flavour": "",
+   "text": [
+    "**Action** R; **Trigger** You inflict a critical hit to a target as part of a melee strike.",
+    "You may make a Feint check against your target using your Intimidate skill instead of Deception as a reaction."
+   ]
+  },
+  "SHIELDED INTERPOSE": {
+   "printedName": "SHIELDED INTERPOSE",
+   "traitsLine": "AEGIS CLASS",
+   "prerequisites": "BAB +4",
+   "flavour": "You are the wall that stands between your allies and danger. Your shield moves with practiced fluidity to deflect attacks meant for others.",
+   "text": [
+    "**Action** R; **Trigger** An adjacent ally is targeted by a melee or ranged attack.",
+    "You may interpose your shield to protect your ally. The ally gains your shield's DB bonus against that attack. If the attack hits regardless, you may use your Shield Block as part of this reaction."
+   ]
+  },
+  "SHIELDING CAPE": {
+   "printedName": "SHIELDING CAPE",
+   "traitsLine": "BRAVO",
+   "prerequisites": "Acrobatics 2 ranks",
+   "flavour": "",
+   "text": [
+    "**Requirements** must be wearing a cape or cloak.",
+    "You have learnt to move your cape with a flourish, confounding your foes. You may treat your cape (or other such item of clothing such as a cloak) as a buckler. Using your cape in this way does not require the use of a hand."
+   ]
+  },
+  "SHIELD WALL DOCTRINE": {
+   "printedName": "SHIELD WALL DOCTRINE",
+   "traitsLine": "MARTIAL",
+   "prerequisites": "Warfare, Diplomacy 3 ranks",
+   "flavour": "",
+   "text": [
+    "When commanding a unit and using the Hold Ground command, you can form a shield wall. This increases the unit's DB by +2 until the beginning of their next turn."
+   ]
+  },
+  "SHIFTING RIPOSTE": {
+   "printedName": "SHIFTING RIPOSTE",
+   "traitsLine": "BEASTWALKER",
+   "prerequisites": "Meditation 10 ranks",
+   "flavour": "",
+   "text": [
+    "When you inflict a critical hit on a Strike, you may immediately use Natural Aspect as a 0 AP action, even if you're already transformed, replacing your current aspect."
+   ]
+  },
+  "SILENT PURSUIT": {
+   "printedName": "SILENT PURSUIT",
+   "traitsLine": "GHOSTWOOD-STALKER",
+   "prerequisites": "Survival 4 ranks",
+   "flavour": "",
+   "text": [
+    "When tracking your hunted prey, you move at full speed without penalty. Furthermore, you may attempt a Hide (Stealth) check while tracking in natural terrain, even during movement."
+   ]
+  },
+  "SMASH & GRAB": {
+   "printedName": "SMASH & GRAB",
+   "traitsLine": "BRUISER",
+   "prerequisites": "Athletics 4 ranks",
+   "flavour": "",
+   "text": [
+    "**Action** R; **Trigger** You inflict a critical hit with a weapon from the Brawling group",
+    "You may immediately attempt a Grapple or Disarm against the target using your current Multiple Attack Penalty (MAP)."
+   ]
+  },
+  "STEELSHROUD VITALITY": {
+   "printedName": "STEELSHROUD VITALITY",
+   "traitsLine": "ARMOUR MASTER",
+   "prerequisites": "BAB +14, Hardened by Experience",
+   "flavour": "Even the gods have trouble cracking your shell—you are as durable as the mountain and twice as mean.",
+   "text": [
+    "You gain Fast Healing 1 while wearing medium or heavy armour (does not function if Flat-Footed).",
+    "Your armour's DR increases by +2, and Critical Resistance increases to 2.",
+    "Once per rest, when reduced to 0 HP by a physical attack, your armour intercepts the final blow. You instead remain at 1 HP and become Immobilized for 1 round."
+   ]
+  },
+  "STEEL ADVANCE": {
+   "printedName": "STEEL ADVANCE",
+   "traitsLine": "FIGHTER FLOURISH WARLORD",
+   "prerequisites": "BAB +6",
+   "flavour": "",
+   "text": [
+    "**Action** R; **Trigger** You successfully hit a creature with a melee attack",
+    "You may immediately take a Step action and force the target to make a Fortitude save against your Attack DC with the following results:",
+    "**Failure** The creature is pushed 5 feet.",
+    "**Fumble** The creature is pushed 10 feet.",
+    "**Fumble** The creature is pushed 10 feet and falls prone."
+   ]
+  },
+  "SUDDEN REPOSITION": {
+   "printedName": "SUDDEN REPOSITION",
+   "traitsLine": "IRON-VEIL-DISCIPLE MOVEMENT",
+   "prerequisites": "BAB +6",
+   "flavour": "",
+   "text": [
+    "When you enter Veil Stance, you may immediately take a Step action for 0 AP. Additionally, when you roll Initiative, you may choose to enter Veil Stance immediately, even if surprised."
+   ]
+  },
+  "SWEEPING REPRISAL": {
+   "printedName": "SWEEPING REPRISAL",
+   "traitsLine": "ATTACK VANGUARD",
+   "prerequisites": "BAB +8, Encircled Guard",
+   "flavour": "",
+   "text": [
+    "**Requirements** you are wielding a two-handed melee weapon and at least one other enemy creature is within your melee reach.",
+    "**Action** R; **Trigger** a creature within your melee reach misses you with a melee attack.",
+    "You immediately swing your weapon through the opening created by the failed attack. Make a melee Strike with your two-handed weapon against either:",
+    "-   the creature that triggered the reaction; or",
+    "-   one other enemy creature within your melee reach.",
+    "The Strike uses your current Multiple Attack Penalty normally.",
+    "If the triggering creature fumbled its attack, your Sweeping Reprisal gains a +2-circumstance bonus to the attack roll."
+   ]
+  },
+  "TACTICAL FORTUNE": {
+   "printedName": "TACTICAL FORTUNE",
+   "traitsLine": "FLOURISH WARLORD",
+   "prerequisites": "BAB +4",
+   "flavour": "",
+   "text": [
+    "**Requirements** You have at least 1 conviction",
+    "You may use an additional conviction point each round."
+   ]
+  },
+  "TACTICAL PRESENCE": {
+   "printedName": "TACTICAL PRESENCE",
+   "traitsLine": "AUDITORY WARLORD",
+   "prerequisites": "BAB +4",
+   "flavour": "",
+   "text": [
+    "Those who fight alongside you are inspired by your mere presence. You add the following action to the list of those available to you when using conviction:",
+    "-   **Tactical Presence**: You may use a conviction point when you roll initiative to grant all allies within 30 feet, an amount of temporary hit points equal to your Charisma ability score x5."
+   ]
+  },
+  "TACTICAL SKILL": {
+   "printedName": "TACTICAL SKILL",
+   "traitsLine": "WARLORD",
+   "prerequisites": "BAB +2, Commanding Skill",
+   "flavour": "",
+   "text": [
+    "You can impose yourself on many more tactical situations. Your Commanding Skill bonus extends to the following basic actions:",
+    "Disarm, Grapple, Shove and Trip."
+   ]
+  },
+  "TACTICAL WITHDRAWAL": {
+   "printedName": "TACTICAL WITHDRAWAL",
+   "traitsLine": "WARLORD",
+   "prerequisites": "",
+   "flavour": "",
+   "text": [
+    "You have a very keen insight into both your allies and your foes. When using the Tactical Manoeuvre action, your target may use a move action as free action and does not provoke reactions. Your target must have been studied (using the Study Target action)."
+   ]
+  },
+  "TARGETED STRIKE": {
+   "printedName": "TARGETED STRIKE",
+   "traitsLine": "FLOURISH WARLORD",
+   "prerequisites": "BAB +8, Vital Strike",
+   "flavour": "",
+   "text": [
+    "**Requirements** You have at least 1 conviction",
+    "You may make a Vital Strike as part of another Strike action by expending a conviction point."
+   ]
+  },
+  "TRICK SHOT EXPANSION": {
+   "printedName": "TRICK SHOT EXPANSION",
+   "traitsLine": "GUNSLINGER",
+   "prerequisites": "BAB +6, Deadeye's Discipline",
+   "flavour": "",
+   "text": [
+    "You learn two additional Trick Shot options, which you may choose from each time you trigger a Trick Shot:",
+    "**Smoke Veil** Your shot kicks up smoke and debris. The target and all creatures adjacent to them gain Concealment until the end of your next turn.",
+    "**Forceback Shot** On a hit, the target must make a Fortitude save or be pushed 5 feet directly away from you. On a critical hit, they are pushed 10 feet and knocked Prone."
+   ]
+  },
+  "TWIN THROW": {
+   "printedName": "TWIN THROW",
+   "traitsLine": "HURLING MASTER",
+   "prerequisites": "Dex 3, BAB +4, Double Stance",
+   "flavour": "You can hurl multiple weapons at the same time.",
+   "text": [
+    "You can use the Double Slice action with thrown weapons whist using Double Stance. This action requires 3 AP as the base action rather than the 2 AP usually granted when using the Double Stance feat."
+   ]
+  },
+  "VALOR STANCE": {
+   "printedName": "VALOR STANCE",
+   "traitsLine": "CAVALIER CLASS STANCE",
+   "prerequisites": "BAB +6,",
+   "flavour": "Your presence on the battlefield radiates honour and discipline. You hold your ground as a knight should—unmoving, unyielding, undeniable.",
+   "text": [
+    "Whilst in this stance you gain +1 DR and a +1-luck bonus to saving throws against effects with the mental trait. Furthermore, adjacent allies gain a +1-luck bonus to DB.",
+    "Such valour come at a cost however and you cannot take either the Full Defence or Tumble (Acrobatics) actions whilst in this stance.",
+    "This stance ends if you drop prone or take more than one action with the Movement trait during your turn."
+   ]
+  },
+  "VEIL COUNTER": {
+   "printedName": "VEIL COUNTER",
+   "traitsLine": "ATTACK IRON-VEIL-DISCIPLE",
+   "prerequisites": "BAB +4",
+   "flavour": "",
+   "text": [
+    "**Action** R; **Trigger** A creature within reach misses you with a melee Strike.",
+    "You may make a single melee Strike in return as a Reaction. If your Strike hits, the target takes −10 feet to its movement speed until the start of your next turn, and cannot Step."
+   ]
+  },
+  "VERY TOUGH MUDDER": {
+   "printedName": "VERY TOUGH MUDDER",
+   "traitsLine": "BERSERKER",
+   "prerequisites": "BDB +5",
+   "flavour": "",
+   "text": [
+    "Your skin has hardened somewhat due to its constant exposure to attacks. You gain Physical Resistance (Mundane). At BDB +10, this becomes resistance to all physical damage."
+   ]
+  },
+  "VIGILANT STANCE": {
+   "printedName": "VIGILANT STANCE",
+   "traitsLine": "FIGHTER STANCE WARLORD",
+   "prerequisites": "BAB +8",
+   "flavour": "",
+   "text": [
+    "You fight in a high-guarded position, reacting to threats from all angles. Gain a +2-circumstance bonus to Reflex saves and DB against Flanking or unseen attackers. You may make Attacks of Opportunity even against foes that move into your threatened area (not just those leaving)."
+   ]
+  },
+  "WARDED ADVANCE": {
+   "printedName": "WARDED ADVANCE",
+   "traitsLine": "FLOURISH MOVEMENT WARMAGE",
+   "prerequisites": "BAB +8",
+   "flavour": "",
+   "text": [
+    "**Action** R; **Trigger** you successfully cast a Warding spell that targets yourself.",
+    "After successfully casting the triggering spell, you may immediately move up to half your Speed. This movement does not provoke reactions caused by movement."
+   ]
+  },
+  "WARDING TIP": {
+   "printedName": "WARDING TIP",
+   "traitsLine": "ATTACK FLOURISH LONGARM-DISCIPLE",
+   "prerequisites": "BAB +6",
+   "flavour": "",
+   "text": [
+    "**Action** R; **Trigger** A creature within your weapon's reach attempts a melee attack against you or an ally adjacent to you.",
+    "You may make an Attack of Opportunity against the triggering creature. If your attack hits, the creature suffers a −2 penalty to their triggering attack roll (as well as the normal results of the attack)."
+   ]
+  },
+  "WEIGHT BEHIND THE BLOW": {
+   "printedName": "WEIGHT BEHIND THE BLOW",
+   "traitsLine": "VANGUARD",
+   "prerequisites": "BAB +10",
+   "flavour": "",
+   "text": [
+    "You put your full power behind your strikes. When you use a two-handed melee weapon, you deal +2 base damage on a hit.",
+    "On a critical hit, you may also choose to push the target 5 feet (Fort negates, no action required)."
+   ]
+  },
+  "WILD LUNGE": {
+   "printedName": "WILD LUNGE",
+   "traitsLine": "BEASTWALKER",
+   "prerequisites": "",
+   "flavour": "",
+   "text": [
+    "When you Strike with a melee Natural Attack at the end of a move during Animal Shift (minimum 10 ft.), you gain a +2-circumstance bonus to your attack bonus for that Strike. If it hits, the target must succeed a level-based Fortitude save or become Flat-Footed until the end of their next turn."
+   ]
+  },
+  "WOUND THE ADVANCE": {
+   "printedName": "WOUND THE ADVANCE",
+   "traitsLine": "ATTACK MARTIAL",
+   "prerequisites": "BAB +6",
+   "flavour": "",
+   "text": [
+    "**Action** 2 AP",
+    "You make a melee strike against a creature and on a successful hit, it suffers a −10 penalty to its movement speed until the start of your next turn. This only applies if the creature is your size or smaller."
+   ]
+  }
+ },
+ "existing": {
+  "Beastwalker": [
+   "Animal Companion",
+   "Assess Tracks",
+   "Combat Awareness",
+   "Evasion",
+   "Favoured Terrain",
+   "Ferocious Shape",
+   "Skirmish",
+   "Trackless Step",
+   "Wild Stride"
+  ],
+  "Berserker": [
+   "Disrupting Stance",
+   "Furious Focus",
+   "Great Cleave",
+   "Resolve",
+   "Superior Resolve"
+  ],
+  "Bravo": [
+   "Combat Awareness",
+   "Combat Grapple",
+   "Disarm Stance",
+   "Distracting Strike",
+   "Duelling Riposte",
+   "Evasion",
+   "Focused Strike",
+   "Nimble Dodge",
+   "Reactive Stance",
+   "Stance Mastery",
+   "Superior Evasion"
+  ],
+  "Warmage": [
+   "Armoured Counter",
+   "Combat Awareness",
+   "Disrupting Stance",
+   "Weapon Specialisation"
+  ],
+  "Warlord": [
+   "Allied Strike",
+   "Assess Target",
+   "Combat Awareness",
+   "Disrupting Stance",
+   "Furious Focus",
+   "Lunging Stance",
+   "Reactive Stance"
+  ]
+ }
+}

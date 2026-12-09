@@ -1,0 +1,43 @@
+{
+  "_id": "wtpkAN49yhWu0A7R",
+  "name": "Invoke Mindless Rage",
+  "img": "icons/svg/aura.svg",
+  "type": "ability",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Racial",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "",
+    "active": true,
+    "description": "<p><strong>Invoke Mindless Rage</strong> (Concentrate, Emotion, Mental, Rage)</p>\n<p><strong>Action</strong> varies</p>\n<p><strong>Requirements</strong> You have the Frenzy feat; you aren't fatigued or raging and you have the Mindless Rager archetype feat.</p>\n<p>You abandon yourself completely to your fury. You scream, laugh uncontrollably, bite your shield, gnash your teeth, or roar incoherently as conscious thought is overwhelmed by violence. Make a level-based check:</p>\n<p><strong>Heroic</strong> It takes you 1 action to rage.</p>\n<p><strong>Critical</strong> It takes you 2 actions to rage.</p>\n<p><strong>Success</strong> It takes you 3 actions to rage.</p>\n<p><strong>Failure</strong> You fail to rage after using 3 actions but may roll again next round.</p>\n<p><strong>Fumble</strong> You spend 3 actions frothing, roaring, and convulsing with fury before the rage overwhelms you. You immediately enter your Mindless Rage, but your loss of control is particularly severe. You take an additional −1 circumstance penalty to DB for the first round of the Rage.</p>\n<p>Whilst mindless raging you apply the following:</p>\n<p>-   You cannot use any action which has the Defence trait.</p>\n<p>-   You gain a +3-circumstance bonus to all Strength and Constitution based checks.</p>\n<p>-   You gain temporary HP equal to your class bonus x 25.</p>\n<p>-   You take a -3-circumstance penalty to DB.</p>\n<p>-   You cannot use actions with the concentrate trait unless they also have the rage trait.</p>\n<p>-   You cannot cast spells.</p>\n<p>-   You are immune to stun.</p>\n<p>-   You gain a +3-circumstance bonus to all Will saving throws.</p>\n<p>-   You gain the Confused condition.</p>\n<p>Your rage lasts for 1 minute and you cannot use the Revoke Rage action while under the effects of Mindless Rage.</p>\n<p><em>Use: a Mental Focus check against your Level DC. Trained, as Invoke Rage is: it needs at least 1 rank in Mental Focus (Graham, 5 December 2026). Heroic 1 AP, Critical 2 AP, Success 3 AP: you rage. Failure (and Partial): 3 AP, no rage. Fumble: 3 AP, you rage, with −1 more DB for the first round.</em></p>\n<p><em>Applied automatically: the core's rage, begun Confused, with Mindless Rage's figures over it: +3 circumstance to Athletics, Fortitude and Will saves and Strength attacks, −3 DB, temporary HP of your class bonus × 25, immune to Stunned; Defence actions, Concentrate actions without the Rage trait, spells and Revoke Rage are refused. It lasts its minute.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "traits": "Concentrate, Emotion, Mental, Rage"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosGranted": "Mindless Rager"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!wtpkAN49yhWu0A7R"
+}

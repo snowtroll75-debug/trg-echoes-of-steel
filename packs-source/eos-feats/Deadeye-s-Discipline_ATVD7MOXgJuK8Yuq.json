@@ -1,0 +1,71 @@
+{
+  "_id": "ATVD7MOXgJuK8Yuq",
+  "name": "Deadeye's Discipline",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "BAB +4",
+    "active": true,
+    "description": "<p><strong>GUNSLINGER</strong></p>\n<p><strong>Prerequisites</strong> BAB +4</p>\n<p>You gain a +1-circumstance bonus to attack rolls made with firearms against targets that are Flat-Footed, Distracted, or in Partial Cover.</p>\n<p>Additionally, you may use Mental Focus instead of Attack for Trick Shot saving throw DCs.</p>\n<p><em>Offered on screen: a tick box on firearm attacks: +1 circumstance against a target that is Flat-Footed, Distracted or in Partial Cover.</em></p>\n<p><em>Applied automatically: Trick Shot's saves are set by your Mental Focus where that is the higher.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Gunslinger",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosClassFeat": true,
+      "eosArchetypeFeat": true,
+      "eosBlock10b": true,
+      "conditionals": [
+        {
+          "kind": "modifier",
+          "label": "Deadeye's Discipline",
+          "scope": "The target is Flat-Footed, Distracted or in Partial Cover",
+          "auto": false,
+          "when": {
+            "checkTypes": [
+              "attack"
+            ],
+            "attackGroups": [
+              "handgun",
+              "rifle",
+              "support"
+            ]
+          },
+          "value": 1,
+          "type": "circumstance"
+        }
+      ]
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!ATVD7MOXgJuK8Yuq"
+}

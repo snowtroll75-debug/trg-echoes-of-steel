@@ -1,0 +1,50 @@
+{
+  "_id": "KMJHSErZwI2xgDyF",
+  "name": "Aegis of Legend",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "BAB +16, Resolute Ward, Shielded Stride",
+    "active": true,
+    "description": "<p><strong>AEGIS CLASS</strong></p>\n<p><em>Your defence has become the stuff of legend—foes falter at your approach, and the world itself seems to bend around your shield.</em></p>\n<p><strong>Prerequisites</strong> BAB +16, Resolute Ward, Shielded Stride</p>\n<p>While wielding a shield you gain the following benefits:</p>\n<p>-   +1 Base DR</p>\n<p>-   CR +1</p>\n<p>-   You gain advantage on all checks to resist being moved against your will (or disadvantage to the attacker if appropriate).</p>\n<p>-   You also gain the Legendary Defender action (see below)</p>\n<p><strong>Legendary Defender</strong> (Focus, Move)</p>\n<p>Action R; Trigger An ally within range of your base movement feet takes a critical hit.</p>\n<p>You move adjacent to your ally, and the attack is then resolved against you instead of them. This movement provokes attacks of opportunity but does not prevent your movement in any way.</p>\n<p><em>Legendary Defender is printed in a text box below Aegis of Legend (Graham, 4 December 2026).</em></p>\n<p><em>Applied automatically: with a shield: +1 base DR and CR +1; a Shove or Trip against you is rolled at disadvantage (the defence channel), and a tick box offers advantage on your own checks to resist being moved.</em></p>\n<p><em>Offered on screen: Legendary Defender: when an ally within your base Speed takes a critical hit, your reaction moves you beside them and the attack is resolved against you instead (TRG Prime 3.721.16). The move provokes: by hand.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Aegis",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosClassFeat": true,
+      "eosArchetypeFeat": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!KMJHSErZwI2xgDyF"
+}

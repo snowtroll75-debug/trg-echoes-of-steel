@@ -1,0 +1,49 @@
+{
+  "_id": "pmYZk9W4f1LeMuMB",
+  "name": "Clan Shield Discipline",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Racial",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Level 5, proficiency with shields",
+    "active": true,
+    "description": "<p><strong>DEFENCE DWARF</strong></p>\n<p><em>The shield formations of the ancient clans were built upon one principle: no warrior stands alone.</em></p>\n<p><strong>Prerequisites</strong> Level 5, proficiency with shields</p>\n<p><strong>Action</strong> R; <strong>Trigger</strong> An adjacent ally carrying a shield is subjected to a Shove or another effect that would forcibly move them.</p>\n<p>While you are carrying a shield and are not flat-footed, you brace your ally against the force. The ally gains a +2-circumstance bonus to the triggering check or saving throw made to resist the forced movement (or their DC is increased by 2). This feat does not grant a DB bonus against the attack, prevent damage or replace the effects of Shielded Interpose.</p>\n<p><em>Offered on screen: when an adjacent ally carrying a shield is Shoved or Tripped, while you carry a shield and are not flat-footed, spend your reaction: the attempt takes -2 (the ally's DC is 2 higher).</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "Dwarf",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Defence",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosRacialFeat": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!pmYZk9W4f1LeMuMB"
+}

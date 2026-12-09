@@ -1,0 +1,49 @@
+{
+  "_id": "9eBdtpepebbBApTB",
+  "name": "Blood Debt",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Racial",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Level 5",
+    "active": true,
+    "description": "<p><strong>EMOTION ORC</strong></p>\n<p><em>To harm a member of your warband is to invite the wrath of every warrior who stands beside them.</em></p>\n<p><strong>Prerequisites</strong> Level 5</p>\n<p><strong>Action</strong> R; Trigger An enemy you can see within 30 feet damages an ally.</p>\n<p>You designate the triggering enemy as the object of your vengeance. Until the end of your next turn, your first successful melee Strike against that creature inflicts +4 base damage. Only one creature may be designated by Blood Debt at a time; designating a new creature ends the previous designation.</p>\n<p><em>Offered on screen: when an enemy you can see within 30 feet damages an ally, spend your reaction to designate it. Your first successful melee Strike against it before the end of your next turn deals +4 base damage. A new designation ends the old one.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "Orc",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Emotion",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosRacialFeat": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!9eBdtpepebbBApTB"
+}

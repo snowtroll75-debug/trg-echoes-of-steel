@@ -1,0 +1,64 @@
+{
+  "_id": "FE6GfKn6XWFUsxNy",
+  "name": "Scatterlock Blunderbuss",
+  "img": "systems/trg-prime/assets/weapons/hand-crossbow.png",
+  "type": "weapon",
+  "system": {
+    "quantity": 1,
+    "weight": 7,
+    "price": 260,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "traits": "Exotic, AR 1, Ballistic, Powerful +2, Spread, Range 20, Load 3, Magazine 3",
+    "description": "<p>The Scatterlock is less an instrument of marksmanship than a tool for area denial and frantic, brutal encounters. Its short, flared bore and stout breech are engineered to accept loose pellets, scrap metal, or purpose-forged shot, and its firing chamber is vented with stout baffles that direct the blast forward while relieving destructive backpressure. Ship captains and caravan guards favour it for boarding actions and gate-clearing duties: point-blank the Scatterlock can strip flesh and rigging alike, and the psychological effect of its report is as valuable as the wounds it inflicts.</p>\n<p><em>Load 3, Capacity 3: it fires 3 times before it must be reloaded, for 3 AP (or half, for half the rounds).</em></p>\n<p><em>Loaded with one kind of round and one propellant, chosen as the reload completes; each shot spends one of each.</em></p>\n<p><em>A fumble is rolled on the Firearm Fumble/Misfire table.</em></p>\n<p><em>Spread: fired with Scatter Shot (its own action), at every creature in a cone half its first range increment long.</em></p>",
+    "attackBonus": 0,
+    "damage": "1d10",
+    "damageType": "piercing",
+    "baseDamage": 0,
+    "hands": 1,
+    "range": "20 ft",
+    "armourRending": 1,
+    "proficiency": "",
+    "fumbleDC": 18,
+    "attackMode": "missile",
+    "rangeIncrement": 20,
+    "group": "Handgun",
+    "category": "Exotic",
+    "size": "medium",
+    "itemLevel": 2,
+    "ammunitionFamily": "Blunderbuss",
+    "loaded": false,
+    "magazine": 0,
+    "reloadProgress": 0
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosFirearm": true,
+      "eosCapacity": 3,
+      "eosLoad": 3,
+      "partialReload": true
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.28",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "exportSource": null
+  },
+  "_key": "!items!FE6GfKn6XWFUsxNy"
+}

@@ -1,0 +1,49 @@
+{
+  "_id": "tBUbBzT93KFvnuTL",
+  "name": "Powerful",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "General",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Athletics 15 ranks",
+    "active": true,
+    "description": "<p><strong>CHANCE</strong></p>\n<p><em>Your movements harness raw power and control, making each step and leap an imposing display of physical prowess that dominates the battlefield.</em></p>\n<p><strong>Prerequisites</strong> Athletics 15 ranks</p>\n<p>When performing an Athletics check, once per turn, you can reroll any dice roll of 10 or less as long as the check is not a fumble or blunder.</p>\n<p><em>In Foundry: once a turn, after an Athletics check with a DC whose d20 shows 10 or less and is neither a Fumble nor a Blunder, you are offered the reroll; the second roll stands (R1, R2).</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Chance",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosBlock": "13"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!tBUbBzT93KFvnuTL"
+}

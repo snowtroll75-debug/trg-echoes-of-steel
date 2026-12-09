@@ -1,0 +1,81 @@
+{
+  "_id": "JWW0UgnPm4Hbw70G",
+  "name": "Smoke Walker",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Racial",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Ashmarcher Heritage",
+    "active": true,
+    "description": "<p><strong>DRAZHKARIN</strong></p>\n<p><em>Where others cough and falter, you glide. Smoke is your curtain—and your cradle.</em></p>\n<p><strong>Prerequisites</strong> Ashmarcher Heritage</p>\n<p>You are not affected by the concealment penalties of smoke, fog, or magical obscuration when making Stealth checks or targeting enemies.</p>\n<p><em>By hand: smoke, fog and magical obscuration do not conceal from you for Stealth checks or targeting.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "Drazhkarin",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [
+    {
+      "_id": "PSA9CWb9SFMYHzYn",
+      "name": "Smoke Walker: smoke",
+      "img": "icons/svg/book.svg",
+      "transfer": true,
+      "disabled": false,
+      "changes": [],
+      "flags": {
+        "trg-prime": {
+          "featNote": true
+        }
+      },
+      "type": "base",
+      "system": {},
+      "origin": null,
+      "duration": {},
+      "statuses": [],
+      "description": "You are not affected by the concealment penalties of smoke, fog or magical obscuration for Stealth checks or targeting enemies.",
+      "tint": "#ffffff",
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "trg-prime",
+        "systemVersion": "3.721.2",
+        "createdTime": 1789000000000,
+        "modifiedTime": 1789000000000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!items.effects!JWW0UgnPm4Hbw70G.PSA9CWb9SFMYHzYn"
+    }
+  ],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosRacialFeat": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!JWW0UgnPm4Hbw70G"
+}

@@ -1,0 +1,49 @@
+{
+  "_id": "bI3pgkdaANWaNHWN",
+  "name": "Commanders Orders",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "",
+    "active": true,
+    "description": "<p><strong>WARLORD</strong></p>\n<p>You have developed a specialist tactical action. When you select this feat you may add any one of the following actions to the list of those available to you when using conviction:</p>\n<p>-   <strong>Order of Aid</strong>: You expend a conviction point which allows you to make an Aid Defensive or Aid Offensive check against any one target that can hear you within 30 feet.</p>\n<p>-   <strong>Order of Celerity</strong>: You expend a conviction point which allows you to grant any one target that can hear you within 30 feet a bonus to their speed equal to five times your Charisma ability score, in feet. This bonus lasts until the end of their next turn.</p>\n<p>-   <strong>Order of Striking</strong>: You make a Strike action but instead of attacking, you expend a conviction point to allow an ally that you can hear you within 30 feet, to make any one action that has the Attack trait and which costs no more than 1 AP. This action uses your multiple attack penalty. This action is still considered an attack for your and increases your multiple attack penalty normally.</p>\n<p>-   <strong>Order of Violence</strong>: You expend a conviction point which allows you to grant any one target that can hear you within 30 feet an additional die of base damage to all of their attacks until the end of their next turn.</p>\n<p>-   <strong>Unselfish Order</strong>: You use a conviction point to grant any one ally that can hear you within 30 feet a core conviction use. This is treated as a 1 AP action with the Auditory trait for you.</p>\n<p><em>Order of Celerity's bonus is Graham's of 4 December 2026: five times your Charisma in feet. The printed \"equal to your Charisma ability score\" would be lost to the 5-foot grid.</em></p>\n<p><em>When the feat is added you choose its order; take the feat again for another (Graham, 4 December 2026).</em></p>\n<p><em>Use: the order, for a Conviction point, at the ally you target.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "Warlord",
+    "sourceArchetype": "",
+    "traits": "Warlord",
+    "repeatable": true,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosClassFeat": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!bI3pgkdaANWaNHWN"
+}

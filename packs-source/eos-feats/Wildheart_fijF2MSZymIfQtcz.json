@@ -1,0 +1,50 @@
+{
+  "_id": "fijF2MSZymIfQtcz",
+  "name": "Wildheart",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Archetype",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Non-Beastwalker, Level 2",
+    "active": true,
+    "description": "<p><em>You've taken your first step along the untamed path of the Beastwalker. While your spirit has not fully merged with the wild, you've learned to channel primal essence in small but potent ways—awakening the instincts of predator and prey within.</em></p>\n<p><strong>Prerequisites</strong> Level 2</p>\n<p>You gain access to the Natural Aspect class ability (see Beastwalker class). Furthermore, you may select either Acrobatics, Athletics, Climbing or Handle Animal as a class skill.</p>\n<p>Finally, you may also learn feats which have the Beastwalker (Expert/Martial) trait.</p>\n<p><strong>Progression Requirements</strong> Level 10.</p>\n<p><em>Prerequisites read as \"Non-Beastwalker, Level 2\". Open to every class but the Beastwalker (Graham, 5 December 2026).</em></p>\n<p><em>Use: choose your class skill.</em></p>\n<p><em>Applied automatically: you gain Natural Aspect; Beastwalker feats are open to you.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "Natural Aspect",
+    "grantedFeats": "",
+    "progressionRequirements": "Level 10"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosArchetype": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!fijF2MSZymIfQtcz"
+}

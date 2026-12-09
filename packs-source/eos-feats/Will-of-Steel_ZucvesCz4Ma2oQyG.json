@@ -1,0 +1,49 @@
+{
+  "_id": "ZucvesCz4Ma2oQyG",
+  "name": "Will of Steel",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Racial",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Level 5",
+    "active": true,
+    "description": "<p><strong>CONVICTION DRAZHKARIN</strong></p>\n<p><em>Your thoughts are armour. Your emotions are caged. What others call 'willpower,' you call 'training.'</em></p>\n<p><strong>Prerequisites</strong> Level 5</p>\n<p>If you fail a saving throw against a charm, fear, or emotion effect, you may reroll with advantage by using a point of conviction.</p>\n<p><em>Offered on screen: after a failed saving throw against a charm, fear or emotion effect, spend a Conviction point to reroll with advantage.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "Drazhkarin",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Conviction",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosRacialFeat": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!ZucvesCz4Ma2oQyG"
+}

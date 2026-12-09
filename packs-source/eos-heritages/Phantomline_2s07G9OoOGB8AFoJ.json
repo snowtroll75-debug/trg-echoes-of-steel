@@ -1,0 +1,88 @@
+{
+  "_id": "2s07G9OoOGB8AFoJ",
+  "name": "Phantomline",
+  "img": "icons/svg/mystery-man.svg",
+  "type": "heritage",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Heritage",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "",
+    "active": true,
+    "description": "<p>Designed for infiltration and subterfuge, Phantomline Kyraxi are sleek, quiet, and nearly invisible in dim environments.</p>\n<p>You gain a +2 racial bonus to Stealth and may cast Cloak of Greying as an innate spell with the focus trait.</p>\n<p><em>Granted: Cloak of Greying as an innate spell with the Focus trait.</em></p>\n<p><em>Applied automatically: +2 racial Stealth.</em></p>",
+    "sourceRace": "Kyraxi",
+    "abilityModifiers": "",
+    "grantedFeats": "",
+    "grantedSpells": "Cloak Of Greying",
+    "grantedWeapons": "",
+    "racialAbilities": "",
+    "removedAbilities": "",
+    "loyalties": "",
+    "specialistSkills": "",
+    "coreLanguages": "",
+    "additionalLanguages": "",
+    "languageChoices": ""
+  },
+  "effects": [
+    {
+      "_id": "c0nfPJ13CIgdCOSX",
+      "name": "Phantomline: skill bonuses",
+      "img": "icons/svg/upgrade.svg",
+      "transfer": true,
+      "disabled": false,
+      "changes": [
+        {
+          "key": "system.skills.stealth.racial",
+          "mode": 2,
+          "value": "2",
+          "priority": 20
+        }
+      ],
+      "flags": {
+        "trg-prime": {
+          "featPassive": true
+        }
+      },
+      "type": "base",
+      "system": {},
+      "origin": null,
+      "duration": {},
+      "statuses": [],
+      "description": "+2 racial bonus to Stealth checks.",
+      "tint": "#ffffff",
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "trg-prime",
+        "systemVersion": "3.721.2",
+        "createdTime": 1789000000000,
+        "modifiedTime": 1789000000000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!items.effects!2s07G9OoOGB8AFoJ.c0nfPJ13CIgdCOSX"
+    }
+  ],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "grantInnate": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!2s07G9OoOGB8AFoJ"
+}

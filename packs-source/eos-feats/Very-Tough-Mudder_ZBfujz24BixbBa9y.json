@@ -1,0 +1,88 @@
+{
+  "_id": "ZBfujz24BixbBa9y",
+  "name": "Very Tough Mudder",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "BDB +5",
+    "active": true,
+    "description": "<p><strong>BERSERKER</strong></p>\n<p><strong>Prerequisites</strong> BDB +5</p>\n<p>Your skin has hardened somewhat due to its constant exposure to attacks. You gain Physical Resistance (Mundane). At BDB +10, this becomes resistance to all physical damage.</p>\n<p><em>Applied automatically: resistance to mundane damage; at BDB +10, to bludgeoning, piercing and slashing damage too. Prerequisite \"BDB +5\" checked by the module.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "Berserker",
+    "sourceArchetype": "",
+    "traits": "Berserker",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [
+    {
+      "_id": "uj3YuXwSQjieo4Jz",
+      "name": "Very Tough Mudder: resistances",
+      "img": "icons/svg/upgrade.svg",
+      "transfer": true,
+      "disabled": false,
+      "changes": [
+        {
+          "key": "system.combat.resistances",
+          "mode": 2,
+          "value": ", mundane",
+          "priority": 20
+        }
+      ],
+      "flags": {
+        "trg-prime": {
+          "featPassive": true
+        }
+      },
+      "type": "base",
+      "system": {},
+      "origin": null,
+      "duration": {},
+      "statuses": [],
+      "description": "Resistance to mundane.",
+      "tint": "#ffffff",
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "trg-prime",
+        "systemVersion": "3.721.2",
+        "createdTime": 1789000000000,
+        "modifiedTime": 1789000000000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!items.effects!ZBfujz24BixbBa9y.uj3YuXwSQjieo4Jz"
+    }
+  ],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosClassFeat": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!ZBfujz24BixbBa9y"
+}

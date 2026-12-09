@@ -1,0 +1,58 @@
+{
+  "_id": "KCzEKtOhn60kezBL",
+  "name": "Mirage",
+  "img": "icons/svg/book.svg",
+  "type": "gear",
+  "system": {
+    "quantity": 1,
+    "weight": 0,
+    "price": 6000,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "traits": "Invested, Shadow",
+    "description": "Usage inscribed onto armour\n\nActivate Reaction; Trigger the wearer is struck with a melee attack\n\nInscribed with elusive, shifting patterns, this rune blurs the line between reality and illusion, casting deceptive shadows that mislead foes.\n\nThis rune casts an illusory duplicate of the wearer when struck. This acts as a Mirror Image spell with one image. Once activated the image remains for 1 minute or until destroyed. The armour cannot be activated again for 1 minute after being triggered.\n\nOffered to the wearer when a melee attack hits them (a reaction; a minute before it can trigger again). The image is an effect for 1 minute; the d100 (51 or more strikes the image and destroys it) is rolled by hand, as Mirror Image's is.",
+    "slot": "",
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "itemSize": "medium",
+    "itemLevel": 9,
+    "heldHands": 0,
+    "formulae": "",
+    "gearCategory": "Rune",
+    "gearCategoryInferred": false
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "rune": {
+        "key": "eosMirage",
+        "tier": 1,
+        "on": [
+          "armour"
+        ]
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!KCzEKtOhn60kezBL"
+}

@@ -1,0 +1,51 @@
+{
+  "_id": "05MJod6hZTH9Blps",
+  "name": "Pitfighter's Precision",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Athletics 6 ranks",
+    "active": true,
+    "description": "<p><strong>BRUISER FLOURISH</strong></p>\n<p><strong>Prerequisites</strong> Athletics 6 ranks</p>\n<p>You know how to strike where it counts. When you critically hit with an attack from the Brawling group, you may choose one of the following effects (before rolling damage):</p>\n<p>-   The target becomes Flat-Footed until the beginning of their next turn.</p>\n<p>-   The target takes a −2 circumstance penalty to its next attack roll before the start of your next turn.</p>\n<p><em>Offered on screen: on a critical with a Brawling weapon, before damage, once a turn (Flourish): the target Flat-Footed until its next turn starts, or −2 circumstance on its next attack roll before your next turn (TRG Prime 3.721.22).</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Bruiser, Flourish",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosClassFeat": true,
+      "eosArchetypeFeat": true,
+      "eosBlock8b": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!05MJod6hZTH9Blps"
+}

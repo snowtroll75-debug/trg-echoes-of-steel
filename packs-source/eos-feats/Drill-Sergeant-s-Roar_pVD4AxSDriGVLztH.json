@@ -1,0 +1,49 @@
+{
+  "_id": "pVD4AxSDriGVLztH",
+  "name": "Drill Sergeant's Roar",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Racial",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Intimidate 5 ranks",
+    "active": true,
+    "description": "<p><strong>AUDITORY DRAZHKARIN FEAR FOCUS SAVE</strong></p>\n<p><em>Your voice was forged to break ranks. Even hardened soldiers flinch at your commands.</em></p>\n<p><strong>Prerequisites</strong> Intimidate 5 ranks</p>\n<p><strong>Action</strong> 1 AP</p>\n<p>You may issue a command as a roar that demoralizes enemies within 20 feet. All enemies within range must make a Will save against your Intimidate DC with the following results:</p>\n<p><strong>Success</strong> target is unaffected</p>\n<p><strong>Failure</strong> target suffers a -1-circumstance penalty to all actions until the end of their next turn.</p>\n<p><strong>Fumble</strong> as failure but the penalty is -2.</p>\n<p><em>Use (1 AP, Focus): enemies within 20 feet make a Will save against your Intimidate DC. Failure (and Partial): -1 circumstance on all checks until the end of their next turn; Fumble: -2. Critical and Success: unaffected (Graham: where no entry is printed, a Critical reads as Success and a Partial as Failure).</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "Drazhkarin",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Auditory, Fear, Focus, Save",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosRacialFeat": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!pVD4AxSDriGVLztH"
+}

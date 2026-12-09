@@ -1,0 +1,90 @@
+{
+  "_id": "TFKerNiGyTuuD2GG",
+  "name": "Pain Resistance",
+  "img": "icons/svg/book.svg",
+  "type": "ability",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Class",
+    "tier": "",
+    "level": 1,
+    "prerequisites": "Berserker 1st level",
+    "active": true,
+    "description": "<p>You possess extraordinary mental fortitude, allowing you to endure and persevere through strikes that would incapacitate a lesser individual. At 1st level you gain a base natural DR equal to your Wisdom ability score (minimum 1). You gain no benefit from this ability if you are wearing armour that gives you an encumbrance penalty.</p>\n<p><em>In Foundry:</em> applied by the module: natural DR equal to your Wisdom (at least 1), kept in step as your Wisdom changes, and switched off while you wear armour with an Armour Check Penalty (Graham, 30 November 2026: \"encumbrance penalty\" means ACP).</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "Berserker",
+    "traits": "",
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [
+    {
+      "_id": "0UG3xVrvfD9RNSkd",
+      "name": "Pain Resistance: natural DR",
+      "img": "icons/svg/upgrade.svg",
+      "transfer": true,
+      "disabled": false,
+      "changes": [
+        {
+          "key": "system.combat.naturalArmourBase.natural",
+          "mode": 5,
+          "value": "1",
+          "priority": 20
+        }
+      ],
+      "flags": {
+        "trg-prime": {
+          "featPassive": true,
+          "eosPainResistanceRow": true
+        }
+      },
+      "type": "base",
+      "system": {},
+      "origin": null,
+      "duration": {},
+      "statuses": [],
+      "description": "Natural DR equal to your Wisdom (minimum 1), without armour that has an Armour Check Penalty.",
+      "tint": "#ffffff",
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "trg-prime",
+        "systemVersion": "3.721.2",
+        "createdTime": 1789000000000,
+        "modifiedTime": 1789000000000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!items.effects!TFKerNiGyTuuD2GG.0UG3xVrvfD9RNSkd"
+    }
+  ],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "classAbility": {
+        "class": "Berserker",
+        "level": 1
+      },
+      "eosPainResistance": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!TFKerNiGyTuuD2GG"
+}

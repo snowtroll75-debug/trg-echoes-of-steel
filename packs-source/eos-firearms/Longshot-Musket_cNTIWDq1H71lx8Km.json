@@ -1,0 +1,64 @@
+{
+  "_id": "cNTIWDq1H71lx8Km",
+  "name": "Longshot Musket",
+  "img": "systems/trg-prime/assets/weapons/light-crossbow.png",
+  "type": "weapon",
+  "system": {
+    "quantity": 1,
+    "weight": 9,
+    "price": 250,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "traits": "Exotic, AR 2, Ballistic, Range 120, Volley, Load 3, Magazine 2",
+    "description": "<p>The Longshot Musket is built to deliver coordinated punishment rather than individual excellence. It typically carries twin loading chambers that let a trained line deliver two measured shots before slowing to a deliberate replacement cycle, and its heavy barrel and long sight radius improve stability and range at the cost of mobility. The musket's large bore also tolerates a wide range of projectile types (ball, buckshot, or shaped slugs).</p>\n<p><em>Load 3, Capacity 2: it fires 2 times before it must be reloaded, for 3 AP (or half, for half the rounds).</em></p>\n<p><em>Loaded with one kind of round and one propellant, chosen as the reload completes; each shot spends one of each.</em></p>\n<p><em>A fumble is rolled on the Firearm Fumble/Misfire table.</em></p>",
+    "attackBonus": 0,
+    "damage": "1d10",
+    "damageType": "piercing",
+    "baseDamage": 0,
+    "hands": 1,
+    "range": "120 ft",
+    "armourRending": 2,
+    "proficiency": "",
+    "fumbleDC": 20,
+    "attackMode": "missile",
+    "rangeIncrement": 120,
+    "group": "Rifle",
+    "category": "Exotic",
+    "size": "large",
+    "itemLevel": 2,
+    "ammunitionFamily": "Rifle",
+    "loaded": false,
+    "magazine": 0,
+    "reloadProgress": 0
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosFirearm": true,
+      "eosCapacity": 2,
+      "eosLoad": 3,
+      "partialReload": true
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.28",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "exportSource": null
+  },
+  "_key": "!items!cNTIWDq1H71lx8Km"
+}

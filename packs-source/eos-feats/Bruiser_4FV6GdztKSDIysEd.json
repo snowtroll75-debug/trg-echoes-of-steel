@@ -1,0 +1,86 @@
+{
+  "_id": "4FV6GdztKSDIysEd",
+  "name": "Bruiser",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Archetype",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Str +2, Athletics 2 ranks",
+    "active": true,
+    "description": "<p><strong>MARTIAL</strong></p>\n<p><em>Some fighters train with swords. You train with chairs, fists, tankards, and whatever else is within reach. As a Bruiser, you treat anything as a weapon, and your body as the blueprint for brutality.</em></p>\n<p><strong>Prerequisites</strong> Str 2+, Athletics 2 ranks</p>\n<p>All attacks made with weapons (including unarmed) from the Brawling group gain the Keen and Brutal traits. Furthermore, you add all improvised weapons to this weapon group (losing the -4 penalty to attack). Finally, you gain a +1-class bonus to DB when fighting with a weapon from the Brawling weapon group.</p>\n<p><strong>Progression Requirements</strong> Athletics +8 ranks</p>\n<p><em>Applied automatically: weapons of the Brawling group (unarmed included) have the Keen and Brutal traits; an Improvised Attack is made as a Brawling weapon, without the −4 (TRG Prime 3.721.20); +1 class DB while every weapon you have ready is of the Brawling group (your fists count).</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Martial",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": "",
+    "progressionRequirements": "Athletics +8 ranks"
+  },
+  "effects": [
+    {
+      "_id": "riZfRzWHIpXnFOBm",
+      "name": "Bruiser: improvised weapons",
+      "img": "icons/svg/upgrade.svg",
+      "transfer": true,
+      "disabled": false,
+      "changes": [],
+      "flags": {
+        "trg-prime": {
+          "featPassive": true,
+          "improvisedAsGroup": {
+            "group": "Brawling",
+            "label": "Bruiser"
+          }
+        }
+      },
+      "type": "base",
+      "system": {},
+      "origin": null,
+      "duration": {},
+      "statuses": [],
+      "description": "Improvised weapons are of the Brawling group and lose the −4 penalty.",
+      "tint": "#ffffff",
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "trg-prime",
+        "systemVersion": "3.721.2",
+        "createdTime": 1789000000000,
+        "modifiedTime": 1789000000000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!items.effects!4FV6GdztKSDIysEd.riZfRzWHIpXnFOBm"
+    }
+  ],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosArchetype": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!4FV6GdztKSDIysEd"
+}

@@ -1,0 +1,49 @@
+{
+  "_id": "8QmFYcuy5o68puTh",
+  "name": "Experimental Recovery",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Racial",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Level 10, Inquisitive Mind, Crafting 8 ranks",
+    "active": true,
+    "description": "<p><strong>CHANCE GNOME FOCUS</strong></p>\n<p><em>A failed invention is rarely wasted. You study the mistake and put your new understanding to work immediately.</em></p>\n<p><strong>Prerequisites</strong> Level 10, Inquisitive Mind, Crafting 8 ranks</p>\n<p><strong>Action</strong> R; <strong>Trigger</strong> You fail a Crafting or Thievery check to Repair, Disable or manipulate a mundane mechanical device.</p>\n<p>You may reroll the triggering check with a +1-circumstance bonus but must use the new result. You cannot use this ability if the original result has already destroyed the device or made the action impossible to repeat. Experimental Recovery is a Focus ability and becomes expended when used; it can be restored using the normal Refocus rules.</p>\n<p><em>Offered on screen: after a failed Crafting or Thievery check, reroll with +1 circumstance; the new result stands. Spends the Focus use. Whether the device qualifies is yours to judge.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "Gnome",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Chance, Focus",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosRacialFeat": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!8QmFYcuy5o68puTh"
+}

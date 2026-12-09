@@ -1,0 +1,71 @@
+{
+  "_id": "h0Sh8VkPAjtRgJAe",
+  "name": "Focused Anger",
+  "img": "icons/svg/book.svg",
+  "type": "ability",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Class",
+    "tier": "",
+    "level": 1,
+    "prerequisites": "Berserker 1st level",
+    "active": true,
+    "description": "<p>The ability to rage is your specialty. You add your Constitution ability score to all Invoke Rage and Revoke Rage (Mental Focus) checks.</p>\n<p><em>In Foundry:</em> your Constitution is added to Invoke Rage and Revoke Rage checks without a tick.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "Berserker",
+    "traits": "",
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "classAbility": {
+        "class": "Berserker",
+        "level": 1
+      },
+      "conditionals": [
+        {
+          "kind": "modifier",
+          "valueFrom": "constitution",
+          "type": "untyped",
+          "label": "Focused Anger",
+          "scope": "Invoke Rage and Revoke Rage checks",
+          "auto": true,
+          "when": {
+            "checkTypes": [
+              "skill"
+            ],
+            "subjects": [
+              "mentalFocus"
+            ],
+            "actions": [
+              "invokeRage",
+              "revokeRage"
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!h0Sh8VkPAjtRgJAe"
+}

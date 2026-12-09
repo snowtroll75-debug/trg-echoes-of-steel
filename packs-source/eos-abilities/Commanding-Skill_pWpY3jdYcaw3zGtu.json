@@ -1,0 +1,70 @@
+{
+  "_id": "pWpY3jdYcaw3zGtu",
+  "name": "Commanding Skill",
+  "img": "icons/svg/book.svg",
+  "type": "ability",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Class",
+    "tier": "",
+    "level": 1,
+    "prerequisites": "Warlord 1st level",
+    "active": true,
+    "description": "<p>You have a powerful presence and can impose yourself upon many social and tactical environments. You gain a +2-class bonus when making checks using the following actions:</p>\n<p>Aid Defensive (Basic), Aid Offensive (Basic), Command (Diplomacy), Demoralise (Intimidate), Encourage (Diplomacy), Rally (Diplomacy) and Tactics (General).</p>\n<p><em>In Foundry:</em> +2 class bonus on those seven actions without a tick. It stacks with a class skill's own bonus (Core Rulebook, Appendix 1: class bonuses stack if gained from different sources).</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "Warlord",
+    "traits": "",
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "classAbility": {
+        "class": "Warlord",
+        "level": 1
+      },
+      "conditionals": [
+        {
+          "kind": "modifier",
+          "value": 2,
+          "type": "class",
+          "label": "Commanding Skill",
+          "scope": "Aid Defensive, Aid Offensive, Command, Demoralise, Encourage, Rally and Tactics",
+          "auto": true,
+          "when": {
+            "actions": [
+              "aidDefensive",
+              "aidOffensive",
+              "command",
+              "demoralise",
+              "encourage",
+              "rally",
+              "tactics"
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!pWpY3jdYcaw3zGtu"
+}

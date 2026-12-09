@@ -1,0 +1,85 @@
+{
+  "_id": "73gtbmzfg1wpCItT",
+  "name": "Tactical Fortune",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "BAB +4",
+    "active": true,
+    "description": "<p><strong>FLOURISH WARLORD</strong></p>\n<p><strong>Prerequisites</strong> BAB +4</p>\n<p><strong>Requirements</strong> You have at least 1 conviction</p>\n<p>You may use an additional conviction point each round.</p>\n<p><em>Applied automatically: you may spend a second Conviction point each round (TRG Prime 3.721.14).</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "Warlord",
+    "sourceArchetype": "",
+    "traits": "Flourish, Warlord",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [
+    {
+      "_id": "YkqFOzI5UAcHf0dc",
+      "name": "Tactical Fortune: conviction",
+      "img": "icons/svg/upgrade.svg",
+      "transfer": true,
+      "disabled": false,
+      "changes": [],
+      "flags": {
+        "trg-prime": {
+          "featPassive": true,
+          "convictionPerRound": {
+            "extra": 1,
+            "label": "Tactical Fortune"
+          }
+        }
+      },
+      "type": "base",
+      "system": {},
+      "origin": null,
+      "duration": {},
+      "statuses": [],
+      "description": "One more Conviction point a round.",
+      "tint": "#ffffff",
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "trg-prime",
+        "systemVersion": "3.721.2",
+        "createdTime": 1789000000000,
+        "modifiedTime": 1789000000000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!items.effects!73gtbmzfg1wpCItT.YkqFOzI5UAcHf0dc"
+    }
+  ],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosClassFeat": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!73gtbmzfg1wpCItT"
+}

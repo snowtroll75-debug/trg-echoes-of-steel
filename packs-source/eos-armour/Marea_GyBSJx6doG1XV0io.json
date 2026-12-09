@@ -1,0 +1,71 @@
+{
+  "_id": "GyBSJx6doG1XV0io",
+  "name": "Marea",
+  "img": "systems/trg-prime/assets/armour/leather.png",
+  "type": "armour",
+  "system": {
+    "quantity": 1,
+    "weight": 5,
+    "price": 130,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 15,
+      "max": 15
+    },
+    "traits": "",
+    "description": "The Marea is born of the waves themselves, a vestment woven from treated kelp fibres and bound with the hides of sea beasts. Favoured by the coastal warriors of Valaria, it resists the sea's chill and never grows heavy when soaked, making it ideal for those who fight upon ships or along the shore. Dyed in hues of blue green, it blends with the surf and tide, granting warriors the freedom to strike from the sea with uncanny swiftness. In Marea, a warrior carries both the salt of the ocean and the strength of the coast.\n\n+2 Swim (an item bonus).",
+    "category": "Light",
+    "material": "",
+    "isHelmet": false,
+    "dr": 1,
+    "hardness": 0,
+    "penalty": 0,
+    "proficiency": "",
+    "maxDexBonus": 8,
+    "speedPenalty": 0,
+    "itemLevel": 1,
+    "coversTorso": true,
+    "coversArms": false,
+    "coversLegs": false
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "conditionals": [
+        {
+          "kind": "modifier",
+          "label": "Marea",
+          "scope": "Swim checks",
+          "auto": true,
+          "when": {
+            "checkTypes": [
+              "skill"
+            ],
+            "actions": [
+              "swim"
+            ]
+          },
+          "value": 2,
+          "type": "item"
+        }
+      ]
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.26",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!GyBSJx6doG1XV0io"
+}

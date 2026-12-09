@@ -1,0 +1,114 @@
+{
+  "_id": "7ao7L2A1H9vpbkKK",
+  "name": "Gunwright",
+  "img": "icons/svg/mystery-man.svg",
+  "type": "heritage",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Heritage",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "",
+    "active": true,
+    "description": "<p>Forged as alchemical engineers and marksmen, Gunwright Kyraxi preserve the lost art of ballistic warfare. Their internal systems instinctively harmonize with mechanical precision, granting mastery over firearms beyond mortal skill.</p>\n<p>You treat firearms as martial weapons instead of exotic and gain a +2-circumstance bonus to checks related to creating, repairing or identifying firearms or ammunition.</p>\n<p><em>Offered as a tick box on Crafting checks: +2 circumstance to create, repair or identify a firearm or its ammunition.</em></p>\n<p><em>Applied automatically: the ten firearms of this book are martial weapons for you, not exotic. A firearm renamed on the sheet is not recognised: keep the printed name.</em></p>",
+    "sourceRace": "Kyraxi",
+    "abilityModifiers": "",
+    "grantedFeats": "",
+    "grantedSpells": "",
+    "grantedWeapons": "",
+    "racialAbilities": "",
+    "removedAbilities": "",
+    "loyalties": "",
+    "specialistSkills": "",
+    "coreLanguages": "",
+    "additionalLanguages": "",
+    "languageChoices": ""
+  },
+  "effects": [
+    {
+      "_id": "tzONxD3lye70r7Hp",
+      "name": "Gunwright: firearms",
+      "img": "icons/svg/upgrade.svg",
+      "transfer": true,
+      "disabled": false,
+      "changes": [],
+      "flags": {
+        "trg-prime": {
+          "featPassive": true,
+          "weaponCategoryAs": {
+            "category": "Martial",
+            "names": [
+              "Draeth Pistol",
+              "Kyraxi Revolver",
+              "Scatterlock Blunderbuss",
+              "Thurnock Rifle",
+              "Dragoon Rifle",
+              "Longshot Musket",
+              "Windspire Rifle",
+              "Ironclad Arquebus",
+              "Gallows Pike",
+              "Ironhowl Repeater"
+            ]
+          }
+        }
+      },
+      "type": "base",
+      "system": {},
+      "origin": null,
+      "duration": {},
+      "statuses": [],
+      "description": "Firearms are martial weapons for you, not exotic.",
+      "tint": "#ffffff",
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "trg-prime",
+        "systemVersion": "3.721.2",
+        "createdTime": 1789000000000,
+        "modifiedTime": 1789000000000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!items.effects!7ao7L2A1H9vpbkKK.tzONxD3lye70r7Hp"
+    }
+  ],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosGunwright": true,
+      "conditionals": [
+        {
+          "kind": "modifier",
+          "label": "Gunwright",
+          "scope": "Creating, repairing or identifying firearms or ammunition",
+          "auto": false,
+          "when": {
+            "checkTypes": [
+              "skill"
+            ],
+            "subjects": [
+              "crafting"
+            ]
+          },
+          "value": 2,
+          "type": "circumstance"
+        }
+      ]
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!7ao7L2A1H9vpbkKK"
+}

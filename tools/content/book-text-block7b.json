@@ -1,0 +1,24 @@
+{
+ "source": "TRG_Prime_Echoes_of_Steel_V1_5.docx",
+ "feats": {
+  "STRONGBOW": {
+   "printedName": "STRONGBOW",
+   "traitsLine": "",
+   "prerequisites": "Strength 15, Bow proficiency, Weapon Focus (Bow)",
+   "flavour": "With each draw of the string, your raw power infuses the flight of your arrows, turning each shot into a thunderous bolt.",
+   "text": [
+    "You may use your Strength modifier instead of Dexterity for attack rolls when using longbows and shortbows (not crossbows)."
+   ]
+  }
+ },
+ "boxes": {
+  "LEGENDARY DEFENDER": {
+   "printedName": "LEGENDARY DEFENDER",
+   "traitsLine": "FOCUS MOVE",
+   "text": [
+    "Action R; Trigger An ally within range of your base movement feet takes a critical hit.",
+    "You move adjacent to your ally, and the attack is then resolved against you instead of them. This movement provokes attacks of opportunity but does not prevent your movement in any way."
+   ]
+  }
+ }
+}

@@ -1,0 +1,50 @@
+{
+  "_id": "6KvaALdXx9Bdpt8K",
+  "name": "Arcane Resolve",
+  "img": "icons/svg/book.svg",
+  "type": "ability",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Class",
+    "tier": "",
+    "level": 1,
+    "prerequisites": "Warmage 1st level",
+    "active": true,
+    "description": "<p>Your natural magic has always given you the confidence to push yourself beyond reasonable limits.</p>\n<p>You increase both your Conviction Pool and maximum Conviction Points by 1.</p>\n<p><em>In Foundry:</em> +1 to your conviction pool and points.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "Warmage",
+    "traits": "",
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "classAbility": {
+        "class": "Warmage",
+        "level": 1
+      },
+      "convictionPool": 1
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!6KvaALdXx9Bdpt8K"
+}

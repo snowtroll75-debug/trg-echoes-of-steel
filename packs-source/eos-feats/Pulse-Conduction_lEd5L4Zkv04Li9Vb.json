@@ -1,0 +1,49 @@
+{
+  "_id": "lEd5L4Zkv04Li9Vb",
+  "name": "Pulse Conduction",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Racial",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Voltcore heritage",
+    "active": true,
+    "description": "<p><strong>KYRAXI</strong></p>\n<p><em>Lightning dances through your veins—less weapon, more language.</em></p>\n<p><strong>Prerequisites</strong> Voltcore heritage</p>\n<p>When you take electricity damage, the next spell that you cast with the electricity trait before the end of your next turn inflicts +2 damage per die.</p>\n<p><em>Applied by the module: after you take electricity damage, the next spell with the Electricity trait you cast before the end of your next turn deals +2 damage per die.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "Kyraxi",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosRacialFeat": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!lEd5L4Zkv04Li9Vb"
+}

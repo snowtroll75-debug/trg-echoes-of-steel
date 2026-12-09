@@ -1,0 +1,499 @@
+{
+ "Beastwalker": {
+  "sections": {
+   "CLASS TYPE": [
+    "Expert/Martial"
+   ],
+   "DESCRIPTION": [
+    "As a Beastwalker, you are a living bridge between civilization and the primal wild. Your body is honed through ritual, instinct, and training, granting you the rare gift to take on the forms of animals—or call upon their traits—to dominate the battlefield and thrive in the wilderness. Your power is not learned from books or granted by a deity, but awakened from within, drawn from a deep spiritual bond with the beast that mirrors your soul.",
+    "Trained in physical prowess, survival, and the mysteries of the natural world, you thrive in conditions that would break lesser adventurers. Whether stalking prey through dense forest, pouncing on a foe from the treetops, or charging headlong in your animal form, you wield the ferocity and cunning of the wild to devastating effect.",
+    "You may want to play a Beastwalker if you enjoy shapeshifting, naturalistic characters, physical combat, and the thrill of untamed freedom. Your connection to your chosen beast defines your style—agile predator, unstoppable brute, soaring sentinel, or stealthy hunter."
+   ],
+   "KEY ABILITY SCORES": [
+    "Wisdom (min +2), Strength, Constitution,"
+   ],
+   "PROFICIENCIES": [
+    "You are proficient with all simple and bow weapons. You are proficient with all light armour."
+   ],
+   "CLASS SKILLS": [
+    "Acrobatics, Athletics, Climbing, Handle Animal, Meditation, Mental Focus, Nature, Perception, Stealth, Survival"
+   ],
+   "SKILL POINTS": [
+    "6 + Int per level"
+   ],
+   "HIT POINTS": [
+    "12 + Con per level"
+   ],
+   "CLASS ABILITIES": [
+    "You gain the following abilities as a Beastwalker as you advance in levels."
+   ],
+   "BONUS FEATS": [
+    "At 1st level you gain the Wild Stride feat and any one class feat. At 3rd level and then every 3 levels thereafter you may select an additional class feat. You must meet the prerequisites or match the appropriate class traits (Beastwalker or Martial) for these feats."
+   ],
+   "MAGICAL TRADITION": [
+    "You have no spell casting abilities but must select a magical tradition at 1st level."
+   ]
+  },
+  "abilities": {
+   "Animal Shift": {
+    "traitsLine": "CONCENTRATE FOCUS",
+    "text": [
+     "You can transform into an animal as if using the Shape of the Animal spell as an innate spell. You must select either the Agile or Brawn shape when you gain this ability. This transformation lasts for 1 hour or until you choose to revert back.",
+     "To use this ability, you must make a Shifting (Meditation) check."
+    ]
+   },
+   "Natural Aspect": {
+    "traitsLine": "CONCENTRATE FOCUS",
+    "text": [
+     "Action 1 AP; Requirement You are in human form.",
+     "You call upon your primal bond to manifest a singular trait of your chosen animal form while remaining otherwise humanoid. To use this ability, you must make a Shifting (Meditation) check.",
+     "If successful, you gain one of the following benefits for 10 minutes:",
+     "Natural Attack gain either a bite or claw attack appropriate to your size.",
+     "Heightened Senses gain either scent or nightvision.",
+     "Enhanced Mobility gain a climb 20 ft., burrow 15 ft., or swim 30 ft speed."
+    ]
+   },
+   "Natural Fighter": {
+    "traitsLine": "",
+    "text": [
+     "When in animal form, you gain a status bonus to your AB and your DB equal to your class bonus."
+    ]
+   },
+   "Natural Resolve": {
+    "traitsLine": "",
+    "text": [
+     "You have strong ties to the natural world. You may increase your conviction pool and conviction points by 1."
+    ]
+   }
+  },
+  "abilityOrder": [
+   "Animal Shift",
+   "Natural Aspect",
+   "Natural Fighter",
+   "Natural Resolve"
+  ],
+  "table": [
+   [
+    1,
+    1,
+    6,
+    3,
+    0,
+    1
+   ],
+   [
+    2,
+    2,
+    7,
+    4,
+    1,
+    1
+   ],
+   [
+    3,
+    3,
+    8,
+    5,
+    2,
+    2
+   ],
+   [
+    4,
+    4,
+    9,
+    6,
+    3,
+    2
+   ],
+   [
+    5,
+    5,
+    10,
+    7,
+    4,
+    2
+   ],
+   [
+    6,
+    6,
+    11,
+    8,
+    5,
+    3
+   ],
+   [
+    7,
+    7,
+    12,
+    9,
+    6,
+    3
+   ],
+   [
+    8,
+    8,
+    13,
+    10,
+    7,
+    3
+   ],
+   [
+    9,
+    9,
+    14,
+    11,
+    8,
+    4
+   ],
+   [
+    10,
+    10,
+    15,
+    12,
+    9,
+    4
+   ],
+   [
+    11,
+    11,
+    16,
+    13,
+    10,
+    4
+   ],
+   [
+    12,
+    12,
+    17,
+    14,
+    11,
+    5
+   ],
+   [
+    13,
+    13,
+    18,
+    15,
+    12,
+    5
+   ],
+   [
+    14,
+    14,
+    19,
+    16,
+    13,
+    5
+   ],
+   [
+    15,
+    15,
+    20,
+    17,
+    14,
+    6
+   ],
+   [
+    16,
+    16,
+    21,
+    18,
+    15,
+    6
+   ],
+   [
+    17,
+    17,
+    22,
+    19,
+    16,
+    6
+   ],
+   [
+    18,
+    18,
+    23,
+    20,
+    17,
+    7
+   ],
+   [
+    19,
+    19,
+    24,
+    21,
+    18,
+    7
+   ],
+   [
+    20,
+    20,
+    25,
+    22,
+    19,
+    7
+   ]
+  ]
+ },
+ "Berserker": {
+  "sections": {
+   "CLASS TYPE": [
+    "Martial"
+   ],
+   "DESCRIPTION": [
+    "As a Berserker, you are the embodiment of fury unleashed—a storm of violence tempered by instinct and honed through battle. Where others rely on discipline or finesse, you give yourself over to primal wrath, channelling raw emotion into staggering physical might. In the heart of combat, your rage is your weapon, your armour, and your shield.",
+    "Trained in survival, brute strength, and endurance, you thrive where chaos reigns. Whether facing overwhelming odds or striking the first blow, your transformation into a force of carnage turns the tide of battle in your favour. Some Berserkers draw upon ancestral fury, others upon deep trauma, and some simply burn with a fire that refuses to die.",
+    "You may want to play a Berserker if you enjoy relentless frontline combat, overwhelming power, and characters who fight not in spite of their emotions—but because of them."
+   ],
+   "KEY ABILITY SCORES": [
+    "Constitution (min +2), Strength, Wisdom"
+   ],
+   "PROFICIENCIES": [
+    "You are proficient with all simple and martial weapons. You are proficient with all light armour and shields."
+   ],
+   "CLASS SKILLS": [
+    "Acrobatics, Athletics, Climbing, Culture, Handle Animal, Intimidate, Meditation, Mental Focus, Perception, Perform, Sense Motive, Survival"
+   ],
+   "SKILL POINTS": [
+    "6 + Int per level"
+   ],
+   "HIT POINTS": [
+    "14 + Con per level"
+   ],
+   "CLASS ABILITIES": [
+    "You gain the following abilities as a Berserker as you advance in levels."
+   ],
+   "BONUS FEATS": [
+    "At 1st level you gain the Combat Awareness and Frenzy feats. You may also select any one class feat. At 3rd level and then every 3 levels thereafter you may select an additional class feat. You must meet the prerequisites or match the appropriate class traits (Berserker or Martial) for these feats."
+   ],
+   "MAGICAL TRADITION": [
+    "You have no spell casting abilities but must select a magical tradition at 1st level."
+   ]
+  },
+  "abilities": {
+   "Pain Resistance": {
+    "traitsLine": "",
+    "text": [
+     "You possess extraordinary mental fortitude, allowing you to endure and persevere through strikes that would incapacitate a lesser individual. At 1st level you gain a base natural DR equal to your Wisdom ability score (minimum 1). You gain no benefit from this ability if you are wearing armour that gives you an encumbrance penalty."
+    ]
+   },
+   "Careless Strike": {
+    "traitsLine": "",
+    "text": [
+     "The trick to survival is to kill your opponents before they kill you. It is for this reason that you have the ability to attack in a reckless fashion. At 1st level, you may attack with reckless abandon, drawing upon your inner fury to harm your foes. At the beginning of your turn, you may choose to make careless strikes until the beginning of your next turn. All attacks you make during this time gain a bonus equal to your class bonus, but your DB is reduced by an equal amount."
+    ]
+   },
+   "Furious Resolve": {
+    "traitsLine": "",
+    "text": [
+     "You are a crazy undisciplined warrior who needs a little extra luck to survive. You may increase your conviction pool and conviction points by 1."
+    ]
+   },
+   "Focused Anger": {
+    "traitsLine": "",
+    "text": [
+     "The ability to rage is your specialty. You add your Constitution ability score to all Invoke Rage and Revoke Rage (Mental Focus) checks."
+    ]
+   },
+   "Unhindered Motion": {
+    "traitsLine": "",
+    "text": [
+     "Your wild energy and physical conditioning allow you to move with instinctive speed and agility. You gain a +5-foot status bonus to your Speed as long as you are not wearing armour with an Armour Check Penalty (ACP).",
+     "This bonus increases by +5 feet at 6th level, and again every 6 levels thereafter (12th, 18th, etc.)."
+    ]
+   }
+  },
+  "abilityOrder": [
+   "Pain Resistance",
+   "Careless Strike",
+   "Furious Resolve",
+   "Focused Anger",
+   "Unhindered Motion"
+  ],
+  "table": [
+   [
+    1,
+    1,
+    6,
+    3,
+    0,
+    1
+   ],
+   [
+    2,
+    2,
+    7,
+    4,
+    1,
+    1
+   ],
+   [
+    3,
+    3,
+    8,
+    5,
+    2,
+    2
+   ],
+   [
+    4,
+    4,
+    9,
+    6,
+    3,
+    2
+   ],
+   [
+    5,
+    5,
+    10,
+    7,
+    4,
+    2
+   ],
+   [
+    6,
+    6,
+    11,
+    8,
+    5,
+    3
+   ],
+   [
+    7,
+    7,
+    12,
+    9,
+    6,
+    3
+   ],
+   [
+    8,
+    8,
+    13,
+    10,
+    7,
+    3
+   ],
+   [
+    9,
+    9,
+    14,
+    11,
+    8,
+    4
+   ],
+   [
+    10,
+    10,
+    15,
+    12,
+    9,
+    4
+   ],
+   [
+    11,
+    11,
+    16,
+    13,
+    10,
+    4
+   ],
+   [
+    12,
+    12,
+    17,
+    14,
+    11,
+    5
+   ],
+   [
+    13,
+    13,
+    18,
+    15,
+    12,
+    5
+   ],
+   [
+    14,
+    14,
+    19,
+    16,
+    13,
+    5
+   ],
+   [
+    15,
+    15,
+    20,
+    17,
+    14,
+    6
+   ],
+   [
+    16,
+    16,
+    21,
+    18,
+    15,
+    6
+   ],
+   [
+    17,
+    17,
+    22,
+    19,
+    16,
+    6
+   ],
+   [
+    18,
+    18,
+    23,
+    20,
+    17,
+    7
+   ],
+   [
+    19,
+    19,
+    24,
+    21,
+    18,
+    7
+   ],
+   [
+    20,
+    20,
+    25,
+    22,
+    19,
+    7
+   ]
+  ]
+ },
+ "shifting": {
+  "head": "SHIFTING CONCENTRATE FLOURISH MENTAL",
+  "meta": [
+   "Action varies"
+  ],
+  "description": [
+   "This action is used by the Beastwalker to change from one form to another. When using either Animal Shift or Natural Aspect, you must make a level-based check with the following results:"
+  ],
+  "outcomes": {
+   "critical": "It costs you 1 AP to enact the transformation, and you may use the ability again after 10 minutes of it ending.",
+   "success": "It costs you 1 AP to enact the transformation, and you may use the ability again after 1 hour of it ending.",
+   "partial": "As success but it costs you 2 AP to enact the transformation.",
+   "failure": "As partial but you fail to transform.",
+   "fumble": "As partial, but you cannot attempt to transform again until after your next daily preparation."
+  }
+ },
+ "wealth": {
+  "Beastwalker": -1,
+  "Warlord": 2,
+  "Berserker": 0,
+  "Warmage": 1,
+  "Bravo": 1
+ }
+}

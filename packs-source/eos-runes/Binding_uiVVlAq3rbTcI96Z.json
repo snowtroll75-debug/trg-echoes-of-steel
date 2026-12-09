@@ -1,0 +1,58 @@
+{
+  "_id": "uiVVlAq3rbTcI96Z",
+  "name": "Binding",
+  "img": "icons/svg/book.svg",
+  "type": "gear",
+  "system": {
+    "quantity": 1,
+    "weight": 0,
+    "price": 4500,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "traits": "Invested, Warding",
+    "description": "Usage inscribed onto a bludgeoning weapon.\n\nActivate Free; Trigger the weapon inflicts a critical injury\n\nContains the power of ancient earth spirits known for their ability to hold fast against the winds.\n\nWhen an attack made with the weapon inflicts a critical injury, the target must make a Fortitude saving throw with the following results:\n\nCritical The target is unaffected and is immune to the effects of the weapon for the next minute.\n\nSuccess The target is unaffected.\n\nPartial The target has their speed reduced by half until the end of their next turn.\n\nFailure The target has their speed reduced to 0 until the end of their next turn.\n\nFumble The target has their speed reduced to 0 for 1 minute.\n\nApplied for you when the weapon inflicts a critical injury: the target's Fortitude save against the wielder's Attack DC, and its Speed halved or removed by an effect. Heroic reads as Critical and Blunder as Fumble.",
+    "slot": "",
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "itemSize": "medium",
+    "itemLevel": 9,
+    "heldHands": 0,
+    "formulae": "",
+    "gearCategory": "Rune",
+    "gearCategoryInferred": false
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "rune": {
+        "key": "eosBinding",
+        "tier": 1,
+        "on": [
+          "weapon"
+        ]
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!uiVVlAq3rbTcI96Z"
+}

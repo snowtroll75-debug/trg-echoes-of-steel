@@ -1,0 +1,58 @@
+{
+  "_id": "TY5w6EFtrH4TDqsM",
+  "name": "Toxic II",
+  "img": "icons/svg/book.svg",
+  "type": "gear",
+  "system": {
+    "quantity": 1,
+    "weight": 0,
+    "price": 8000,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "traits": "Invested, Invocation, Poison",
+    "description": "Usage any weapon\n\nInfused with the essence of a venomous wyvern, this rune seethes with a deadly toxin.\n\nActivate Command (1 AP)\n\nWhen active, the weapon inflicts secondary poison damage based upon its level.\n\nToxic II. The weapon inflicts 2d6 damage and a secondary critical with a severity of −40.\n\nCommanded on and off as the core's energy runes are (1 AP on, free off). The book prints \"a severity of -2\" and \"-1\": ruled −40 and −20 on 8 December 2026.\n\nThe book prints \"a severity of -2\" and \"-1\". Ruled by Graham on 8 December 2026: −40 and −20, as the core's energy runes.",
+    "slot": "",
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "itemSize": "medium",
+    "itemLevel": 11,
+    "heldHands": 0,
+    "formulae": "",
+    "gearCategory": "Rune",
+    "gearCategoryInferred": false
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "rune": {
+        "key": "eosToxic",
+        "tier": 2,
+        "on": [
+          "weapon"
+        ]
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!TY5w6EFtrH4TDqsM"
+}

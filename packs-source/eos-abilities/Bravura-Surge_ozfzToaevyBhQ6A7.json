@@ -1,0 +1,51 @@
+{
+  "_id": "ozfzToaevyBhQ6A7",
+  "name": "Bravura Surge",
+  "img": "icons/svg/book.svg",
+  "type": "ability",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Class",
+    "tier": "",
+    "level": 17,
+    "prerequisites": "Bravo 17th level",
+    "active": true,
+    "description": "<p><strong>AUDITORY MENTAL VISUAL</strong></p>\n<p><em>When you shine, your allies shine with you.</em></p>\n<p><strong>Action</strong> 1 AP</p>\n<p>You unleash a display of bravado so intense that it electrifies your allies. Make a level based Perform check with the following results:</p>\n<p><strong>Heroic</strong> Allies that can see or hear you (GM discretion) gain a +3-luck bonus to all checks until the end of your next turn.</p>\n<p><strong>Critical</strong> Allies that can see or hear you (GM discretion) gain a +2-luck bonus to all checks until the end of your next turn.</p>\n<p><strong>Success</strong> Allies that can see or hear you (GM discretion) gain a +1-luck bonus to all checks until the end of your next turn.</p>\n<p><em>In Foundry:</em> press Use (1 AP, and your Signature Act's use). Perform is rolled against your Level DC; target the allies who can see or hear you before you press Use, and they gain the luck bonus on all checks until the end of your next turn.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "Bravo",
+    "traits": "Auditory, Mental, Visual",
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "classAbility": {
+        "class": "Bravo",
+        "level": 17
+      },
+      "eosSignatureActOf": "Bravura Surge",
+      "eosAutomation": "signatureActUse"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!ozfzToaevyBhQ6A7"
+}

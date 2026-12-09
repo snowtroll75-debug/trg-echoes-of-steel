@@ -1,0 +1,63 @@
+{
+  "_id": "CEoxGqoBnmrkOoNM",
+  "name": "Siege Savant",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "General",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Siegecraft Lore",
+    "active": true,
+    "description": "<p><em>You've studied the geometry and function of war machines, siegecraft, and fortification tactics.</em></p>\n<p><strong>Prerequisites</strong> Siegecraft Lore.</p>\n<p>You gain a +2-circumstance bonus to any checks made to operate, construct, damage, or defend against siege engines, barricades, or fortifications. Furthermore, you may identify structural weak points in walls or large constructs with a successful Siegecraft Lore check (DC set by GM based on material and complexity).</p>\n<p>This may allow an ally to bypass DR or deal additional damage with siege weapons at GM discretion.</p>\n<p><em>Offered as a tick box on skill checks: +2 circumstance to operate, construct, damage or defend against siege engines, barricades or fortifications.</em></p>\n<p><em>In mass combat (Echoes of Steel's unit sheet): +2 circumstance on the siege attacks and Golem's Fist checks of a crew you lead.</em></p>\n<p><em>By hand: finding a structural weak point with Siegecraft Lore (DC set by the GM).</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "conditionals": [
+        {
+          "kind": "modifier",
+          "label": "Siege Savant",
+          "scope": "Operating, building, damaging or defending against siege engines, barricades or fortifications",
+          "auto": false,
+          "when": {
+            "checkTypes": [
+              "skill"
+            ]
+          },
+          "value": 2,
+          "type": "circumstance"
+        }
+      ]
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!CEoxGqoBnmrkOoNM"
+}

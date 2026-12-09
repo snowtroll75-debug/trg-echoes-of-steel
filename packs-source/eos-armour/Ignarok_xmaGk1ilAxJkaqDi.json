@@ -1,0 +1,56 @@
+{
+  "_id": "xmaGk1ilAxJkaqDi",
+  "name": "Ignarok",
+  "img": "systems/trg-prime/assets/armour/scale.png",
+  "type": "armour",
+  "system": {
+    "quantity": 1,
+    "weight": 20,
+    "price": 300,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 40,
+      "max": 40
+    },
+    "traits": "Sundrathar, Flame Resistant, Rigid",
+    "description": "Forged from the thick hides of desert drakes, the Ignarok Brigandine is a testament to the resilience and power of the Sundrathar people. Its overlapping layers of scales and hardened leather provide excellent protection against both physical blows and the harsh desert heat. The brigandine is adorned with the bold, fiery colours of the Sundrathar tribes, signifying the wearer's connection to their homeland and their readiness to face the brutal challenges of the desert.\n\nFlame Resistant: +1 DR against fire damage.",
+    "category": "Medium",
+    "material": "",
+    "isHelmet": false,
+    "dr": 4,
+    "hardness": 0,
+    "penalty": -2,
+    "proficiency": "",
+    "maxDexBonus": 3,
+    "speedPenalty": 0,
+    "itemLevel": 2,
+    "coversTorso": true,
+    "coversArms": false,
+    "coversLegs": false
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "drByType": {
+        "fire": 1
+      }
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.26",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!xmaGk1ilAxJkaqDi"
+}

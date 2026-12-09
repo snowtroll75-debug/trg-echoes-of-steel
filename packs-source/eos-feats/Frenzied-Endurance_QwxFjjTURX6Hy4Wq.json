@@ -1,0 +1,49 @@
+{
+  "_id": "QwxFjjTURX6Hy4Wq",
+  "name": "Frenzied Endurance",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "",
+    "active": true,
+    "description": "<p><strong>BERSERKER RAGE</strong></p>\n<p><strong>Action</strong> R; <strong>Trigger</strong> You drop below 25% of your HP.</p>\n<p>Even as your energy wanes, your sheer willpower fuels your rampaging spirit, driving you on to fight with relentless ferocity. Once per day, you may regain an amount of HP equal to your class bonus and Wisdom ability score x5.</p>\n<p><em>Offered on screen: when you drop below a quarter of your HP, a reaction to regain your class bonus plus five times your Wisdom in HP (once a day).</em></p>",
+    "usesPerDay": "1",
+    "bonusUses": 0,
+    "usesValue": 1,
+    "sourceRace": "",
+    "sourceClass": "Berserker",
+    "sourceArchetype": "",
+    "traits": "Berserker, Rage",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosClassFeat": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!QwxFjjTURX6Hy4Wq"
+}

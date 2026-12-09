@@ -1,0 +1,67 @@
+{
+  "_id": "3zeFZFaC3kIpsf6a",
+  "name": "Heavyframe Momentum",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Racial",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Warborn Heritage",
+    "active": true,
+    "description": "<p><strong>KYRAXI</strong></p>\n<p><em>You were made to crash through enemy lines. You do not stop—you break through.</em></p>\n<p><strong>Prerequisites</strong> Warborn Heritage</p>\n<p>If you move 10 feet or more in a straight line before making a melee attack, you gain +1 circumstance bonus to the attack roll. This bonus does not apply to attacks made as part of a charge.</p>\n<p><em>Offered as a tick box on melee attacks: +1 circumstance after moving 10 feet or more in a straight line, not on a Charge.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "Kyraxi",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosRacialFeat": true,
+      "conditionals": [
+        {
+          "kind": "modifier",
+          "label": "Heavyframe Momentum",
+          "scope": "You moved 10 feet or more in a straight line first (not a Charge)",
+          "auto": false,
+          "when": {
+            "checkTypes": [
+              "attack"
+            ],
+            "attackModes": [
+              "melee"
+            ]
+          },
+          "value": 1,
+          "type": "circumstance"
+        }
+      ]
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!3zeFZFaC3kIpsf6a"
+}

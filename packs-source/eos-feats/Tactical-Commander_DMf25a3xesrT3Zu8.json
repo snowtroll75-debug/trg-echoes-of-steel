@@ -1,0 +1,65 @@
+{
+  "_id": "DMf25a3xesrT3Zu8",
+  "name": "Tactical Commander",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Archetype",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "BAB +10",
+    "active": true,
+    "description": "<p><strong>WARLORD</strong></p>\n<p><em>On the battlefields of the vast Valorian Plains, where the clash of empires is as constant as the blowing winds, a rare breed of leaders emerges. You not only direct your troops but also weave strategies that turn the tide of battles. You are not just a commander; you are a maestro of warfare, conducting symphonies of destruction and defence.</em></p>\n<p><strong>Prerequisites</strong> BAB +10</p>\n<p>Each time you enter a tactical situation (usually denoted by rolling initiative) you gain a bonus Conviction point which may only be used with your Commanding Presence abilities. Furthermore, you also add the following new action to your Commanding Presence ability:</p>\n<p>-   <strong>Strategic Command</strong>: You may use a conviction point to grant an ally that can hear you within 30 feet a bonus AP which they must use before the end of their next turn.</p>\n<p>Finally, you gain a +2-class bonus to all Tactical Awareness (Perception) checks.</p>\n<p><strong>Progression Requirements</strong> BAB +10.</p>\n<p><em>Applied automatically: when you roll initiative: 1 bonus Conviction, kept apart, spent by Commanding Presence before your own and lost when the encounter ends (Graham, 5 December 2026); +2 class to Tactical Awareness.</em></p>\n<p><em>Use: Commanding Presence gains Strategic Command: 1 Conviction, an ally within 30 feet who can hear you has 1 more AP on their next turn.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Warlord",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": "",
+    "progressionRequirements": "BAB +10"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosArchetype": true,
+      "conditionals": [
+        {
+          "kind": "modifier",
+          "label": "Tactical Commander",
+          "scope": "Tactical Awareness",
+          "auto": true,
+          "when": {
+            "actions": [
+              "tacticalAwareness"
+            ]
+          },
+          "value": 2,
+          "type": "class"
+        }
+      ]
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!DMf25a3xesrT3Zu8"
+}

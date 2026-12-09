@@ -1,0 +1,52 @@
+{
+  "_id": "befkId38lh3AMR5G",
+  "name": "Thornlash",
+  "img": "systems/trg-prime/assets/weapons/spiked-chain.png",
+  "type": "weapon",
+  "system": {
+    "quantity": 1,
+    "weight": 6,
+    "price": 50,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "traits": "Clumsy, Deadly, Disarm, Sweep, Trip, Versatile P",
+    "description": "The Thornlash features a spiked head connected to a chain, giving it flexibility and unpredictability in combat. This weapon is designed to catch and rip away shields or weapons while dealing punishing blows. Its vicious spikes can leave lasting wounds, making it a weapon feared by many.",
+    "attackBonus": 0,
+    "damage": "1d8",
+    "damageType": "bludgeoning",
+    "baseDamage": 0,
+    "hands": 1,
+    "range": "",
+    "armourRending": 0,
+    "proficiency": "",
+    "fumbleDC": 20,
+    "attackMode": "melee",
+    "rangeIncrement": 0,
+    "group": "Flail",
+    "category": "Martial",
+    "size": "medium",
+    "itemLevel": 0
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!befkId38lh3AMR5G"
+}

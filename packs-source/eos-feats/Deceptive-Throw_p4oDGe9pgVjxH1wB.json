@@ -1,0 +1,83 @@
+{
+  "_id": "p4oDGe9pgVjxH1wB",
+  "name": "Deceptive Throw",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Returning Stance, BAB +10",
+    "active": true,
+    "description": "<p><strong>HURLING MASTER</strong></p>\n<p><strong>Prerequisites</strong> Returning Stance, BAB +10</p>\n<p>Whilst in the Returning Stance, you may use the Feint (Deception) action against targets within your first range increment.</p>\n<p>Be aware that you do not actually have to throw the weapon to use this feat.</p>\n<p><em>By hand: in Returning Stance, use the core's Feint against a target within your thrown weapon's first range increment. The core does not measure Feint's range, so nothing refuses it; the stance's card reminds you.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Hurling Master",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [
+    {
+      "_id": "HjCp4Hfo3I9SFjZd",
+      "name": "Deceptive Throw: Feint at range",
+      "img": "icons/svg/book.svg",
+      "transfer": true,
+      "disabled": false,
+      "changes": [],
+      "flags": {
+        "trg-prime": {
+          "featNote": true
+        }
+      },
+      "type": "base",
+      "system": {},
+      "origin": null,
+      "duration": {},
+      "statuses": [],
+      "description": "In Returning Stance: Feint (Deception) against targets within your first range increment. You do not have to throw the weapon.",
+      "tint": "#ffffff",
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "trg-prime",
+        "systemVersion": "3.721.2",
+        "createdTime": 1789000000000,
+        "modifiedTime": 1789000000000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!items.effects!p4oDGe9pgVjxH1wB.HjCp4Hfo3I9SFjZd"
+    }
+  ],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosClassFeat": true,
+      "eosArchetypeFeat": true,
+      "eosBlock8b": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!p4oDGe9pgVjxH1wB"
+}

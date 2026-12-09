@@ -1,0 +1,51 @@
+{
+  "_id": "2hvkcAxJpuk8XdGP",
+  "name": "Mocking Feint",
+  "img": "icons/svg/book.svg",
+  "type": "ability",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Class",
+    "tier": "",
+    "level": 9,
+    "prerequisites": "Bravo 9th level",
+    "active": true,
+    "description": "<p><strong>MENTAL</strong></p>\n<p><em>Taunt, twist, and strike, such is the rhythm of the duel.</em></p>\n<p><strong>Action</strong> 1 AP</p>\n<p>With a cutting remark and a flick of your blade, you bait your opponent into a careless mistake. Make a Feint (Deception) check against one creature within melee range. The results of this check are considered to be one step higher. Furthermore, if you get a heroic (after modification), the target also provokes an attack of opportunity from you.</p>\n<p><em>In Foundry:</em> press Use with the creature targeted (1 AP, and your Signature Act's use). A Feint is rolled and its result is one step higher, which the card applies; on a Heroic you are told the target provokes an attack of opportunity from you.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "Bravo",
+    "traits": "Mental",
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "classAbility": {
+        "class": "Bravo",
+        "level": 9
+      },
+      "eosSignatureActOf": "Mocking Feint",
+      "eosAutomation": "signatureActUse"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!2hvkcAxJpuk8XdGP"
+}

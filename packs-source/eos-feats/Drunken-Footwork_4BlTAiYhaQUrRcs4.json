@@ -1,0 +1,51 @@
+{
+  "_id": "4BlTAiYhaQUrRcs4",
+  "name": "Drunken Footwork",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Acrobatics 8 ranks",
+    "active": true,
+    "description": "<p><strong>BRUISER FLOURISH</strong></p>\n<p><strong>Prerequisites</strong> Acrobatics 8 ranks</p>\n<p><strong>Action</strong> R; <strong>Trigger</strong> A creature misses you with a melee attack.</p>\n<p>You may take an immediate Step action.</p>\n<p><em>Offered on screen: when a creature misses you with a melee attack, once a turn (Flourish): your reaction for a 5-foot Step at 0 AP.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Bruiser, Flourish",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosClassFeat": true,
+      "eosArchetypeFeat": true,
+      "eosBlock8b": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!4BlTAiYhaQUrRcs4"
+}

@@ -1,0 +1,82 @@
+{
+  "_id": "zIpxHsbfpMEuV7b7",
+  "name": "Integrated Armourist",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "BAB +8, Crafting 8 ranks",
+    "active": true,
+    "description": "<p><strong>ARMOUR MASTER</strong></p>\n<p><em>You've modified your armour with embedded components, slots, and reinforcements no one else dares attempt.</em></p>\n<p><strong>Prerequisites</strong> BAB +8, Crafting 8 ranks</p>\n<p>You may embed one alchemical item or tool into your armour and activate it as a 1 AP (manipulate) action.</p>\n<p>Your embedded item cannot be disarmed or destroyed unless the armour is Broken.</p>\n<p>You can maintain two such slots at BAB +12 and three at BAB +16.</p>\n<p><em>By hand: the embedded alchemical item or tool (one; two at BAB +12, three at +16), activated as a 1 AP Manipulate action.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Armour Master",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [
+    {
+      "_id": "IPubRz8xWCGPuZic",
+      "name": "Integrated Armourist: embedded",
+      "img": "icons/svg/book.svg",
+      "transfer": true,
+      "disabled": false,
+      "changes": [],
+      "flags": {
+        "trg-prime": {
+          "featNote": true
+        }
+      },
+      "type": "base",
+      "system": {},
+      "origin": null,
+      "duration": {},
+      "statuses": [],
+      "description": "One alchemical item or tool embedded in your armour (two at BAB +12, three at BAB +16), activated as a 1 AP Manipulate action; it cannot be disarmed or destroyed unless the armour is Broken.",
+      "tint": "#ffffff",
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "trg-prime",
+        "systemVersion": "3.721.2",
+        "createdTime": 1789000000000,
+        "modifiedTime": 1789000000000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!items.effects!zIpxHsbfpMEuV7b7.IPubRz8xWCGPuZic"
+    }
+  ],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosClassFeat": true,
+      "eosArchetypeFeat": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!zIpxHsbfpMEuV7b7"
+}

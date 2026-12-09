@@ -1,0 +1,51 @@
+{
+  "_id": "ZjpMV7R8MnWXajvM",
+  "name": "Returning Strike",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Dex +3, Quick Draw",
+    "active": true,
+    "description": "<p><strong>HURLING MASTER ATTACK FLOURISH</strong></p>\n<p><em>You've mastered the art of throwing and recalling your weapons with precision.</em></p>\n<p><strong>Prerequisites</strong> Dex +3, Quick Draw</p>\n<p><strong>Action</strong> 1 AP</p>\n<p>You can make an attack with a thrown weapon within its first range increment, and it returns to your hand immediately after the attack.</p>\n<p>Be aware that the weapon can only return if it is free to do so.</p>\n<p><em>Use: 1 AP, once a turn (Flourish), a target selected: a thrown Strike within the weapon's first range increment (refused beyond it). The weapon is not spent and stays in your hand (TRG Prime 3.721.22).</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Hurling Master, Attack, Flourish",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosClassFeat": true,
+      "eosArchetypeFeat": true,
+      "eosBlock8b": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!ZjpMV7R8MnWXajvM"
+}

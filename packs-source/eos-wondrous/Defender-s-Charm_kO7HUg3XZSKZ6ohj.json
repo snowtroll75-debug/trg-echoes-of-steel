@@ -1,0 +1,73 @@
+{
+  "_id": "kO7HUg3XZSKZ6ohj",
+  "name": "Defender's Charm",
+  "img": "icons/svg/book.svg",
+  "type": "gear",
+  "system": {
+    "quantity": 1,
+    "weight": 1,
+    "price": 2000,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "traits": "Invested, Warding",
+    "description": "Usage worn; Weight 1 lb\n\nThis small iron talisman is engraved with overlapping shields and old warding marks.\n\nWhen invested, its surface becomes faintly warm whenever its wearer is struck, briefly hardening the body against the impact.\n\nWhile wearing the Defender's Charm, you gain Physical Resistance against one specific physical damage type (chosen when the item is first created).\n\nAsked once, as the charm is first invested: bludgeoning, piercing or slashing. From then on that resistance is applied while it is worn and invested.",
+    "slot": "neck",
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "itemSize": "medium",
+    "itemLevel": 6,
+    "heldHands": 0,
+    "formulae": "",
+    "gearCategory": "Wondrous Item",
+    "gearCategoryInferred": false
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "wondrous": {
+        "base": "",
+        "tier": "",
+        "slotInferred": true,
+        "activate": "",
+        "frequency": "",
+        "abilities": [
+          {
+            "kind": "note",
+            "value": 0,
+            "reported": true,
+            "label": "Defender's Charm",
+            "note": "Physical Resistance against one physical damage type, asked when the charm is first invested."
+          }
+        ]
+      }
+    },
+    "trg-echoes-of-steel": {
+      "b11": {
+        "kind": "defendersCharm",
+        "value": ""
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!kO7HUg3XZSKZ6ohj"
+}

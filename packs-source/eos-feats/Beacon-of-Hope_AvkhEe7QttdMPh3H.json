@@ -1,0 +1,78 @@
+{
+  "_id": "AvkhEe7QttdMPh3H",
+  "name": "Beacon of Hope",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Racial",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Level 5, Lightwoven, Radiant Aegis",
+    "active": true,
+    "description": "<p><em>Your very presence kindles courage.</em></p>\n<p><strong>Prerequisites</strong> Level 5, Lightwoven, Radiant Aegis</p>\n<p>Companions find resolve in your nearness, and the words you speak carry the weight of radiant certainty.</p>\n<p>You may cast Heroism as an innate spell with the focus trait. In addition, allies within 10 feet of you gain a +1-status bonus on saving throws against fear while you remain conscious.</p>\n<p><em>Granted: Heroism as an innate spell with the Focus trait.</em></p>\n<p><em>Applied automatically: allies within 10 feet gain +1 status on saving throws against fear while you are conscious.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "Lightwoven",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "Heroism",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosRacialFeat": true,
+      "grantInnate": true,
+      "auras": [
+        {
+          "kind": "ally",
+          "radius": 10,
+          "whileConscious": true,
+          "text": "Allies within 10 feet: +1 status on saving throws against fear, while you remain conscious.",
+          "allyEffect": {
+            "conditionals": [
+              {
+                "kind": "modifier",
+                "value": 1,
+                "type": "status",
+                "label": "Beacon of Hope",
+                "scope": "Saving throws against fear",
+                "auto": true,
+                "when": {
+                  "checkTypes": [
+                    "save"
+                  ],
+                  "traits": [
+                    "fear"
+                  ]
+                }
+              }
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!AvkhEe7QttdMPh3H"
+}

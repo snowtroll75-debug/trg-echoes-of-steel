@@ -1,0 +1,76 @@
+{
+  "_id": "1eSD1vwZXwo2Lhwi",
+  "name": "Harmonious Aura",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Racial",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Numari heritage",
+    "active": true,
+    "description": "<p><strong>ASTORIATH</strong></p>\n<p><em>Your mere presence causes those around you become more confident in themselves.</em></p>\n<p><strong>Prerequisites</strong> Numari heritage</p>\n<p>All allies within 15 feet of you, that can see you, gain a +1-status bonus to all saving throws.</p>\n<p><em>Applied automatically: allies within 15 feet of you gain +1 status on saving throws, while they can see you (not while they are Blinded or you are Invisible; anything subtler is the GM's).</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "Astoriath",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosRacialFeat": true,
+      "auras": [
+        {
+          "kind": "ally",
+          "radius": 15,
+          "mustSee": true,
+          "text": "Allies within 15 feet who can see you: +1 status on saving throws.",
+          "allyEffect": {
+            "changes": [
+              {
+                "key": "system.combat.saves.fortitude.status",
+                "value": "1",
+                "type": "add"
+              },
+              {
+                "key": "system.combat.saves.reflex.status",
+                "value": "1",
+                "type": "add"
+              },
+              {
+                "key": "system.combat.saves.will.status",
+                "value": "1",
+                "type": "add"
+              }
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!1eSD1vwZXwo2Lhwi"
+}

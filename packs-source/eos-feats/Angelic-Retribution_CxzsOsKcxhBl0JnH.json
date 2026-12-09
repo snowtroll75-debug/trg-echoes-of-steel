@@ -1,0 +1,50 @@
+{
+  "_id": "CxzsOsKcxhBl0JnH",
+  "name": "Angelic Retribution",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Racial",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Seraphel, Radiant Intercession, Level 10",
+    "active": true,
+    "description": "<p><em>The selfless act of bearing another's pain awakens the wrath of the heavens within you.</em></p>\n<p><strong>Prerequisites</strong> Seraphel, Radiant Intercession, Level 10</p>\n<p>When you suffer for others, radiant fire leaps from your body to smite their assailants.</p>\n<p>You may cast Searing Light as an innate spell with the focus trait. In addition, when you take damage from Shield Other, you may as a reaction inflict 1d6 per 2 levels essence damage (basic Fort) to the attacker.</p>\n<p><em>Granted: Searing Light as an innate spell with the Focus trait.</em></p>\n<p><em>Offered on screen: when Shield Other moves damage onto you, spend your reaction for 1d6 per 2 levels essence damage to the attacker (basic Fortitude against your innate DC).</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "Seraphel",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "Searing Light",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosRacialFeat": true,
+      "grantInnate": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!CxzsOsKcxhBl0JnH"
+}

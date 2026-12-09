@@ -1,0 +1,51 @@
+{
+  "_id": "zbCS3CIBeKooBSH0",
+  "name": "Brawl King",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Acrobatics 12 ranks, Athletics 12 ranks, Smash & Grab",
+    "active": true,
+    "description": "<p><strong>BRUISER STANCE</strong></p>\n<p><strong>Prerequisites</strong> Acrobatics 12 ranks, Athletics 12 ranks, Smash & Grab</p>\n<p>You adopt a dominant stance in melee, where chaos is your element. While making attacks with a weapon from the Brawling group:</p>\n<p>-   You gain +1 AB with melee attacks.</p>\n<p>-   You may Refocus once per combat when you critically hit with a Brawling attack.</p>\n<p>-   The first enemy you strike each turn cannot take Reactions until the start of their next turn.</p>\n<p><em>Use: 1 AP, enter the stance (the core's stance rules). +1 class to melee attacks with a Brawling weapon (a tick box on the attack). On a Brawling critical, a Refocus at 0 AP is offered once an encounter. The first enemy you hit each turn with a Brawling weapon cannot take reactions until its next turn starts.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Bruiser, Stance",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosClassFeat": true,
+      "eosArchetypeFeat": true,
+      "eosBlock8b": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!zbCS3CIBeKooBSH0"
+}

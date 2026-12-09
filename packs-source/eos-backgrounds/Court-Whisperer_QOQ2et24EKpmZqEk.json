@@ -1,0 +1,97 @@
+{
+  "_id": "QOQ2et24EKpmZqEk",
+  "name": "Court Whisperer",
+  "img": "icons/svg/book.svg",
+  "type": "background",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Background",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "",
+    "active": true,
+    "description": "<p>Gilded halls may glitter with music and feasts, but you know the true power lies in whispered words and hidden glances. Perhaps you served as a page or a courtier, forever at the edge of noble affairs, or maybe you were a spy placed among the elite to observe their schemes. Whatever your origin, you have seen how a single rumour can topple a knight's honour, how a veiled threat can stay a duke's hand, and how a smile can mask a dagger. The courts of power trained you well, and now every word you speak is weighed, every silence sharpened.</p>\n<p><strong>BONUS FEAT</strong></p>\n<p>Subtle Influence</p>\n<p><strong>SKILL BONUSES</strong></p>\n<p>Culture, Deception, Diplomacy</p>\n<p><strong>SPECIALIST SKILL</strong></p>\n<p>Courtly Lore</p>\n<p><em>Granted when the background is added: the Subtle Influence feat, +1 class bonus to Culture, Deception, Diplomacy, the Courtly Lore specialist skill, and a wealth modifier of +2 (Chapter 6).</em></p>",
+    "grantedFeats": "Subtle Influence",
+    "grantedSpells": "",
+    "skillBonuses": "Culture, Deception, Diplomacy",
+    "specialistSkill": "Courtly Lore",
+    "special": "",
+    "coreLanguages": "",
+    "additionalLanguages": "",
+    "languageChoices": "",
+    "wealth": "2"
+  },
+  "effects": [
+    {
+      "_id": "BCEDVnFDGEyaIMLj",
+      "name": "Court Whisperer: skill bonuses",
+      "img": "icons/svg/upgrade.svg",
+      "transfer": true,
+      "disabled": false,
+      "changes": [
+        {
+          "key": "system.skills.culture.class",
+          "mode": 0,
+          "value": "1",
+          "priority": 20
+        },
+        {
+          "key": "system.skills.deception.class",
+          "mode": 0,
+          "value": "1",
+          "priority": 20
+        },
+        {
+          "key": "system.skills.diplomacy.class",
+          "mode": 0,
+          "value": "1",
+          "priority": 20
+        }
+      ],
+      "flags": {
+        "trg-prime": {
+          "featPassive": true
+        }
+      },
+      "type": "base",
+      "system": {},
+      "origin": null,
+      "duration": {},
+      "statuses": [],
+      "description": "+1 class bonus to Culture, Deception, Diplomacy.",
+      "tint": "#ffffff",
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "trg-prime",
+        "systemVersion": "3.721.2",
+        "createdTime": 1789000000000,
+        "modifiedTime": 1789000000000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!items.effects!QOQ2et24EKpmZqEk.BCEDVnFDGEyaIMLj"
+    }
+  ],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "grantedSpecialistSkills": "Courtly Lore"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!QOQ2et24EKpmZqEk"
+}

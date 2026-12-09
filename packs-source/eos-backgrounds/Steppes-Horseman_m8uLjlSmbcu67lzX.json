@@ -1,0 +1,97 @@
+{
+  "_id": "m8uLjlSmbcu67lzX",
+  "name": "Steppes Horseman",
+  "img": "icons/svg/book.svg",
+  "type": "background",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Background",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "",
+    "active": true,
+    "description": "<p>Your home is the wide-open steppes, where you ride as one with your horse. The plains are both your battlefield and your playground. With a bow in hand and the wind in your face, you strike swiftly and vanish into the vastness, as elusive as the blowing grasses.</p>\n<p><strong>BONUS FEAT</strong></p>\n<p>Mounted Archer</p>\n<p><strong>SKILL BONUSES</strong></p>\n<p>Acrobatics, Handle Animal, Nature</p>\n<p><strong>SPECIALIST SKILL</strong></p>\n<p>Horsemanship</p>\n<p><em>Granted when the background is added: the Mounted Archer feat, +1 class bonus to Acrobatics, Handle Animal, Nature, the Horsemanship specialist skill, and a wealth modifier of -1 (Chapter 6).</em></p>",
+    "grantedFeats": "Mounted Archer",
+    "grantedSpells": "",
+    "skillBonuses": "Acrobatics, Handle Animal, Nature",
+    "specialistSkill": "Horsemanship",
+    "special": "",
+    "coreLanguages": "",
+    "additionalLanguages": "",
+    "languageChoices": "",
+    "wealth": "-1"
+  },
+  "effects": [
+    {
+      "_id": "YbO3bQIaxOvc7ABY",
+      "name": "Steppes Horseman: skill bonuses",
+      "img": "icons/svg/upgrade.svg",
+      "transfer": true,
+      "disabled": false,
+      "changes": [
+        {
+          "key": "system.skills.acrobatics.class",
+          "mode": 0,
+          "value": "1",
+          "priority": 20
+        },
+        {
+          "key": "system.skills.handleAnimal.class",
+          "mode": 0,
+          "value": "1",
+          "priority": 20
+        },
+        {
+          "key": "system.skills.nature.class",
+          "mode": 0,
+          "value": "1",
+          "priority": 20
+        }
+      ],
+      "flags": {
+        "trg-prime": {
+          "featPassive": true
+        }
+      },
+      "type": "base",
+      "system": {},
+      "origin": null,
+      "duration": {},
+      "statuses": [],
+      "description": "+1 class bonus to Acrobatics, Handle Animal, Nature.",
+      "tint": "#ffffff",
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "trg-prime",
+        "systemVersion": "3.721.2",
+        "createdTime": 1789000000000,
+        "modifiedTime": 1789000000000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!items.effects!m8uLjlSmbcu67lzX.YbO3bQIaxOvc7ABY"
+    }
+  ],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "grantedSpecialistSkills": "Horsemanship"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!m8uLjlSmbcu67lzX"
+}

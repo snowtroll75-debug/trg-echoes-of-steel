@@ -1,0 +1,49 @@
+{
+  "_id": "Y34oOuiB0dfWhxtn",
+  "name": "Mocking Counter",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "BAB +8, Flourish of Steel",
+    "active": true,
+    "description": "<p><strong>BRAVO</strong></p>\n<p><strong>Prerequisites</strong> BAB +8, Flourish of Steel</p>\n<p><strong>Action</strong> R; <strong>Trigger</strong> An enemy misses you with a melee attack.</p>\n<p>You may immediately attempt a Showstopper against them (no AP cost). If the target was already Flat-Footed to you, you also regain 1 Conviction Point (once per encounter).</p>\n<p><em>Offered on screen: when an enemy misses you in melee and your Signature Act has its use, Showstopper against it with your reaction (no AP; the act's use is spent, as any Showstopper's is); if it was already Flat-Footed to you, 1 Conviction back (once an encounter).</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "Bravo",
+    "sourceArchetype": "",
+    "traits": "Bravo",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosClassFeat": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!Y34oOuiB0dfWhxtn"
+}

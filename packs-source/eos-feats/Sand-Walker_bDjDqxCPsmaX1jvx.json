@@ -1,0 +1,98 @@
+{
+  "_id": "bDjDqxCPsmaX1jvx",
+  "name": "Sand Walker",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "General",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Survival 2 ranks, Desert Lore",
+    "active": true,
+    "description": "<p><em>You are at home in desert environments.</em></p>\n<p><strong>Prerequisites</strong> Survival 2 ranks, Desert Lore</p>\n<p>You ignore movement penalties from sand, loose earth, or other similarly difficult natural terrain. Additionally, you gain a +2-circumstance bonus to Survival checks made in desert environments and attempts to track you in such places are made at disadvantage.</p>\n<p><em>Offered as a tick box on Survival checks: +2 circumstance in a desert.</em></p>\n<p><em>By hand: no movement penalties from sand or loose earth; attempts to track you in a desert are made at disadvantage.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [
+    {
+      "_id": "0VTSmztIvA2BMeQ9",
+      "name": "Sand Walker: desert",
+      "img": "icons/svg/book.svg",
+      "transfer": true,
+      "disabled": false,
+      "changes": [],
+      "flags": {
+        "trg-prime": {
+          "featNote": true
+        }
+      },
+      "type": "base",
+      "system": {},
+      "origin": null,
+      "duration": {},
+      "statuses": [],
+      "description": "You ignore movement penalties from sand, loose earth and similar natural terrain. Attempts to track you in a desert are made at disadvantage.",
+      "tint": "#ffffff",
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "trg-prime",
+        "systemVersion": "3.721.2",
+        "createdTime": 1789000000000,
+        "modifiedTime": 1789000000000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!items.effects!bDjDqxCPsmaX1jvx.0VTSmztIvA2BMeQ9"
+    }
+  ],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "conditionals": [
+        {
+          "kind": "modifier",
+          "label": "Sand Walker",
+          "scope": "Survival checks in desert environments",
+          "auto": false,
+          "when": {
+            "checkTypes": [
+              "skill"
+            ],
+            "subjects": [
+              "survival"
+            ]
+          },
+          "value": 2,
+          "type": "circumstance"
+        }
+      ]
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!bDjDqxCPsmaX1jvx"
+}

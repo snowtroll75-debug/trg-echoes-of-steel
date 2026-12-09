@@ -1,0 +1,50 @@
+{
+  "_id": "16P98TeHnSXoyAdp",
+  "name": "Knight's Challenge",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "BAB +4, Diplomacy or Intimidate 4 ranks",
+    "active": true,
+    "description": "<p><strong>CAVALIER CLASS</strong></p>\n<p><em>You call out your foe with blade or word, demanding honour in blood.</em></p>\n<p><strong>Prerequisites</strong> BAB +4, Diplomacy or Intimidate 4 ranks</p>\n<p><strong>Action</strong> 1 AP</p>\n<p>You challenge one target who can see or hear you within 30 ft. The target is Marked by your challenge for 1 minute or until either of you is rendered unconscious or killed.</p>\n<p>While a target is marked:</p>\n<p>-   You gain +1 luck bonus to attack and damage rolls against them.</p>\n<p>-   They suffer −2 luck bonus to attack rolls made against any creature other than you.</p>\n<p>-   If they move away from you willingly, they provoke an attack of opportunity (even if they normally wouldn't).</p>\n<p>Be aware that you may only have one Knight's Challenge active at any one time.</p>\n<p><em>Use: 1 AP, a target within 30 feet: Marked for 1 minute, or until either of you is unconscious or dead. +1 luck to your attack and damage rolls against it; −2 luck to its attack rolls against anyone else; an attack of opportunity when it moves away from you willingly, even when it would not provoke (TRG Prime 3.721.16). One challenge at a time.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Cavalier",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosClassFeat": true,
+      "eosArchetypeFeat": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!16P98TeHnSXoyAdp"
+}

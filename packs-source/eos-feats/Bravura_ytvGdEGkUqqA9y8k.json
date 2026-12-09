@@ -1,0 +1,51 @@
+{
+  "_id": "ytvGdEGkUqqA9y8k",
+  "name": "Bravura",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Archetype",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Level 2",
+    "active": true,
+    "description": "<p><strong>BRAVO</strong></p>\n<p><em>Your performance on the battlefield becomes more than combat, it's a statement. With every daring move, you command attention, inspire fear, and fuel your next feat of flair. Your bravado doesn't just recover your style; it sets the tempo of the fight.</em></p>\n<p><strong>Prerequisites</strong> Level 2</p>\n<p>You increase your conviction pool by 1 point and may also use conviction to enhance your signature acts as follows:</p>\n<p><strong>Daring Dash</strong> − You ignore reactions caused by movement.</p>\n<p><strong>Dramatic Flare</strong> − You roll and additional d6 (both are considered to be open ended).</p>\n<p><strong>En Garde</strong> - +4 to DB and Reflex instead of +2.</p>\n<p><strong>Riposte Flourish</strong> - +2d6 precision damage instead of +1d6.</p>\n<p><strong>Showstopper</strong> - Increase the result tier by one step.</p>\n<p>Furthermore, you may regain conviction by using the methods of Critical Hit, Killing Blow or Bravado that you can normally use to refocus your signature acts. If you regain conviction in this way, you cannot also refocus your signature act at the same time.</p>\n<p><strong>Progression Requirements</strong> Level 10</p>\n<p><em>Applied automatically: your Conviction pool is 1 larger.</em></p>\n<p><em>Offered on screen: when you use Dramatic Flare, En Garde, Riposte Flourish or Showstopper with a Conviction point to spend: spend it to enhance the act (a second open-ended d6; +4 instead of +2; +2d6 instead of +1d6; the result one step higher). Daring Dash's move already provokes nothing (Graham, 3 December 2026), so its enhancement asks for no point.</em></p>\n<p><em>Offered on screen: when a Critical Hit, a Killing Blow or Bravado would refocus your Signature Act: refocus it, or regain 1 Conviction instead.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Bravo",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": "",
+    "progressionRequirements": "Level 10"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosArchetype": true,
+      "convictionPool": 1
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!ytvGdEGkUqqA9y8k"
+}

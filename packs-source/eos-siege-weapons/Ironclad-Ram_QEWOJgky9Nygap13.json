@@ -1,0 +1,64 @@
+{
+  "_id": "QEWOJgky9Nygap13",
+  "name": "Ironclad Ram",
+  "img": "icons/svg/target.svg",
+  "type": "gear",
+  "system": {
+    "quantity": 1,
+    "weight": 1500,
+    "price": 800,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "traits": "",
+    "description": "<p><strong>Ironclad Ram</strong> — 800 gp; level 4; damage 4d10; Large; 1,500 lbs; crew 5; setup 15 min; range —.</p>\n<p>This formidable siege engine is encased in thick iron plates, featuring a heavy ram's head that delivers devastating blows to fortification gates. The detailed carvings on its surface depict scenes of ancient sieges, inspiring those who push it into battle.</p>\n<p><em>On the unit sheet: strikes a unit or fortification it is adjacent to.</em></p>\n<p><em>Carried by its crew unit in mass combat (Echoes of Steel's unit sheet): the crew leader's ranged attack, Warfare, Siegecraft Lore or Crafting against the target's DB (a fortification: DB 10 + its bonus, and its Hardness off the damage once). Under-crewed −2; an untrained Exotic crew −4 and no Volley / Focus Fire. Fired once a battle turn, then reloaded in the Recovery Phase.</em></p>",
+    "slot": "",
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "itemSize": "L",
+    "itemLevel": 4,
+    "heldHands": 0,
+    "formulae": "",
+    "gearCategory": "Siege engine",
+    "gearCategoryInferred": false
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-echoes-of-steel": {
+      "siege": {
+        "damage": "4d10",
+        "damageType": "bludgeoning",
+        "rangeFeet": 0,
+        "crew": 5,
+        "setup": "15 min",
+        "setupMinutes": 15,
+        "exotic": false,
+        "magical": false,
+        "traits": "",
+        "size": "L",
+        "level": 4
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!QEWOJgky9Nygap13"
+}

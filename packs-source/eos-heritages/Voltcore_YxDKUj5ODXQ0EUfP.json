@@ -1,0 +1,88 @@
+{
+  "_id": "YxDKUj5ODXQ0EUfP",
+  "name": "Voltcore",
+  "img": "icons/svg/mystery-man.svg",
+  "type": "heritage",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Heritage",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "",
+    "active": true,
+    "description": "<p>These Kyraxi were shock troopers, carrying energy-diffusion cores designed to disable mechanical defences and scatter enemy formations. Even dormant, residual charge hums faintly beneath their plating.</p>\n<p>You may cast Shocking Grasp as an innate spell with the focus trait. Furthermore, you gain resistance to electricity.</p>\n<p><em>Granted: Shocking Grasp as an innate spell with the Focus trait.</em></p>\n<p><em>Applied automatically: resistance to electricity.</em></p>",
+    "sourceRace": "Kyraxi",
+    "abilityModifiers": "",
+    "grantedFeats": "",
+    "grantedSpells": "Shocking Grasp",
+    "grantedWeapons": "",
+    "racialAbilities": "",
+    "removedAbilities": "",
+    "loyalties": "",
+    "specialistSkills": "",
+    "coreLanguages": "",
+    "additionalLanguages": "",
+    "languageChoices": ""
+  },
+  "effects": [
+    {
+      "_id": "pL5KOswBstONSiUC",
+      "name": "Voltcore: resistances",
+      "img": "icons/svg/upgrade.svg",
+      "transfer": true,
+      "disabled": false,
+      "changes": [
+        {
+          "key": "system.combat.resistances",
+          "mode": 2,
+          "value": ", electricity",
+          "priority": 20
+        }
+      ],
+      "flags": {
+        "trg-prime": {
+          "featPassive": true
+        }
+      },
+      "type": "base",
+      "system": {},
+      "origin": null,
+      "duration": {},
+      "statuses": [],
+      "description": "Resistance to electricity.",
+      "tint": "#ffffff",
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "trg-prime",
+        "systemVersion": "3.721.2",
+        "createdTime": 1789000000000,
+        "modifiedTime": 1789000000000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!items.effects!YxDKUj5ODXQ0EUfP.pL5KOswBstONSiUC"
+    }
+  ],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "grantInnate": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!YxDKUj5ODXQ0EUfP"
+}

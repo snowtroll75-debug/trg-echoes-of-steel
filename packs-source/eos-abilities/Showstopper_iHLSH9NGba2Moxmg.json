@@ -1,0 +1,51 @@
+{
+  "_id": "iHLSH9NGba2Moxmg",
+  "name": "Showstopper",
+  "img": "icons/svg/book.svg",
+  "type": "ability",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Class",
+    "tier": "",
+    "level": 1,
+    "prerequisites": "Bravo 1st level",
+    "active": true,
+    "description": "<p><strong>AUDITORY MENTAL VISUAL</strong></p>\n<p><em>Theatrics and misdirection aren't just for the stage; they're for the battlefield.</em></p>\n<p><strong>Action</strong> 1 AP</p>\n<p>With a dramatic twirl, witty remark, or perfectly timed manoeuvre, you draw attention in spectacular fashion. Choose one creature within 30 feet that can see or hear you (the ability gains the appropriate traits). Make a Perform check vs. their Will DC with the following results:</p>\n<p><strong>Heroic</strong> The target is flat-footed against your attacks until the end of your next turn and also gains the Distracted condition.</p>\n<p><strong>Critical</strong> The target is flat-footed against your attacks until the beginning of your next turn and also gains the Distracted condition.</p>\n<p><strong>Success</strong> The target is flat-footed against your attacks until the beginning of your next turn.</p>\n<p><strong>Fumble</strong> The target ignores your buffoonery and gains a +1-circumstance bonus to all attacks made against you until the combat ends.</p>\n<p><strong>Blunder</strong> As fumble but also roll an appropriate attack fumble.</p>\n<p><em>In Foundry:</em> press Use with the creature targeted (1 AP, and your Signature Act's use). Perform is rolled against its Will DC and the result is applied: flat-footed against your attacks (each of your Strikes at it treats it as flat-footed), Distracted, or the bonus it gains against you.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "Bravo",
+    "traits": "Auditory, Mental, Visual",
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "classAbility": {
+        "class": "Bravo",
+        "level": 1
+      },
+      "eosSignatureActOf": "Showstopper",
+      "eosAutomation": "signatureActUse"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!iHLSH9NGba2Moxmg"
+}

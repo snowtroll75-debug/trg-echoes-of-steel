@@ -1,0 +1,72 @@
+{
+  "_id": "BY0PrBI4DrdBExkt",
+  "name": "Battle Tabard",
+  "img": "icons/svg/book.svg",
+  "type": "gear",
+  "system": {
+    "quantity": 1,
+    "weight": 2,
+    "price": 2000,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "traits": "Enchantment, Invested",
+    "description": "Usage worn; Weight 2 lbs\n\nThis tabard was once worn by a revered Warlord known for his uncanny ability to sway the hearts and minds of his soldiers, leading them to victory against overwhelming odds.\n\nThis imposing tabard features the emblems of ancient generals and is woven with magical threads that enhance the wearer's ability to command and inspire troops on the battlefield.\n\nGrants the Warlord's \"Commanding Presence\" ability an additional use per day (no conviction cost) and extends the radius of influence from 30 feet to 50 feet.\n\nApplied for you: the first Commanding Presence each day that would cost your own conviction costs none (daily preparation restores it), and its range reads 50 feet. Range is not measured for Commanding Presence, with or without the Tabard.",
+    "slot": "chest",
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "itemSize": "medium",
+    "itemLevel": 6,
+    "heldHands": 0,
+    "formulae": "",
+    "gearCategory": "Wondrous Item",
+    "gearCategoryInferred": false
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "wondrous": {
+        "base": "",
+        "tier": "",
+        "slotInferred": true,
+        "activate": "",
+        "frequency": "",
+        "abilities": [
+          {
+            "kind": "note",
+            "value": 0,
+            "reported": true,
+            "label": "Battle Tabard",
+            "note": "One Commanding Presence a day costs no conviction, and its range is 50 feet."
+          }
+        ]
+      }
+    },
+    "trg-echoes-of-steel": {
+      "b11": {
+        "kind": "battleTabard"
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!BY0PrBI4DrdBExkt"
+}

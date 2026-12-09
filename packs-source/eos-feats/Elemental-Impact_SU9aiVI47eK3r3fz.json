@@ -1,0 +1,49 @@
+{
+  "_id": "SU9aiVI47eK3r3fz",
+  "name": "Elemental Impact",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "BAB +4",
+    "active": true,
+    "description": "<p><strong>ATTACK FLOURISH WARMAGE</strong></p>\n<p><strong>Prerequisites</strong> BAB +4</p>\n<p>When using Arcane Impact, you may change its force damage to acid, cold, electricity, or fire, provided that you have at least one Invocation spell in your Warmage repertoire capable of inflicting that type of damage. When you change the damage type in this way, each Arcane Impact damage die inflicts +1 additional damage. You choose the damage type each time you use Arcane Impact.</p>\n<p><em>Offered on screen: Arcane Impact asks for its damage type: force, or acid, cold, electricity or fire if an Invocation spell in your repertoire deals it, at +1 per die.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "Warmage",
+    "sourceArchetype": "",
+    "traits": "Attack, Flourish, Warmage",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosClassFeat": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!SU9aiVI47eK3r3fz"
+}

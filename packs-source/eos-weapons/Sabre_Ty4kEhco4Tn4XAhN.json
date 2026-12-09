@@ -1,0 +1,52 @@
+{
+  "_id": "Ty4kEhco4Tn4XAhN",
+  "name": "Sabre",
+  "img": "systems/trg-prime/assets/weapons/scimitar.png",
+  "type": "weapon",
+  "system": {
+    "quantity": 1,
+    "weight": 2,
+    "price": 50,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "traits": "Finesse, Mighty +2, Parry",
+    "description": "The sabre is a lightweight, curved sword designed for swift, slashing attacks. Its single-edged blade is ideal for both mounted combat and close duels. A favourite weapon among cavalry units and duellists, it strikes a balance between speed and precision. The sabre's finesse makes it effective for dexterous fighters, while its parrying edge provides some defensive utility in the heat of battle.",
+    "attackBonus": 0,
+    "damage": "1d6",
+    "damageType": "slashing",
+    "baseDamage": 0,
+    "hands": 1,
+    "range": "",
+    "armourRending": 0,
+    "proficiency": "",
+    "fumbleDC": 12,
+    "attackMode": "melee",
+    "rangeIncrement": 0,
+    "group": "Sword",
+    "category": "Martial",
+    "size": "medium",
+    "itemLevel": 0
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!Ty4kEhco4Tn4XAhN"
+}

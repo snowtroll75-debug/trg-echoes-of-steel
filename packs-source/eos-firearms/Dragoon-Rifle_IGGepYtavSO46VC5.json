@@ -1,0 +1,64 @@
+{
+  "_id": "IGGepYtavSO46VC5",
+  "name": "Dragoon Rifle",
+  "img": "systems/trg-prime/assets/weapons/light-crossbow.png",
+  "type": "weapon",
+  "system": {
+    "quantity": 1,
+    "weight": 8,
+    "price": 320,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "traits": "Exotic, AR 2, Ballistic, Range 100, Load 4, Magazine 4",
+    "description": "<p>The Dragoon sits at the intersection of field efficiency and engineering reliability: a four-chamber repeating rifle designed to be serviceable in the field and forgiving enough for mounted use. Its rotating breech cycles sealed cartridges with a lever action that is smooth even in cold or wet conditions, and its stock is shaped to be shouldered quickly in the saddle. Regimental armourers prize the Dragoon because its chamber geometry tolerates marginally imperfect cartridges without catastrophic failure — a crucial feature for long campaigns where supply is uncertain. Its balance makes it adept at both aimed shots and rapid, controlled volleys; squads trained with Dragoons can maintain a steady rate of fire that overwhelms irregular foes.</p>\n<p><em>Load 4, Capacity 4: it fires 4 times before it must be reloaded, for 4 AP (or half, for half the rounds).</em></p>\n<p><em>Loaded with one kind of round and one propellant, chosen as the reload completes; each shot spends one of each.</em></p>\n<p><em>A fumble is rolled on the Firearm Fumble/Misfire table.</em></p>",
+    "attackBonus": 0,
+    "damage": "1d12",
+    "damageType": "piercing",
+    "baseDamage": 0,
+    "hands": 1,
+    "range": "100 ft",
+    "armourRending": 2,
+    "proficiency": "",
+    "fumbleDC": 16,
+    "attackMode": "missile",
+    "rangeIncrement": 100,
+    "group": "Rifle",
+    "category": "Exotic",
+    "size": "large",
+    "itemLevel": 2,
+    "ammunitionFamily": "Rifle",
+    "loaded": false,
+    "magazine": 0,
+    "reloadProgress": 0
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosFirearm": true,
+      "eosCapacity": 4,
+      "eosLoad": 4,
+      "partialReload": true
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.28",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "exportSource": null
+  },
+  "_key": "!items!IGGepYtavSO46VC5"
+}

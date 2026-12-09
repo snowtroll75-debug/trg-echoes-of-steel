@@ -1,0 +1,51 @@
+{
+  "_id": "p9521EMC7OdCXIk2",
+  "name": "Sudden Reposition",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "BAB +6",
+    "active": true,
+    "description": "<p><strong>IRON VEIL DISCIPLE MOVEMENT</strong></p>\n<p><strong>Prerequisites</strong> BAB +6</p>\n<p>When you enter Veil Stance, you may immediately take a Step action for 0 AP. Additionally, when you roll Initiative, you may choose to enter Veil Stance immediately, even if surprised.</p>\n<p><em>Applied automatically: entering Iron Veil arms a 5-foot Step at 0 AP.</em></p>\n<p><em>Offered on screen: as you roll initiative, surprised or not: enter Iron Veil at once.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Iron Veil Disciple, Movement",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosClassFeat": true,
+      "eosArchetypeFeat": true,
+      "eosBlock8b": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!p9521EMC7OdCXIk2"
+}

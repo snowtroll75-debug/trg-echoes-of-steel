@@ -1,0 +1,85 @@
+{
+  "_id": "qSkjazonae9FvVYp",
+  "name": "Flying Blade",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "BAB +3",
+    "active": true,
+    "description": "<p><strong>BRAVO</strong></p>\n<p><strong>Prerequisites</strong> BAB +3</p>\n<p><strong>Requirements</strong> You have at least 1 conviction</p>\n<p>You have learnt to apply your flashy combat techniques to thrown weapons as well as melee. Any benefits that you gain for melee attacks may also be applied when using thrown weapons.</p>\n<p><em>Applied automatically: with at least 1 Conviction, the bonuses your feats and the Bravo's abilities give melee attacks also reach a thrown Strike's attack and damage rolls, and the offers that follow a melee hit follow a thrown one (Graham, 4 December 2026; TRG Prime 3.721.15).</em></p>\n<p><em>By hand: a core feat whose melee rule is written in the system's code, not as a bonus on the roll.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "Bravo",
+    "sourceArchetype": "",
+    "traits": "Bravo",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [
+    {
+      "_id": "F98OBJP6B8hS0dIO",
+      "name": "Flying Blade: thrown",
+      "img": "icons/svg/upgrade.svg",
+      "transfer": true,
+      "disabled": false,
+      "changes": [],
+      "flags": {
+        "trg-prime": {
+          "featPassive": true,
+          "thrownAsMelee": {
+            "label": "Flying Blade",
+            "requiresConviction": true
+          }
+        }
+      },
+      "type": "base",
+      "system": {},
+      "origin": null,
+      "duration": {},
+      "statuses": [],
+      "description": "Your melee benefits apply to thrown Strikes while you have a Conviction point.",
+      "tint": "#ffffff",
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "trg-prime",
+        "systemVersion": "3.721.2",
+        "createdTime": 1789000000000,
+        "modifiedTime": 1789000000000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!items.effects!qSkjazonae9FvVYp.F98OBJP6B8hS0dIO"
+    }
+  ],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosClassFeat": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!qSkjazonae9FvVYp"
+}

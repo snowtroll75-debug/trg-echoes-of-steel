@@ -1,0 +1,44 @@
+{
+  "_id": "wXEo6U282zkyYKNj",
+  "name": "Trick Shot",
+  "img": "icons/svg/aura.svg",
+  "type": "ability",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Racial",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "",
+    "active": true,
+    "description": "<p><strong>Trick Shot</strong> (Flourish, Focus)</p>\n<p>When you make a firearm attack, you may apply one of the following effects to the attack (choose before rolling damage):</p>\n<p><strong>Pin Shot</strong> The target must succeed a Reflex save or become Slowed 1 until the end of their next turn.</p>\n<p><strong>Ricochet</strong> You may make a second attack roll at –4 against another creature within 10 feet of the original target. This second attack deals half damage if it hits.</p>\n<p><strong>Disarming Crack</strong> If the target is wielding a weapon, they must succeed a Fortitude save or become Flat-Footed until the end of their next turn due to the disorienting blast.</p>\n<p>All saving throws are made against your Attack DC.</p>\n<p><em>Offered on screen: after a firearm Strike of yours at a creature, at no AP (Graham, 7 December 2026), while its Focus use is unspent. Declining leaves it for a later Strike.</em></p>\n<p><em>Focus: one use, spent when you apply a Trick Shot and restored by Refocus (the core's rule for a Focus ability with no printed count). Flourish: once a turn.</em></p>\n<p><em>Pin Shot and Disarming Crack are offered when the Strike hits; Ricochet whatever the roll; Smoke Veil and Forceback Shot with Trick Shot Expansion.</em></p>\n<p><em>Ricochet: a second Strike at −4 beside your multiple attack penalty as it stands, at a creature you pick within 10 feet of the first; half damage; it spends no second round.</em></p>\n<p><em>A Partial save is a Failure (the core rule for a result a text does not name).</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "traits": "Flourish, Focus"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosGranted": "Gunslinger",
+      "eosBlock10b": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!wXEo6U282zkyYKNj"
+}

@@ -1,0 +1,51 @@
+{
+  "_id": "RCLnkHfYRiPDXEjc",
+  "name": "Returning Stance",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Dex +4, Returning Strike, BAB +6",
+    "active": true,
+    "description": "<p><strong>HURLING MASTER STANCE</strong></p>\n<p><em>Your mastery of thrown weapons is not just a skill; it is an art form.</em></p>\n<p><strong>Prerequisites</strong> Dex +4, Returning Strike, BAB +6</p>\n<p><strong>Action</strong> 1 AP</p>\n<p>When you enter this stance, all attacks that you make with thrown weapons are treated as if you were using the Returning Strike feat.</p>\n<p><em>Use: 1 AP, enter the stance (the core's stance rules): every thrown Strike within the weapon's first range increment returns to your hand, with no once-a-turn limit (TRG Prime 3.721.22).</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Hurling Master, Stance",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosClassFeat": true,
+      "eosArchetypeFeat": true,
+      "eosBlock8b": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!RCLnkHfYRiPDXEjc"
+}

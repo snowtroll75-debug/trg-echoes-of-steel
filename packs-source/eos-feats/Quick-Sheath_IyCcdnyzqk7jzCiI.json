@@ -1,0 +1,49 @@
+{
+  "_id": "IyCcdnyzqk7jzCiI",
+  "name": "Quick Sheath",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "General",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "",
+    "active": true,
+    "description": "<p><em>With a flick of the wrist, your blade vanishes into its sheath, ready for its next call to action.</em></p>\n<p>Quickly sheath a weapon as a free action once per round.</p>\n<p><em>In Foundry (TRG Prime 3.721.33): in an encounter, the first time each round you put a weapon away from your sheet (Sheathe/Stow), it costs 0 AP.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosBlock": "13"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!IyCcdnyzqk7jzCiI"
+}

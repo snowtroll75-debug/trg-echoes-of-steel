@@ -1,0 +1,108 @@
+{
+  "_id": "vBTl3TVFK89HtyRd",
+  "name": "Armour Lock",
+  "img": "icons/svg/holy-symbol.svg",
+  "type": "spell",
+  "system": {
+    "tradition": "arcane",
+    "category": "save",
+    "level": 0,
+    "ppCost": 4,
+    "castAP": 2,
+    "range": "30 feet",
+    "area": "",
+    "targets": "1 creature wearing medium or heavy armour",
+    "duration": "until the end of the target's next turn",
+    "defence": "Fortitude",
+    "baseDamage": "",
+    "damage": {
+      "formula": "",
+      "type": "",
+      "persistent": ""
+    },
+    "casterLevelMods": [],
+    "effects": [
+      {
+        "kind": "bonus",
+        "target": "targets",
+        "slot": "allSpeeds",
+        "bonusType": "status",
+        "value": -5,
+        "onSave": [
+          "success"
+        ],
+        "duration": "until the end of its next turn"
+      },
+      {
+        "kind": "condition",
+        "target": "targets",
+        "condition": "slowed",
+        "value": 1,
+        "onSave": [
+          "failure"
+        ],
+        "duration": "until the end of its next turn"
+      },
+      {
+        "kind": "condition",
+        "target": "targets",
+        "condition": "slowed",
+        "value": 2,
+        "onSave": [
+          "fumble"
+        ],
+        "duration": "until the end of its next turn"
+      }
+    ],
+    "warps": [
+      {
+        "ppCost": 2,
+        "text": "affect one additional eligible target within range",
+        "mods": {
+          "extraTargets": 1
+        }
+      }
+    ],
+    "apOptions": [],
+    "prepared": false,
+    "sustained": false,
+    "sustainType": "",
+    "areaTargeting": "all",
+    "specialist": false,
+    "specialistClass": "",
+    "innate": false,
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "components": {
+      "somatic": true,
+      "verbal": true,
+      "material": false,
+      "focus": false
+    },
+    "traits": "Alteration, Save",
+    "description": "<p><strong>ARMOUR LOCK</strong> PP 4</p>\n<p><strong>ALTERATION SAVE</strong></p>\n<p><strong>Tradition</strong> arcane</p>\n<p><strong>Cast</strong> 2 AP (somatic, verbal)</p>\n<p><strong>Range</strong> 30 feet; <strong>Targets</strong> 1 creature wearing medium or heavy armour</p>\n<p><strong>Saving Throw</strong> Fortitude</p>\n<p><strong>Duration</strong> until the end of the target's next turn</p>\n<p>You cause the joints and fastenings of the target's armour to stiffen, hampering their movements.</p>\n<p><strong>Critical</strong> The target is unaffected.</p>\n<p><strong>Success</strong> The target takes a --5-foot status penalty to Speed.</p>\n<p><strong>Failure</strong> The target is Slowed 1.</p>\n<p><strong>Fumble</strong> The target is Slowed 2.</p>\n<p><strong>WARPING OPTIONS</strong></p>\n<p><strong>+2 PP:</strong> affect one additional eligible target within range.</p>\n<p><em>In Foundry:</em> a Fortitude save against your spell DC. Success: a −5-foot status penalty to all its Speeds. Failure: Slowed 1. Fumble: Slowed 2. Each ends as the core's own \"until the end of its next turn\" effects do. The cast is refused, with the reason, for a target not wearing medium or heavy armour (an equipped armour item of that category; a shield does not count). The warp adds a target.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosSpell": "armourLock"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!vBTl3TVFK89HtyRd"
+}

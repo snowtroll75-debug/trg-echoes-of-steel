@@ -1,0 +1,51 @@
+{
+  "_id": "yf1rwaKTJT84B6nQ",
+  "name": "Acrobatic Blitz",
+  "img": "icons/svg/book.svg",
+  "type": "ability",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Class",
+    "tier": "",
+    "level": 9,
+    "prerequisites": "Bravo 9th level",
+    "active": true,
+    "description": "<p><strong>ATTACK MOVEMENT</strong></p>\n<p><em>You are a blur of blade and brilliance.</em></p>\n<p><strong>Action</strong> 2 AP</p>\n<p>You cartwheel, flip, and vault through the fray. Move up to your speed and make a single melee attack at any point during this movement. This movement does not provoke attacks of opportunity.</p>\n<p><em>In Foundry:</em> press Use (2 AP, and your Signature Act's use). Your move this turn does not provoke attacks of opportunity; move your token up to your Speed and make one melee Strike at any point. 1 AP is charged when you press Use and the Strike charges its own, 2 in all.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "Bravo",
+    "traits": "Attack, Movement",
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "classAbility": {
+        "class": "Bravo",
+        "level": 9
+      },
+      "eosSignatureActOf": "Acrobatic Blitz",
+      "eosAutomation": "signatureActUse"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!yf1rwaKTJT84B6nQ"
+}

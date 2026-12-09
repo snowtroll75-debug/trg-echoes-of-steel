@@ -1,0 +1,55 @@
+{
+  "_id": "lZFA3leyhfbrpwRB",
+  "name": "Refined Propellant (20)",
+  "type": "ammunition",
+  "img": "icons/svg/item-bag.svg",
+  "system": {
+    "quantity": 20,
+    "weight": 1,
+    "price": 6,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "traits": "",
+    "description": "<p>A superior grade of alchemical propellant prized for its consistency and reliability. Professional marksmen and experienced gunsmiths favour its use when the reliability of their weapon is of particular importance. When using refined propellant, reduce the Fumble DC of the firearm by 2 (minimum 4).</p>\n<p><em>Applied automatically while it is the propellant loaded: Fumble DC −2 (minimum 4).</em></p>\n<p><em>One charge is spent with every shot. Chosen when the firearm is loaded.</em></p>",
+    "damage": "",
+    "armourRending": 0,
+    "compatibleWeaponGroup": "Firearm Propellant",
+    "itemLevel": 0,
+    "damageTypeOverride": "",
+    "rangeIncrementBonus": 0,
+    "damageModifier": 0,
+    "extraDamage": "",
+    "extraDamageType": "",
+    "splashDamage": 0,
+    "allowsSubdual": false,
+    "batchSize": 20
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "noRecovery": true,
+      "eosPropellant": "refined"
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.28",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "exportSource": null
+  },
+  "_key": "!items!lZFA3leyhfbrpwRB"
+}

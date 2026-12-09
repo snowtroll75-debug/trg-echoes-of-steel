@@ -1,0 +1,49 @@
+{
+  "_id": "GDwfiHtnwQ89Ci5f",
+  "name": "Graceful",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "General",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Acrobatics 15 ranks",
+    "active": true,
+    "description": "<p><strong>CHANCE</strong></p>\n<p><em>Your movements are a blur, a fluid dance that dazzles and confounds your foes, turning the battlefield into your stage.</em></p>\n<p><strong>Prerequisites</strong> Acrobatics 15 ranks</p>\n<p>When performing an Acrobatics check, once per turn, you can reroll any dice roll of 10 or less as long as the check is not a fumble or blunder.</p>\n<p><em>In Foundry: once a turn, after an Acrobatics check with a DC whose d20 shows 10 or less and is neither a Fumble nor a Blunder, you are offered the reroll; the second roll stands (R1, R2).</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Chance",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosBlock": "13"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!GDwfiHtnwQ89Ci5f"
+}

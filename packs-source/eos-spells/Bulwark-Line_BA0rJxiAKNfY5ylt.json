@@ -1,0 +1,98 @@
+{
+  "_id": "BA0rJxiAKNfY5ylt",
+  "name": "Bulwark Line",
+  "img": "icons/svg/holy-symbol.svg",
+  "type": "spell",
+  "system": {
+    "tradition": "arcane, divinity",
+    "category": "utility",
+    "level": 0,
+    "ppCost": 6,
+    "castAP": 2,
+    "range": "60 feet",
+    "area": "20-foot-long, 5-foot-high wall",
+    "targets": "",
+    "duration": "1 minute (D)",
+    "defence": "",
+    "baseDamage": "",
+    "damage": {
+      "formula": "",
+      "type": "",
+      "persistent": ""
+    },
+    "casterLevelMods": [],
+    "effects": [
+      {
+        "kind": "wall",
+        "target": "area",
+        "length": 20,
+        "height": 5,
+        "snap": "centre",
+        "unobstructed": true
+      },
+      {
+        "kind": "note",
+        "text": "Physical ranged attacks crossing the barrier: lesser cover (+2 DB), or standard cover (+4 DB) for a target that already has lesser cover. Asked of the attacker on each missile or thrown weapon Strike. Nothing against melee attacks, spell attacks or area effects."
+      }
+    ],
+    "warps": [
+      {
+        "ppCost": 2,
+        "text": "increase the length of the wall by 10 feet",
+        "mods": {
+          "wallLength": 10
+        }
+      },
+      {
+        "ppCost": 4,
+        "text": "increase the duration to 10 minutes (select once)",
+        "mods": {
+          "durationText": "10 minutes",
+          "once": true
+        },
+        "maxTimes": 1
+      }
+    ],
+    "apOptions": [],
+    "prepared": false,
+    "sustained": false,
+    "sustainType": "",
+    "areaTargeting": "all",
+    "specialist": false,
+    "specialistClass": "",
+    "innate": false,
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "components": {
+      "somatic": true,
+      "verbal": true,
+      "material": false,
+      "focus": false
+    },
+    "traits": "Utility, Warding",
+    "description": "<p><strong>BULWARK LINE</strong> PP 6</p>\n<p><strong>UTILITY WARDING</strong></p>\n<p><strong>Tradition</strong> arcane, divinity</p>\n<p><strong>Cast</strong> 2 AP (somatic, verbal)</p>\n<p><strong>Range</strong> 60 feet; <strong>Area</strong> 20-foot-long, 5-foot-high wall</p>\n<p><strong>Duration</strong> 1 minute (D)</p>\n<p>A translucent barrier rises along an unoccupied straight line on the ground. Creatures may move and see through it normally. Physical ranged attacks crossing the barrier grant their targets lesser cover (+2 DB), or standard cover (+4 DB) if the target already has lesser cover from another source. The wall provides no protection against melee attacks, spell attacks or area effects. Multiple Bulwark Lines cannot increase the cover granted by this spell.</p>\n<p><strong>WARPING OPTIONS</strong></p>\n<p><strong>+2 PP:</strong> increase the length of the wall by 10 feet.</p>\n<p><strong>+4 PP:</strong> increase the duration to 10 minutes (select once).</p>\n<p><em>In Foundry:</em> you place the wall on the scene as the core's walls are placed; it blocks neither movement nor sight, and is removed when the spell ends. It must rise along an unoccupied line. While a Bulwark Line stands, whoever makes a missile or thrown weapon Strike is asked whether the attack crosses it: yes is −2 on that attack roll, which is the lesser cover (+2 DB), or the step from lesser to standard cover (+4 DB) for a target that already has lesser cover. Not asked of melee Strikes, spell attacks or areas. One question however many Bulwark Lines stand.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosSpell": "bulwarkLine"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!BA0rJxiAKNfY5ylt"
+}

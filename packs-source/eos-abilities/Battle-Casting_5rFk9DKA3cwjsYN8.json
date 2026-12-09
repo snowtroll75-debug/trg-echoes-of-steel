@@ -1,0 +1,59 @@
+{
+  "_id": "5rFk9DKA3cwjsYN8",
+  "name": "Battle Casting",
+  "img": "icons/svg/book.svg",
+  "type": "ability",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Class",
+    "tier": "",
+    "level": 1,
+    "prerequisites": "Warmage 1st level",
+    "active": true,
+    "description": "<p>You learned to cast magic in the same environment in which you learned to fight—in armour, under pressure, and with somebody trying to put a weapon through you. For the purposes of casting your Warmage spells, light and medium armour are not considered prohibited armour for arcane spellcasting.</p>\n<p>Heavy armour remains prohibited and applies the normal penalties unless another ability or feat states otherwise.</p>\n<p>Furthermore, while wielding your Arcane Armament, when you use Defensive Casting, the Spell Casting DC is increased by only +2 instead of becoming Very Hard (+5).</p>\n<p>This ability only applies to spells cast through your Warmage class.</p>\n<p><em>In Foundry:</em> applied by the system for spells cast through your Warmage class (your repertoire and your Warmage specialist spells, including one learnt through the Specialist Spell feat; ruled 4 December 2026): light and medium armour do not raise the casting DC, and the cast card says so. With your Arcane Armament in hand, ticking Defensive Casting costs DC +2 instead of +5.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "Warmage",
+    "traits": "",
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "classAbility": {
+        "class": "Warmage",
+        "level": 1
+      },
+      "classCasting": {
+        "class": "Warmage",
+        "label": "Battle Casting",
+        "armourAllowed": [
+          "light",
+          "medium"
+        ],
+        "defensiveDcAdd": 2,
+        "defensiveNeedsFocus": true
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!5rFk9DKA3cwjsYN8"
+}

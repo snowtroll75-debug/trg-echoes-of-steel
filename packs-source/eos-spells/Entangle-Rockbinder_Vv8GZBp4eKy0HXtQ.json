@@ -1,0 +1,83 @@
+{
+  "_id": "Vv8GZBp4eKy0HXtQ",
+  "name": "Entangle (Rockbinder)",
+  "img": "systems/trg-prime/assets/spells/alteration.svg",
+  "type": "spell",
+  "system": {
+    "tradition": "verdant",
+    "category": "utility",
+    "level": 0,
+    "ppCost": 4,
+    "castAP": 2,
+    "range": "120 feet",
+    "area": "all squares in a 20-foot-radius burst",
+    "targets": "",
+    "duration": "1 minute",
+    "defence": "",
+    "baseDamage": "",
+    "damage": {
+      "formula": "",
+      "type": "",
+      "persistent": ""
+    },
+    "casterLevelMods": [],
+    "effects": [
+      {
+        "kind": "difficultTerrain",
+        "label": "Entangle",
+        "target": "area"
+      },
+      {
+        "kind": "note",
+        "text": "Each round a creature STARTS its turn in the area it attempts an Escape check at the spell's DC: on a failure a -10-foot circumstance penalty to its Speeds until it leaves, and on a critical failure it is also immobilised for 1 round. Creatures may Escape at the same DC to remove these. Rolled by hand — the per-turn clock takes a Fortitude, Reflex or Will save, and this is a skill check."
+      },
+      {
+        "kind": "note",
+        "text": "Rockbinder: grasping stones and earth, not plants. It affects only creatures touching the ground."
+      }
+    ],
+    "warps": [],
+    "apOptions": [],
+    "prepared": false,
+    "sustained": false,
+    "sustainType": "",
+    "areaTargeting": "all",
+    "specialist": false,
+    "specialistClass": "",
+    "innate": false,
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "components": {
+      "somatic": true,
+      "verbal": true,
+      "material": false,
+      "focus": false
+    },
+    "traits": "Alteration, Earth",
+    "description": "Plants in the area entangle creatures. The area counts as difficult terrain. Each round that a creature starts its turn in the area; it must attempt an Escape Check at the spells DC. On a failure, it takes a –10-foot circumstance penalty to its Speeds until it leaves the area, and on a critical failure, it is also immobilized for 1 round. Creatures can attempt to Escape at entangles DC to remove these effects.\n<p><em>Rockbinder: \"it only affects creatures that are touching the ground, and the effect resembles grasping stones and earth.\"</em></p>\n<p><em>The core's Entangle, copied for Rockbinder and granted only by it.</em></p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosVariantOf": "Entangle",
+      "eosVariantFor": "Rockbinder"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!Vv8GZBp4eKy0HXtQ"
+}

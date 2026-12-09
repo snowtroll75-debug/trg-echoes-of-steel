@@ -1,0 +1,49 @@
+{
+  "_id": "aPm045Vz13KrlM8Q",
+  "name": "False Centre",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "General",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Deception & Stealth 4 ranks",
+    "active": true,
+    "description": "<p><em>Every warrior has a rhythm. You? You have a lie. With your breath steady and presence unreadable, you bait your foes into striking where your centre never was.</em></p>\n<p><strong>Prerequisites</strong> Deception & Stealth 4 ranks</p>\n<p>When you roll Initiative, choose one creature that can see you and attempt a Deception or Stealth check vs. their Will DC with the following results:</p>\n<p><strong>Critical</strong> The target is Flat-Footed to you until the end of your first turn and cannot use reactions triggered by your movement.</p>\n<p><strong>Success</strong> The target is Flat-Footed to you until the end of your first turn.</p>\n<p><strong>Fumble</strong> You take --1 DB against the target until the end of their next turn.</p>\n<p><em>In Foundry: as you roll initiative you are asked to choose a creature and Deception or Stealth, rolled against its Will DC.</em></p>\n<p><em>Critical (or Heroic) and Success: it is Flat-Footed until the end of your first turn in the encounter (R11, R12); on a Critical the card says it cannot use reactions your movement triggers (R10). Fumble (or Blunder): −1 DB against its attacks until the end of its next turn.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosBlock": "13"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!aPm045Vz13KrlM8Q"
+}

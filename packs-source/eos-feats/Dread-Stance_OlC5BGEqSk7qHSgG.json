@@ -1,0 +1,49 @@
+{
+  "_id": "OlC5BGEqSk7qHSgG",
+  "name": "Dread Stance",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Intimidate 4 ranks",
+    "active": true,
+    "description": "<p><strong>OPEN STANCE WARLORD</strong></p>\n<p><strong>Prerequisites</strong> Intimidate 4 ranks</p>\n<p>You encourage all allies within the range of your Commanding Presence to strike fear into their foes with vicious attacks. When you enter this stance, attempt a level based Demoralise (Intimidate) check. The effect depends on the result of your check:</p>\n<p><strong>Critical</strong> All attacks made by your affected allies gain the Deadly quality Furthermore, any affected ally that inflicts a critical injury with a severity off serious or higher causes their target to become frightened 5 or frightened 10 on a deadly.</p>\n<p><strong>Success</strong> Any affected ally that inflicts a critical injury with a severity off serious or higher causes their target to become frightened 5 or frightened 10 on a deadly.</p>\n<p><strong>Failure</strong> You fail to enter the stance.</p>\n<p><strong>Fumble</strong> You fail to enter the stance and can't take this action again for 1 minute.</p>\n<p><em>Use: enter the stance with a level-based Demoralise. Critical: your allies within Commanding Presence's range have the Deadly trait, and a Serious or Deadly injury they inflict Frightens its target 5 (10 on a Deadly); Success: the frightening only; Failure: no stance; Fumble: and not again for a minute.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "Warlord",
+    "sourceArchetype": "",
+    "traits": "Open, Stance, Warlord",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosClassFeat": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!OlC5BGEqSk7qHSgG"
+}

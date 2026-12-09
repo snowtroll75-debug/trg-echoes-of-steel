@@ -1,0 +1,56 @@
+{
+  "_id": "oTSG5hfiffjaoiWE",
+  "name": "Drakthar",
+  "img": "systems/trg-prime/assets/armour/full-platemail.png",
+  "type": "armour",
+  "system": {
+    "quantity": 1,
+    "weight": 55,
+    "price": 780,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 100,
+      "max": 100
+    },
+    "traits": "Drazhkarin, Full, Metal, Rigid, Insulated",
+    "description": "Drakthar is a suit of plate born of fire and storm, hammered in ash-choked forges and etched with grooves that channel both strike and surge. The blackened iron absorbs light and hums with a faint resonance when struck, as if the armour itself remembers the thunder that birthed it. Worn by the iron legions of the Drazhkarin elite, Drakthar is less a defence than a declaration---a walking bastion of dominance and inevitability, a fortress built to stride through fire and lightning alike.\n\nInsulated: +1 DR against electricity damage.",
+    "category": "Heavy",
+    "material": "Metal",
+    "isHelmet": false,
+    "dr": 7,
+    "hardness": 0,
+    "penalty": -6,
+    "proficiency": "",
+    "maxDexBonus": 2,
+    "speedPenalty": -10,
+    "itemLevel": 4,
+    "coversTorso": true,
+    "coversArms": true,
+    "coversLegs": true
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "drByType": {
+        "electricity": 1
+      }
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.26",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!oTSG5hfiffjaoiWE"
+}

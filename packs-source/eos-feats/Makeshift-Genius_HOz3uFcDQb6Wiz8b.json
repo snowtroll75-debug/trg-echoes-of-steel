@@ -1,0 +1,49 @@
+{
+  "_id": "HOz3uFcDQb6Wiz8b",
+  "name": "Makeshift Genius",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Racial",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Level 5, Crafting 4 ranks",
+    "active": true,
+    "description": "<p><strong>GNOME MANIPULATE</strong></p>\n<p><em>Why insist upon the correct tool when a serviceable alternative is lying nearby?</em></p>\n<p><strong>Prerequisites</strong> Level 5, Crafting 4 ranks</p>\n<p><strong>Action</strong> 2 AP; <strong>Requirements</strong> You have suitable mundane materials within reach.</p>\n<p>Attempt a Crafting check against the normal DC for the task to improvise a simple, nonmagical tool with the following results:</p>\n<p><strong>Critical</strong> The tool functions for 10 minutes.</p>\n<p><strong>Success</strong> The tool functions for a single skill action.</p>\n<p><strong>Partial</strong> The tool functions for one skill action, but the associated check takes a −2 circumstance penalty.</p>\n<p><strong>Failure</strong> No functional tool is produced.</p>\n<p><strong>Fumble</strong> The improvised materials are broken or rendered unusable.</p>\n<p>This feat cannot reproduce magical tools, specialist alchemical apparatus, complex machinery or objects whose construction requires substantial resources. An improvised tool never grants an item bonus unless the equipment rules expressly provide one.</p>\n<p><em>Use (2 AP): a Crafting check against the DC the GM sets; the card gives the printed result. The tool itself is the GM's.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "Gnome",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Manipulate",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosRacialFeat": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!HOz3uFcDQb6Wiz8b"
+}

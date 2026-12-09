@@ -1,0 +1,52 @@
+{
+  "_id": "jcamuFS1UaifVICX",
+  "name": "Vorath",
+  "img": "systems/trg-prime/assets/weapons/greataxe.png",
+  "type": "weapon",
+  "system": {
+    "quantity": 1,
+    "weight": 10,
+    "price": 80,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "traits": "Exotic, Minoth, Mighty +2, Versatile B, Brutal",
+    "description": "Carved from the horn and fossilised bone of their sacred cliff-faces, reinforced with iron rivets, the Vorath is both tool and weapon. Its heavy, crescent head is capable of splitting shields or skulls in equal measure, and each axe is etched with ancestral markings. To the Minoth, wielding a Vorath Horn-Axe is both a rite of honour and a tie to the battles of their forebears.",
+    "attackBonus": 0,
+    "damage": "1d10",
+    "damageType": "slashing",
+    "baseDamage": 0,
+    "hands": 1,
+    "range": "",
+    "armourRending": 0,
+    "proficiency": "",
+    "fumbleDC": 14,
+    "attackMode": "melee",
+    "rangeIncrement": 0,
+    "group": "Axe",
+    "category": "Exotic",
+    "size": "medium",
+    "itemLevel": 1
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!jcamuFS1UaifVICX"
+}

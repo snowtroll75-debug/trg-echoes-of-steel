@@ -1,0 +1,49 @@
+{
+  "_id": "FgiiwkZoaluJYvqy",
+  "name": "Indomitable Leader",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "General",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Diplomacy 10 ranks, Leadership",
+    "active": true,
+    "description": "<p><strong>CONVICTION</strong></p>\n<p><em>Your presence on the battlefield is a bulwark against fear, your sheer willpower steadying the hearts of those who fight beside you.</em></p>\n<p><strong>Prerequisites</strong> Diplomacy 10 ranks, Leadership.</p>\n<p>After your unit has made a morale check, you may expend a conviction point to increase the level of success by one step.</p>\n<p><em>On the unit sheet: after the unit you command makes a Morale check, you are asked whether to spend a conviction point to raise its result one step.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Conviction",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosMassCombat": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!FgiiwkZoaluJYvqy"
+}

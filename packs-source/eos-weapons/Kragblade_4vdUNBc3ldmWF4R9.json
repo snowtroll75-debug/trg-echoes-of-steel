@@ -1,0 +1,52 @@
+{
+  "_id": "4vdUNBc3ldmWF4R9",
+  "name": "Kragblade",
+  "img": "systems/trg-prime/assets/weapons/broadsword.png",
+  "type": "weapon",
+  "system": {
+    "quantity": 1,
+    "weight": 5,
+    "price": 90,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "traits": "Exotic, Sundrathar, AR 2, Mighty +2",
+    "description": "Forged from the stones and sands of the Sundrathar deserts, the Kragblade is a symbol of endurance and strength. Its broad, heavy blade is designed to cleave through multiple opponents, making it a formidable weapon in the open desert where warriors face overwhelming odds. The Kragblade is known for its durability, able to withstand the harshest conditions without losing its edge. Warriors who wield this blade are seen as the ultimate survivors, capable of thriving in the most inhospitable environments. The blade's rough, stone-like texture is a reminder of the desert itself---unyielding, dangerous, and eternal.",
+    "attackBonus": 0,
+    "damage": "1d10",
+    "damageType": "slashing",
+    "baseDamage": 0,
+    "hands": 1,
+    "range": "",
+    "armourRending": 2,
+    "proficiency": "",
+    "fumbleDC": 10,
+    "attackMode": "melee",
+    "rangeIncrement": 0,
+    "group": "Sword",
+    "category": "Exotic",
+    "size": "medium",
+    "itemLevel": 1
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!4vdUNBc3ldmWF4R9"
+}

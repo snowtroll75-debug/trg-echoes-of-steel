@@ -1,0 +1,97 @@
+{
+  "_id": "IokDOtPc7CaiErvy",
+  "name": "Highland Raider",
+  "img": "icons/svg/book.svg",
+  "type": "background",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Background",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "",
+    "active": true,
+    "description": "<p>Born in the rugged highlands, you are a master of mountain ambushes and guerrilla warfare. Your people have long defended their land from invaders, using the terrain to their advantage. Your heart beats with the pulse of the wild, and your cries echo across valleys.</p>\n<p><strong>BONUS FEAT</strong></p>\n<p>Ambush Mastery</p>\n<p><strong>SKILL BONUSES</strong></p>\n<p>Climbing, Stealth, Survival</p>\n<p><strong>SPECIALIST SKILL</strong></p>\n<p>Mountain Warfare</p>\n<p><em>Granted when the background is added: the Ambush Mastery feat, +1 class bonus to Climbing, Stealth, Survival, the Mountain Warfare specialist skill, and a wealth modifier of -1 (Chapter 6).</em></p>",
+    "grantedFeats": "Ambush Mastery",
+    "grantedSpells": "",
+    "skillBonuses": "Climbing, Stealth, Survival",
+    "specialistSkill": "Mountain Warfare",
+    "special": "",
+    "coreLanguages": "",
+    "additionalLanguages": "",
+    "languageChoices": "",
+    "wealth": "-1"
+  },
+  "effects": [
+    {
+      "_id": "KLniVRdAietLpGwS",
+      "name": "Highland Raider: skill bonuses",
+      "img": "icons/svg/upgrade.svg",
+      "transfer": true,
+      "disabled": false,
+      "changes": [
+        {
+          "key": "system.skills.climbing.class",
+          "mode": 0,
+          "value": "1",
+          "priority": 20
+        },
+        {
+          "key": "system.skills.stealth.class",
+          "mode": 0,
+          "value": "1",
+          "priority": 20
+        },
+        {
+          "key": "system.skills.survival.class",
+          "mode": 0,
+          "value": "1",
+          "priority": 20
+        }
+      ],
+      "flags": {
+        "trg-prime": {
+          "featPassive": true
+        }
+      },
+      "type": "base",
+      "system": {},
+      "origin": null,
+      "duration": {},
+      "statuses": [],
+      "description": "+1 class bonus to Climbing, Stealth, Survival.",
+      "tint": "#ffffff",
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "trg-prime",
+        "systemVersion": "3.721.2",
+        "createdTime": 1789000000000,
+        "modifiedTime": 1789000000000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!items.effects!IokDOtPc7CaiErvy.KLniVRdAietLpGwS"
+    }
+  ],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "grantedSpecialistSkills": "Mountain Warfare"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!IokDOtPc7CaiErvy"
+}

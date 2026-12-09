@@ -1,0 +1,50 @@
+{
+  "_id": "PnmL5oqNwpaov3XK",
+  "name": "Adagio",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Archetype",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Dex +2, Acrobatics 2 ranks, Perform 2 ranks",
+    "active": true,
+    "description": "<p><strong>EXPERT MARTIAL</strong></p>\n<p><em>Not content with crude strikes or rigid formations, you've studied the art of combat as theatre. You've watched Bravos leap, flourish, and strike with uncanny grace and now you mimic their daring style. While you're no duelling master yet, you've begun to turn battle into performance.</em></p>\n<p><strong>Prerequisites</strong> Dex 2+, Acrobatics 2 ranks, Perform 2 ranks</p>\n<p>You may select any one Bravo Signature Act and gain it as an ability with the focus trait. You may refocus this act using any of the methods available to the Bravo class (including using perform instead of mental focus). Furthermore, you may select either Acrobatics, Artistry, Diplomacy or Perform as a class skill.</p>\n<p>Finally, you may also learn feats which have the Bravo (Martial) trait.</p>\n<p><strong>Progression Requirements</strong> Perform +10 ranks</p>\n<p><em>Use: choose one Bravo Signature Act (kept) and your class skill. You gain the act, the Signature Act's one Focus use and Battle Performer (Refocus with Perform); the Bravo's 0 AP methods refocus it as they do a Bravo's.</em></p>\n<p><em>Applied automatically: Bravo (Martial) feats are open to you.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Expert, Martial",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": "",
+    "progressionRequirements": "Perform +10 ranks"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosArchetype": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!PnmL5oqNwpaov3XK"
+}

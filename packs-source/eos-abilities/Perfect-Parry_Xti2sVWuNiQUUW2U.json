@@ -1,0 +1,51 @@
+{
+  "_id": "Xti2sVWuNiQUUW2U",
+  "name": "Perfect Parry",
+  "img": "icons/svg/book.svg",
+  "type": "ability",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Class",
+    "tier": "",
+    "level": 17,
+    "prerequisites": "Bravo 17th level",
+    "active": true,
+    "description": "<p><strong>ATTACK MOVEMENT</strong></p>\n<p><em>Not even fate lays a finger on you.</em></p>\n<p><strong>Action</strong> R; <strong>Trigger</strong> A melee attack hits you.</p>\n<p>You are untouchable in your element. Use this act to automatically negate one melee attack made against you. This act may only be used once per minute.</p>\n<p><em>In Foundry:</em> offered when a melee attack hits you, before its damage, once a minute. It spends your reaction and your Signature Act's use, and the attack misses: no damage and no critical.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "Bravo",
+    "traits": "Attack, Movement",
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "classAbility": {
+        "class": "Bravo",
+        "level": 17
+      },
+      "eosSignatureActOf": "Perfect Parry",
+      "eosAutomation": "signatureActUse"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!Xti2sVWuNiQUUW2U"
+}

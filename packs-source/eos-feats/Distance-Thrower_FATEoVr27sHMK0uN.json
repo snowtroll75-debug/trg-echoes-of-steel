@@ -1,0 +1,49 @@
+{
+  "_id": "FATEoVr27sHMK0uN",
+  "name": "Distance Thrower",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Str 1",
+    "active": true,
+    "description": "<p><strong>EXPERT MARTIAL</strong></p>\n<p><em>You possess exceptional accuracy when it comes to hurling weapons over extended distances.</em></p>\n<p><strong>Prerequisites</strong> Str 1</p>\n<p>When making a thrown weapon attack, reduce the range increment penalty by half. Normally, a thrown weapon attack takes a −4 penalty for each range increment beyond the first. With this feat, that penalty is reduced to −2 per range increment beyond the first.</p>\n<p><em>Applied automatically: a thrown Strike's range penalty is −2 per increment beyond the first (TRG Prime 3.721.14).</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Expert, Martial",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosClassFeat": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!FATEoVr27sHMK0uN"
+}

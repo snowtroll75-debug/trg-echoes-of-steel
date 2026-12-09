@@ -1,0 +1,63 @@
+{
+  "_id": "Vy9m5UHM8L3fKKbb",
+  "name": "Thurnock Rifle",
+  "img": "systems/trg-prime/assets/weapons/light-crossbow.png",
+  "type": "weapon",
+  "system": {
+    "quantity": 1,
+    "weight": 10,
+    "price": 450,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "traits": "Exotic, AR 1, Ballistic, Deadly, Penetrating, Range 150, Load 3",
+    "description": "<p>A heavy, single-chamber precision rifle, the Thurnock is the sort of weapon that demands planning and patience rather than speed. Its barrel is long and heavily bedded in a rigid stock, its chambered ammunition seated individually and hand-checked to ensure the perfect bore-to-projectile fit; every component is balanced to reduce harmonic vibration and improve repeatable accuracy. The Thurnock's recoil is considerable, tempered only by its mass and the way the stock locks to the shooter's shoulder; treating it as a single-shot tool, marksmen will take a measured breath, settle the limbs, and deliver slow, devastating fire that can breach light armour or collapse a creature's structural integrity.</p>\n<p><em>Load 3, Capacity 1: reloaded for 3 AP after every shot.</em></p>\n<p><em>Loaded with one kind of round and one propellant, chosen as the reload completes; each shot spends one of each.</em></p>\n<p><em>A fumble is rolled on the Firearm Fumble/Misfire table.</em></p>",
+    "attackBonus": 0,
+    "damage": "1d12",
+    "damageType": "piercing",
+    "baseDamage": 0,
+    "hands": 1,
+    "range": "150 ft",
+    "armourRending": 1,
+    "proficiency": "",
+    "fumbleDC": 18,
+    "attackMode": "missile",
+    "rangeIncrement": 150,
+    "group": "Rifle",
+    "category": "Exotic",
+    "size": "large",
+    "itemLevel": 3,
+    "ammunitionFamily": "Rifle",
+    "loaded": false,
+    "magazine": 0,
+    "reloadProgress": 0
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosFirearm": true,
+      "eosCapacity": 1,
+      "eosLoad": 3
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.28",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "exportSource": null
+  },
+  "_key": "!items!Vy9m5UHM8L3fKKbb"
+}

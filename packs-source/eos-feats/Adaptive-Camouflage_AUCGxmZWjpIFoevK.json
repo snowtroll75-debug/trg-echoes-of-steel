@@ -1,0 +1,67 @@
+{
+  "_id": "AUCGxmZWjpIFoevK",
+  "name": "Adaptive Camouflage",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Racial",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Phantomline heritage",
+    "active": true,
+    "description": "<p><strong>KYRAXI</strong></p>\n<p><em>A shimmer, a breath, a glitch in the edge of sight—then silence.</em></p>\n<p><strong>Prerequisites</strong> Phantomline heritage</p>\n<p>When benefiting from concealment, your racial bonus to Stealth checks increases to +4.</p>\n<p><em>Offered as a tick box on Stealth: +2 more racial while you have concealment (your Phantomline +2 becomes +4).</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "Kyraxi",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosRacialFeat": true,
+      "conditionals": [
+        {
+          "kind": "modifier",
+          "label": "Adaptive Camouflage",
+          "scope": "You are benefiting from concealment",
+          "auto": false,
+          "when": {
+            "checkTypes": [
+              "skill"
+            ],
+            "subjects": [
+              "stealth"
+            ]
+          },
+          "value": 2,
+          "type": "race"
+        }
+      ]
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!AUCGxmZWjpIFoevK"
+}

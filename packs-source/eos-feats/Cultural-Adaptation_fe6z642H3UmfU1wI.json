@@ -1,0 +1,67 @@
+{
+  "_id": "fe6z642H3UmfU1wI",
+  "name": "Cultural Adaptation",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "General",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Culture 1 rank",
+    "active": true,
+    "description": "<p><em>You have a keen eye for social cues, customs, and traditions, enabling you to adapt swiftly to diverse cultures and societies.</em></p>\n<p><strong>Prerequisites</strong> Culture 1 rank.</p>\n<p>You gain a +2-circumstance bonus to all Culture checks made to recall knowledge or understand customs, traditions, or social norms of a culture or society with which you are not familiar. Furthermore, you may spend 10 minutes observing the behaviour and interactions within a new culture or society. After this observation period, you gain a +2-circumstance bonus to all social skill checks (Deception, Diplomacy, Intimidate, or Perform) made when interacting with members of that culture or society</p>\n<p><em>In Foundry: a tick box on Culture checks for an unfamiliar culture.</em></p>\n<p><em>Use: after 10 minutes observing a new culture, name it; +2 circumstance tick boxes on Deception, Diplomacy, Intimidate and Perform with its members, until you remove the effect (R9).</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosBlock": "13",
+      "conditionals": [
+        {
+          "kind": "modifier",
+          "label": "Cultural Adaptation",
+          "scope": "Culture checks to recall knowledge or understand customs of a culture you are not familiar with",
+          "auto": false,
+          "when": {
+            "checkTypes": [
+              "skill"
+            ],
+            "subjects": [
+              "culture"
+            ]
+          },
+          "value": 2,
+          "type": "circumstance"
+        }
+      ]
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!fe6z642H3UmfU1wI"
+}

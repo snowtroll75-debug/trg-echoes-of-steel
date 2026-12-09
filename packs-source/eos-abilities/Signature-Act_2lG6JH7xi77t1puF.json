@@ -1,0 +1,51 @@
+{
+  "_id": "2lG6JH7xi77t1puF",
+  "name": "Signature Act",
+  "img": "icons/svg/book.svg",
+  "type": "ability",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Class",
+    "tier": "",
+    "level": 1,
+    "prerequisites": "Bravo 1st level",
+    "active": true,
+    "description": "<p><strong>FOCUS</strong></p>\n<p>As a Bravo, you possess a unique set of dynamic manoeuvres known as Signature Acts, flourishes of movement, defiance, or daring strikes that define your dramatic fighting style. You may use any Signature Act that you meet the level requirement of but must Refocus before using another.</p>\n<p>Due to your elaborate and sometimes lucky way of life, you refocus in a number of different ways (rather than using the Mental Focus skill). The first, is by using the Battle Performer class ability below. Additionally, you may Refocus as a 0 AP action in one of the following ways:</p>\n<p>Critical Hit: Each time you inflict a critical hit with a minimum severity of serious using an Agile or Finesse weapon. If the target is helpless, unaware or a creature that is 3 or more levels lower than you, then this method is unavailable.</p>\n<p>Killing Blow: You kill or disable a creature with an Agile or Finesse weapon. If the target is helpless, unaware or a creature that is 3 or more levels lower than you, then this method is unavailable.</p>\n<p>Bravado: You achieve a critical result on a specific action which is deemed by the GM to have a certain level of bravado.</p>\n<p><em>In Foundry:</em> this ability holds the one Focus use every Signature Act spends (ruled 3 December 2026: one act of any kind, reactions included, then Refocus). The Mental Focus Refocus action does not restore it. It is restored by Battle Performer (Perform), and at 0 AP by Critical Hit and Killing Blow, which are offered on screen when they happen. \"3 or more levels lower\" is read by Effective Level, and \"disable\" as 0 Hit Points, unconscious or dead. For Bravado press Use here: the GM is asked to confirm it.</p>",
+    "usesPerDay": "1",
+    "bonusUses": 0,
+    "usesValue": 1,
+    "sourceRace": "",
+    "sourceClass": "Bravo",
+    "traits": "",
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "classAbility": {
+        "class": "Bravo",
+        "level": 1
+      },
+      "eosSignatureAct": true,
+      "eosAutomation": "signatureAct"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!2lG6JH7xi77t1puF"
+}

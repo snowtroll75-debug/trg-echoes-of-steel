@@ -1,0 +1,88 @@
+{
+  "_id": "gyzjr3Uiw6CLnrLi",
+  "name": "Hurling Master",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Archetype",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "BAB +2, Weapon Focus (thrown weapon)",
+    "active": true,
+    "description": "<p><strong>EXPERT MARTIAL</strong></p>\n<p><em>In the realm of warriors, there exists a select few whose expertise in the art of throwing weapons transcends mere skill, it becomes an awe-inspiring display of mastery. You are such an individual.</em></p>\n<p><strong>Prerequisites</strong> BAB +2, Weapon Focus (thrown weapon)</p>\n<p>You gain a +1-class bonus to all attack rolls made with any kind of thrown weapon. Furthermore, when throwing a weapon into melee, you ignore the +4 standard cover bonus that each target gains. Finally, all thrown weapons in your hands inflict an additional 1 base damage.</p>\n<p><strong>Progression Requirements</strong> BAB +8</p>\n<p><em>Prerequisites read as \"BAB +2, Weapon Focus (thrown weapon)\". Weapon Focus in a weapon group that has thrown weapons, checked by the module.</em></p>\n<p><em>Applied automatically: thrown Strikes: +1 class to the attack roll and +1 damage; the +4 cover for throwing into melee is ignored (TRG Prime 3.721.20).</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Expert, Martial",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": "",
+    "progressionRequirements": "BAB +8"
+  },
+  "effects": [
+    {
+      "_id": "tQ9zwIFr7wo35EvX",
+      "name": "Hurling Master: thrown weapons",
+      "img": "icons/svg/upgrade.svg",
+      "transfer": true,
+      "disabled": false,
+      "changes": [],
+      "flags": {
+        "trg-prime": {
+          "featPassive": true,
+          "intoMeleeCoverWaived": {
+            "kinds": [
+              "thrown"
+            ],
+            "label": "Hurling Master"
+          }
+        }
+      },
+      "type": "base",
+      "system": {},
+      "origin": null,
+      "duration": {},
+      "statuses": [],
+      "description": "Throwing into melee ignores the +4 standard cover.",
+      "tint": "#ffffff",
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "trg-prime",
+        "systemVersion": "3.721.2",
+        "createdTime": 1789000000000,
+        "modifiedTime": 1789000000000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!items.effects!gyzjr3Uiw6CLnrLi.tQ9zwIFr7wo35EvX"
+    }
+  ],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosArchetype": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!gyzjr3Uiw6CLnrLi"
+}

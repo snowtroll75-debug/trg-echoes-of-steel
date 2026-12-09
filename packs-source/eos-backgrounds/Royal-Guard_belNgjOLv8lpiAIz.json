@@ -1,0 +1,97 @@
+{
+  "_id": "belNgjOLv8lpiAIz",
+  "name": "Royal Guard",
+  "img": "icons/svg/book.svg",
+  "type": "background",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Background",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "",
+    "active": true,
+    "description": "<p>Sworn to protect the crown, you have trained extensively in the arts of defence and ceremony. Your vigilance is as sharp as your blade, and your loyalty is unbreakable. You are not just a warrior; you are a shield against all foes of the throne.</p>\n<p><strong>BONUS FEAT</strong></p>\n<p>Guarding</p>\n<p><strong>SKILL BONUSES</strong></p>\n<p>Culture, Diplomacy, Perception</p>\n<p><strong>SPECIALIST SKILL</strong></p>\n<p>Ceremonial Tactics</p>\n<p><em>Granted when the background is added: the Guarding feat, +1 class bonus to Culture, Diplomacy, Perception, the Ceremonial Tactics specialist skill, and a wealth modifier of +1 (Chapter 6).</em></p>",
+    "grantedFeats": "Guarding",
+    "grantedSpells": "",
+    "skillBonuses": "Culture, Diplomacy, Perception",
+    "specialistSkill": "Ceremonial Tactics",
+    "special": "",
+    "coreLanguages": "",
+    "additionalLanguages": "",
+    "languageChoices": "",
+    "wealth": "1"
+  },
+  "effects": [
+    {
+      "_id": "X3LeylW5aTw5fwOF",
+      "name": "Royal Guard: skill bonuses",
+      "img": "icons/svg/upgrade.svg",
+      "transfer": true,
+      "disabled": false,
+      "changes": [
+        {
+          "key": "system.skills.culture.class",
+          "mode": 0,
+          "value": "1",
+          "priority": 20
+        },
+        {
+          "key": "system.skills.diplomacy.class",
+          "mode": 0,
+          "value": "1",
+          "priority": 20
+        },
+        {
+          "key": "system.skills.perception.class",
+          "mode": 0,
+          "value": "1",
+          "priority": 20
+        }
+      ],
+      "flags": {
+        "trg-prime": {
+          "featPassive": true
+        }
+      },
+      "type": "base",
+      "system": {},
+      "origin": null,
+      "duration": {},
+      "statuses": [],
+      "description": "+1 class bonus to Culture, Diplomacy, Perception.",
+      "tint": "#ffffff",
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "trg-prime",
+        "systemVersion": "3.721.2",
+        "createdTime": 1789000000000,
+        "modifiedTime": 1789000000000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!items.effects!belNgjOLv8lpiAIz.X3LeylW5aTw5fwOF"
+    }
+  ],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "grantedSpecialistSkills": "Ceremonial Tactics"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!belNgjOLv8lpiAIz"
+}

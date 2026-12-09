@@ -1,0 +1,51 @@
+{
+  "_id": "LoKjktOCKrk72oYB",
+  "name": "Trick Shot Expansion",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "BAB +6, Deadeye's Discipline",
+    "active": true,
+    "description": "<p><strong>GUNSLINGER</strong></p>\n<p><strong>Prerequisites</strong> BAB +6, Deadeye's Discipline</p>\n<p>You learn two additional Trick Shot options, which you may choose from each time you trigger a Trick Shot:</p>\n<p><strong>Smoke Veil</strong> Your shot kicks up smoke and debris. The target and all creatures adjacent to them gain Concealment until the end of your next turn.</p>\n<p><strong>Forceback Shot</strong> On a hit, the target must make a Fortitude save or be pushed 5 feet directly away from you. On a critical hit, they are pushed 10 feet and knocked Prone.</p>\n<p><em>Offered on screen: Smoke Veil and Forceback Shot join Trick Shot's choices.</em></p>\n<p><em>Smoke Veil: the target and every creature adjacent to it are Concealed until the end of your next turn. Forceback Shot: on a hit, a Fortitude save or pushed 5 feet; on a critical hit, 10 feet and Prone with no save printed (the GM moves the token).</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Gunslinger",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosClassFeat": true,
+      "eosArchetypeFeat": true,
+      "eosBlock10b": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!LoKjktOCKrk72oYB"
+}

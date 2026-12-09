@@ -1,0 +1,75 @@
+{
+  "_id": "ZO4YTMnHWYYmNdBF",
+  "name": "Taurin",
+  "img": "icons/svg/mystery-man.svg",
+  "type": "heritage",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Heritage",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "",
+    "active": true,
+    "description": "<p>Taurin are the wise men and philosophers of the Minoth people. They share an extraordinary connection with nature and the creatures of the forest as well as ancestral guardians.</p>\n<p>You gain a +2 racial bonus to all interactions made with animals and may also select any one Verdant cantrip which you must cast as an innate spell.</p>\n<p><em>Chosen with the heritage's Use button: one Verdant cantrip, held as an innate spell.</em></p>\n<p><em>Offered as a tick box on Handle Animal, Nature and Diplomacy checks: +2 racial on an interaction with an animal.</em></p>",
+    "sourceRace": "Minoth",
+    "abilityModifiers": "",
+    "grantedFeats": "",
+    "grantedSpells": "",
+    "grantedWeapons": "",
+    "racialAbilities": "",
+    "removedAbilities": "",
+    "loyalties": "",
+    "specialistSkills": "",
+    "coreLanguages": "",
+    "additionalLanguages": "",
+    "languageChoices": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "spellChoice": {
+        "label": "verdant cantrip",
+        "tradition": "verdant",
+        "ppCost": 0,
+        "innate": true,
+        "note": "Held as an innate spell (Taurin)."
+      },
+      "conditionals": [
+        {
+          "kind": "modifier",
+          "label": "Taurin",
+          "scope": "Interactions with animals",
+          "auto": false,
+          "when": {
+            "checkTypes": [
+              "skill"
+            ],
+            "subjects": [
+              "handleAnimal",
+              "nature",
+              "diplomacy"
+            ]
+          },
+          "value": 2,
+          "type": "race"
+        }
+      ]
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!ZO4YTMnHWYYmNdBF"
+}

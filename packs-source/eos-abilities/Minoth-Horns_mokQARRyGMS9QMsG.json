@@ -1,0 +1,71 @@
+{
+  "_id": "mokQARRyGMS9QMsG",
+  "name": "Minoth Horns",
+  "img": "icons/svg/aura.svg",
+  "type": "ability",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Racial",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "",
+    "active": true,
+    "description": "<p><strong>Minoth Horns:</strong> Your horns grant you a natural medium slam attack. When using your horns to attack as part of a charge action, you inflict an additional die of base damage.</p>\n<p><em>Granted with the race: the Horns (Minoth) natural attack, a Medium slam (1d8 bludgeoning, Agile, Finesse).</em></p>\n<p><em>By hand: one extra die of base damage when the horns strike as part of a Charge.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "Minoth",
+    "sourceClass": "",
+    "traits": ""
+  },
+  "effects": [
+    {
+      "_id": "SuP1nYkYAGIDYAHS",
+      "name": "Minoth Horns: charging",
+      "img": "icons/svg/book.svg",
+      "transfer": true,
+      "disabled": false,
+      "changes": [],
+      "flags": {
+        "trg-prime": {
+          "featNote": true
+        }
+      },
+      "type": "base",
+      "system": {},
+      "origin": null,
+      "duration": {},
+      "statuses": [],
+      "description": "As part of a Charge, the horns deal one additional die of base damage.",
+      "tint": "#ffffff",
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "trg-prime",
+        "systemVersion": "3.721.2",
+        "createdTime": 1789000000000,
+        "modifiedTime": 1789000000000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!items.effects!mokQARRyGMS9QMsG.SuP1nYkYAGIDYAHS"
+    }
+  ],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!mokQARRyGMS9QMsG"
+}

@@ -1,0 +1,98 @@
+{
+  "_id": "JzgpoGf41xTsnHxP",
+  "name": "Critical Rager",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "BAB +10",
+    "active": true,
+    "description": "<p><strong>BERSERKER RAGE</strong></p>\n<p><strong>Prerequisites</strong> BAB +10</p>\n<p>Whilst raging you really know how to make those attacks hurt. You add a +5 bonus to all critical rolls. At BAB +20 this increases to +10.</p>\n<p><em>Applied automatically: while raging, +5 to the injury roll of a critical you score (+10 at BAB +20) (TRG Prime 3.721.14).</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "Berserker",
+    "sourceArchetype": "",
+    "traits": "Berserker, Rage",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [
+    {
+      "_id": "E0y2TXxDL02XJihP",
+      "name": "Critical Rager: injury roll",
+      "img": "icons/svg/upgrade.svg",
+      "transfer": true,
+      "disabled": false,
+      "changes": [],
+      "flags": {
+        "trg-prime": {
+          "featPassive": true,
+          "injuryRollBonus": [
+            {
+              "value": 5,
+              "label": "Critical Rager",
+              "requires": [
+                "raging"
+              ]
+            },
+            {
+              "value": 10,
+              "label": "Critical Rager",
+              "requires": [
+                "raging"
+              ],
+              "minBab": 20
+            }
+          ]
+        }
+      },
+      "type": "base",
+      "system": {},
+      "origin": null,
+      "duration": {},
+      "statuses": [],
+      "description": "+5 to critical injury rolls while raging (+10 at BAB +20).",
+      "tint": "#ffffff",
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "trg-prime",
+        "systemVersion": "3.721.2",
+        "createdTime": 1789000000000,
+        "modifiedTime": 1789000000000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!items.effects!JzgpoGf41xTsnHxP.E0y2TXxDL02XJihP"
+    }
+  ],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosClassFeat": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!JzgpoGf41xTsnHxP"
+}

@@ -1,0 +1,55 @@
+{
+  "_id": "T4VQu5yICAIIBhri",
+  "name": "Synergised Propellant (20)",
+  "type": "ammunition",
+  "img": "icons/svg/item-bag.svg",
+  "system": {
+    "quantity": 20,
+    "weight": 2,
+    "price": 50,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "traits": "",
+    "description": "<p>An advanced alchemical compound derived from ancient Kyraxi knowledge, synergised propellant represents the pinnacle of contemporary firearm technology. Its exceptional properties allow firearms to deliver more powerful attacks without sacrificing reliability. When using synergised propellant, reduce the Fumble DC of the firearm by 2 (minimum 4) and increase the base damage of the firearm by 2. These benefits are cumulative with any modifiers provided by the ammunition being used.</p>\n<p><em>Applied automatically while it is the propellant loaded: Fumble DC −2 (minimum 4), damage +2.</em></p>\n<p><em>One charge is spent with every shot. Chosen when the firearm is loaded.</em></p>",
+    "damage": "",
+    "armourRending": 0,
+    "compatibleWeaponGroup": "Firearm Propellant",
+    "itemLevel": 0,
+    "damageTypeOverride": "",
+    "rangeIncrementBonus": 0,
+    "damageModifier": 0,
+    "extraDamage": "",
+    "extraDamageType": "",
+    "splashDamage": 0,
+    "allowsSubdual": false,
+    "batchSize": 20
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "noRecovery": true,
+      "eosPropellant": "synergised"
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.28",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "exportSource": null
+  },
+  "_key": "!items!T4VQu5yICAIIBhri"
+}

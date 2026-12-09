@@ -1,0 +1,89 @@
+{
+  "_id": "Y6687DpvRsUq49MT",
+  "name": "Xerathim",
+  "img": "systems/trg-prime/assets/armour/banded.png",
+  "type": "armour",
+  "system": {
+    "quantity": 1,
+    "weight": 52,
+    "price": 1300,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 120,
+      "max": 120
+    },
+    "traits": "Kyraxi, Metal",
+    "description": "Xerathim is an enigmatic harness forged from steel inlaid with shards of Arcanium crystal, a relic of the Kyraxi's forgotten forges. The plates shift subtly in response to movement and strike, as though learning and adapting with each battle. Its dark, silvered form gleams faintly with inner resonance, and those who wear it sometimes speak of hearing distant echoes---mechanical rhythms, or voices long since silenced. To don Xerathim is to bear not only armour, but the weight of ancient design, where war and memory intertwine.\n\n+2 vs essence (an item bonus).",
+    "category": "Heavy",
+    "material": "Metal",
+    "isHelmet": false,
+    "dr": 8,
+    "hardness": 0,
+    "penalty": -7,
+    "proficiency": "",
+    "maxDexBonus": 1,
+    "speedPenalty": -10,
+    "itemLevel": 5,
+    "coversTorso": true,
+    "coversArms": false,
+    "coversLegs": false
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "conditionals": [
+        {
+          "kind": "modifier",
+          "label": "Xerathim",
+          "scope": "Saving throws against essence effects",
+          "auto": true,
+          "when": {
+            "checkTypes": [
+              "save"
+            ],
+            "traits": [
+              "essence"
+            ]
+          },
+          "value": 2,
+          "type": "item"
+        },
+        {
+          "kind": "modifier",
+          "label": "Xerathim",
+          "scope": "A save against an essence effect — tick if this is one",
+          "auto": false,
+          "when": {
+            "checkTypes": [
+              "save"
+            ],
+            "not": {
+              "traits": [
+                "essence"
+              ]
+            }
+          },
+          "value": 2,
+          "type": "item"
+        }
+      ]
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.26",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!Y6687DpvRsUq49MT"
+}

@@ -1,0 +1,114 @@
+{
+  "_id": "lPUZMLf0dFsHpPtA",
+  "name": "Whisperwind",
+  "img": "systems/trg-prime/assets/weapons/longbow.png",
+  "type": "weapon",
+  "system": {
+    "quantity": 1,
+    "price": 10000,
+    "equipped": false,
+    "invested": false,
+    "traits": "Densewood, Expert, Balanced, Deadly, Keen, Volley, Load 1, Range 100, Potency II, Spellshot II, Breeze Strike (special)",
+    "description": "<p><strong>Invested, Invocation, Translocation</strong></p>\n<p>Usage held weapon; Weight 3 lbs</p>\n<p><em>This elegantly crafted longbow sings a faint, melodic tone when drawn, its string vibrating with arcane energy.</em></p>\n<p>The weapon has the following statistics:</p>\n<p>AB +2; Damage 1d8+1 P; Size L; FDC 11</p>\n<p>Traits Densewood, Expert, Balanced, Deadly, Keen, Volley, Load 1, Range 100, Potency II, Spellshot II, Breeze Strike (special)</p>\n<p>Activate Command (1 AP); Frequency 3/day.</p>\n<p>The weapon casts a Breeze Strike spell.</p>\n<p>Ruled by Graham on 8 December 2026: AB +2 (the book prints +10), and the bow keeps a longbow's Volley, which the printed trait line leaves out.</p>",
+    "proficiency": "",
+    "itemLevel": 11,
+    "superiorTraits": "",
+    "runes": "Potency II, Spellshot II, Spell Effect (Breeze Strike, 3/day)",
+    "weight": 3,
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "attackBonus": 0,
+    "baseDamage": "1d8",
+    "damageTypeOverride": "",
+    "hands": 1,
+    "twoHandedGrip": false,
+    "range": "100 ft",
+    "attackMode": "missile",
+    "rangeIncrement": 100,
+    "loaded": false,
+    "magazine": 0,
+    "reloadProgress": 0,
+    "usedQuickLoadThisRound": false,
+    "spinBonus": 0,
+    "attackedThisTurn": false,
+    "natural": false,
+    "damage": "1d8",
+    "damageType": "piercing",
+    "size": "large",
+    "fumbleDC": 11,
+    "group": "Bow",
+    "category": "Martial",
+    "armourRending": 0,
+    "quality": "expert",
+    "material": "densewood"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "specificItem": {
+        "runes": [
+          {
+            "key": "potency",
+            "label": "Potency",
+            "tier": 2,
+            "printed": "Potency II"
+          },
+          {
+            "key": "eosSpellshot",
+            "label": "Spellshot",
+            "tier": 2,
+            "printed": "Spellshot II"
+          },
+          {
+            "key": "spellEffect",
+            "label": "Spell Effect",
+            "tier": 1,
+            "printed": "Spell Effect (Breeze Strike, 3/day)"
+          }
+        ],
+        "runeText": "Potency II, Spellshot II, Spell Effect (Breeze Strike, 3/day)",
+        "traits": [
+          "Densewood",
+          "Expert",
+          "Balanced",
+          "Deadly",
+          "Keen",
+          "Volley",
+          "Load 1",
+          "Range 100",
+          "Potency II",
+          "Spellshot II",
+          "Breeze Strike (special)"
+        ],
+        "quality": "expert",
+        "material": "densewood",
+        "printedItemBonus": 2,
+        "activationAP": 1
+      }
+    },
+    "trg-echoes-of-steel": {
+      "b11b": {
+        "kind": "whisperwind"
+      },
+      "magicTraits": "Invested, Invocation, Translocation"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.32",
+    "createdTime": 1796688000000,
+    "modifiedTime": 1796688000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!lPUZMLf0dFsHpPtA"
+}

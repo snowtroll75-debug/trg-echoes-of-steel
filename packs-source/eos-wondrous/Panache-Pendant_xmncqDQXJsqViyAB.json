@@ -1,0 +1,68 @@
+{
+  "_id": "xmncqDQXJsqViyAB",
+  "name": "Panache Pendant",
+  "img": "icons/svg/book.svg",
+  "type": "gear",
+  "system": {
+    "quantity": 1,
+    "weight": 1,
+    "price": 1250,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "traits": "Invested, Insight",
+    "description": "Usage worn; Weight 1 lb\n\nCrafted by a famous jeweller for a renowned Bravo, this pendant has graced the necks of many heroes who dance through danger with grace and poise.\n\nThis elegant pendant is adorned with a dazzling gem that sparkles with the wearer's movements. It empowers the wearer, particularly Bravo's, to refocus without displays of incredible finesse and daring.\n\nActivate Free; Frequency 1/day\n\nEffect you refocus your Signature Act.\n\nA Use button, once a day: your Signature Act's use is restored.",
+    "slot": "neck",
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "itemSize": "medium",
+    "itemLevel": 5,
+    "heldHands": 0,
+    "formulae": "",
+    "gearCategory": "Wondrous Item",
+    "gearCategoryInferred": false
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "wondrous": {
+        "base": "",
+        "tier": "",
+        "slotInferred": true,
+        "activate": "Free",
+        "frequency": "1/day",
+        "abilities": [
+          {
+            "kind": "use",
+            "value": 0,
+            "label": "Refocus your Signature Act",
+            "automation": "eos-panache-pendant",
+            "activation": "Free",
+            "frequency": "daily"
+          }
+        ]
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!xmncqDQXJsqViyAB"
+}

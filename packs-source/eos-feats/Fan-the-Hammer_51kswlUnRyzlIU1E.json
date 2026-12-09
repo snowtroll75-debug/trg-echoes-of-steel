@@ -1,0 +1,51 @@
+{
+  "_id": "51kswlUnRyzlIU1E",
+  "name": "Fan the Hammer",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "BAB +8, Deadeye's Discipline",
+    "active": true,
+    "description": "<p><strong>FLOURISH GUNSLINGER</strong></p>\n<p><strong>Prerequisites</strong> BAB +8, Deadeye's Discipline</p>\n<p>When wielding a one-handed firearm, you may make two Strikes as part of a single 2 AP action against the same target. Each attack takes a −3 penalty but only one piece of ammunition is used.</p>\n<p>If both attacks hit, apply 1d6 base precision damage to the second shot.</p>\n<p><em>Use: 2 AP, once a turn (Flourish). Target the creature first. Two Strikes with a Handgun-group firearm, each at −3; one round and one charge are spent. If both hit, the second deals 1d6 more precision damage.</em></p>\n<p><em>\"One-handed firearm\" is read as a firearm of the Handgun group.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Flourish, Gunslinger",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosClassFeat": true,
+      "eosArchetypeFeat": true,
+      "eosBlock10b": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!51kswlUnRyzlIU1E"
+}

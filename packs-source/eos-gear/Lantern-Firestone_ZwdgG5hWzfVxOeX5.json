@@ -1,0 +1,48 @@
+{
+  "_id": "ZwdgG5hWzfVxOeX5",
+  "name": "Lantern, Firestone",
+  "img": "icons/containers/bags/pack-leather-brown.webp",
+  "type": "gear",
+  "system": {
+    "quantity": 1,
+    "weight": 3,
+    "price": 50,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "traits": "",
+    "description": "Powered by small firestones, this lantern emits a bright, steady light without the need for oil or fuel. The Firestone Lantern is designed to withstand harsh weather conditions and can burn for up to 24 hours on a single firestone. It is often used by adventurers exploring dark caves or traveling through stormy environments. This lantern increases the illumination level by two steps to a maximum of Step 7 (Flickering Light).\n\n+2 illumination levels (75-ft. cone); uses firestones",
+    "slot": "",
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "itemSize": "T",
+    "itemLevel": 1,
+    "heldHands": 0,
+    "formulae": "",
+    "gearCategory": "Goods",
+    "gearCategoryInferred": false
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!ZwdgG5hWzfVxOeX5"
+}

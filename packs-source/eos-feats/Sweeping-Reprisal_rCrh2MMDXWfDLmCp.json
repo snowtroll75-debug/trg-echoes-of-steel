@@ -1,0 +1,50 @@
+{
+  "_id": "rCrh2MMDXWfDLmCp",
+  "name": "Sweeping Reprisal",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "BAB +8, Encircled Guard",
+    "active": true,
+    "description": "<p><strong>ATTACK VANGUARD</strong></p>\n<p><strong>Prerequisites</strong> BAB +8, Encircled Guard</p>\n<p><strong>Requirements</strong> you are wielding a two-handed melee weapon and at least one other enemy creature is within your melee reach.</p>\n<p><strong>Action</strong> R; <strong>Trigger</strong> a creature within your melee reach misses you with a melee attack.</p>\n<p>You immediately swing your weapon through the opening created by the failed attack. Make a melee Strike with your two-handed weapon against either:</p>\n<p>-   the creature that triggered the reaction; or</p>\n<p>-   one other enemy creature within your melee reach.</p>\n<p>The Strike uses your current Multiple Attack Penalty normally.</p>\n<p>If the triggering creature fumbled its attack, your Sweeping Reprisal gains a +2-circumstance bonus to the attack roll.</p>\n<p><em>Offered on screen: when a creature within your melee reach misses you with a melee attack (two-handed melee weapon in hand): your reaction for a Strike with it at that creature or another enemy within your reach, at your current multiple attack penalty; +2 circumstance if it fumbled.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Attack, Vanguard",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosClassFeat": true,
+      "eosArchetypeFeat": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!rCrh2MMDXWfDLmCp"
+}

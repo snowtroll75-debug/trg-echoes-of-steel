@@ -1,0 +1,51 @@
+{
+  "_id": "yA0Q614tfY3C3JSh",
+  "name": "Dramatic Flare",
+  "img": "icons/svg/book.svg",
+  "type": "ability",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Class",
+    "tier": "",
+    "level": 1,
+    "prerequisites": "Bravo 1st level",
+    "active": true,
+    "description": "<p><em>Every moment is a performance, and you never miss a chance to steal the show.</em></p>\n<p><strong>Action</strong> R; <strong>Trigger</strong> You make one of the below listed checks</p>\n<p>You seize the moment with flourish and flair, turning even the simplest movement into a performance worth applause. When you make a Climbing, Escape, Tumble (Acrobatics), Swim (Athletics) or any check that involves riding an animal, you may activate this Signature Act to roll an additional 1d6 and add the result to your check. You may activate this ability after seeing the result of your check but before the final outcome is determined.</p>\n<p>This is a Top Ended D6 roll, so if a 6 is rolled, you continue to roll until a result other than a 6 is rolled and all of the additional rolls together.</p>\n<p><em>In Foundry:</em> offered when you roll a Climb, Escape, Tumble or Swim action, once you have seen the result. An open-ended 1d6 is rolled and added, and the result is read again with the new total. It spends your reaction and your Signature Act's use. For a riding check press Use: the die is rolled for you to add by hand.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "Bravo",
+    "traits": "",
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "classAbility": {
+        "class": "Bravo",
+        "level": 1
+      },
+      "eosSignatureActOf": "Dramatic Flare",
+      "eosAutomation": "signatureActUse"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!yA0Q614tfY3C3JSh"
+}

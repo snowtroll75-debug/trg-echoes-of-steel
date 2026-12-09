@@ -1,0 +1,64 @@
+{
+  "_id": "K7P4a0XksxgkSjUo",
+  "name": "Inquisitive Mind",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Racial",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "",
+    "active": true,
+    "description": "<p><strong>GNOME</strong></p>\n<p><em>Where others see an ordinary device, you see questions that demand answers.</em></p>\n<p>When examining an unfamiliar mechanical device, mundane trap or constructed mechanism, you gain a +2 racial bonus to checks made to determine how it functions. On a successful check, you may also identify one component essential to its operation. This does not automatically disable the mechanism or reveal magical properties.</p>\n<p><em>Offered as a tick box: +2 racial on checks to work out how an unfamiliar mechanism, trap or device functions.</em></p>\n<p><em>By hand: the essential component you identify.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "Gnome",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosRacialFeat": true,
+      "conditionals": [
+        {
+          "kind": "modifier",
+          "label": "Inquisitive Mind",
+          "scope": "Working out how an unfamiliar mechanical device, mundane trap or mechanism functions",
+          "auto": false,
+          "when": {
+            "checkTypes": [
+              "skill"
+            ]
+          },
+          "value": 2,
+          "type": "race"
+        }
+      ]
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!K7P4a0XksxgkSjUo"
+}

@@ -1,0 +1,52 @@
+{
+  "_id": "UeIE4hg1bnCijY4y",
+  "name": "Thurnock",
+  "img": "systems/trg-prime/assets/weapons/sling.png",
+  "type": "weapon",
+  "system": {
+    "quantity": 1,
+    "weight": 4,
+    "price": 10,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "traits": "Load 1, Propulsive, Brutal, Range 40",
+    "description": "The Thurnock is a heavy sling bound to a stout wooden haft, designed to hurl dense stones or lead-shot with crushing force. Forged in the high passes of the Mithgarim, it favours raw power over elegance, each strike echoing like thunder against the mountain walls. Though less accurate than lighter slings, its shots can shatter bone and dent armour, making it a fearsome choice in the hands of clan warriors. Its name, Thurnock, is drawn from the old tongue of the north, meaning \"stone-thunder.\"",
+    "attackBonus": 0,
+    "damage": "1d8",
+    "damageType": "bludgeoning",
+    "baseDamage": 0,
+    "hands": 1,
+    "range": "40 ft",
+    "armourRending": 0,
+    "proficiency": "",
+    "fumbleDC": 20,
+    "attackMode": "missile",
+    "rangeIncrement": 40,
+    "group": "Sling",
+    "category": "Simple",
+    "size": "medium",
+    "itemLevel": 0
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!UeIE4hg1bnCijY4y"
+}

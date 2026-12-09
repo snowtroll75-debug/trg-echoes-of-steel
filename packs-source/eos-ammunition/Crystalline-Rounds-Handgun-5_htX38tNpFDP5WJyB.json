@@ -1,0 +1,55 @@
+{
+  "_id": "htX38tNpFDP5WJyB",
+  "name": "Crystalline Rounds (Handgun) (5)",
+  "type": "ammunition",
+  "img": "icons/svg/item-bag.svg",
+  "system": {
+    "quantity": 5,
+    "weight": 2,
+    "price": 100,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "traits": "",
+    "description": "<p>Developed from ancient Kyraxi technology, these exceptionally rare rounds contain crystalline material that releases a devastating surge of energy upon impact. Attacks made using crystalline rounds inflict an additional 2d6 secondary force damage. The force damage is non-magical in nature. The unstable nature of crystalline ammunition increases the Fumble DC of the firearm by 2.</p>\n<p><em>Made for handguns: specialist ammunition \"must be purchased or crafted for the appropriate weapon type and calibre\".</em></p>\n<p><em>Applied automatically: +2d6 force damage; the firearm's Fumble DC rises by 2 while they are loaded.</em></p>\n<p><em>Never recovered after a fight: \"it is impossible to recover working ammunition\".</em></p>",
+    "damage": "",
+    "armourRending": 0,
+    "compatibleWeaponGroup": "Handgun",
+    "itemLevel": 0,
+    "damageTypeOverride": "",
+    "rangeIncrementBonus": 0,
+    "damageModifier": 0,
+    "extraDamage": "2d6",
+    "extraDamageType": "force",
+    "splashDamage": 0,
+    "allowsSubdual": false,
+    "batchSize": 5
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "noRecovery": true,
+      "eosRound": "crystalline"
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.28",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "exportSource": null
+  },
+  "_key": "!items!htX38tNpFDP5WJyB"
+}

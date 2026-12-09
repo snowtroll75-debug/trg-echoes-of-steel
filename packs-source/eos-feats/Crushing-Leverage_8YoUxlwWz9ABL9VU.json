@@ -1,0 +1,50 @@
+{
+  "_id": "8YoUxlwWz9ABL9VU",
+  "name": "Crushing Leverage",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "BAB +8",
+    "active": true,
+    "description": "<p><strong>VANGUARD</strong></p>\n<p><strong>Prerequisites</strong> BAB +8</p>\n<p><strong>Requirements</strong> you are wielding a two-handed melee weapon that has the disarm or shove trait.</p>\n<p>The length, weight, and momentum of your weapon allow you to wrench weapons aside and throw opponents from their feet. When using a two-handed melee weapon to make a Disarm or Shove attack, you gain a +2-class bonus to the check.</p>\n<p>If the manoeuvre achieves a critical result, the target also becomes Flat-Footed until the beginning of their next turn.</p>\n<p>Be aware, if your weapon does not normally possess the appropriate trait, you must have gained it through Vanguard or another ability before receiving these benefits.</p>\n<p><em>Applied automatically: with a two-handed melee weapon that has the Disarm or Shove trait (its own, or the Vanguard trait you chose today): +2 class to Disarm and Shove with it; a critical leaves the target Flat-Footed until the start of its next turn.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Vanguard",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosClassFeat": true,
+      "eosArchetypeFeat": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!8YoUxlwWz9ABL9VU"
+}

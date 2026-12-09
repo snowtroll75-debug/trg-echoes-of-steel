@@ -1,0 +1,89 @@
+{
+  "_id": "vFATnvLX79ZVsR5Z",
+  "name": "Lightwoven",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Racial",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "",
+    "active": true,
+    "description": "<p><strong>ASTORIATH HERITAGE HUMAN</strong></p>\n<p><em>The essence of the Agothians glimmers faintly in your soul, a spark of dawn carried in mortal form. Even in darkness, your eyes see with gentle light, and your presence radiates quiet reassurance.</em></p>\n<p>You can call upon this heritage to bless your companions in their hour of need.</p>\n<p>You gain the Good aligned trait and Nightvision. Furthermore, you may cast Bless as an innate spell with the focus trait,</p>\n<p><em>Applied automatically: the Good aligned trait and Nightvision; Bless as an innate spell with the Focus trait. Opens the Lightwoven feats.</em></p>\n<p><em>1st level only, and not with Seraphel (Graham, 4 December 2026).</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "Astoriath, Human",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Heritage",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "Bless",
+    "grantedAbilities": "Nightvision",
+    "grantedFeats": ""
+  },
+  "effects": [
+    {
+      "_id": "g7W8wFKQESJQlxep",
+      "name": "Lightwoven: Good",
+      "img": "icons/svg/upgrade.svg",
+      "transfer": true,
+      "disabled": false,
+      "changes": [
+        {
+          "key": "system.details.traits",
+          "mode": 2,
+          "value": ", good",
+          "priority": 20
+        }
+      ],
+      "flags": {
+        "trg-prime": {
+          "featPassive": true
+        }
+      },
+      "type": "base",
+      "system": {},
+      "origin": null,
+      "duration": {},
+      "statuses": [],
+      "description": "The Good aligned trait.",
+      "tint": "#ffffff",
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "trg-prime",
+        "systemVersion": "3.721.2",
+        "createdTime": 1789000000000,
+        "modifiedTime": 1789000000000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!items.effects!vFATnvLX79ZVsR5Z.g7W8wFKQESJQlxep"
+    }
+  ],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosRacialFeat": true,
+      "grantInnate": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!vFATnvLX79ZVsR5Z"
+}

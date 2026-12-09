@@ -1,0 +1,49 @@
+{
+  "_id": "GDS3dweb4uKxGd2q",
+  "name": "Subtle Body Language",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "General",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Linguistics 2 ranks",
+    "active": true,
+    "description": "<p><em>You master the art of silent communication.</em></p>\n<p><strong>Prerequisites</strong> Linguistics 2 ranks.</p>\n<p>You may use the Signalling (Linguistics) action as a 1 AP once per round if the message is 3 words or fewer. When signalling an ally, if they are flat-footed or surprised, they may immediately attempt a new Perception (GM determines DC) check to act.</p>\n<p><em>In Foundry: in an encounter, the first Signalling each round costs 1 AP; the card reminds you it is for a message of 3 words or fewer. An ally you signal who is flat-footed or surprised may attempt a Perception check to act (the GM sets the DC).</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosBlock": "13"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!GDS3dweb4uKxGd2q"
+}

@@ -1,0 +1,97 @@
+{
+  "_id": "o2DvXDIVk3cLcu3H",
+  "name": "Forester",
+  "img": "icons/svg/book.svg",
+  "type": "background",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Background",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "",
+    "active": true,
+    "description": "<p>The deep forests of your homeland are your domain. You can track the faintest signs of passage and move unseen among the trees. Your arrows strike silently, and your knowledge of the woods makes you a deadly hunter and elusive target.</p>\n<p><strong>BONUS FEAT</strong></p>\n<p>Silent Step</p>\n<p><strong>SKILL BONUSES</strong></p>\n<p>Perception, Stealth, Survival</p>\n<p><strong>SPECIALIST SKILL</strong></p>\n<p>Forestry Lore</p>\n<p><em>Granted when the background is added: the Silent Step feat, +1 class bonus to Perception, Stealth, Survival, the Forestry Lore specialist skill, and a wealth modifier of 0 (Chapter 6).</em></p>",
+    "grantedFeats": "Silent Step",
+    "grantedSpells": "",
+    "skillBonuses": "Perception, Stealth, Survival",
+    "specialistSkill": "Forestry Lore",
+    "special": "",
+    "coreLanguages": "",
+    "additionalLanguages": "",
+    "languageChoices": "",
+    "wealth": "0"
+  },
+  "effects": [
+    {
+      "_id": "81JkcM2BntbsMypo",
+      "name": "Forester: skill bonuses",
+      "img": "icons/svg/upgrade.svg",
+      "transfer": true,
+      "disabled": false,
+      "changes": [
+        {
+          "key": "system.skills.perception.class",
+          "mode": 0,
+          "value": "1",
+          "priority": 20
+        },
+        {
+          "key": "system.skills.stealth.class",
+          "mode": 0,
+          "value": "1",
+          "priority": 20
+        },
+        {
+          "key": "system.skills.survival.class",
+          "mode": 0,
+          "value": "1",
+          "priority": 20
+        }
+      ],
+      "flags": {
+        "trg-prime": {
+          "featPassive": true
+        }
+      },
+      "type": "base",
+      "system": {},
+      "origin": null,
+      "duration": {},
+      "statuses": [],
+      "description": "+1 class bonus to Perception, Stealth, Survival.",
+      "tint": "#ffffff",
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "trg-prime",
+        "systemVersion": "3.721.2",
+        "createdTime": 1789000000000,
+        "modifiedTime": 1789000000000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!items.effects!o2DvXDIVk3cLcu3H.81JkcM2BntbsMypo"
+    }
+  ],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "grantedSpecialistSkills": "Forestry Lore"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!o2DvXDIVk3cLcu3H"
+}

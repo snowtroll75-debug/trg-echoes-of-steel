@@ -1,0 +1,92 @@
+{
+  "_id": "lhCEPBtBpsV5MAj1",
+  "name": "Grounded Greaves",
+  "img": "systems/trg-prime/assets/armour/metal-greaves.png",
+  "type": "armour",
+  "system": {
+    "quantity": 1,
+    "price": 8010,
+    "equipped": false,
+    "invested": false,
+    "traits": "Metal, Rigid, Expert, Lightweight, Potency I, Striding, Special (see below)",
+    "description": "<p><strong>Alteration, Invested</strong></p>\n<p>Usage worn armour; Weight 15 lbs</p>\n<p><em>Forged from a fallen star, these greaves were the prized possession of the warrior-mage Astron, who was famed for his unshakeable stance in battle.</em></p>\n<p>These steel greaves are inlaid with meteoric iron and glow faintly with celestial energy, enhancing the wearer's mobility and stability.</p>\n<p>ACP -1; DB +1; HP 27; Traits Metal, Rigid, Expert, Lightweight, Potency I, Striding, Special (see below).</p>\n<p>Activate Command (1 AP); Frequency 3/day.</p>\n<p>Whilst you are stood on a solid surface, all attempts to knock you prone are made at disadvantage for 10 minutes.</p>\n<p>Ruled by Graham on 8 December 2026: HP 27 (the book prints 274); no DR and no Max Dex, as the core's greaves (which lower a suit's Max Dex by 1).</p>\n<p>Worn, they give you the Grounded Greaves (Command) ability: press Use (1 AP, 3/day). For 10 minutes a Trip against you is rolled at disadvantage; whether you stand on a solid surface is yours and the GM's to say.</p>",
+    "proficiency": "",
+    "itemLevel": 10,
+    "superiorTraits": "",
+    "runes": "Potency I, Striding",
+    "weight": 15,
+    "hp": {
+      "value": 27,
+      "max": 27
+    },
+    "hardness": 0,
+    "dr": 0,
+    "penalty": -1,
+    "maxDexBonus": -1,
+    "maxDexModifier": -1,
+    "speedPenalty": 0,
+    "category": "Other",
+    "material": "metal",
+    "isHelmet": false,
+    "quality": "expert",
+    "coversTorso": false,
+    "coversArms": false,
+    "coversLegs": true
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "specificItem": {
+        "runes": [
+          {
+            "key": "potency",
+            "label": "Potency",
+            "tier": 1,
+            "printed": "Potency I"
+          },
+          {
+            "key": "eosStriding",
+            "label": "Striding",
+            "tier": 1,
+            "printed": "Striding"
+          }
+        ],
+        "runeText": "Potency I, Striding",
+        "traits": [
+          "Metal",
+          "Rigid",
+          "Expert",
+          "Lightweight",
+          "Potency I",
+          "Striding",
+          "Special (see below)"
+        ],
+        "quality": "expert",
+        "material": "metal",
+        "printedItemBonus": 1
+      }
+    },
+    "trg-echoes-of-steel": {
+      "b11b": {
+        "kind": "groundedGreaves"
+      },
+      "magicTraits": "Alteration, Invested"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.32",
+    "createdTime": 1796688000000,
+    "modifiedTime": 1796688000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!lhCEPBtBpsV5MAj1"
+}

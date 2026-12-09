@@ -1,0 +1,49 @@
+{
+  "_id": "aTCtZ97DIKvGAdnt",
+  "name": "Break Their Line",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Racial",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "",
+    "active": true,
+    "description": "<p><strong>ATTACK FLOURISH ORC</strong></p>\n<p><em>Orcish warfare favours violence delivered with such force that an enemy formation cannot maintain its discipline.</em></p>\n<p><strong>Action</strong> 2 AP</p>\n<p>Make a melee Strike against a creature adjacent to at least one of its allies. If the Strike hits, you may immediately attempt to Shove the target without spending additional AP. This Shove attempt takes a −2 circumstance penalty. You must have a free hand, or another means of making a Shove attempt. The Shove does not inflict additional damage unless an existing ability specifically allows it.</p>\n<p><em>Use (2 AP, Flourish): target a creature adjacent to one of its allies; a melee Strike, and on a hit a free Shove at -2 (you need a free hand).</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "Orc",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Attack, Flourish",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosRacialFeat": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!aTCtZ97DIKvGAdnt"
+}

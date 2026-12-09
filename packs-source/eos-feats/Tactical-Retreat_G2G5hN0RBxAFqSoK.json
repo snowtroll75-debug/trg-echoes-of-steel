@@ -1,0 +1,49 @@
+{
+  "_id": "G2G5hN0RBxAFqSoK",
+  "name": "Tactical Retreat",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "General",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Culture 5 ranks, Warfare Lore",
+    "active": true,
+    "description": "<p><em>You move with such precision and awareness that enemies find no opening to exploit.</em></p>\n<p><strong>Prerequisites</strong> Culture 5 ranks, Warfare Lore</p>\n<p>You can move away from an enemy as if using the Tumble (Acrobatics) action, using your Culture skill modified by Warfare Lore.</p>\n<p>Be aware that this use of the Tumble action only allows you to move out of a threatened area and not through their space or into a threatened area.</p>\n<p><em>As Graham reworded it (9 December 2026): \"You can move away from an enemy as if using the Tumble (Acrobatics) action, using either your Culture skill or Warfare Lore specialist skill.\" The printed text said \"using your Culture skill modified by Warfare Lore\".</em></p>\n<p><em>In Foundry: Tumble is offered under Culture; Use asks Culture or your Warfare Lore and makes the Tumble with it. The card repeats the limit: out of a threatened area only, never through the enemy's space or into a threatened area.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosBlock": "13"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!G2G5hN0RBxAFqSoK"
+}

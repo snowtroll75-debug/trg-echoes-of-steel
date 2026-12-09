@@ -1,0 +1,95 @@
+{
+  "_id": "hnaOch3K2h6Gfu4v",
+  "name": "Mounted Archer",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "General",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Handle Animal 2 ranks, Bow Proficiency",
+    "active": true,
+    "description": "<p><em>You can fire your bow with deadly precision while riding.</em></p>\n<p><strong>Prerequisites</strong> Handle Animal 2 ranks, Bow Proficiency</p>\n<p>You suffer no penalties for making ranged attacks while mounted, and if your steed takes a move action (whilst you are mounted on it) you gain a +1-circumstance bonus to attacks made before the end of your turn.</p>\n<p><em>Offered as a tick box on your attack rolls: +1 circumstance after your steed has moved this turn.</em></p>\n<p><em>By hand: no penalties for ranged attacks while mounted.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [
+    {
+      "_id": "Y9FNs7yjCVfDV0W6",
+      "name": "Mounted Archer: mounted",
+      "img": "icons/svg/book.svg",
+      "transfer": true,
+      "disabled": false,
+      "changes": [],
+      "flags": {
+        "trg-prime": {
+          "featNote": true
+        }
+      },
+      "type": "base",
+      "system": {},
+      "origin": null,
+      "duration": {},
+      "statuses": [],
+      "description": "You suffer no penalties for making ranged attacks while mounted.",
+      "tint": "#ffffff",
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "trg-prime",
+        "systemVersion": "3.721.2",
+        "createdTime": 1789000000000,
+        "modifiedTime": 1789000000000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!items.effects!hnaOch3K2h6Gfu4v.Y9FNs7yjCVfDV0W6"
+    }
+  ],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "conditionals": [
+        {
+          "kind": "modifier",
+          "label": "Mounted Archer",
+          "scope": "Mounted, and your steed has taken a move action this turn",
+          "auto": false,
+          "when": {
+            "checkTypes": [
+              "attack"
+            ]
+          },
+          "value": 1,
+          "type": "circumstance"
+        }
+      ]
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!hnaOch3K2h6Gfu4v"
+}

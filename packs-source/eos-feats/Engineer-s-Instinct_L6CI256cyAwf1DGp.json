@@ -1,0 +1,68 @@
+{
+  "_id": "L6CI256cyAwf1DGp",
+  "name": "Engineer's Instinct",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Racial",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Level 10, Crafting 8 ranks",
+    "active": true,
+    "description": "<p><strong>DWARF</strong></p>\n<p><em>From collapsed tunnels to broken siege engines, you recognise the precise point where a structure begins to fail.</em></p>\n<p><strong>Prerequisites</strong> Level 10, Crafting 8 ranks</p>\n<p>You gain a +2 racial bonus to Crafting and Search (Perception) checks made to identify structural instability, mechanical defects or concealed weaknesses in constructed objects. Furthermore, when you successfully use Crafting to Repair a mundane object, you restore additional HP equal to half your level (round down), without exceeding the object's maximum HP.</p>\n<p><em>Offered as a tick box on Crafting and Search: +2 racial to find structural instability, mechanical defects or concealed weaknesses in constructed objects.</em></p>\n<p><em>By hand: the extra HP (half your level) when you Repair a mundane object.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "Dwarf",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosRacialFeat": true,
+      "conditionals": [
+        {
+          "kind": "modifier",
+          "label": "Engineer's Instinct",
+          "scope": "Identifying structural instability, mechanical defects or concealed weaknesses in constructed objects",
+          "auto": false,
+          "when": {
+            "checkTypes": [
+              "skill"
+            ],
+            "subjects": [
+              "crafting",
+              "perception"
+            ]
+          },
+          "value": 2,
+          "type": "race"
+        }
+      ]
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!L6CI256cyAwf1DGp"
+}

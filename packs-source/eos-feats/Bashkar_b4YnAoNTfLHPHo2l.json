@@ -1,0 +1,50 @@
+{
+  "_id": "b4YnAoNTfLHPHo2l",
+  "name": "Bashkar",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Archetype",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "BAB +4, Mental Focus 4 ranks",
+    "active": true,
+    "description": "<p><strong>BARD MARTIAL</strong></p>\n<p><em>Rage consumes you in battle. You delight in wreaking havoc and using powerful weapons to carve through your enemies, relying on astonishing durability without needing complicated techniques or rigid training.</em></p>\n<p><strong>Prerequisites</strong> BAB +4, Mental Focus 4 ranks</p>\n<p>You may select either Athletics, Intimidate, Meditation or Mental Focus as a class skill. Additionally, you gain the Frenzy feat.</p>\n<p>Finally, you may also learn feats which have the Berserker (Martial) trait.</p>\n<p><strong>Progression Requirements</strong> Mental Focus +10 ranks</p>\n<p><em>Use: choose your class skill.</em></p>\n<p><em>Applied automatically: you gain the Frenzy feat; Berserker (Martial) feats are open to you.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Bard, Martial",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": "Frenzy",
+    "progressionRequirements": "Mental Focus +10 ranks"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosArchetype": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!b4YnAoNTfLHPHo2l"
+}

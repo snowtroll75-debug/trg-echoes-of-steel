@@ -1,0 +1,96 @@
+{
+  "_id": "eR0PMy9HCKPbtEwy",
+  "name": "Rock Climber",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "General",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Climbing 5 ranks",
+    "active": true,
+    "description": "<p><em>You excel at scaling rocky terrain and cliffsides.</em></p>\n<p><strong>Prerequisites</strong> Climbing 5 ranks</p>\n<p>You gain advantage on all climbing checks made to ascend natural rock formations. Furthermore, you are never flat-footed due to climbing (on any surface).</p>\n<p><em>Offered as a tick box on Climb checks: advantage when ascending natural rock.</em></p>\n<p><em>By hand: you are never Flat-Footed for climbing.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [
+    {
+      "_id": "RyfyFJMd8TcA0Ysr",
+      "name": "Rock Climber: climbing",
+      "img": "icons/svg/book.svg",
+      "transfer": true,
+      "disabled": false,
+      "changes": [],
+      "flags": {
+        "trg-prime": {
+          "featNote": true
+        }
+      },
+      "type": "base",
+      "system": {},
+      "origin": null,
+      "duration": {},
+      "statuses": [],
+      "description": "You are never Flat-Footed due to climbing, on any surface.",
+      "tint": "#ffffff",
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "trg-prime",
+        "systemVersion": "3.721.2",
+        "createdTime": 1789000000000,
+        "modifiedTime": 1789000000000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!items.effects!eR0PMy9HCKPbtEwy.RyfyFJMd8TcA0Ysr"
+    }
+  ],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "conditionals": [
+        {
+          "kind": "advantage",
+          "label": "Rock Climber",
+          "scope": "Ascending natural rock formations",
+          "auto": false,
+          "when": {
+            "checkTypes": [
+              "skill"
+            ],
+            "actions": [
+              "climb"
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!eR0PMy9HCKPbtEwy"
+}

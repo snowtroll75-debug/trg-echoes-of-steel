@@ -1,0 +1,71 @@
+{
+  "_id": "ywbw6MET6ttpChkA",
+  "name": "Astrilion Veil",
+  "img": "systems/trg-prime/assets/armour/padded.png",
+  "type": "armour",
+  "system": {
+    "quantity": 1,
+    "weight": 2,
+    "price": 120,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 10,
+      "max": 10
+    },
+    "traits": "Numari",
+    "description": "The Astrilion Veil is a masterpiece of Numari craftsmanship, a cloak woven from the finest shimmering fabrics that catch the light in subtle, mesmerizing patterns. Designed for both ceremonial occasions and practical use in the field, this veil blends beauty and functionality, allowing the wearer to move with grace while remaining highly perceptive of their surroundings. The intricate designs woven into the fabric are symbols of status and nobility, marking the bearer as someone of high standing in Numari society.\n\n+1 reflex (an item bonus).",
+    "category": "Light",
+    "material": "",
+    "isHelmet": false,
+    "dr": 1,
+    "hardness": 0,
+    "penalty": 0,
+    "proficiency": "",
+    "maxDexBonus": 8,
+    "speedPenalty": 0,
+    "itemLevel": 1,
+    "coversTorso": true,
+    "coversArms": false,
+    "coversLegs": false
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "conditionals": [
+        {
+          "kind": "modifier",
+          "label": "Astrilion Veil",
+          "scope": "Reflex saves",
+          "auto": true,
+          "when": {
+            "checkTypes": [
+              "save"
+            ],
+            "subjects": [
+              "reflex"
+            ]
+          },
+          "value": 1,
+          "type": "item"
+        }
+      ]
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.26",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!ywbw6MET6ttpChkA"
+}

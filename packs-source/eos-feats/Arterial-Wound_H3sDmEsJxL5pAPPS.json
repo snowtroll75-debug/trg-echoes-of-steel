@@ -1,0 +1,49 @@
+{
+  "_id": "H3sDmEsJxL5pAPPS",
+  "name": "Arterial Wound",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "BAB +12",
+    "active": true,
+    "description": "<p><strong>BRAVO</strong></p>\n<p><strong>Prerequisites</strong> BAB +12</p>\n<p><strong>Requirements</strong> You inflict a critical hit which results in bleed damage</p>\n<p>When you inflict bleed damage to a target, you may expend a point of conviction to increase the bleed by an amount equal to the severity level of the critical as detailed below:</p>\n<p>Minor +1, Serious +2, Deadly +3</p>\n<p><em>Offered on screen: when a critical you score inflicts bleed, a Conviction point to raise it by 1, 2 or 3 (Minor, Serious, Deadly) (TRG Prime 3.721.14).</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "Bravo",
+    "sourceArchetype": "",
+    "traits": "Bravo",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosClassFeat": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!H3sDmEsJxL5pAPPS"
+}

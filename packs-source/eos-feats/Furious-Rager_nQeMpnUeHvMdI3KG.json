@@ -1,0 +1,92 @@
+{
+  "_id": "nQeMpnUeHvMdI3KG",
+  "name": "Furious Rager",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Archetype",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "BAB +10",
+    "active": true,
+    "description": "<p><strong>BERSERKER</strong></p>\n<p><em>Deep in the heart of the wilds, where the primal spirits roam, you harness your raw emotions and the fury of the untamed land to unleash devastating assaults. As a Furious Rager, you embody the tempest, turning your rage into a powerful force that neither friend nor foe can ignore.</em></p>\n<p><strong>Prerequisites</strong> BAB +10</p>\n<p>You do not enter a Rage in the same way as other Berserkers. Instead of the Invoke Rage (Mental Focus) action, you use the Reactive Rage action (see below) to gain your berserk state. You end your Rage in the same way as other Berserkers but gain double the usual amount of fatigue upon exiting.</p>\n<p><strong>Progression Requirements</strong> Mental Focus +10 ranks.</p>\n<p><em>Applied automatically: Invoke Rage is refused; your rage's fatigue is doubled when it ends (TRG Prime 3.721.20).</em></p>\n<p><em>Offered on screen: Reactive Rage, when a Strike deals you HP damage and you are neither fatigued nor raging.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Berserker",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "Reactive Rage",
+    "grantedFeats": "",
+    "progressionRequirements": "Mental Focus +10 ranks"
+  },
+  "effects": [
+    {
+      "_id": "88nDoY4uLlzqg0Vk",
+      "name": "Furious Rager: rage",
+      "img": "icons/svg/upgrade.svg",
+      "transfer": true,
+      "disabled": false,
+      "changes": [],
+      "flags": {
+        "trg-prime": {
+          "featPassive": true,
+          "rageRules": {
+            "fatigueMultiplier": 2,
+            "label": "Furious Rager"
+          },
+          "forbiddenActions": {
+            "actions": [
+              "invokeRage"
+            ],
+            "label": "Furious Rager"
+          }
+        }
+      },
+      "type": "base",
+      "system": {},
+      "origin": null,
+      "duration": {},
+      "statuses": [],
+      "description": "Rage only by Reactive Rage; double fatigue when it ends.",
+      "tint": "#ffffff",
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "trg-prime",
+        "systemVersion": "3.721.2",
+        "createdTime": 1789000000000,
+        "modifiedTime": 1789000000000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!items.effects!nQeMpnUeHvMdI3KG.88nDoY4uLlzqg0Vk"
+    }
+  ],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosArchetype": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!nQeMpnUeHvMdI3KG"
+}

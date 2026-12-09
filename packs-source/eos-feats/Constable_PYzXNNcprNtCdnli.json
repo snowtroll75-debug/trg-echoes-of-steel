@@ -1,0 +1,119 @@
+{
+  "_id": "PYzXNNcprNtCdnli",
+  "name": "Constable",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Archetype",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Culture 2 ranks, Worked as a law enforcer or in a similar role within a city or town",
+    "active": true,
+    "description": "<p><strong>EXPERT MARTIAL</strong></p>\n<p><em>Amid the tangled alleyways and bustling market squares you stand as a beacon of order. You know every shadow and corner, using your deep knowledge of the urban landscape to outmanoeuvre thieves and safeguard citizens.</em></p>\n<p><strong>Prerequisites</strong> Culture 2 ranks must have worked as a law enforcer officer, similar role within a city or town.</p>\n<p>You gain a +10-class bonus to all initiative checks and always gain 1 AP in a surprise round. Furthermore, you gain advantage on all Gather Information (Diplomacy) checks and can move through an urban crowd without classing it as difficult terrain. Finally, you add your class bonus to all Grapple checks.</p>\n<p><strong>Progression Requirements</strong> Culture +10 ranks.</p>\n<p><em>Prerequisites read as \"Culture 2 ranks, Worked as a law enforcer or in a similar role within a city or town\". The background condition is the GM's to confirm; the picker checks the ranks.</em></p>\n<p><em>Applied automatically: +10 class to initiative; 1 AP in a surprise round you are surprised in (TRG Prime 3.721.20); advantage on Gather Information; your class bonus on Grapple checks.</em></p>\n<p><em>By hand: an urban crowd is not difficult terrain for you.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Expert, Martial",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": "",
+    "progressionRequirements": "Culture +10 ranks"
+  },
+  "effects": [
+    {
+      "_id": "mVr4SRWH73vuqjrr",
+      "name": "Constable: vigilance",
+      "img": "icons/svg/upgrade.svg",
+      "transfer": true,
+      "disabled": false,
+      "changes": [
+        {
+          "key": "system.combat.initiative.class",
+          "mode": 2,
+          "value": "10",
+          "priority": 20
+        }
+      ],
+      "flags": {
+        "trg-prime": {
+          "featPassive": true,
+          "surpriseRoundAP": {
+            "value": 1,
+            "label": "Constable"
+          }
+        }
+      },
+      "type": "base",
+      "system": {},
+      "origin": null,
+      "duration": {},
+      "statuses": [],
+      "description": "+10 class bonus to initiative; 1 AP in a surprise round.",
+      "tint": "#ffffff",
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "trg-prime",
+        "systemVersion": "3.721.2",
+        "createdTime": 1789000000000,
+        "modifiedTime": 1789000000000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!items.effects!PYzXNNcprNtCdnli.mVr4SRWH73vuqjrr"
+    }
+  ],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosArchetype": true,
+      "conditionals": [
+        {
+          "kind": "advantage",
+          "label": "Constable",
+          "scope": "Gather Information",
+          "auto": true,
+          "when": {
+            "actions": [
+              "gatherInformation"
+            ]
+          }
+        },
+        {
+          "kind": "modifier",
+          "label": "Constable",
+          "scope": "Grapple checks",
+          "auto": true,
+          "when": {
+            "actions": [
+              "grappleAttack"
+            ]
+          },
+          "valueFrom": "classBonus",
+          "type": "class"
+        }
+      ]
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!PYzXNNcprNtCdnli"
+}

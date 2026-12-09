@@ -1,0 +1,49 @@
+{
+  "_id": "AtC9gPrCDnyOlGqg",
+  "name": "Dodging Panache",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "BAB +5",
+    "active": true,
+    "description": "<p><strong>BRAVO SIGNATURE-ACT</strong></p>\n<p><strong>Prerequisites</strong> BAB +5</p>\n<p><strong>Action</strong> R; <strong>Trigger</strong> You are the target of a melee attack.</p>\n<p><strong>Requirements</strong> You're aware of the attack and are not flat-footed against it.</p>\n<p>When an opponent attempts a melee attack against you, you can move 5-feet; doing so grants you a dodge bonus to DB equal to your Charisma against the triggering attack. This movement doesn't negate the attack, which is still resolved as if you had not moved from your original square. This movement is not a Step action; it provokes attacks of opportunity from creatures other than the one who triggered this feat. You can only perform this action while wearing light or no armour, and while carrying no heavier than a light load.</p>\n<p><em>Offered on screen: when a melee attack is made against you, in light or no armour: your reaction for a dodge bonus to DB equal to your Charisma against it, and a 5-foot move that others may punish.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "Bravo",
+    "sourceArchetype": "",
+    "traits": "Bravo, Signature Act",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosClassFeat": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!AtC9gPrCDnyOlGqg"
+}

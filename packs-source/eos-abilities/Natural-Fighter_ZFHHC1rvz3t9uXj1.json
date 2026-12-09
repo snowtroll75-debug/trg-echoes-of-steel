@@ -1,0 +1,106 @@
+{
+  "_id": "ZFHHC1rvz3t9uXj1",
+  "name": "Natural Fighter",
+  "img": "icons/svg/book.svg",
+  "type": "ability",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Class",
+    "tier": "",
+    "level": 1,
+    "prerequisites": "Beastwalker 1st level",
+    "active": true,
+    "description": "<p>When in animal form, you gain a status bonus to your AB and your DB equal to your class bonus.</p>\n<p><em>In Foundry:</em> applied by the module while you are in an Animal form (Animal Shift, or a spell that makes you an Animal): a status bonus equal to your class bonus on attack checks and to your DB. Not under Natural Aspect.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "Beastwalker",
+    "traits": "",
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [
+    {
+      "_id": "SihJUmcNkXhajqqI",
+      "name": "Natural Fighter: class bonus to AB and DB in animal form",
+      "img": "icons/svg/upgrade.svg",
+      "transfer": true,
+      "disabled": true,
+      "changes": [],
+      "flags": {
+        "trg-prime": {
+          "featPassive": true,
+          "eosNaturalFighterRow": true,
+          "conditionals": [
+            {
+              "kind": "modifier",
+              "valueFrom": "classBonus",
+              "type": "status",
+              "label": "Natural Fighter",
+              "scope": "Attack checks in animal form",
+              "auto": true,
+              "when": {
+                "checkTypes": [
+                  "attack"
+                ]
+              }
+            }
+          ],
+          "statBonuses": [
+            {
+              "target": "defence",
+              "type": "status",
+              "valueFrom": "classBonus",
+              "label": "Natural Fighter"
+            }
+          ]
+        }
+      },
+      "type": "base",
+      "system": {},
+      "origin": null,
+      "duration": {},
+      "statuses": [],
+      "description": "A status bonus equal to your class bonus to attack checks and to DB while in animal form.",
+      "tint": "#ffffff",
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "trg-prime",
+        "systemVersion": "3.721.2",
+        "createdTime": 1789000000000,
+        "modifiedTime": 1789000000000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!items.effects!ZFHHC1rvz3t9uXj1.SihJUmcNkXhajqqI"
+    }
+  ],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "classAbility": {
+        "class": "Beastwalker",
+        "level": 1
+      },
+      "eosNaturalFighter": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!ZFHHC1rvz3t9uXj1"
+}

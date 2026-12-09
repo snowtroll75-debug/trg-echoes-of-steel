@@ -1,0 +1,69 @@
+{
+  "_id": "1qL7r25wRYMuQMMV",
+  "name": "Inspired Bravery",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Bravery",
+    "active": true,
+    "description": "<p><strong>WARLORD</strong></p>\n<p><strong>Prerequisites</strong> Bravery</p>\n<p>Very little unnerves you and this bravado rubs off on your allies. All studied targets that can see you within 30 feet, gain the benefit of your Bravery feat.</p>\n<p><em>Offered on screen: an aura: allies within 30 feet are offered Bravery's +2 circumstance on saves against emotion and fear.</em></p>\n<p><em>By hand: only studied allies who can see you benefit; and Bravery's lowering of Frightened.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "Warlord",
+    "sourceArchetype": "",
+    "traits": "Warlord",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosClassFeat": true,
+      "auras": [
+        {
+          "kind": "ally",
+          "name": "Inspired Bravery",
+          "radius": 30,
+          "grants": {
+            "kind": "modifier",
+            "value": 2,
+            "type": "circumstance",
+            "scope": "Saves against emotion and fear (Bravery)",
+            "checkTypes": [
+              "save"
+            ],
+            "traits": [
+              "emotion",
+              "fear"
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!1qL7r25wRYMuQMMV"
+}

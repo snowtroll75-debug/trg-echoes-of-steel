@@ -1,0 +1,49 @@
+{
+  "_id": "M7GrileIh35e0gD9",
+  "name": "Ride By Attack",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "BAB +4, Handle Animal 6 ranks",
+    "active": true,
+    "description": "<p><strong>ATTACK CLASS MARTIAL MOVEMENT</strong></p>\n<p><em>You've trained your mount and your weapon-hand to operate in perfect unison. With precise timing and balance, you can deliver a powerful blow mid-charge without sacrificing speed.</em></p>\n<p><strong>Prerequisites</strong> BAB +4, Handle Animal 6 ranks</p>\n<p><strong>Action</strong> 2 AP</p>\n<p>As part of this action, you may make a Command an Animal (Handle Animal) check to command your mount to charge past your enemies whilst you take a swing at them. Your mount may move up to its speed (min 10 feet) in a straight line. At any time during that movement, you may make a single melee Strike action against one target within reach.</p>\n<p>This action does not provoke reactions, and your mount may continue moving after the strike.</p>\n<p>Be aware that you cannot use this action if your mount is subject to any kind of terrain movement penalties.</p>\n<p><em>Use: 2 AP: a Command an Animal check, then one melee Strike during the mount's move, provoking nothing.</em></p>\n<p><em>By hand: the mount's straight-line move.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Attack, Martial, Movement",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosClassFeat": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!M7GrileIh35e0gD9"
+}

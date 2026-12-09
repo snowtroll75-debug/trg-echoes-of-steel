@@ -1,0 +1,49 @@
+{
+  "_id": "VgjyBtIt22mJYDXK",
+  "name": "Stonewark",
+  "img": "systems/trg-prime/assets/shields/heavy-steel-shield.png",
+  "type": "shield",
+  "system": {
+    "quantity": 1,
+    "weight": 20,
+    "price": 100,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 25,
+      "max": 25
+    },
+    "traits": "",
+    "description": "The Stonewark is a massive shield crafted from the finest Undgar metal, designed to resemble the towering mountain fortresses of their homeland. Its sheer size and weight make it an excellent defensive tool, capable of withstanding the heaviest blows. The intricate carvings along its edges depict the stronghold cities of the Undgar, reminding its bearer of their unyielding connection to the rugged, mountainous landscapes they call home.",
+    "dr": 1,
+    "hardness": 0,
+    "brokenThreshold": 0,
+    "proficiency": "",
+    "penalty": -3,
+    "defenceBonus": 3,
+    "category": "heavy",
+    "metal": true,
+    "itemLevel": 1,
+    "shieldBashDamage": "1d6",
+    "shieldBashFumbleDC": 8,
+    "shieldBashDamageType": "bludgeoning"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.26",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!VgjyBtIt22mJYDXK"
+}

@@ -1,0 +1,52 @@
+{
+  "_id": "xqPJnZcwhiGYCPcw",
+  "name": "Hornbow",
+  "img": "systems/trg-prime/assets/weapons/composite-shortbow.png",
+  "type": "weapon",
+  "system": {
+    "quantity": 1,
+    "weight": 3,
+    "price": 150,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "traits": "AR 1, Deadly, Load 1, Propulsive, Range 80",
+    "description": "Crafted from layers of horn, bone, and sinew, the Hornbow channels the ancestral strength of the Minoth. It is shorter than a longbow but immensely powerful, requiring great strength to draw. Warriors favour it for its penetrating force at close to mid ranges.",
+    "attackBonus": 0,
+    "damage": "1d8",
+    "damageType": "piercing",
+    "baseDamage": 0,
+    "hands": 1,
+    "range": "80 ft",
+    "armourRending": 1,
+    "proficiency": "",
+    "fumbleDC": 14,
+    "attackMode": "missile",
+    "rangeIncrement": 80,
+    "group": "Bow",
+    "category": "Martial",
+    "size": "medium",
+    "itemLevel": 1
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!xqPJnZcwhiGYCPcw"
+}

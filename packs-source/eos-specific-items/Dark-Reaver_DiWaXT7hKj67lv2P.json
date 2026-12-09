@@ -1,0 +1,118 @@
+{
+  "_id": "DiWaXT7hKj67lv2P",
+  "name": "Dark Reaver",
+  "img": "systems/trg-prime/assets/weapons/greatsword.png",
+  "type": "weapon",
+  "system": {
+    "quantity": 1,
+    "price": 31200,
+    "equipped": false,
+    "invested": false,
+    "traits": "Mithril, Deadly, Mighty +2, Serrated, Keen, Master, Potency III, Ghost Touch, Life Stealing, Toxic I",
+    "description": "<p><strong>Invested, Warding</strong></p>\n<p>Usage held weapon; Weight 8 lbs</p>\n<p><em>The Dark Reaver is a fearsome reaver, wrought from shadow-infused mithril. Its blade, etched with runes of withering and decay, whispers of anguish and thirsts for the life force of its victims.</em></p>\n<p>The weapon has the following statistics:</p>\n<p>AB +3; Damage 2d6+2 S; Size L; FDC 20</p>\n<p>Traits Mithril, Deadly, Serrated, Keen, Master, Potency III, Ghost Touch, Life Stealing, Toxic I</p>\n<p>A Reaver's own Mighty +2 is not in the printed trait line; it is read as an omission and kept.</p>",
+    "proficiency": "",
+    "itemLevel": 14,
+    "superiorTraits": "",
+    "runes": "Potency III, Ghost Touch, Life Stealing, Toxic I",
+    "weight": 8,
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "attackBonus": 0,
+    "baseDamage": "2d6",
+    "damageTypeOverride": "",
+    "hands": 1,
+    "twoHandedGrip": false,
+    "range": "",
+    "attackMode": "melee",
+    "rangeIncrement": 0,
+    "loaded": false,
+    "magazine": 0,
+    "reloadProgress": 0,
+    "usedQuickLoadThisRound": false,
+    "spinBonus": 0,
+    "attackedThisTurn": false,
+    "natural": false,
+    "damage": "2d6",
+    "damageType": "slashing",
+    "size": "large",
+    "fumbleDC": 20,
+    "group": "Sword",
+    "category": "Martial",
+    "armourRending": 0,
+    "quality": "master",
+    "material": "mithril"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "specificItem": {
+        "runes": [
+          {
+            "key": "potency",
+            "label": "Potency",
+            "tier": 3,
+            "printed": "Potency III"
+          },
+          {
+            "key": "ghostTouch",
+            "label": "Ghost Touch",
+            "tier": 1,
+            "printed": "Ghost Touch"
+          },
+          {
+            "key": "lifeStealing",
+            "label": "Life Stealing",
+            "tier": 1,
+            "printed": "Life Stealing"
+          },
+          {
+            "key": "eosToxic",
+            "label": "Toxic",
+            "tier": 1,
+            "printed": "Toxic I"
+          }
+        ],
+        "runeText": "Potency III, Ghost Touch, Life Stealing, Toxic I",
+        "traits": [
+          "Mithril",
+          "Deadly",
+          "Mighty +2",
+          "Serrated",
+          "Keen",
+          "Master",
+          "Potency III",
+          "Ghost Touch",
+          "Life Stealing",
+          "Toxic I"
+        ],
+        "quality": "master",
+        "material": "mithril",
+        "printedItemBonus": 3
+      }
+    },
+    "trg-echoes-of-steel": {
+      "b11b": {
+        "kind": "darkReaver"
+      },
+      "magicTraits": "Invested, Warding"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.32",
+    "createdTime": 1796688000000,
+    "modifiedTime": 1796688000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!DiWaXT7hKj67lv2P"
+}

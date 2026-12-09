@@ -1,0 +1,85 @@
+{
+  "_id": "0uElQy69rmaI2k3s",
+  "name": "Duskveil Mask",
+  "img": "icons/containers/bags/pack-leather-brown.webp",
+  "type": "gear",
+  "system": {
+    "quantity": 1,
+    "weight": 1,
+    "price": 35,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "traits": "",
+    "description": "The Duskveil Mask is a lightweight cloth mask worn over the face to conceal the wearer's identity and reduce visibility in low-light conditions. Its dark fabric blends with shadows, making it easier to remain unnoticed. Popular among spies and rogues, it offers an additional layer of protection in stealth-based missions.\n\n+5 bonus to Stealth checks in dim or dark environments. +5 to fortitude against airborne toxins.",
+    "slot": "",
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "itemSize": "T",
+    "itemLevel": 0,
+    "heldHands": 0,
+    "formulae": "",
+    "gearCategory": "Clothing",
+    "gearCategoryInferred": false
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "conditionals": [
+        {
+          "kind": "modifier",
+          "label": "Duskveil Mask",
+          "scope": "Stealth in dim or dark environments — tick if you are in one",
+          "auto": false,
+          "when": {
+            "checkTypes": [
+              "skill"
+            ],
+            "subjects": [
+              "stealth"
+            ]
+          },
+          "value": 5,
+          "type": "item"
+        },
+        {
+          "kind": "modifier",
+          "label": "Duskveil Mask",
+          "scope": "Fortitude against airborne toxins — tick if this is one",
+          "auto": false,
+          "when": {
+            "checkTypes": [
+              "save"
+            ],
+            "subjects": [
+              "fortitude"
+            ]
+          },
+          "value": 5,
+          "type": "item"
+        }
+      ]
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!0uElQy69rmaI2k3s"
+}

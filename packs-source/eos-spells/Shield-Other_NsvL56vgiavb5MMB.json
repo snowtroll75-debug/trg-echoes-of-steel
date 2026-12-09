@@ -1,0 +1,82 @@
+{
+  "_id": "NsvL56vgiavb5MMB",
+  "name": "Shield Other",
+  "img": "icons/svg/holy-symbol.svg",
+  "type": "spell",
+  "system": {
+    "tradition": "arcane, divinity",
+    "category": "utility",
+    "level": 0,
+    "ppCost": 4,
+    "castAP": 2,
+    "range": "30 feet",
+    "area": "",
+    "targets": "1 willing creature other than you",
+    "duration": "1 minute (D)",
+    "defence": "",
+    "baseDamage": "",
+    "damage": {
+      "formula": "",
+      "type": "",
+      "persistent": ""
+    },
+    "casterLevelMods": [],
+    "effects": [],
+    "warps": [
+      {
+        "ppCost": 2,
+        "text": "increase the range by 30 feet (max 90 feet)",
+        "mods": {},
+        "maxTimes": 2
+      },
+      {
+        "ppCost": 4,
+        "text": "increase the duration to 10 minutes (select once)",
+        "mods": {
+          "durationText": "10 minutes"
+        }
+      }
+    ],
+    "apOptions": [],
+    "prepared": false,
+    "sustained": false,
+    "sustainType": "",
+    "areaTargeting": "all",
+    "specialist": false,
+    "specialistClass": "",
+    "innate": false,
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "components": {
+      "somatic": true,
+      "verbal": true,
+      "material": false,
+      "focus": false
+    },
+    "traits": "Utility, Warding",
+    "description": "<p><strong>UTILITY WARDING</strong></p>\n<p><strong>Tradition</strong> arcane, divinity</p>\n<p><strong>Cast</strong> 2 AP (somatic, verbal)</p>\n<p><strong>Range</strong> 30 feet; <strong>Targets</strong> 1 willing creature other than you</p>\n<p><strong>Duration</strong> 1 minute (D)</p>\n<p>A shimmering ward binds your companion's welfare to your own. Whenever the target would lose HP from damage, after applying all defences (including temporary HP), transfer half of that HP damage (rounded down) to yourself. The target takes the remainder.</p>\n<p>Deduct transferred damage directly from your HP; it cannot be reduced, absorbed or redirected. It inflicts no separate critical injury or condition. Resolve the original critical injury and other effects against the target as if no damage had been transferred.</p>\n<p>The spell ends if either creature dies, you become unconscious or the target moves beyond range. You may maintain only one Shield Other at a time; a creature may benefit from only one such ward.</p>\n<p>WARPING OPTIONS</p>\n<p><strong>+2 PP:</strong> increase the range by 30 feet (max 90 feet).</p>\n<p><strong>+4 PP:</strong> increase the duration to 10 minutes (select once).</p>\n<p><em>Rulebook V1.5, Chapter 9.</em></p>\n<p><em>Applied by the module: while the ward holds, half of each HP loss the target suffers after its defences (temporary HP included), rounded down, is taken from your HP directly. The ward ends when either of you dies, you fall unconscious, or the target moves beyond range. One ward each way.</em></p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosSpell": "shieldOther"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!NsvL56vgiavb5MMB"
+}

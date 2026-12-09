@@ -1,0 +1,64 @@
+{
+  "_id": "XPg8TUAxcVso3vn0",
+  "name": "Kyraxi Revolver",
+  "img": "systems/trg-prime/assets/weapons/hand-crossbow.png",
+  "type": "weapon",
+  "system": {
+    "quantity": 1,
+    "weight": 4,
+    "price": 600,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "traits": "Exotic, AR 1, Ballistic, Powerful +1, Range 50, Load 6, Magazine 6",
+    "description": "<p>A marvel of precise machining and gas-sealed engineering, the Kyraxi Revolver embodies the peak of repeating-sidearm design available in the world. Rather than an anachronistic bolt-and-flint approach, its six chambers are loaded with sealed cartridges and indexed by a spring-driven cylinder that advances with a smooth, mechanical certainty; the firing action uses a crystalline striker system that ignites the propellant via a controlled spark rather than brute percussion. Gunsmiths who have studied surviving schematics call it \"balanced brutality\": its sights and trigger take a near-artisanal level of tuning, and in a duel the revolver rewards steady hands and calm breathing with follow-up shots that can end a fight before the opponent recovers.</p>\n<p><em>Load 6, Capacity 6: it fires 6 times before it must be reloaded, for 6 AP (or half, for half the rounds).</em></p>\n<p><em>Loaded with one kind of round and one propellant, chosen as the reload completes; each shot spends one of each.</em></p>\n<p><em>A fumble is rolled on the Firearm Fumble/Misfire table.</em></p>",
+    "attackBonus": 0,
+    "damage": "1d10",
+    "damageType": "piercing",
+    "baseDamage": 0,
+    "hands": 1,
+    "range": "50 ft",
+    "armourRending": 1,
+    "proficiency": "",
+    "fumbleDC": 16,
+    "attackMode": "missile",
+    "rangeIncrement": 50,
+    "group": "Handgun",
+    "category": "Exotic",
+    "size": "small",
+    "itemLevel": 4,
+    "ammunitionFamily": "Handgun",
+    "loaded": false,
+    "magazine": 0,
+    "reloadProgress": 0
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosFirearm": true,
+      "eosCapacity": 6,
+      "eosLoad": 6,
+      "partialReload": true
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.28",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "exportSource": null
+  },
+  "_key": "!items!XPg8TUAxcVso3vn0"
+}

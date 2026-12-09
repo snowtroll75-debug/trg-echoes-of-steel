@@ -1,0 +1,107 @@
+{
+  "_id": "8noRkSKdCaE9zAia",
+  "name": "Interposing Veil",
+  "img": "icons/svg/holy-symbol.svg",
+  "type": "spell",
+  "system": {
+    "tradition": "arcane, divinity",
+    "category": "utility",
+    "level": 0,
+    "ppCost": 2,
+    "castAP": "Reaction",
+    "range": "15 feet",
+    "area": "",
+    "targets": "the triggering ally",
+    "duration": "",
+    "defence": "",
+    "baseDamage": "",
+    "damage": {
+      "formula": "",
+      "type": "",
+      "persistent": ""
+    },
+    "casterLevelMods": [],
+    "effects": [
+      {
+        "kind": "note",
+        "text": "The ally's status bonus to DB against the triggering attack is laid by the offer that casts this spell, and spent by that attack."
+      }
+    ],
+    "warps": [
+      {
+        "ppCost": 4,
+        "text": "increase the DB bonus by +1 (max +4)",
+        "mods": {
+          "bonusValue": 1,
+          "bonusMax": 4
+        },
+        "maxTimes": 2
+      },
+      {
+        "ppCost": 2,
+        "text": "increase the range by 15 feet (max 60 feet): 30 feet",
+        "mods": {
+          "rangeOverride": "30 feet"
+        },
+        "maxTimes": 1
+      },
+      {
+        "ppCost": 4,
+        "text": "increase the range by 15 feet (max 60 feet): 45 feet (bought 2 times)",
+        "mods": {
+          "rangeOverride": "45 feet"
+        },
+        "maxTimes": 1
+      },
+      {
+        "ppCost": 6,
+        "text": "increase the range by 15 feet (max 60 feet): 60 feet (bought 3 times)",
+        "mods": {
+          "rangeOverride": "60 feet"
+        },
+        "maxTimes": 1
+      }
+    ],
+    "apOptions": [],
+    "prepared": false,
+    "sustained": false,
+    "sustainType": "",
+    "areaTargeting": "all",
+    "specialist": false,
+    "specialistClass": "",
+    "innate": false,
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "components": {
+      "somatic": true,
+      "verbal": false,
+      "material": false,
+      "focus": false
+    },
+    "traits": "Utility, Warding",
+    "description": "<p><strong>INTERPOSING VEIL</strong> PP 2</p>\n<p><strong>UTILITY WARDING</strong></p>\n<p><strong>Tradition</strong> arcane, divinity</p>\n<p><strong>Cast</strong> R (somatic); <strong>Trigger</strong> an ally within range is hit by a ranged weapon attack</p>\n<p><strong>Range</strong> 15 feet; <strong>Targets</strong> the triggering ally</p>\n<p>You weave a momentary veil of shimmering energy between your ally and the incoming missile. The target gains a +2-status bonus to DB against the triggering attack. Recalculate the result of the attack using the new DB. The veil dissipates immediately after the attack is resolved.</p>\n<p><strong>WARPING OPTIONS</strong></p>\n<p><strong>+4 PP:</strong> increase the DB bonus by +1 (max +4).</p>\n<p><strong>+2 PP:</strong> increase the range by 15 feet (max 60 feet).</p>\n<p><em>In Foundry:</em> offered on screen, as Nimble Dodge and Stone Shield are, when a missile or thrown weapon Strike is made against an ally within your range, before the attack is rolled (Graham, 6 December 2026). Yes casts the spell with your reaction: on a successful cast the ally has the status bonus to DB against that one attack, and it is gone once the attack is resolved. The bonus warp can be bought twice (+3, +4). The range warp is offered as its three steps (30, 45 or 60 feet): take the one that reaches the ally.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosSpell": "interposingVeil"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!8noRkSKdCaE9zAia"
+}

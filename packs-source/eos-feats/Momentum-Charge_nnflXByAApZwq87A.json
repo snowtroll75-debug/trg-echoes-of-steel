@@ -1,0 +1,49 @@
+{
+  "_id": "nnflXByAApZwq87A",
+  "name": "Momentum Charge",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "BAB +8, Handle Animal 8 ranks, Ride by Attack",
+    "active": true,
+    "description": "<p><strong>CLASS MARTIAL</strong></p>\n<p><em>You harness every galloping stride into raw force and guided precision. Your lance is not just a weapon—it's the blade of a charging storm.</em></p>\n<p><strong>Prerequisites</strong> BAB +8, Handle Animal 8 ranks, Ride by Attack</p>\n<p>When using Ride by Attack for every 10 feet your mount moves before the attack you gain a +1-circumstance bonus to the attack roll and base damage (max +3).</p>\n<p>Furthermore, if your attack inflicts a critical injury, your target is flat-footed until the beginning of your next turn.</p>\n<p><em>By hand: with Ride by Attack, +1 circumstance to the attack and base damage per 10 feet the mount moved (max +3); a critical injury leaves the target Flat-Footed until your next turn begins.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Martial",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosClassFeat": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!nnflXByAApZwq87A"
+}

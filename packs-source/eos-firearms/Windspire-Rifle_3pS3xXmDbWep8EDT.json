@@ -1,0 +1,64 @@
+{
+  "_id": "3pS3xXmDbWep8EDT",
+  "name": "Windspire Rifle",
+  "img": "systems/trg-prime/assets/weapons/light-crossbow.png",
+  "type": "weapon",
+  "system": {
+    "quantity": 1,
+    "weight": 10,
+    "price": 550,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "traits": "Exotic, AR 2, Ballistic, Penetrating, Range 160, Volley, Load 5, Magazine 5",
+    "description": "<p>The Windspire is an exemplar of advanced barrel engineering and venting technology. Instead of relying purely on brute pressure, its barrel and muzzle are engineered with a series of micro-vents and counter-threads that channel combustion gases to reduce harmonic oscillation and recoil impulse. The result is a rifle that, when cared for and properly loaded, allows for repeatable, tight groups at extended ranges; the recoil is less jarring, and follow-up shots are more manageable.</p>\n<p><em>Load 5, Capacity 5: it fires 5 times before it must be reloaded, for 5 AP (or half, for half the rounds).</em></p>\n<p><em>Loaded with one kind of round and one propellant, chosen as the reload completes; each shot spends one of each.</em></p>\n<p><em>A fumble is rolled on the Firearm Fumble/Misfire table.</em></p>",
+    "attackBonus": 0,
+    "damage": "1d12",
+    "damageType": "piercing",
+    "baseDamage": 0,
+    "hands": 1,
+    "range": "160 ft",
+    "armourRending": 2,
+    "proficiency": "",
+    "fumbleDC": 16,
+    "attackMode": "missile",
+    "rangeIncrement": 160,
+    "group": "Rifle",
+    "category": "Exotic",
+    "size": "large",
+    "itemLevel": 3,
+    "ammunitionFamily": "Rifle",
+    "loaded": false,
+    "magazine": 0,
+    "reloadProgress": 0
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosFirearm": true,
+      "eosCapacity": 5,
+      "eosLoad": 5,
+      "partialReload": true
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.28",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "exportSource": null
+  },
+  "_key": "!items!3pS3xXmDbWep8EDT"
+}

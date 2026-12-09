@@ -1,0 +1,75 @@
+{
+  "_id": "UDYsrD3tMu4WB45T",
+  "name": "Arcane Footwork",
+  "img": "icons/svg/holy-symbol.svg",
+  "type": "spell",
+  "system": {
+    "tradition": "arcane",
+    "category": "utility",
+    "level": 0,
+    "ppCost": 1,
+    "castAP": 1,
+    "range": "",
+    "area": "",
+    "targets": "",
+    "duration": "",
+    "defence": "",
+    "baseDamage": "",
+    "damage": {
+      "formula": "",
+      "type": "",
+      "persistent": ""
+    },
+    "casterLevelMods": [],
+    "effects": [],
+    "warps": [
+      {
+        "ppCost": 2,
+        "text": "increase the maximum distance by 5 feet",
+        "mods": {},
+        "maxTimes": "unlimited"
+      }
+    ],
+    "apOptions": [],
+    "prepared": false,
+    "sustained": false,
+    "sustainType": "",
+    "areaTargeting": "all",
+    "specialist": true,
+    "specialistClass": "Warmage",
+    "innate": false,
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "components": {
+      "somatic": true,
+      "verbal": false,
+      "material": false,
+      "focus": false
+    },
+    "traits": "Alteration, Movement, Utility, Warmage",
+    "description": "<p><strong>ARCANE FOOTWORK</strong> PP 1</p>\n<p><strong>ALTERATION MOVEMENT UTILITY WARMAGE</strong></p>\n<p><strong>Cast</strong> 1 AP (somatic)</p>\n<p>You channel a momentary surge of energy through your limbs. Move up to 10 feet, without provoking reactions triggered by movement. This is a movement action and does not allow you to move through occupied spaces or ignore difficult terrain. You cannot move further than your current Speed.</p>\n<p><strong>WARPING OPTIONS</strong></p>\n<p><strong>+2 PP:</strong> increase the maximum distance by 5 feet.</p>\n<p><em>In Foundry:</em> on a successful cast your next move is armed: up to 10 feet (+5 per +2 PP warp, bought as often as you like), never more than your Speed, provoking no reactions. Drag your token.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosSpell": "arcaneFootwork"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!UDYsrD3tMu4WB45T"
+}

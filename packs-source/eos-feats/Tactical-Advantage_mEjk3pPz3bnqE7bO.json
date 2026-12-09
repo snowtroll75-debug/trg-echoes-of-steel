@@ -1,0 +1,63 @@
+{
+  "_id": "mEjk3pPz3bnqE7bO",
+  "name": "Tactical Advantage",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "General",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Warfare Lore",
+    "active": true,
+    "description": "<p><em>You know how to exploit openings in the battlefield.</em></p>\n<p><strong>Prerequisites</strong> Warfare Lore</p>\n<p>Whenever you attack an enemy who is already engaged by one of your allies, you gain a +1-circumstance bonus to your attack roll.</p>\n<p><em>Offered as a tick box on your attack rolls: +1 circumstance when the target is already engaged by one of your allies.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "conditionals": [
+        {
+          "kind": "modifier",
+          "label": "Tactical Advantage",
+          "scope": "The target is already engaged by one of your allies",
+          "auto": false,
+          "when": {
+            "checkTypes": [
+              "attack"
+            ]
+          },
+          "value": 1,
+          "type": "circumstance"
+        }
+      ]
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!mEjk3pPz3bnqE7bO"
+}

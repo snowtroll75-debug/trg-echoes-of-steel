@@ -1,0 +1,55 @@
+{
+  "_id": "yaoPcOrUjmfN6yYY",
+  "name": "Scatter Loads (5)",
+  "type": "ammunition",
+  "img": "icons/svg/item-bag.svg",
+  "system": {
+    "quantity": 5,
+    "weight": 3,
+    "price": 12,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "traits": "",
+    "description": "<p>Rather than a single projectile, scatter loads release a cluster of smaller projectiles, allowing the wielder to threaten multiple opponents at close range. When used with a firearm possessing the Spread trait, scatter loads allow the weapon to attack all targets within a cone equal to half the weapon's first range increment. A single scatter load is expended regardless of the number of targets attacked.</p>\n<p><em>The Scatterlock Blunderbuss fires these and nothing else (Graham, 7 December 2026).</em></p>\n<p><em>Never recovered after a fight: \"it is impossible to recover working ammunition\".</em></p>",
+    "damage": "",
+    "armourRending": 0,
+    "compatibleWeaponGroup": "Blunderbuss",
+    "itemLevel": 0,
+    "damageTypeOverride": "",
+    "rangeIncrementBonus": 0,
+    "damageModifier": 0,
+    "extraDamage": "",
+    "extraDamageType": "",
+    "splashDamage": 0,
+    "allowsSubdual": false,
+    "batchSize": 5
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "noRecovery": true,
+      "eosRound": "standard"
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.28",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "exportSource": null
+  },
+  "_key": "!items!yaoPcOrUjmfN6yYY"
+}

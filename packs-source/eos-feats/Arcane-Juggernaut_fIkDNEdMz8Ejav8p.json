@@ -1,0 +1,89 @@
+{
+  "_id": "fIkDNEdMz8Ejav8p",
+  "name": "Arcane Juggernaut",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Archetype",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "BAB +2, Mental Focus 2 ranks",
+    "active": true,
+    "description": "<p><strong>WARMAGE</strong></p>\n<p><em>Steel protects your flesh; magic protects the steel. You have learned to bind the two together until armour and ward become almost indistinguishable.</em></p>\n<p><strong>Prerequisites</strong> BAB +2, Mental Focus 2 ranks</p>\n<p>You gain proficiency with heavy armour. Furthermore, your Battle Casting class ability now applies while wearing heavy armour. Heavy armour is not considered prohibited armour when casting spells gained through your Warmage class.</p>\n<p>Finally, whenever you successfully cast a Warding spell that targets yourself, you gain a +1-circumstance bonus to DB until the beginning of your next turn.</p>\n<p><strong>Progression Requirements</strong> BAB +10</p>\n<p><em>Applied automatically: the core's feat Armour Proficiency, Heavy is added to your sheet when you take the archetype (or press Use: a granted-feat line cannot carry a name with a comma); heavy armour is not prohibited for your Warmage spells or Battle Casting (the core's class casting, joined to Battle Casting's own); a Warding spell you cast while targeting yourself (or nobody) gives +1 circumstance DB until your next turn begins.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Warmage",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": "",
+    "progressionRequirements": "BAB +10"
+  },
+  "effects": [
+    {
+      "_id": "AHOnmGOpu4DZk0c6",
+      "name": "Arcane Juggernaut: heavy armour",
+      "img": "icons/svg/upgrade.svg",
+      "transfer": true,
+      "disabled": false,
+      "changes": [],
+      "flags": {
+        "trg-prime": {
+          "featPassive": true,
+          "classCasting": {
+            "class": "Warmage",
+            "label": "Arcane Juggernaut",
+            "armourAllowed": [
+              "heavy"
+            ]
+          }
+        }
+      },
+      "type": "base",
+      "system": {},
+      "origin": null,
+      "duration": {},
+      "statuses": [],
+      "description": "Heavy armour is not prohibited for spells gained through your Warmage class; Battle Casting applies in it.",
+      "tint": "#ffffff",
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "trg-prime",
+        "systemVersion": "3.721.2",
+        "createdTime": 1789000000000,
+        "modifiedTime": 1789000000000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!items.effects!fIkDNEdMz8Ejav8p.AHOnmGOpu4DZk0c6"
+    }
+  ],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosArchetype": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!fIkDNEdMz8Ejav8p"
+}

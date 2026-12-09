@@ -1,0 +1,138 @@
+{
+  "_id": "i8TUWrKc5TNLBtdq",
+  "name": "Sundering Pulse",
+  "img": "icons/svg/holy-symbol.svg",
+  "type": "spell",
+  "system": {
+    "tradition": "arcane",
+    "category": "save",
+    "level": 0,
+    "ppCost": 1,
+    "castAP": 1,
+    "range": "30 feet",
+    "area": "",
+    "targets": "the creature struck",
+    "duration": "until the end of the target's next turn",
+    "defence": "Fortitude",
+    "baseDamage": "",
+    "damage": {
+      "formula": "",
+      "type": "",
+      "persistent": ""
+    },
+    "casterLevelMods": [],
+    "effects": [
+      {
+        "kind": "declare",
+        "target": "targets",
+        "label": "Off-Target",
+        "flags": {
+          "conditionals": [
+            {
+              "kind": "modifier",
+              "value": -2,
+              "type": "untyped",
+              "label": "Off-Target",
+              "scope": "All attack rolls",
+              "auto": true,
+              "when": {
+                "checkTypes": [
+                  "attack"
+                ]
+              }
+            }
+          ]
+        },
+        "noStack": true,
+        "text": "−2 to all attack rolls",
+        "onSave": [
+          "failure",
+          "fumble"
+        ]
+      },
+      {
+        "kind": "condition",
+        "target": "targets",
+        "condition": "stunned",
+        "value": 1,
+        "onSave": [
+          "fumble"
+        ],
+        "supersededBy": "sunderingStun"
+      },
+      {
+        "kind": "condition",
+        "target": "targets",
+        "condition": "stunned",
+        "value": 1,
+        "onSave": [
+          "failure"
+        ],
+        "unlockedBy": "sunderingStun"
+      },
+      {
+        "kind": "condition",
+        "target": "targets",
+        "condition": "stunned",
+        "value": 2,
+        "onSave": [
+          "fumble"
+        ],
+        "unlockedBy": "sunderingStun"
+      }
+    ],
+    "warps": [
+      {
+        "ppCost": 4,
+        "text": "on a failed save, also apply Stunned 1; on a fumble, increase Stunned to 2 (select once)",
+        "mods": {
+          "unlocks": [
+            "sunderingStun"
+          ],
+          "once": true
+        }
+      }
+    ],
+    "apOptions": [],
+    "prepared": false,
+    "sustained": false,
+    "sustainType": "",
+    "areaTargeting": "all",
+    "specialist": true,
+    "specialistClass": "Warmage",
+    "innate": false,
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "components": {
+      "somatic": true,
+      "verbal": false,
+      "material": false,
+      "focus": false
+    },
+    "traits": "Force, Invocation, Save, Warmage",
+    "description": "<p><strong>SUNDERING PULSE</strong> PP 1</p>\n<p><strong>FORCE INVOCATION SAVE WARMAGE</strong></p>\n<p><strong>Cast</strong> 1 AP (somatic); <strong>Requirements</strong> you inflicted HP damage on the target with a weapon Strike this turn</p>\n<p><strong>Range</strong> 30 feet; <strong>Targets</strong> the creature struck</p>\n<p><strong>Saving Throw</strong> Fortitude</p>\n<p><strong>Duration</strong> until the end of the target's next turn</p>\n<p>A pulse of force follows your blow, upsetting the target's balance.</p>\n<p><strong>Critical</strong> The target is unaffected.</p>\n<p><strong>Success</strong> The target is unaffected.</p>\n<p><strong>Failure</strong> The target is Off-Target.</p>\n<p><strong>Fumble</strong> The target is Off-Target and Stunned 1.</p>\n<p><strong>WARPING OPTIONS</strong></p>\n<p><strong>+4 PP:</strong> on a failed save, also apply Stunned 1; on a fumble, increase Stunned to 2 (select once).</p>\n<p><em>In Foundry:</em> refused unless you inflicted HP damage on the targeted creature with a weapon Strike this turn. The system rolls its Fortitude save: Off-Target on a failure or fumble, Stunned 1 on a fumble; the +4 PP warp adds Stunned 1 on a failure and makes the fumble's Stunned 2. Off-Target lasts until the end of the target's next turn and counts once: a creature already Off-Target (from Dirty Trick, say) is not made so twice.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosSpell": "sunderingPulse"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!i8TUWrKc5TNLBtdq"
+}

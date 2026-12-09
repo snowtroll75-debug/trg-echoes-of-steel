@@ -1,0 +1,68 @@
+{
+  "_id": "UfTNXeFizLvfBd1B",
+  "name": "Steed Ring III",
+  "img": "icons/svg/book.svg",
+  "type": "gear",
+  "system": {
+    "quantity": 1,
+    "weight": 0,
+    "price": 24000,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "traits": "Invested, Translocation",
+    "description": "Usage worn; Weight -\n\nLegend has it that the ring contains the spirit of a loyal steed that once served an ancient hero.\n\nThis silver ring features a miniature horse carved into its band. Upon activation, it conjures a ghostly horse that serves as a swift and tireless mount.\n\nActivate Engage (1 AP); Frequency 1/day\n\nEffect You summon a Phantom Steed as the spell with statistics determined by the items level.\n\nSteed Ring III. The steed gains the +6 PP warping option.\n\nApplied for you: Phantom Steed as the ring's own innate spell, Engage (1 AP), once a day. Choose only the warping option the ring names.",
+    "slot": "ring",
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "itemSize": "medium",
+    "itemLevel": 13,
+    "heldHands": 0,
+    "formulae": "",
+    "gearCategory": "Wondrous Item",
+    "gearCategoryInferred": false
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "wondrous": {
+        "base": "Steed Ring",
+        "tier": "III",
+        "slotInferred": true,
+        "activate": "Engage (1 AP)",
+        "frequency": "1/day",
+        "abilities": [
+          {
+            "kind": "spell",
+            "spell": "Phantom Steed",
+            "frequency": "daily",
+            "castAP": 1,
+            "label": "Steed Ring",
+            "note": "with its +6 PP warping option, and no other"
+          }
+        ]
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!UfTNXeFizLvfBd1B"
+}

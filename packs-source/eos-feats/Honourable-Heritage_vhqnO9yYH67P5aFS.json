@@ -1,0 +1,70 @@
+{
+  "_id": "vhqnO9yYH67P5aFS",
+  "name": "Honourable Heritage",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Racial",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "",
+    "active": true,
+    "description": "<p><strong>MINOTH</strong></p>\n<p><em>Your unwavering commitment to honour has deepened your connection to your Minoth heritage.</em></p>\n<p>You gain a +2 racial bonus to all Charisma based skill checks when dealing with honourable individuals or situations.</p>\n<p><em>Offered as a tick box on Charisma-based skill checks: +2 racial with honourable individuals or situations.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "Minoth",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosRacialFeat": true,
+      "conditionals": [
+        {
+          "kind": "modifier",
+          "label": "Honourable Heritage",
+          "scope": "Dealing with honourable individuals or situations",
+          "auto": false,
+          "when": {
+            "checkTypes": [
+              "skill"
+            ],
+            "subjects": [
+              "deception",
+              "diplomacy",
+              "intimidate",
+              "perform"
+            ]
+          },
+          "value": 2,
+          "type": "race"
+        }
+      ]
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!vhqnO9yYH67P5aFS"
+}

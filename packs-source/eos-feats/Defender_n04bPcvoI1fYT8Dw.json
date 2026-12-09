@@ -1,0 +1,49 @@
+{
+  "_id": "n04bPcvoI1fYT8Dw",
+  "name": "Defender",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "BAB +10",
+    "active": true,
+    "description": "<p><strong>WARLORD</strong></p>\n<p><strong>Prerequisites</strong> BAB +10</p>\n<p><strong>Action</strong> R; <strong>Trigger</strong> A creature that you can see hits you or an adjacent ally with a melee strike.</p>\n<p>You add your class bonus to the targets DB as circumstance bonus. The attack is recalculated with the new DB.</p>\n<p><em>Offered on screen: when a creature you can see hits you or an adjacent ally with a melee Strike, your reaction adds your class bonus to the target's DB and the attack is read again.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "Warlord",
+    "sourceArchetype": "",
+    "traits": "Warlord",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosClassFeat": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!n04bPcvoI1fYT8Dw"
+}

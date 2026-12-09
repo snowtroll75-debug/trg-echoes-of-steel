@@ -1,0 +1,49 @@
+{
+  "_id": "vV4R5HORzA7AQNrL",
+  "name": "Point Blank Devastation",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "BAB +8",
+    "active": true,
+    "description": "<p><strong>WARMAGE</strong></p>\n<p><strong>Prerequisites</strong> BAB +8</p>\n<p>When you cast an Invocation spell whilst benefiting from the Cast a Spell bonus granted by Arcane Momentum, select one creature affected by the spell that is within 30 feet of you.</p>\n<p>Against that creature:</p>\n<p>-   The casting does not trigger reactions caused by spellcasting.</p>\n<p>-   The spell inflicts +1 damage per damage die.</p>\n<p>If the spell affects several creatures, only the selected creature receives the additional damage.</p>\n<p><em>Offered on screen: on an Invocation spell cast with Arcane Momentum's bonus: one creature within 30 feet takes +1 damage per die; the card says the cast provokes no reactions from it.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "Warmage",
+    "sourceArchetype": "",
+    "traits": "Warmage",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosClassFeat": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!vV4R5HORzA7AQNrL"
+}

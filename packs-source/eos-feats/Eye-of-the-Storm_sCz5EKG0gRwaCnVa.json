@@ -1,0 +1,50 @@
+{
+  "_id": "sCz5EKG0gRwaCnVa",
+  "name": "Eye of the Storm",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "BAB +14, Sweeping Reprisal",
+    "active": true,
+    "description": "<p><strong>ATTACK FLOURISH VANGUARD</strong></p>\n<p><strong>Prerequisites</strong> BAB +14, Sweeping Reprisal</p>\n<p><strong>Requirements</strong> you are wielding a two-handed melee weapon and at least one other enemy creature is within your melee reach.</p>\n<p><strong>Action</strong> 3 AP</p>\n<p>Make a melee Strike against up to four different enemy creatures within your reach. You may only attack each creature once as part of this action. Resolve each Strike separately and apply your Multiple Attack Penalty normally. However, reduce any Multiple Attack Penalty suffered by attacks made as part of Eye of the Storm by 2.</p>\n<p>For example, with a standard weapon your attacks would normally be made at 0, −5, −10 and −10. Eye of the Storm instead resolves them at 0, −3, −8 and −8.</p>\n<p>These attacks still count normally when determining your Multiple Attack Penalty after the action has been completed.</p>\n<p>Be aware that you may not combine Eye of the Storm with Cleave, Great Cleave, Power Attack, or another ability that grants additional Strikes as part of the same action.</p>\n<p><em>Use: 3 AP with a two-handed melee weapon: a Strike at each of up to four enemies within your reach, once each, the multiple attack penalty 2 less on each after the first (0, −3, −8, −8); they count as normal afterwards. Not with Cleave, Great Cleave or Power Attack.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Attack, Flourish, Vanguard",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosClassFeat": true,
+      "eosArchetypeFeat": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!sCz5EKG0gRwaCnVa"
+}

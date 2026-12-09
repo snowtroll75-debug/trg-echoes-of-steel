@@ -1,0 +1,50 @@
+{
+  "_id": "hOQC5cHFfcMPH1pI",
+  "name": "Arcane Armament",
+  "img": "icons/svg/book.svg",
+  "type": "ability",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Class",
+    "tier": "",
+    "level": 1,
+    "prerequisites": "Warmage 1st level",
+    "active": true,
+    "description": "<p>Your magic is instinctively channelled through the tools of battle rather than through a wand or staff. During your daily preparation, select one weapon with which you are proficient. This weapon becomes your Arcane Armament until your next daily preparation. Your Arcane Armament functions as your spellcasting focus. While wielding it:</p>\n<p>You may use the weapon in place of a somatic component.</p>\n<p>The weapon gains the Invested trait.</p>\n<p>You gain the normal +1 item bonus to Cast a Spell checks granted by a casting focus.</p>\n<p>If you are unable to use your Arcane Armament, you suffer the normal penalties associated with casting without your focus. You may select a different Arcane Armament during each daily preparation.</p>\n<p><em>In Foundry:</em> press Use to choose the weapon (one you are proficient with); you are asked again at each daily preparation. While it is equipped it is your casting focus: the core's +1 item bonus to Cast a Spell checks, and it stands in for a somatic component. Unequipped, the core's penalties for casting without your focus apply. It gains the Invested trait and is invested, using an investment slot (ruled 4 December 2026); choosing another weapon takes back only what the module gave the old one.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "Warmage",
+    "traits": "",
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "classAbility": {
+        "class": "Warmage",
+        "level": 1
+      },
+      "eosAutomation": "arcaneArmament"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!hOQC5cHFfcMPH1pI"
+}

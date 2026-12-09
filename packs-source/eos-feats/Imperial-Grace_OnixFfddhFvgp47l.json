@@ -1,0 +1,91 @@
+{
+  "_id": "OnixFfddhFvgp47l",
+  "name": "Imperial Grace",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Racial",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Imperial Command, Level 5",
+    "active": true,
+    "description": "<p><strong>ASTORIATH</strong></p>\n<p><em>You command those around you with grace and ease.</em></p>\n<p><strong>Prerequisites</strong> Imperial Command, Level 5</p>\n<p>The penalty for commanding multiple targets is 1 instead of 2 for you.</p>\n<p><em>Applied automatically: on Command, doubling the number of targets raises the DC by 1, not 2.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "Astoriath",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [
+    {
+      "_id": "yJ9kmKOtGK4jNCq0",
+      "name": "Imperial Grace: Command's price",
+      "img": "icons/svg/upgrade.svg",
+      "transfer": true,
+      "disabled": false,
+      "changes": [],
+      "flags": {
+        "trg-prime": {
+          "featPassive": true,
+          "tradeoffWaivers": [
+            {
+              "actions": [
+                "command"
+              ],
+              "option": "doubleTargets",
+              "dc": 1,
+              "label": "Imperial Grace"
+            }
+          ]
+        }
+      },
+      "type": "base",
+      "system": {},
+      "origin": null,
+      "duration": {},
+      "statuses": [],
+      "description": "Doubling Command's targets costs +1 DC, not +2.",
+      "tint": "#ffffff",
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "trg-prime",
+        "systemVersion": "3.721.2",
+        "createdTime": 1789000000000,
+        "modifiedTime": 1789000000000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!items.effects!OnixFfddhFvgp47l.yJ9kmKOtGK4jNCq0"
+    }
+  ],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosRacialFeat": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!OnixFfddhFvgp47l"
+}

@@ -1,0 +1,112 @@
+{
+  "_id": "KCK9VoLvWRv7yVZx",
+  "name": "Concussive Wave",
+  "img": "icons/svg/holy-symbol.svg",
+  "type": "spell",
+  "system": {
+    "tradition": "arcane",
+    "category": "save",
+    "level": 0,
+    "ppCost": 4,
+    "castAP": 2,
+    "range": "",
+    "area": "15-foot cone",
+    "targets": "",
+    "duration": "",
+    "defence": "Basic Fortitude",
+    "baseDamage": "1d6",
+    "damage": {
+      "formula": "3d6",
+      "type": "force",
+      "persistent": ""
+    },
+    "casterLevelMods": [],
+    "effects": [
+      {
+        "kind": "forcedMove",
+        "target": "targets",
+        "label": "Concussive Wave",
+        "feet": 5,
+        "direction": "away",
+        "onSave": [
+          "failure"
+        ]
+      },
+      {
+        "kind": "forcedMove",
+        "target": "targets",
+        "label": "Concussive Wave",
+        "feet": 10,
+        "direction": "away",
+        "onSave": [
+          "fumble"
+        ]
+      },
+      {
+        "kind": "condition",
+        "target": "targets",
+        "condition": "prone",
+        "onSave": [
+          "fumble"
+        ]
+      }
+    ],
+    "warps": [
+      {
+        "ppCost": 2,
+        "text": "increase the damage by 1d6",
+        "mods": {
+          "damageDice": "1d6"
+        }
+      },
+      {
+        "ppCost": 2,
+        "text": "increase the cone by 5 feet",
+        "mods": {
+          "areaGrowth": 5
+        }
+      }
+    ],
+    "apOptions": [],
+    "prepared": false,
+    "sustained": false,
+    "sustainType": "",
+    "areaTargeting": "all",
+    "specialist": false,
+    "specialistClass": "",
+    "innate": false,
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "components": {
+      "somatic": true,
+      "verbal": true,
+      "material": false,
+      "focus": false
+    },
+    "traits": "Force, Invocation, Save",
+    "description": "<p><strong>CONCUSSIVE WAVE</strong> PP 4</p>\n<p><strong>FORCE INVOCATION SAVE</strong></p>\n<p><strong>Tradition</strong> arcane</p>\n<p><strong>Cast</strong> 2 AP (somatic, verbal)</p>\n<p><strong>Area</strong> 15-foot cone</p>\n<p><strong>Saving Throw</strong> Basic Fortitude</p>\n<p><strong>Base Damage</strong> 1d6</p>\n<p>You release a short, violent wave of force. All creatures within the area take 3d6 force damage. On a failed save, the creature is also pushed 5 feet directly away from you. On a fumble, it is pushed 10 feet and falls prone. This movement does not provoke reactions.</p>\n<p><strong>WARPING OPTIONS</strong></p>\n<p><strong>+2 PP:</strong> increase the damage by 1d6.</p>\n<p><strong>+2 PP:</strong> increase the cone by 5 feet.</p>\n<p><em>In Foundry:</em> you place the cone; each creature in it makes a basic Fortitude save against 3d6 force damage. On a failure it is also moved 5 feet directly away from you; on a fumble 10 feet, and it falls prone. The movement provokes nothing and stops short of a wall or another creature. Both warps.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosSpell": "concussiveWave"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!KCK9VoLvWRv7yVZx"
+}

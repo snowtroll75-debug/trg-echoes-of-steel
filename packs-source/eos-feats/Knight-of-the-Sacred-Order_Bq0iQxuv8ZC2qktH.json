@@ -1,0 +1,50 @@
+{
+  "_id": "Bq0iQxuv8ZC2qktH",
+  "name": "Knight of the Sacred Order",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Archetype",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "BAB +4, Sworn allegiance to a Sacred Order",
+    "active": true,
+    "description": "<p><strong>CRUSADER WARLORD</strong></p>\n<p><em>In the shimmering halls of the Sanctum of Light, you have pledged your fealty to the Sacred Order. You not only defend the realms of the innocent but uphold the ideals of justice and purity across the land. Your oath binds you to a higher cause, and your sword strikes with the weight of your unwavering conviction.</em></p>\n<p><strong>Prerequisites</strong> BAB +4, Sworn allegiance to a Sacred Order.</p>\n<p>Knights of the Sacred Order are paragons of chivalry and devotion, dedicated to a cause greater than themselves. As a result of this you emanate an aura that extends 10 feet around you. Allies within the aura gain a +1-status bonus to DB and saving throws. This bonus increases to +2 when you reach BAB +12. Furthermore, you gain the Sacred Smite class feat (see below). Finally, you may add a specialist skill which applies to your sacred order.</p>\n<p><strong>Progression Requirements</strong> BAB +12</p>\n<p><em>Prerequisites read as \"BAB +4, Sworn allegiance to a Sacred Order\". The allegiance is the GM's to confirm; the picker checks the BAB.</em></p>\n<p><em>Applied automatically: allies within 10 feet: +1 status to DB and saving throws (+2 from BAB +12); you gain Sacred Smite.</em></p>\n<p><em>Use: name your order's specialist skill; it is added to your sheet.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Crusader, Warlord",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": "Sacred Smite",
+    "progressionRequirements": "BAB +12"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosArchetype": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!Bq0iQxuv8ZC2qktH"
+}

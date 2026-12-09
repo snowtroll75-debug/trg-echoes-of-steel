@@ -1,0 +1,68 @@
+{
+  "_id": "R1LR1EE34QaiOcde",
+  "name": "Revealing Lamp",
+  "img": "icons/svg/book.svg",
+  "type": "gear",
+  "system": {
+    "quantity": 1,
+    "weight": 3,
+    "price": 14000,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "traits": "Invested, Insight, Light",
+    "description": "Usage held; Weight 3 lbs\n\nOriginally owned by a famous detective, this lantern has uncovered truths thought to be forever obscured by darkness.\n\nWhen lit, this brass lantern casts a soft blue light that reveals all that is hidden from the naked eye, including invisible and ethereal creatures within a 20-foot radius.\n\nActivate Engage (1 AP); Frequency at will\n\nThe lamp burns for one hour once lit and consumes 1 pint of oil.\n\nA Use button: an effect for one hour that says what the light reveals. Taking the pint of oil off the sheet, and revealing creatures on the map, are by hand.",
+    "slot": "",
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "itemSize": "medium",
+    "itemLevel": 11,
+    "heldHands": 1,
+    "formulae": "",
+    "gearCategory": "Wondrous Item",
+    "gearCategoryInferred": false
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "wondrous": {
+        "base": "",
+        "tier": "",
+        "slotInferred": false,
+        "activate": "Engage (1 AP)",
+        "frequency": "at will",
+        "abilities": [
+          {
+            "kind": "use",
+            "value": 0,
+            "label": "Light the lamp",
+            "automation": "eos-revealing-lamp",
+            "activation": "Engage (1 AP)",
+            "frequency": "atWill"
+          }
+        ]
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!R1LR1EE34QaiOcde"
+}

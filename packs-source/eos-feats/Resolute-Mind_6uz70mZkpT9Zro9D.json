@@ -1,0 +1,66 @@
+{
+  "_id": "6uz70mZkpT9Zro9D",
+  "name": "Resolute Mind",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Racial",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Wis 2+",
+    "active": true,
+    "description": "<p><strong>MINOTH</strong></p>\n<p><em>Your mind is tough and you can shrug off mental intrusion better than others.</em></p>\n<p><strong>Prerequisites</strong> Wis 2+</p>\n<p>Your focused mind grants you advantage on saving throws against effects with the emotion of fear traits.</p>\n<p><em>Applied automatically: advantage on saving throws against effects with the Emotion or Fear trait (the book reads \"emotion of fear\").</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "Minoth",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosRacialFeat": true,
+      "conditionals": [
+        {
+          "kind": "advantage",
+          "label": "Resolute Mind",
+          "scope": "Saving throws against emotion or fear effects",
+          "auto": true,
+          "when": {
+            "checkTypes": [
+              "save"
+            ],
+            "traits": [
+              "emotion",
+              "fear"
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!6uz70mZkpT9Zro9D"
+}

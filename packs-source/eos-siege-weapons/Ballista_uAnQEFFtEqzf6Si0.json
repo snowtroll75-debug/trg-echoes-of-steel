@@ -1,0 +1,70 @@
+{
+  "_id": "uAnQEFFtEqzf6Si0",
+  "name": "Ballista",
+  "img": "systems/trg-prime/assets/weapons/heavy-crossbow.png",
+  "type": "weapon",
+  "system": {
+    "quantity": 1,
+    "weight": 800,
+    "price": 600,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "traits": "AR 4, Load 10, Mechanical, Powerful +8, Range 100",
+    "description": "<p><strong>Ballista</strong> — 600 gp; level 4; damage 3d10; Large; 800 lbs; crew 3; setup 30 min; range 100 feet.</p>\n<p>The Ballista operates much like a giant crossbow, mounted on a sturdy frame with wheels for mobility. It fires large bolts, capable of piercing armour and wooden structures with ease. The ballista is particularly favoured for its accuracy and ease of operation, making it ideal for defending fortifications or providing support to troops engaged in battle. Its mechanical simplicity allows for quick reloading and firing, which is crucial during intense combat situations.</p>\n<p>This weapon can be used outside of mass combat and gains the following traits when used as such:</p>\n<p>AR 4, Load 10, Mechanical, Powerful +8</p>\n<p><em>Out of mass combat it is a ranged weapon (Graham's R17): AR 4, Load 10, Mechanical, Powerful +8. It fires Ballista Bolts, in this pack (Graham, 9 December 2026).</em></p>\n<p><em>Carried by its crew unit in mass combat (Echoes of Steel's unit sheet): the crew leader's ranged attack, Warfare, Siegecraft Lore or Crafting against the target's DB (a fortification: DB 10 + its bonus, and its Hardness off the damage once). Under-crewed −2; an untrained Exotic crew −4 and no Volley / Focus Fire. Fired once a battle turn, then reloaded in the Recovery Phase.</em></p>",
+    "attackBonus": 0,
+    "damage": "3d10",
+    "damageType": "piercing",
+    "baseDamage": 0,
+    "hands": 2,
+    "range": "100 ft",
+    "armourRending": 4,
+    "proficiency": "",
+    "fumbleDC": 16,
+    "attackMode": "missile",
+    "rangeIncrement": 100,
+    "group": "Bow",
+    "category": "Martial",
+    "size": "large",
+    "itemLevel": 4,
+    "reloadHands": 2,
+    "ammunitionFamily": "Ballista"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-echoes-of-steel": {
+      "siege": {
+        "damage": "3d10",
+        "damageType": "piercing",
+        "rangeFeet": 100,
+        "crew": 3,
+        "setup": "30 min",
+        "setupMinutes": 30,
+        "exotic": false,
+        "magical": false,
+        "traits": "",
+        "size": "L",
+        "level": 4
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!uAnQEFFtEqzf6Si0"
+}

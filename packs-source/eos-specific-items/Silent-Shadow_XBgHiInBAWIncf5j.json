@@ -1,0 +1,96 @@
+{
+  "_id": "XBgHiInBAWIncf5j",
+  "name": "Silent Shadow",
+  "img": "systems/trg-prime/assets/armour/full-chainmail.png",
+  "type": "armour",
+  "system": {
+    "quantity": 1,
+    "price": 68205,
+    "equipped": false,
+    "invested": false,
+    "traits": "Master, Mithril, Lightweight, Potency II, Shadow III (+3 to stealth)",
+    "description": "<p><strong>Invested, Shadow</strong></p>\n<p>Usage worn armour; Weight 17 lbs</p>\n<p><em>Rumoured to have been created by a guild of shadow thieves, this armour has passed through the hands of the most notorious spies in history.</em></p>\n<p>This fine-meshed full chain mail is black as the night sky and absorbs sounds around it, perfect for assassins and scouts needing to move silently.</p>\n<p>ACP 0; MAX DEX 8; DR 4; DB +2; HP 146; Traits Master, Mithril, Lightweight, Potency II, Shadow III (+3 to stealth).</p>\n<p>Activate Cast a Spell (2 AP); Frequency 3/day.</p>\n<p>The armour grants the wearer ability to cast Invisibility as an innate spell.</p>\n<p>The book prints the activation and no spell. Ruled by Graham on 8 December 2026: Invisibility.</p>",
+    "proficiency": "",
+    "itemLevel": 15,
+    "superiorTraits": "",
+    "runes": "Potency II, Shadow III, Spell Effect (Invisibility, 3/day)",
+    "weight": 17,
+    "hp": {
+      "value": 146,
+      "max": 146
+    },
+    "hardness": 0,
+    "dr": 4,
+    "penalty": 0,
+    "maxDexBonus": 8,
+    "speedPenalty": 0,
+    "category": "Medium",
+    "material": "mithril",
+    "isHelmet": true,
+    "quality": "master",
+    "coversTorso": true,
+    "coversArms": true,
+    "coversLegs": true
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "specificItem": {
+        "runes": [
+          {
+            "key": "potency",
+            "label": "Potency",
+            "tier": 2,
+            "printed": "Potency II"
+          },
+          {
+            "key": "shadow",
+            "label": "Shadow",
+            "tier": 3,
+            "printed": "Shadow III"
+          },
+          {
+            "key": "spellEffect",
+            "label": "Spell Effect",
+            "tier": 1,
+            "printed": "Spell Effect (Invisibility, 3/day)"
+          }
+        ],
+        "runeText": "Potency II, Shadow III, Spell Effect (Invisibility, 3/day)",
+        "traits": [
+          "Master",
+          "Mithril",
+          "Lightweight",
+          "Potency II",
+          "Shadow III (+3 to stealth)"
+        ],
+        "quality": "master",
+        "material": "mithril",
+        "printedItemBonus": 2,
+        "activationAP": 2
+      }
+    },
+    "trg-echoes-of-steel": {
+      "b11b": {
+        "kind": "silentShadow"
+      },
+      "magicTraits": "Invested, Shadow"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.32",
+    "createdTime": 1796688000000,
+    "modifiedTime": 1796688000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!XBgHiInBAWIncf5j"
+}

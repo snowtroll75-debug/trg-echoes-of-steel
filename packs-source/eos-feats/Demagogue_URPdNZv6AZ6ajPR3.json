@@ -1,0 +1,50 @@
+{
+  "_id": "URPdNZv6AZ6ajPR3",
+  "name": "Demagogue",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Archetype",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Perform 2 ranks",
+    "active": true,
+    "description": "<p><strong>BRAVO</strong></p>\n<p><em>At every tavern and marketplace, tales of you, the Master Braggart, echo through the crowds. As an adventurer, your deeds—whether truth or embellished—inspire awe and fear. With each boast, you weave a layer of legend around yourself, turning your very presence into a formidable weapon.</em></p>\n<p><strong>Prerequisites</strong> Perform 2 ranks</p>\n<p>You turn the art of boasting into a tactical advantage, using your words to manipulate, intimidate, and control the flow of battle. You gain the Boastful Declaration and Inspiring Tale abilities (see below). Furthermore, if a target suffers a fumble against your Boastful Declaration and is 2 levels or less lower than you, you refocus your signature act.</p>\n<p><strong>Progression Requirements</strong> Perform +10 ranks each.</p>\n<p><em>Progression read as \"Perform +10 ranks\". Printed \"Perform +10 ranks each\": one skill.</em></p>\n<p><em>Offered on screen: Boastful Declaration, when a Strike deals you HP damage; a target that fumbles its save and is no more than 2 levels below you refocuses your Signature Act.</em></p>\n<p><em>Use: Inspiring Tale, on its own entry.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Bravo",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "Boastful Declaration, Inspiring Tale",
+    "grantedFeats": "",
+    "progressionRequirements": "Perform +10 ranks"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosArchetype": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!URPdNZv6AZ6ajPR3"
+}

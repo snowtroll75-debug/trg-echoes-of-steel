@@ -1,0 +1,69 @@
+{
+  "_id": "XFhNRcNKS2QZCZDZ",
+  "name": "Combat Acrobat",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "General",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Acrobatics 5 ranks",
+    "active": true,
+    "description": "<p><em>You can tumble and dive with battlefield precision.</em></p>\n<p><strong>Prerequisites</strong> Acrobatics 5 ranks.</p>\n<p>You gain a +2-circumstance bonus to Acrobatics checks when using the Diving, Quick Feet, or Rolling Out (Acrobatics) actions. Additionally, standing from prone only costs you 0 AP if it follows a successful Acrobatics-based movement action.</p>\n<p><em>In Foundry: +2 circumstance on Diving, Quick Feet and Rolling Out, applied.</em></p>\n<p><em>After an Acrobatics action with the Movement trait succeeds, the next action you take that turn, if it is Stand, costs 0 AP (R8).</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosBlock": "13",
+      "conditionals": [
+        {
+          "kind": "modifier",
+          "label": "Combat Acrobat",
+          "scope": "Diving, Quick Feet and Rolling Out (Acrobatics)",
+          "auto": true,
+          "when": {
+            "checkTypes": [
+              "skill"
+            ],
+            "actions": [
+              "diving",
+              "quickFeet",
+              "rollingOut"
+            ]
+          },
+          "value": 2,
+          "type": "circumstance"
+        }
+      ]
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!XFhNRcNKS2QZCZDZ"
+}

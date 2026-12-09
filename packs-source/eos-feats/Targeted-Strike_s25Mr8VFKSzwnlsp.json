@@ -1,0 +1,49 @@
+{
+  "_id": "s25Mr8VFKSzwnlsp",
+  "name": "Targeted Strike",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "BAB +8, Vital Strike",
+    "active": true,
+    "description": "<p><strong>FLOURISH WARLORD</strong></p>\n<p><strong>Prerequisites</strong> BAB +8, Vital Strike</p>\n<p><strong>Requirements</strong> You have at least 1 conviction</p>\n<p>You may make a Vital Strike as part of another Strike action by expending a conviction point.</p>\n<p><em>Use: a Conviction point: your next Strike is a Vital Strike as well.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "Warlord",
+    "sourceArchetype": "",
+    "traits": "Flourish, Warlord",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosClassFeat": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!s25Mr8VFKSzwnlsp"
+}

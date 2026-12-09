@@ -1,0 +1,49 @@
+{
+  "_id": "ExINpBtkE2B9OfhX",
+  "name": "Stage Presence",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "General",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Perform 3 ranks",
+    "active": true,
+    "description": "<p><em>Whether court or tavern, you know how to command attention.</em></p>\n<p><strong>Prerequisites</strong> Perform 3 ranks</p>\n<p>When using Social Leverage, you may use Perform in place of one of the required Knowledge skills (GM discretion). In addition, if successful, one creature who observed your performance is Fascinated for 1 round.</p>\n<p><em>In Foundry: Social Leverage can be rolled with Perform (GM discretion).</em></p>\n<p><em>On a Success or better with Perform, the creature you choose is Fixated for 1 round (Graham, 9 December 2026: \"Should be fixated\").</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosBlock": "13"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!ExINpBtkE2B9OfhX"
+}

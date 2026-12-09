@@ -1,0 +1,89 @@
+{
+  "_id": "lmh81DE9PaDFSUkD",
+  "name": "Iron Veil Disciple",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Archetype",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "BAB +2",
+    "active": true,
+    "description": "<p><strong>EXPERT MARTIAL</strong></p>\n<p><em>You have begun walking the path of the Iron Veil, a school of martial thought that values poised readiness, honed instinct, and clean efficiency over brute force. Whether taught by a formal master or shaped by battlefield necessity, you've learned to let your body act before your mind catches up.</em></p>\n<p><strong>Prerequisites</strong> BAB +2</p>\n<p>You gain a +10-class bonus to all initiative checks. Furthermore, you gain the Iron Veil and Silent Flow abilities.</p>\n<p><strong>Progression Requirements</strong> BAB +10</p>\n<p><em>Applied automatically: +10 class to initiative.</em></p>\n<p><em>Use: Iron Veil, on its own entry (0 AP).</em></p>\n<p><em>Offered on screen: Silent Flow, on a critical Athletics, Acrobatics or Perception check in an encounter while in Iron Veil.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Expert, Martial",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "Iron Veil, Silent Flow",
+    "grantedFeats": "",
+    "progressionRequirements": "BAB +10"
+  },
+  "effects": [
+    {
+      "_id": "bir4lRXNtAnHh9HH",
+      "name": "Iron Veil Disciple: readiness",
+      "img": "icons/svg/upgrade.svg",
+      "transfer": true,
+      "disabled": false,
+      "changes": [
+        {
+          "key": "system.combat.initiative.class",
+          "mode": 2,
+          "value": "10",
+          "priority": 20
+        }
+      ],
+      "flags": {
+        "trg-prime": {
+          "featPassive": true
+        }
+      },
+      "type": "base",
+      "system": {},
+      "origin": null,
+      "duration": {},
+      "statuses": [],
+      "description": "+10 class bonus to initiative.",
+      "tint": "#ffffff",
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "trg-prime",
+        "systemVersion": "3.721.2",
+        "createdTime": 1789000000000,
+        "modifiedTime": 1789000000000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!items.effects!lmh81DE9PaDFSUkD.bir4lRXNtAnHh9HH"
+    }
+  ],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosArchetype": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!lmh81DE9PaDFSUkD"
+}

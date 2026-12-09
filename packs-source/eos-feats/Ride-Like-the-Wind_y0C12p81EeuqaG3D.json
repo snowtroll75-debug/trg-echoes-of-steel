@@ -1,0 +1,100 @@
+{
+  "_id": "y0C12p81EeuqaG3D",
+  "name": "Ride Like the Wind",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Handle Animal 8 ranks",
+    "active": true,
+    "description": "<p><strong>CAVALIER CLASS</strong></p>\n<p><em>You and your steed surge through chaos like a storm wind—unmatched in speed and unity.</em></p>\n<p><strong>Prerequisites</strong> Handle Animal 8 ranks</p>\n<p>You are granted the following benefits:</p>\n<p>-   Your mount gains +10 ft. speed while you're mounted.</p>\n<p>-   You and your mount may use 4 AP during the round but either one of you may use no more than 3 AP.</p>\n<p>-   You gain Advantage on Stay in Saddle checks while moving more than 30 ft. per turn.</p>\n<p><em>Applied automatically: mounted: your mount +10 feet Speed; you and your mount share 4 AP a round, neither spending more than 3 (TRG Prime 3.721.16).</em></p>\n<p><em>Offered on screen: a tick box on Stay in Saddle: advantage when moving more than 30 feet in the turn.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Cavalier",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [
+    {
+      "_id": "FHJF6MGIB1RyVaBE",
+      "name": "Ride Like the Wind: mounted AP",
+      "img": "icons/svg/upgrade.svg",
+      "transfer": true,
+      "disabled": false,
+      "changes": [],
+      "flags": {
+        "trg-prime": {
+          "featPassive": true,
+          "mountedActionPoints": {
+            "pool": 4,
+            "perCreature": 3,
+            "label": "Ride Like the Wind"
+          }
+        }
+      },
+      "type": "base",
+      "system": {},
+      "origin": null,
+      "duration": {},
+      "statuses": [],
+      "description": "You and your mount may use 4 AP during the round, neither more than 3.",
+      "tint": "#ffffff",
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "trg-prime",
+        "systemVersion": "3.721.2",
+        "createdTime": 1789000000000,
+        "modifiedTime": 1789000000000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!items.effects!y0C12p81EeuqaG3D.FHJF6MGIB1RyVaBE"
+    }
+  ],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosClassFeat": true,
+      "eosArchetypeFeat": true,
+      "conditionals": [
+        {
+          "kind": "advantage",
+          "label": "Ride Like the Wind",
+          "scope": "Moving more than 30 feet this turn",
+          "auto": false,
+          "when": {
+            "actions": [
+              "stayInSaddle"
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!y0C12p81EeuqaG3D"
+}

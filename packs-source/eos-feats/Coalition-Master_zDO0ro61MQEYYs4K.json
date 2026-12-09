@@ -1,0 +1,65 @@
+{
+  "_id": "zDO0ro61MQEYYs4K",
+  "name": "Coalition Master",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "General",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Diplomacy 5 ranks",
+    "active": true,
+    "description": "<p><em>With a smile and a handshake, you weave networks of allies, turning fleeting encounters into lasting bonds.</em></p>\n<p><strong>Prerequisites</strong> Diplomacy 5 ranks.</p>\n<p>When you successfully use Diplomacy to improve the attitude of a non-hostile NPC, you may add your class bonus to any further Diplomacy checks made with that NPC. Additionally, you gain advantage on all Coalition Builder (Diplomacy) checks.</p>\n<p><em>In Foundry: advantage on Coalition Builder, applied.</em></p>\n<p><em>When Make an Impression with Diplomacy improves the attitude of an NPC that was not hostile, that NPC is remembered: your Diplomacy checks targeting it add your class bonus as a class bonus (R7).</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosBlock": "13",
+      "conditionals": [
+        {
+          "kind": "advantage",
+          "label": "Coalition Master",
+          "scope": "Coalition Builder (Diplomacy) checks",
+          "auto": true,
+          "when": {
+            "checkTypes": [
+              "skill"
+            ],
+            "actions": [
+              "coalitionBuilder"
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!zDO0ro61MQEYYs4K"
+}

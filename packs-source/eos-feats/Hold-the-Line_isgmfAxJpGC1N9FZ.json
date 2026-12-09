@@ -1,0 +1,85 @@
+{
+  "_id": "isgmfAxJpGC1N9FZ",
+  "name": "Hold the Line",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "BAB +4",
+    "active": true,
+    "description": "<p><strong>FIGHTER WARLORD</strong></p>\n<p><strong>Prerequisites</strong> BAB +4</p>\n<p><strong>Action</strong> R; <strong>Trigger</strong> A creature within your reach attempts any action with the Movement trait (including those that normally do not provoke reactions).</p>\n<p>You may make an Attack of Opportunity against the creature. If your attack hits, instead of inflicting damage, the target's movement is reduced by half until the end of their turn.</p>\n<p><em>Offered on screen: an attack of opportunity against any creature that begins a move within your reach, even one that would not provoke (TRG Prime 3.721.14). A hit deals no damage; the creature's movement is halved until the end of its turn.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "Warlord",
+    "sourceArchetype": "",
+    "traits": "Fighter, Warlord",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [
+    {
+      "_id": "ADQAEurmZVFJzNb5",
+      "name": "Hold the Line: hold the line",
+      "img": "icons/svg/upgrade.svg",
+      "transfer": true,
+      "disabled": false,
+      "changes": [],
+      "flags": {
+        "trg-prime": {
+          "featPassive": true,
+          "opportunityOnMovement": {
+            "label": "Hold the Line",
+            "damageMode": "none"
+          }
+        }
+      },
+      "type": "base",
+      "system": {},
+      "origin": null,
+      "duration": {},
+      "statuses": [],
+      "description": "An attack of opportunity on any move within your reach; a hit halves movement instead of dealing damage.",
+      "tint": "#ffffff",
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "trg-prime",
+        "systemVersion": "3.721.2",
+        "createdTime": 1789000000000,
+        "modifiedTime": 1789000000000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!items.effects!isgmfAxJpGC1N9FZ.ADQAEurmZVFJzNb5"
+    }
+  ],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosClassFeat": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!isgmfAxJpGC1N9FZ"
+}

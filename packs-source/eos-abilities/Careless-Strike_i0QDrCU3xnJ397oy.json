@@ -1,0 +1,50 @@
+{
+  "_id": "i0QDrCU3xnJ397oy",
+  "name": "Careless Strike",
+  "img": "icons/svg/book.svg",
+  "type": "ability",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Class",
+    "tier": "",
+    "level": 1,
+    "prerequisites": "Berserker 1st level",
+    "active": true,
+    "description": "<p>The trick to survival is to kill your opponents before they kill you. It is for this reason that you have the ability to attack in a reckless fashion. At 1st level, you may attack with reckless abandon, drawing upon your inner fury to harm your foes. At the beginning of your turn, you may choose to make careless strikes until the beginning of your next turn. All attacks you make during this time gain a bonus equal to your class bonus, but your DB is reduced by an equal amount.</p>\n<p><em>In Foundry:</em> offered as your turn begins in an encounter, and on the Use button. Until your next turn begins, your attack checks gain your class bonus (untyped) and your DB is lowered by the same.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "Berserker",
+    "traits": "",
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "classAbility": {
+        "class": "Berserker",
+        "level": 1
+      },
+      "eosAutomation": "carelessStrike"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!i0QDrCU3xnJ397oy"
+}

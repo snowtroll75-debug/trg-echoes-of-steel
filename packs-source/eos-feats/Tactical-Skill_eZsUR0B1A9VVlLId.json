@@ -1,0 +1,67 @@
+{
+  "_id": "eZsUR0B1A9VVlLId",
+  "name": "Tactical Skill",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "BAB +2, Commanding Skill",
+    "active": true,
+    "description": "<p><strong>WARLORD</strong></p>\n<p><strong>Prerequisites</strong> BAB +2, Commanding Skill</p>\n<p>You can impose yourself on many more tactical situations. Your Commanding Skill bonus extends to the following basic actions:</p>\n<p>Disarm, Grapple, Shove and Trip.</p>\n<p><em>Applied automatically: Commanding Skill's +2 class bonus also reaches Disarm, Grapple, Shove and Trip.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "Warlord",
+    "sourceArchetype": "",
+    "traits": "Warlord",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosClassFeat": true,
+      "conditionals": [
+        {
+          "kind": "modifier",
+          "label": "Tactical Skill (Commanding Skill)",
+          "scope": "Disarm, Grapple, Shove and Trip",
+          "auto": true,
+          "when": {
+            "actions": [
+              "disarmAttack",
+              "grappleAttack",
+              "shoveAttack",
+              "tripAttack"
+            ]
+          },
+          "value": 2,
+          "type": "class"
+        }
+      ]
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!eZsUR0B1A9VVlLId"
+}

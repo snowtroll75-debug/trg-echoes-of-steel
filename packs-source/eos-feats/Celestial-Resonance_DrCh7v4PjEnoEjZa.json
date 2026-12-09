@@ -1,0 +1,53 @@
+{
+  "_id": "DrCh7v4PjEnoEjZa",
+  "name": "Celestial Resonance",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Racial",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Numari heritage",
+    "active": true,
+    "description": "<p><strong>ASTORIATH</strong></p>\n<p><em>You are blessed with a small amount of divine energy.</em></p>\n<p><strong>Prerequisites</strong> Numari heritage</p>\n<p>Once per day, you may summon a burst of celestial energy to heal yourself and allies. This acts as an innate Cure spell which uses only the 3 AP option.</p>\n<p>Be aware that when using this ability, the components are purely verbal.</p>\n<p><em>Granted: Cure (Celestial Resonance), an innate spell once a day: the 3 AP option only, verbal only.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "Astoriath",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "Cure (Celestial Resonance)",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosRacialFeat": true,
+      "grantInnate": true,
+      "grantedSpellUses": {
+        "Cure (Celestial Resonance)": "1"
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!DrCh7v4PjEnoEjZa"
+}

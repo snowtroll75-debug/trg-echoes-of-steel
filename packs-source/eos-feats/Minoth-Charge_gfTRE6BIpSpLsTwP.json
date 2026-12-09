@@ -1,0 +1,49 @@
+{
+  "_id": "gfTRE6BIpSpLsTwP",
+  "name": "Minoth Charge",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Racial",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Str 2+",
+    "active": true,
+    "description": "<p><strong>MINOTH</strong></p>\n<p><em>Channelling your immense strength, you can make a powerful charge attack.</em></p>\n<p><strong>Prerequisites</strong> Str 2+</p>\n<p>When you use the Charge action to attack with your horns the additional base damage is doubled on a successful hit. After using this ability however, you are left off balance and gain the flat-footed condition until the end of your next turn.</p>\n<p><em>Applied automatically: on a Charge with your horns, the horns' extra base die is doubled (two dice), and you are flat-footed until the end of your next turn.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "Minoth",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosRacialFeat": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!gfTRE6BIpSpLsTwP"
+}

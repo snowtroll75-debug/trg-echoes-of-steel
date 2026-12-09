@@ -1,0 +1,49 @@
+{
+  "_id": "VzQEG8m6KH3lpoC6",
+  "name": "Guerrilla Warfare",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "General",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Warfare Lore, Stealth 5 ranks",
+    "active": true,
+    "description": "<p><em>You train your units in the art of unseen movement and ambush, making them ghosts on the battlefield.</em></p>\n<p><strong>Prerequisites</strong> Warfare Lore, Stealth 5 ranks.</p>\n<p>Units under your command can use their movement to hide or blend into the terrain, gaining a +2-circumstance bonus to their DB when attacked at a distance greater than 30 feet. Furthermore, when using the Flanking Manoeuvre, your units inflict 1d6 precision damage per soldier.</p>\n<p><em>On the unit sheet: the unit you command has +2 DB against attacks from a unit that is not adjacent (beyond 30 feet, Graham's R16). When it attacks under the Flanking Manoeuvre and reaches a flank or rear, each soldier's damage has 1d6 more (rolled once, with the soldier's damage, before it is multiplied).</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosMassCombat": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!VzQEG8m6KH3lpoC6"
+}

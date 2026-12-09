@@ -1,0 +1,49 @@
+{
+  "_id": "TQyECoVj70xIxtu5",
+  "name": "Overcrank",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Racial",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Con 2+",
+    "active": true,
+    "description": "<p><strong>CONCENTRATE KYRAXI</strong></p>\n<p><em>You engage override sequences in your limbs, driving forward with unnatural force.</em></p>\n<p><strong>Prerequisites</strong> Con 2+</p>\n<p><strong>Action</strong> 1 AP</p>\n<p>You may increase your movement speed by +10 feet for 1 minute. When the minute ends, your movement speed is reduced by 5 for the next ten minutes as the power recharges.</p>\n<p><em>Use (1 AP): +10 feet speed for 1 minute, then -5 feet for 10 minutes; not again until that recharge ends (Graham).</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "Kyraxi",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Concentrate",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosRacialFeat": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!TQyECoVj70xIxtu5"
+}

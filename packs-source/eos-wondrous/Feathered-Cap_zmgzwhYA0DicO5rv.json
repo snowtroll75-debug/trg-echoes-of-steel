@@ -1,0 +1,76 @@
+{
+  "_id": "zmgzwhYA0DicO5rv",
+  "name": "Feathered Cap",
+  "img": "icons/svg/book.svg",
+  "type": "gear",
+  "system": {
+    "quantity": 1,
+    "weight": 1,
+    "price": 8400,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "traits": "Alteration, Invested",
+    "description": "Usage worn; Weight 1 lb\n\nAdorned with a magnificent feather that sways gracefully even in the stillest air, this finely crafted cap lends its wearer an almost supernatural sense of poise and elegance.\n\nA stylish feathered cap that not only enhances the wearer's charm but also aids in their acrobatic endeavours, perfect for a Bravo.\n\nProvides a +2-item bonus to all Acrobatics and Perform checks, essential for manoeuvring with flair and engaging in dramatic escapades.\n\nApplied for you: +2 item bonus to Acrobatics and Perform. Text as rewritten by Graham on 8 December 2026.",
+    "slot": "head",
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "itemSize": "medium",
+    "itemLevel": 10,
+    "heldHands": 0,
+    "formulae": "",
+    "gearCategory": "Wondrous Item",
+    "gearCategoryInferred": false
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "wondrous": {
+        "base": "",
+        "tier": "",
+        "slotInferred": true,
+        "activate": "",
+        "frequency": "",
+        "abilities": [
+          {
+            "kind": "skillBonus",
+            "value": 2,
+            "bonusType": "item",
+            "skill": "acrobatics",
+            "target": "system.skills.acrobatics",
+            "label": "Feathered Cap"
+          },
+          {
+            "kind": "skillBonus",
+            "value": 2,
+            "bonusType": "item",
+            "skill": "perform",
+            "target": "system.skills.perform",
+            "label": "Feathered Cap"
+          }
+        ]
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!zmgzwhYA0DicO5rv"
+}

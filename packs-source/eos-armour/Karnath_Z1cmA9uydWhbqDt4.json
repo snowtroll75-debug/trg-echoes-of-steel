@@ -1,0 +1,89 @@
+{
+  "_id": "Z1cmA9uydWhbqDt4",
+  "name": "Karnath",
+  "img": "systems/trg-prime/assets/armour/hardened-leather.png",
+  "type": "armour",
+  "system": {
+    "quantity": 1,
+    "weight": 28,
+    "price": 550,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 45,
+      "max": 45
+    },
+    "traits": "Mithgarim, Wooden, Rigid",
+    "description": "Forged not from steel but from the mountain's living heart, Karnath is a brigandine of hardened ironwood bound with iron rivets. Worn by the frontier clans of the Mithgarim, it is a testament to their resourcefulness and resilience, strong as stone yet lighter than full plate. The armour is carved and etched with knotwork that binds clan and mountain together, passed from generation to generation as both protection and heirloom. To wear Karnath is to carry the weight of ancestral halls and the endurance of the mountains themselves.\n\n+1 vs poison (an item bonus).",
+    "category": "Medium",
+    "material": "",
+    "isHelmet": false,
+    "dr": 5,
+    "hardness": 0,
+    "penalty": -2,
+    "proficiency": "",
+    "maxDexBonus": 3,
+    "speedPenalty": -5,
+    "itemLevel": 3,
+    "coversTorso": true,
+    "coversArms": false,
+    "coversLegs": false
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "conditionals": [
+        {
+          "kind": "modifier",
+          "label": "Karnath",
+          "scope": "Saving throws against poison",
+          "auto": true,
+          "when": {
+            "checkTypes": [
+              "save"
+            ],
+            "traits": [
+              "poison"
+            ]
+          },
+          "value": 1,
+          "type": "item"
+        },
+        {
+          "kind": "modifier",
+          "label": "Karnath",
+          "scope": "A save against poison — tick if this is one",
+          "auto": false,
+          "when": {
+            "checkTypes": [
+              "save"
+            ],
+            "not": {
+              "traits": [
+                "poison"
+              ]
+            }
+          },
+          "value": 1,
+          "type": "item"
+        }
+      ]
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.26",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!Z1cmA9uydWhbqDt4"
+}

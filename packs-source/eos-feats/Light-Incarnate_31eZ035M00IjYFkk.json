@@ -1,0 +1,50 @@
+{
+  "_id": "31eZ035M00IjYFkk",
+  "name": "Light Incarnate",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Racial",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Lightwoven",
+    "active": true,
+    "description": "<p><em>At the height of your power, the Agothian spark blossoms fully within you.</em></p>\n<p><strong>Prerequisites</strong> Lightwoven</p>\n<p>For a fleeting span you embody dawn itself, light flows from your being, uplifting friends and daunting foes.</p>\n<p>You may cast Prayer as an innate spell with the focus trait. Whilst the spell is active, you glow with light as if you had cast a Light spell. Furthermore, all allies with the radius of your Prayer spell gain Fast Healing 1.</p>\n<p><em>Granted: Prayer as an innate spell with the Focus trait.</em></p>\n<p><em>Applied by the module when that Prayer is cast: you shed light as the Light cantrip, and the allies in its radius gain Fast Healing 1, until the Prayer ends.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "Lightwoven",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "Prayer",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosRacialFeat": true,
+      "grantInnate": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!31eZ035M00IjYFkk"
+}

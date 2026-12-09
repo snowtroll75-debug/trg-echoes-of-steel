@@ -1,0 +1,130 @@
+{
+  "_id": "EQGIPTJztsP1oZLV",
+  "name": "Undgar",
+  "img": "icons/svg/mystery-man.svg",
+  "type": "heritage",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Heritage",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "",
+    "active": true,
+    "description": "<p>You are one of the Northern Undgar, far more civilised than your Akindri brethren but far less regimented than the Numari. Forging out cities and strongholds in the harshest of environments, you create culture where none existed before.</p>\n<p>You gain a +2 racial bonus to all Crafting & Create skill checks and also gain a +1 racial bonus to Wisdom. Furthermore, you gain either Theology or Warfare as a specialist skill.</p>\n<p>Finally, you may select either Aelvish, Dengaris or Sharuk as an additional language.</p>\n<p><em>Applied automatically: +2 racial Crafting (Create is a use of Crafting) and +1 racial Wisdom.</em></p>\n<p><em>Chosen with the heritage's Use button: your specialist skill (Theology or Warfare).</em></p>\n<p><em>One extra language slot: choose Aelvish, Dengaris or Sharuk in the language manager.</em></p>",
+    "sourceRace": "Astoriath",
+    "abilityModifiers": "Wis +1",
+    "grantedFeats": "",
+    "grantedSpells": "",
+    "grantedWeapons": "",
+    "racialAbilities": "",
+    "removedAbilities": "",
+    "loyalties": "",
+    "specialistSkills": "",
+    "coreLanguages": "",
+    "additionalLanguages": "",
+    "languageChoices": "1 common|uncommon"
+  },
+  "effects": [
+    {
+      "_id": "8c62ktw82NLJ6cGs",
+      "name": "Undgar: racial adjustments",
+      "img": "icons/svg/upgrade.svg",
+      "transfer": true,
+      "disabled": false,
+      "changes": [
+        {
+          "key": "system.attributes.wisdom.racial",
+          "mode": 2,
+          "value": "1",
+          "priority": 20
+        }
+      ],
+      "flags": {
+        "trg-prime": {
+          "featPassive": true
+        }
+      },
+      "type": "base",
+      "system": {},
+      "origin": null,
+      "duration": {},
+      "statuses": [],
+      "description": "Wis +1",
+      "tint": "#ffffff",
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "trg-prime",
+        "systemVersion": "3.721.2",
+        "createdTime": 1789000000000,
+        "modifiedTime": 1789000000000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!items.effects!EQGIPTJztsP1oZLV.8c62ktw82NLJ6cGs"
+    },
+    {
+      "_id": "CwrFdhpVMqY2K8Pt",
+      "name": "Undgar: skill bonuses",
+      "img": "icons/svg/upgrade.svg",
+      "transfer": true,
+      "disabled": false,
+      "changes": [
+        {
+          "key": "system.skills.crafting.racial",
+          "mode": 2,
+          "value": "2",
+          "priority": 20
+        }
+      ],
+      "flags": {
+        "trg-prime": {
+          "featPassive": true
+        }
+      },
+      "type": "base",
+      "system": {},
+      "origin": null,
+      "duration": {},
+      "statuses": [],
+      "description": "+2 racial bonus to Crafting checks.",
+      "tint": "#ffffff",
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "trg-prime",
+        "systemVersion": "3.721.2",
+        "createdTime": 1789000000000,
+        "modifiedTime": 1789000000000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!items.effects!EQGIPTJztsP1oZLV.CwrFdhpVMqY2K8Pt"
+    }
+  ],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "specialistChoice": {
+        "label": "Theology or Warfare",
+        "prompt": "Your Undgar specialist skill",
+        "placeholder": "Theology or Warfare"
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!EQGIPTJztsP1oZLV"
+}

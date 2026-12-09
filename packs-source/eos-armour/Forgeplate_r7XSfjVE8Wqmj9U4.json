@@ -1,0 +1,56 @@
+{
+  "_id": "r7XSfjVE8Wqmj9U4",
+  "name": "Forgeplate",
+  "img": "systems/trg-prime/assets/armour/plate.png",
+  "type": "armour",
+  "system": {
+    "quantity": 1,
+    "weight": 40,
+    "price": 650,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 80,
+      "max": 80
+    },
+    "traits": "Undgar, Metal, Legs",
+    "description": "The Undgar Forgeplate is a half plate armour that strikes a balance between mobility and protection. Forged in the harsh, mountainous regions of the Undgar, this armour is as sturdy as the stone fortresses that dot their homeland. Its overlapping plates are reinforced with metal rivets, offering formidable defence without encumbering its wearer too much. The Forgeplate bears the unique stamp of Undgar craftsmanship---rugged yet precise---perfect for warriors who must be ready for combat in both the wilds and the halls of power.\n\nBludgeoning DR +2: this armour's DR is 2 higher against bludgeoning damage.",
+    "category": "Heavy",
+    "material": "Metal",
+    "isHelmet": false,
+    "dr": 5,
+    "hardness": 0,
+    "penalty": -4,
+    "proficiency": "",
+    "maxDexBonus": 2,
+    "speedPenalty": 0,
+    "itemLevel": 3,
+    "coversTorso": true,
+    "coversArms": false,
+    "coversLegs": true
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "drByType": {
+        "bludgeoning": 2
+      }
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.26",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!r7XSfjVE8Wqmj9U4"
+}

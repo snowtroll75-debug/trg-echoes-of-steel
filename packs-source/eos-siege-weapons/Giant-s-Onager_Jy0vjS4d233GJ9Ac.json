@@ -1,0 +1,64 @@
+{
+  "_id": "Jy0vjS4d233GJ9Ac",
+  "name": "Giant's Onager",
+  "img": "icons/svg/target.svg",
+  "type": "gear",
+  "system": {
+    "quantity": 1,
+    "weight": 3000,
+    "price": 1000,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "traits": "Exotic",
+    "description": "<p><strong>Giant's Onager</strong> — 1,000 gp; level 5; damage 5d10; Huge; 3,000 lbs; crew 6; setup 2 hours; range 200 feet; Exotic.</p>\n<p>Smaller and more mobile than a trebuchet, the Giant's Onager excels in hurling projectiles at a high arc into enemy lines. Its design is optimized for quick assembly and disassembly, which is crucial for armies on the move or those needing to quickly adapt their battlefield tactics.</p>\n<p><em>Carried by its crew unit in mass combat (Echoes of Steel's unit sheet): the crew leader's ranged attack, Warfare, Siegecraft Lore or Crafting against the target's DB (a fortification: DB 10 + its bonus, and its Hardness off the damage once). Under-crewed −2; an untrained Exotic crew −4 and no Volley / Focus Fire. Fired once a battle turn, then reloaded in the Recovery Phase.</em></p>",
+    "slot": "",
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "itemSize": "H",
+    "itemLevel": 5,
+    "heldHands": 0,
+    "formulae": "",
+    "gearCategory": "Siege engine",
+    "gearCategoryInferred": false
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-echoes-of-steel": {
+      "siege": {
+        "damage": "5d10",
+        "damageType": "bludgeoning",
+        "rangeFeet": 200,
+        "crew": 6,
+        "setup": "2 hours",
+        "setupMinutes": 120,
+        "exotic": true,
+        "magical": false,
+        "traits": "Exotic",
+        "size": "H",
+        "level": 5
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!Jy0vjS4d233GJ9Ac"
+}

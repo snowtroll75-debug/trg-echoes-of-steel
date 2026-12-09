@@ -1,0 +1,107 @@
+{
+  "_id": "JClqc8KFkCI5WKWF",
+  "name": "Cyclone Shield",
+  "img": "systems/trg-prime/assets/shields/heavy-steel-shield.png",
+  "type": "shield",
+  "system": {
+    "quantity": 1,
+    "price": 28230,
+    "equipped": false,
+    "invested": false,
+    "traits": "Metal, Balanced, Air Walk (special), Shape of the Elemental (air/special), Gust (special), Misty Step (special)",
+    "description": "<p><strong>Invested, Invocation, Warding</strong></p>\n<p>Usage held shield; Weight 15 lbs</p>\n<p><em>Legend tells of the Cyclone Shield being forged by an ancient wind deity as a gift to a mortal hero who saved their temple from destruction.</em></p>\n<p>This round shield hums with a faint, almost imperceptible vibration when held. Upon activation, the shield's surface patterns animate, swirling like a fierce storm. The shield's ability to manipulate wind makes it a formidable tool in battle, offering both defence and the capability to control the battlefield.</p>\n<p>ACP -1; DB +4; HP 35; DR 3; Traits Metal, Balanced, Air Walk (special), Shape of the Elemental (air/special), Gust (special), Misty Step (special)</p>\n<p>Activate Cast a Spell (2 AP); Frequency see below</p>\n<p>The shield grants the wearer ability to cast Air Walk (3/day), Elemental Form (1/day), Gust (at will) and Misty Step (3/day).</p>\n<p>Ruled by Graham on 8 December 2026: the book's \"Elemental Form\" is Shape of the Elemental, in its air form only; the shield's \"CR 3\" is its DR; DB +4, HP 35 and DR 3 stand as printed.</p>\n<p>Built as a heavy metal shield (15 lbs, as a Heavy Steel Shield; its bash is that shield's). Held, its four spells appear among your innate spells, each cast at 2 AP.</p>",
+    "proficiency": "",
+    "itemLevel": 14,
+    "superiorTraits": "",
+    "runes": "Spell Effect (Air Walk, 3/day), Spell Effect (Shape of the Elemental, 1/day), Spell Effect (Gust, At Will), Spell Effect (Misty Step, 3/day)",
+    "weight": 15,
+    "hp": {
+      "value": 35,
+      "max": 35
+    },
+    "hardness": 0,
+    "brokenThreshold": 0,
+    "size": "medium",
+    "dragonType": "",
+    "handBound": false,
+    "fightDefensivelyPenalty": 0,
+    "dr": 3,
+    "penalty": -1,
+    "defenceBonus": 4,
+    "category": "heavy",
+    "metal": true,
+    "shieldBashDamage": "1d6",
+    "shieldBashFumbleDC": 8,
+    "shieldBashDamageType": "bludgeoning",
+    "quality": "standard",
+    "material": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "specificItem": {
+        "runes": [
+          {
+            "key": "spellEffect",
+            "label": "Spell Effect",
+            "tier": 1,
+            "printed": "Spell Effect (Air Walk, 3/day)"
+          },
+          {
+            "key": "spellEffect",
+            "label": "Spell Effect",
+            "tier": 1,
+            "printed": "Spell Effect (Shape of the Elemental, 1/day)"
+          },
+          {
+            "key": "spellEffect",
+            "label": "Spell Effect",
+            "tier": 1,
+            "printed": "Spell Effect (Gust, At Will)"
+          },
+          {
+            "key": "spellEffect",
+            "label": "Spell Effect",
+            "tier": 1,
+            "printed": "Spell Effect (Misty Step, 3/day)"
+          }
+        ],
+        "runeText": "Spell Effect (Air Walk, 3/day), Spell Effect (Shape of the Elemental, 1/day), Spell Effect (Gust, At Will), Spell Effect (Misty Step, 3/day)",
+        "traits": [
+          "Metal",
+          "Balanced",
+          "Air Walk (special)",
+          "Shape of the Elemental (air/special)",
+          "Gust (special)",
+          "Misty Step (special)"
+        ],
+        "quality": "standard",
+        "material": "",
+        "printedItemBonus": 0,
+        "activationAP": 2
+      }
+    },
+    "trg-echoes-of-steel": {
+      "b11b": {
+        "kind": "cycloneShield"
+      },
+      "magicTraits": "Invested, Invocation, Warding"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.32",
+    "createdTime": 1796688000000,
+    "modifiedTime": 1796688000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!JClqc8KFkCI5WKWF"
+}

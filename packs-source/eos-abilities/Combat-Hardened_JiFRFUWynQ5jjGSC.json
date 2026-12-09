@@ -1,0 +1,84 @@
+{
+  "_id": "JiFRFUWynQ5jjGSC",
+  "name": "Combat Hardened",
+  "img": "icons/svg/aura.svg",
+  "type": "ability",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Racial",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "",
+    "active": true,
+    "description": "<p><strong>Combat Hardened:</strong> You gain +1 racial bonus to DB when wearing medium or heavy armour.</p>\n<p><em>Applied by the module: +1 racial bonus to DB while you wear medium or heavy body armour; it goes when the armour comes off.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "Drazhkarin",
+    "sourceClass": "",
+    "traits": ""
+  },
+  "effects": [
+    {
+      "_id": "ztXJH19tOMDOwtM5",
+      "name": "Combat Hardened: DB +1 in medium or heavy armour",
+      "img": "icons/svg/upgrade.svg",
+      "transfer": true,
+      "disabled": true,
+      "changes": [],
+      "flags": {
+        "trg-prime": {
+          "featPassive": true,
+          "eosCombatHardenedRow": true,
+          "statBonuses": [
+            {
+              "target": "defence",
+              "type": "race",
+              "value": 1,
+              "label": "Combat Hardened"
+            }
+          ]
+        }
+      },
+      "type": "base",
+      "system": {},
+      "origin": null,
+      "duration": {},
+      "statuses": [],
+      "description": "+1 racial bonus to DB while wearing medium or heavy armour.",
+      "tint": "#ffffff",
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "trg-prime",
+        "systemVersion": "3.721.2",
+        "createdTime": 1789000000000,
+        "modifiedTime": 1789000000000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!items.effects!JiFRFUWynQ5jjGSC.ztXJH19tOMDOwtM5"
+    }
+  ],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosCombatHardened": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!JiFRFUWynQ5jjGSC"
+}

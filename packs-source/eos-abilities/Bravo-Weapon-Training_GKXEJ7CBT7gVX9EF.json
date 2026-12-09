@@ -1,0 +1,83 @@
+{
+  "_id": "GKXEJ7CBT7gVX9EF",
+  "name": "Bravo Weapon Training",
+  "img": "icons/svg/book.svg",
+  "type": "ability",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Class",
+    "tier": "",
+    "level": 5,
+    "prerequisites": "Bravo 5th level",
+    "active": true,
+    "description": "<p>At 5th level, you gain a +1-class bonus on attack and damage rolls with Agile or Finesse melee weapons. At 5th level and then every four levels thereafter, the bonuses increase by +1.</p>\n<p>Additionally, any Agile or Finesse weapon that you wield gains the Keen trait (if it does not already have it).</p>\n<p><em>In Foundry:</em> applied by the module: a class bonus on attack and damage with Agile or Finesse melee weapons of +1 at 5th level, +2 at 9th, +3 at 13th and +4 at 17th (ruled 3 December 2026), kept in step with your level. From 5th level every Agile or Finesse weapon you own, ranged ones included, is Keen when you Strike with it.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "Bravo",
+    "traits": "",
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [
+    {
+      "_id": "10P4TGxsXTeEOnrX",
+      "name": "Bravo Weapon Training: Keen",
+      "img": "icons/svg/upgrade.svg",
+      "transfer": true,
+      "disabled": false,
+      "changes": [],
+      "flags": {
+        "trg-prime": {
+          "featPassive": true,
+          "eosWeaponTrainingRow": true
+        }
+      },
+      "type": "base",
+      "system": {},
+      "origin": null,
+      "duration": {},
+      "statuses": [],
+      "description": "Your Agile and Finesse weapons are Keen.",
+      "tint": "#ffffff",
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "trg-prime",
+        "systemVersion": "3.721.2",
+        "createdTime": 1789000000000,
+        "modifiedTime": 1789000000000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!items.effects!GKXEJ7CBT7gVX9EF.10P4TGxsXTeEOnrX"
+    }
+  ],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "classAbility": {
+        "class": "Bravo",
+        "level": 5
+      },
+      "eosWeaponTraining": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!GKXEJ7CBT7gVX9EF"
+}

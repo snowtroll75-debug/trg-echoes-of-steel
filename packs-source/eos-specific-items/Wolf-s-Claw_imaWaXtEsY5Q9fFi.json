@@ -1,0 +1,104 @@
+{
+  "_id": "imaWaXtEsY5Q9fFi",
+  "name": "Wolf's Claw",
+  "img": "systems/trg-prime/assets/weapons/scimitar.png",
+  "type": "weapon",
+  "system": {
+    "quantity": 1,
+    "price": 13750,
+    "equipped": false,
+    "invested": false,
+    "traits": "Finesse, Mighty +2, Parry, Cold Iron, Master, Serrated, Potency III, Feral Fury",
+    "description": "<p><strong>Invested, Invocation</strong></p>\n<p>Usage held weapon; Weight 2 lbs</p>\n<p><em>The sabre is keen and swift, designed for rapid, consecutive strikes to overwhelm bleeding foes.</em></p>\n<p>The weapon has the following statistics:</p>\n<p>AB +3; Damage 1d6+2 S; Size M; FDC 12</p>\n<p>Traits Finesse, Mighty +2, Parry, Cold Iron, Master, Serrated, Potency III, Feral Fury</p>\n<p>Ruled by Graham on 8 December 2026: AB +3 (the book prints +15).</p>",
+    "proficiency": "",
+    "itemLevel": 12,
+    "superiorTraits": "",
+    "runes": "Potency III, Feral Fury",
+    "weight": 2,
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "attackBonus": 0,
+    "baseDamage": "1d6",
+    "damageTypeOverride": "",
+    "hands": 1,
+    "twoHandedGrip": false,
+    "range": "",
+    "attackMode": "melee",
+    "rangeIncrement": 0,
+    "loaded": false,
+    "magazine": 0,
+    "reloadProgress": 0,
+    "usedQuickLoadThisRound": false,
+    "spinBonus": 0,
+    "attackedThisTurn": false,
+    "natural": false,
+    "damage": "1d6",
+    "damageType": "slashing",
+    "size": "medium",
+    "fumbleDC": 12,
+    "group": "Sword",
+    "category": "Martial",
+    "armourRending": 0,
+    "quality": "master",
+    "material": "coldIron"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "specificItem": {
+        "runes": [
+          {
+            "key": "potency",
+            "label": "Potency",
+            "tier": 3,
+            "printed": "Potency III"
+          },
+          {
+            "key": "eosFeralFury",
+            "label": "Feral Fury",
+            "tier": 1,
+            "printed": "Feral Fury"
+          }
+        ],
+        "runeText": "Potency III, Feral Fury",
+        "traits": [
+          "Finesse",
+          "Mighty +2",
+          "Parry",
+          "Cold Iron",
+          "Master",
+          "Serrated",
+          "Potency III",
+          "Feral Fury"
+        ],
+        "quality": "master",
+        "material": "coldIron",
+        "printedItemBonus": 3
+      }
+    },
+    "trg-echoes-of-steel": {
+      "b11b": {
+        "kind": "wolfsClaw"
+      },
+      "magicTraits": "Invested, Invocation"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.32",
+    "createdTime": 1796688000000,
+    "modifiedTime": 1796688000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!imaWaXtEsY5Q9fFi"
+}

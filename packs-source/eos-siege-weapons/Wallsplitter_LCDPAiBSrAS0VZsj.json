@@ -1,0 +1,64 @@
+{
+  "_id": "LCDPAiBSrAS0VZsj",
+  "name": "Wallsplitter",
+  "img": "icons/svg/target.svg",
+  "type": "gear",
+  "system": {
+    "quantity": 1,
+    "weight": 3500,
+    "price": 1400,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "traits": "Exotic",
+    "description": "<p><strong>Wallsplitter</strong> — 1,400 gp; level 6; damage 7d10; Huge; 3,500 lbs; crew 6; setup 2 hours; range 150 feet; Exotic.</p>\n<p>This robust mangonel is specially designed for smashing through stone walls and fortifications. Its stout frame and powerful throwing arm deliver a punishing blow that can send shockwaves through stone, often causing cracks and breaches that can be exploited by assaulting troops.</p>\n<p><em>Carried by its crew unit in mass combat (Echoes of Steel's unit sheet): the crew leader's ranged attack, Warfare, Siegecraft Lore or Crafting against the target's DB (a fortification: DB 10 + its bonus, and its Hardness off the damage once). Under-crewed −2; an untrained Exotic crew −4 and no Volley / Focus Fire. Fired once a battle turn, then reloaded in the Recovery Phase.</em></p>",
+    "slot": "",
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "itemSize": "H",
+    "itemLevel": 6,
+    "heldHands": 0,
+    "formulae": "",
+    "gearCategory": "Siege engine",
+    "gearCategoryInferred": false
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-echoes-of-steel": {
+      "siege": {
+        "damage": "7d10",
+        "damageType": "bludgeoning",
+        "rangeFeet": 150,
+        "crew": 6,
+        "setup": "2 hours",
+        "setupMinutes": 120,
+        "exotic": true,
+        "magical": false,
+        "traits": "Exotic",
+        "size": "H",
+        "level": 6
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!LCDPAiBSrAS0VZsj"
+}

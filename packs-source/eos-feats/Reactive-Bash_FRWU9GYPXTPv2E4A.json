@@ -1,0 +1,50 @@
+{
+  "_id": "FRWU9GYPXTPv2E4A",
+  "name": "Reactive Bash",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "BAB +8, Shielded Interpose",
+    "active": true,
+    "description": "<p><strong>AEGIS CLASS</strong></p>\n<p><em>Your shield is not just for defence—it strikes with punishing force when least expected.</em></p>\n<p><strong>Prerequisites</strong> BAB +8, Shielded Interpose</p>\n<p><strong>Action</strong> R; <strong>Trigger</strong> An attack fails to inflict damage to you due to missing by your Shield DB.</p>\n<p>You may make a shield bash against the triggering creature. This attack does not provoke and deals 1d6 bludgeoning damage + your Strength modifier. If the target is Medium or smaller, your bash is also treated as a Shove action.</p>\n<p><em>Offered on screen: when an attack misses you by no more than your shield's DB: your reaction for the core's Shield Bash at the attacker (its roll and the shield's damage, losing your shield's DB as a Shield Bash does; it does not provoke). Against a Medium or smaller creature, the bash's attack total is also its Shove's check (Graham, 4 December 2026).</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Aegis",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosClassFeat": true,
+      "eosArchetypeFeat": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!FRWU9GYPXTPv2E4A"
+}

@@ -1,0 +1,49 @@
+{
+  "_id": "8GrEvs8eOkK4dfVm",
+  "name": "Battlefield Intuition",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "General",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Perception 3 ranks",
+    "active": true,
+    "description": "<p><em>Your instincts are sharp enough to glean vital information at a glance.</em></p>\n<p><strong>Prerequisites</strong> Perception 3 ranks.</p>\n<p>Your instincts are sharp enough to glean vital information at a glance. You reduce the AP cost of Tactical Awareness (Perception) checks by 1 (min 1 AP). If get a critical result, you may share the key insight with one adjacent ally, granting them a +1-circumstance bonus to their next attack action or saving throw.</p>\n<p><em>In Foundry: Tactical Awareness offers its time ladder 1 AP cheaper: 2 AP at +0, 1 AP at −2, 1 AP at −5 (never below 1), 1 minute at +2 (Graham's R3).</em></p>\n<p><em>On a Critical (or Heroic), you choose an adjacent ally: +1 circumstance on their next attack or saving throw, used then or lapsing after 1 minute (R4).</em></p>\n<p><em>Printed \"If get a critical result\": kept as printed.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosBlock": "13"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!8GrEvs8eOkK4dfVm"
+}

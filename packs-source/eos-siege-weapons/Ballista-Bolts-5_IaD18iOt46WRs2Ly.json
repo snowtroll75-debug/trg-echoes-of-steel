@@ -1,0 +1,58 @@
+{
+  "_id": "IaD18iOt46WRs2Ly",
+  "name": "Ballista Bolts (5)",
+  "type": "ammunition",
+  "img": "icons/svg/item-bag.svg",
+  "system": {
+    "quantity": 5,
+    "weight": 10,
+    "price": 5,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "traits": "",
+    "description": "<p><strong>Ballista Bolts (5)</strong> — 5 gp; level 0; 10 lb for the bundle of 5.</p>\n<p>Heavy, iron-headed bolts the length of a spear, made for the ballista.</p>\n<p><em>Not printed in Echoes of Steel: added by Graham's ruling of 9 December 2026 (\"Ballista should have its own bolts\"). Only a Ballista fires them, and a Ballista fires nothing else.</em></p>",
+    "damage": "",
+    "armourRending": 0,
+    "compatibleWeaponGroup": "Ballista",
+    "itemLevel": 0,
+    "damageTypeOverride": "",
+    "rangeIncrementBonus": 0,
+    "damageModifier": 0,
+    "extraDamage": "",
+    "extraDamageType": "",
+    "splashDamage": 0,
+    "allowsSubdual": false,
+    "batchSize": 5
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosGrahamRuling": "2026-12-09"
+    },
+    "trg-echoes-of-steel": {
+      "ballistaBolts": true,
+      "block": "12b"
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.32",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "exportSource": null
+  },
+  "_key": "!items!IaD18iOt46WRs2Ly"
+}

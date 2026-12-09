@@ -1,0 +1,49 @@
+{
+  "_id": "sVvv2MfC2SWKSN8x",
+  "name": "Honourable Legacy",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Racial",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Honourable Heritage, Diplomacy Rank 5",
+    "active": true,
+    "description": "<p><strong>AURA CONCENTRATE MINOTH</strong></p>\n<p><em>Your honourable legacy inspires others.</em></p>\n<p><strong>Prerequisites</strong> Honourable Heritage, Diplomacy Rank 5</p>\n<p><strong>Action</strong> 1 AP</p>\n<p>You can grant allies within 10 feet a +2 circumstance to saves against effects with the fear trait. You may use this ability three times per day.</p>\n<p><em>Use (1 AP, three times a day): allies within 10 feet gain +2 circumstance on saving throws against fear until the start of your next turn (Graham).</em></p>",
+    "usesPerDay": "3",
+    "bonusUses": 0,
+    "usesValue": 3,
+    "sourceRace": "Minoth",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Aura, Concentrate",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosRacialFeat": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!sVvv2MfC2SWKSN8x"
+}

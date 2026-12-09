@@ -1,0 +1,53 @@
+{
+  "_id": "9bSqvMp21Ifs5UTz",
+  "name": "Sense of the Hunter",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Racial",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Akindri heritage, Level 5",
+    "active": true,
+    "description": "<p><strong>ASTORIATH</strong></p>\n<p><em>You are truly at home when in the wilderness and the spirit of nature becomes one with you..</em></p>\n<p><strong>Prerequisites</strong> Akindri heritage, Level 5</p>\n<p>You may cast Hunters Spirit once per day as an innate spell.</p>\n<p><em>Granted: Hunters Spirit, an innate spell, once a day.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "Astoriath",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "Hunters Spirit",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosRacialFeat": true,
+      "grantInnate": true,
+      "grantedSpellUses": {
+        "Hunters Spirit": "1"
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!9bSqvMp21Ifs5UTz"
+}

@@ -1,0 +1,66 @@
+{
+  "_id": "7iOSvcwdZ9jSF7lw",
+  "name": "Ghostwood Stalker",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Archetype",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Stealth 2 ranks, Hunt Prey",
+    "active": true,
+    "description": "<p><strong>RANGER</strong></p>\n<p><em>You are the shadow between the trees, the breath of wind before the arrow strikes. You've trained to become an unseen predator, using the wilds not just for survival—but for ambush, pursuit, and execution. Whether hunting beasts or men, you leave little trace and offer even less mercy.</em></p>\n<p><strong>Prerequisites</strong> Stealth 2 ranks, Hunt Prey</p>\n<p>When you use the Hunt Prey action, you may draw a weapon as part of that action. Furthermore, if you begin your turn undetected by your hunted prey and Strike them that turn, your weapon gains the Keen trait for that Strike. Finally, while in natural terrain, you reduce the penalty for Sneak and Hide actions by 2 and ignore the penalty for moving at full speed while doing so.</p>\n<p><strong>Progression Requirements</strong> Stealth +8 ranks</p>\n<p><em>Prerequisites read as \"Stealth 2 ranks, Hunt Prey\". Hunt Prey checked by the module.</em></p>\n<p><em>Use: \"Undetected by my prey\": your next Strike this turn has the Keen trait.</em></p>\n<p><em>Offered on screen: a tick box on Sneak and Hide: in natural terrain, the penalty 2 less.</em></p>\n<p><em>By hand: drawing a weapon as part of Hunt Prey; moving at full speed without penalty while sneaking or hiding in natural terrain.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Ranger",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": "",
+    "progressionRequirements": "Stealth +8 ranks"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosArchetype": true,
+      "conditionals": [
+        {
+          "kind": "modifier",
+          "label": "Ghostwood Stalker",
+          "scope": "In natural terrain: the Sneak or Hide penalty 2 less",
+          "auto": false,
+          "when": {
+            "actions": [
+              "sneak",
+              "hide"
+            ]
+          },
+          "value": 2,
+          "type": "untyped"
+        }
+      ]
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!7iOSvcwdZ9jSF7lw"
+}

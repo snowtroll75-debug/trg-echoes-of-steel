@@ -1,0 +1,108 @@
+{
+  "_id": "rMlFl8NPeDWOJlB9",
+  "name": "Unhindered Motion",
+  "img": "icons/svg/book.svg",
+  "type": "ability",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Class",
+    "tier": "",
+    "level": 1,
+    "prerequisites": "Berserker 1st level",
+    "active": true,
+    "description": "<p>Your wild energy and physical conditioning allow you to move with instinctive speed and agility. You gain a +5-foot status bonus to your Speed as long as you are not wearing armour with an Armour Check Penalty (ACP).</p>\n<p>This bonus increases by +5 feet at 6th level, and again every 6 levels thereafter (12th, 18th, etc.).</p>\n<p><em>In Foundry:</em> applied by the module: a status bonus to Speed of +5 feet (+10 at 6th level, +15 at 12th, +20 at 18th), switched off while you wear armour with an Armour Check Penalty.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "Berserker",
+    "traits": "",
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [
+    {
+      "_id": "g81yW6fRVCQCEJur",
+      "name": "Unhindered Motion: Speed",
+      "img": "icons/svg/upgrade.svg",
+      "transfer": true,
+      "disabled": false,
+      "changes": [],
+      "flags": {
+        "trg-prime": {
+          "featPassive": true,
+          "eosUnhinderedMotionRow": true,
+          "statBonuses": [
+            {
+              "target": "speed",
+              "type": "status",
+              "byLevel": [
+                {
+                  "level": 1,
+                  "value": 5
+                },
+                {
+                  "level": 6,
+                  "value": 10
+                },
+                {
+                  "level": 12,
+                  "value": 15
+                },
+                {
+                  "level": 18,
+                  "value": 20
+                }
+              ],
+              "label": "Unhindered Motion"
+            }
+          ]
+        }
+      },
+      "type": "base",
+      "system": {},
+      "origin": null,
+      "duration": {},
+      "statuses": [],
+      "description": "A status bonus to Speed without armour that has an Armour Check Penalty.",
+      "tint": "#ffffff",
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "trg-prime",
+        "systemVersion": "3.721.2",
+        "createdTime": 1789000000000,
+        "modifiedTime": 1789000000000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!items.effects!rMlFl8NPeDWOJlB9.g81yW6fRVCQCEJur"
+    }
+  ],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "classAbility": {
+        "class": "Berserker",
+        "level": 1
+      },
+      "eosUnhinderedMotion": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!rMlFl8NPeDWOJlB9"
+}

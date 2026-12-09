@@ -1,0 +1,50 @@
+{
+  "_id": "jXkfxQKXkF2p5ze8",
+  "name": "Hammering Charge",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "BAB +6, Ride by Attack",
+    "active": true,
+    "description": "<p><strong>CAVALIER CLASS</strong></p>\n<p><em>You harness every galloping stride into raw force and guided precision. Your lance is not just a weapon—it's the blade of a charging storm.</em></p>\n<p><strong>Prerequisites</strong> BAB +6, Ride by Attack</p>\n<p>After using either, the Charge (whilst mounted) or Ride by Attack actions, any target that you inflict HP damage to is subject to a Trip attack using your AV as the check.</p>\n<p><em>Applied automatically: after a mounted Charge's Strike or Ride By Attack's that deals HP damage, a Trip resolved against the target with the Strike's attack roll as its check (Graham, 4 December 2026).</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Cavalier",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosClassFeat": true,
+      "eosArchetypeFeat": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!jXkfxQKXkF2p5ze8"
+}

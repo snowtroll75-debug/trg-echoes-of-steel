@@ -1,0 +1,56 @@
+{
+  "_id": "yjjVAoACqxWhoSFn",
+  "name": "Wyrmscale",
+  "img": "systems/trg-prime/assets/armour/scale.png",
+  "type": "armour",
+  "system": {
+    "quantity": 1,
+    "weight": 16,
+    "price": 300,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 50,
+      "max": 50
+    },
+    "traits": "Sundrathar, Metal, Rigid, Flame Resistant",
+    "description": "Wyrmscale is a formidable piece of armour, crafted from the hardened scales of desert drakes that roam the harsh, arid lands of Sundrathar. These scales are painstakingly layered to form a protective shell that mirrors the drake's natural defences, offering exceptional resistance to both heat and physical damage. The armour is lightweight despite its durability, allowing Sundrathar warriors to endure the intense heat of the desert sun while remaining agile in combat. The Wyrmscale is often dyed in the deep reds and ochres of the desert sands, giving it a striking appearance that blends with the dunes during battle. Each suit of Wyrmscale is a prized possession, symbolizing a warrior's connection to the fierce creatures of the desert and the harsh environment they call home.\n\nFlame Resistant: +1 DR against fire damage.",
+    "category": "Medium",
+    "material": "Metal",
+    "isHelmet": false,
+    "dr": 4,
+    "hardness": 0,
+    "penalty": -2,
+    "proficiency": "",
+    "maxDexBonus": 4,
+    "speedPenalty": 0,
+    "itemLevel": 2,
+    "coversTorso": true,
+    "coversArms": false,
+    "coversLegs": false
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "drByType": {
+        "fire": 1
+      }
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.26",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!yjjVAoACqxWhoSFn"
+}

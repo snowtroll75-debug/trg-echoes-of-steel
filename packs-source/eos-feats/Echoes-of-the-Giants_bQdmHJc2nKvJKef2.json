@@ -1,0 +1,49 @@
+{
+  "_id": "bQdmHJc2nKvJKef2",
+  "name": "Echoes of the Giants",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Racial",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Echoes of the Earth, Level 5",
+    "active": true,
+    "description": "<p><strong>MITHGARIM</strong></p>\n<p><em>he ancient voices of the giants whisper secrets of the earth to the Mithgarim, guiding their strikes and movements.</em></p>\n<p><strong>Prerequisites</strong> Echoes of the Earth, Level 5</p>\n<p>You gain advantage on one attack roll, skill check, or saving throw once per day, as the whispers of the ancients guide you.</p>\n<p><em>Use (once a day): choose an attack roll, a skill check or a saving throw; the next one is made with advantage.</em></p>",
+    "usesPerDay": "1",
+    "bonusUses": 0,
+    "usesValue": 1,
+    "sourceRace": "Mithgarim",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosRacialFeat": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!bQdmHJc2nKvJKef2"
+}

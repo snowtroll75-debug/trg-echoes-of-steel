@@ -1,0 +1,50 @@
+{
+  "_id": "1LH3uCU02MCqWBCb",
+  "name": "Battle Performer",
+  "img": "icons/svg/book.svg",
+  "type": "ability",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Class",
+    "tier": "",
+    "level": 1,
+    "prerequisites": "Bravo 1st level",
+    "active": true,
+    "description": "<p>You may use the Perform skill in place of Mental Focus to Refocus. This allows you to recharge your Signature Acts using a display of combat flair, musical rhythm, or improvisational brilliance.</p>\n<p>Be aware that this ability only allows you to refocus your Signature Act not other Focus abilities.</p>\n<p><em>In Foundry:</em> press Use. Refocus is rolled with Perform against your Level DC, with Refocus's own results, and restores your Signature Act only.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "Bravo",
+    "traits": "",
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "classAbility": {
+        "class": "Bravo",
+        "level": 1
+      },
+      "eosAutomation": "battlePerformer"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!1LH3uCU02MCqWBCb"
+}

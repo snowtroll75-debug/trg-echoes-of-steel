@@ -1,0 +1,49 @@
+{
+  "_id": "NjeCVyCFXAalRkpS",
+  "name": "Wisdom of the Ancients",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Racial",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Akindri and Bodachi heritage, Meditation 5 ranks",
+    "active": true,
+    "description": "<p><strong>ASTORIATH</strong></p>\n<p><em>You can commune with the spirits of your elders and receive answers and insight.</em></p>\n<p><strong>Prerequisites</strong> Akindri and Bodachi heritage, Meditation 5 ranks</p>\n<p>Once per day, you may cast any one spell of the Insight school which has a total PP cost of less than your level, by quietly meditating for 10 minutes. Instead of a spellcraft check you instead make a Meditation skill check to cast the spell.</p>\n<p><em>Use (once a day): choose any Insight spell whose PP is less than your level. After 10 minutes you roll Meditation against the DC a Cast a Spell check for it would need; on a Success or better it is cast as an innate spell, otherwise nothing is cast. Either way the use is spent (Graham, 4 December 2026).</em></p>\n<p><em>Prerequisite: Akindri or Bodachi heritage (\"either or\").</em></p>",
+    "usesPerDay": "1",
+    "bonusUses": 0,
+    "usesValue": 1,
+    "sourceRace": "Astoriath",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosRacialFeat": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!NjeCVyCFXAalRkpS"
+}

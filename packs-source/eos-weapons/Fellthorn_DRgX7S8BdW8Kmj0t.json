@@ -1,0 +1,52 @@
+{
+  "_id": "DRgX7S8BdW8Kmj0t",
+  "name": "Fellthorn",
+  "img": "systems/trg-prime/assets/weapons/long-spear.png",
+  "type": "weapon",
+  "system": {
+    "quantity": 1,
+    "weight": 8,
+    "price": 35,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "traits": "Brace, Reach, Deadly, Versatile S",
+    "description": "The Fellthorn Pike is made from jungle-grown timber, reinforced with iron tips and thornlike barbs. Favoured along the wild borderlands, it is a practical but vicious weapon---equally adept at forming hunting walls or piercing armoured foes.",
+    "attackBonus": 0,
+    "damage": "1d8",
+    "damageType": "piercing",
+    "baseDamage": 0,
+    "hands": 1,
+    "range": "",
+    "armourRending": 0,
+    "proficiency": "",
+    "fumbleDC": 18,
+    "attackMode": "melee",
+    "rangeIncrement": 0,
+    "group": "Spear",
+    "category": "Martial",
+    "size": "large",
+    "itemLevel": 0
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!DRgX7S8BdW8Kmj0t"
+}

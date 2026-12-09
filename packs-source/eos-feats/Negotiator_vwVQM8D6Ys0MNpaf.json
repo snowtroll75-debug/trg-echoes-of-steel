@@ -1,0 +1,68 @@
+{
+  "_id": "vwVQM8D6Ys0MNpaf",
+  "name": "Negotiator",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Diplomacy 2 ranks, Commanding Skill",
+    "active": true,
+    "description": "<p><strong>WARLORD</strong></p>\n<p><strong>Prerequisites</strong> Diplomacy 2 ranks, Commanding Skill</p>\n<p>You can impose yourself on many more social situations. Your Commanding Skill bonus extends to the following actions:</p>\n<p>Aggravate (Deception or Intimidate), Barter (Diplomacy), Detect Deception (Sense Motive), Make an Impression (Diplomacy).</p>\n<p><em>Applied automatically: Commanding Skill's +2 class bonus also reaches Aggravate, Barter (buying and selling), Detect Deception and Make an Impression.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "Warlord",
+    "sourceArchetype": "",
+    "traits": "Warlord",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosClassFeat": true,
+      "conditionals": [
+        {
+          "kind": "modifier",
+          "label": "Negotiator (Commanding Skill)",
+          "scope": "Aggravate, Barter, Detect Deception and Make an Impression",
+          "auto": true,
+          "when": {
+            "actions": [
+              "aggravate",
+              "barterSelling",
+              "barterPurchasing",
+              "detectDeception",
+              "makeAnImpression"
+            ]
+          },
+          "value": 2,
+          "type": "class"
+        }
+      ]
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!vwVQM8D6Ys0MNpaf"
+}

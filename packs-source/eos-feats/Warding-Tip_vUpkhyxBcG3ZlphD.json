@@ -1,0 +1,51 @@
+{
+  "_id": "vUpkhyxBcG3ZlphD",
+  "name": "Warding Tip",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "BAB +6",
+    "active": true,
+    "description": "<p><strong>LONGARM DISCIPLE ATTACK FLOURISH</strong></p>\n<p><strong>Prerequisites</strong> BAB +6</p>\n<p><strong>Action</strong> R; <strong>Trigger</strong> A creature within your weapon's reach attempts a melee attack against you or an ally adjacent to you.</p>\n<p>You may make an Attack of Opportunity against the triggering creature. If your attack hits, the creature suffers a −2 penalty to their triggering attack roll (as well as the normal results of the attack).</p>\n<p><em>Offered on screen: before a creature within your Reach weapon's reach rolls a melee attack against you or an ally beside you, once a turn (Flourish): your reaction for an attack of opportunity with that weapon. On a hit, its attack takes −2 circumstance.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Longarm Disciple, Attack, Flourish",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosClassFeat": true,
+      "eosArchetypeFeat": true,
+      "eosBlock8b": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!vUpkhyxBcG3ZlphD"
+}

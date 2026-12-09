@@ -1,0 +1,49 @@
+{
+  "_id": "vKEAAhCEiImHDXKd",
+  "name": "Shatter the Guard",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Intimidate 2 ranks",
+    "active": true,
+    "description": "<p><strong>FIGHTER</strong></p>\n<p><strong>Prerequisites</strong> Intimidate 2 ranks</p>\n<p><strong>Action</strong> R; <strong>Trigger</strong> You inflict a critical hit to a target as part of a melee strike.</p>\n<p>You may make a Feint check against your target using your Intimidate skill instead of Deception as a reaction.</p>\n<p><em>Offered on screen: after a melee critical, a Feint with Intimidate as your reaction.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Fighter",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosClassFeat": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!vKEAAhCEiImHDXKd"
+}

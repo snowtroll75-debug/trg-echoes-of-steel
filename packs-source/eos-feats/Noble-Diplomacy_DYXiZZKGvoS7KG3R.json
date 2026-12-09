@@ -1,0 +1,69 @@
+{
+  "_id": "DYXiZZKGvoS7KG3R",
+  "name": "Noble Diplomacy",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Racial",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Numari or Undgar heritage",
+    "active": true,
+    "description": "<p><strong>ASTORIATH</strong></p>\n<p><em>You can relate to others and convince them that you're your cause is just.</em></p>\n<p><strong>Prerequisites</strong> Numari or Undgar heritage</p>\n<p>You gain advantage on all Make an Impression and Request (Diplomacy) skill checks.</p>\n<p><em>Applied automatically: advantage on Make an Impression and Request (Diplomacy) checks.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "Astoriath",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosRacialFeat": true,
+      "conditionals": [
+        {
+          "kind": "advantage",
+          "label": "Noble Diplomacy",
+          "scope": "Make an Impression and Request (Diplomacy) checks",
+          "auto": true,
+          "when": {
+            "checkTypes": [
+              "skill"
+            ],
+            "subjects": [
+              "diplomacy"
+            ],
+            "actions": [
+              "makeAnImpression",
+              "request"
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!DYXiZZKGvoS7KG3R"
+}

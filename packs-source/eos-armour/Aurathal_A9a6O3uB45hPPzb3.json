@@ -1,0 +1,95 @@
+{
+  "_id": "A9a6O3uB45hPPzb3",
+  "name": "Aurathal",
+  "img": "systems/trg-prime/assets/armour/chain.png",
+  "type": "armour",
+  "system": {
+    "quantity": 1,
+    "weight": 22,
+    "price": 680,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 40,
+      "max": 40
+    },
+    "traits": "Astoriath, Metal, Radiant",
+    "description": "Aurathal is a radiant mail of golden-hued steel, polished until it gleams like the rising sun. Forged in open-air forges at dawn, it is as much a ritual as a craft, a blending of light and steel to inspire those who march beneath the Astoriath banner. Its brilliance dazzles foes and emboldens allies, while its craftsmanship provides balanced defence without sacrificing movement. Aurathal is not merely armour---it is a proclamation of noble strength, the shining promise of order and victory.\n\n+1 Will vs fear (an item bonus).",
+    "category": "Medium",
+    "material": "Metal",
+    "isHelmet": false,
+    "dr": 5,
+    "hardness": 0,
+    "penalty": -3,
+    "proficiency": "",
+    "maxDexBonus": 4,
+    "speedPenalty": -5,
+    "itemLevel": 3,
+    "coversTorso": true,
+    "coversArms": false,
+    "coversLegs": false
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "conditionals": [
+        {
+          "kind": "modifier",
+          "label": "Aurathal",
+          "scope": "Will saves against fear",
+          "auto": true,
+          "when": {
+            "checkTypes": [
+              "save"
+            ],
+            "subjects": [
+              "will"
+            ],
+            "traits": [
+              "fear"
+            ]
+          },
+          "value": 1,
+          "type": "item"
+        },
+        {
+          "kind": "modifier",
+          "label": "Aurathal",
+          "scope": "A Will save against fear — tick if this is one",
+          "auto": false,
+          "when": {
+            "checkTypes": [
+              "save"
+            ],
+            "subjects": [
+              "will"
+            ],
+            "not": {
+              "traits": [
+                "fear"
+              ]
+            }
+          },
+          "value": 1,
+          "type": "item"
+        }
+      ]
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.26",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!A9a6O3uB45hPPzb3"
+}

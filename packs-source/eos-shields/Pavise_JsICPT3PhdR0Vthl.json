@@ -1,0 +1,88 @@
+{
+  "_id": "JsICPT3PhdR0Vthl",
+  "name": "Pavise",
+  "img": "systems/trg-prime/assets/shields/tower-shield.png",
+  "type": "shield",
+  "system": {
+    "quantity": 1,
+    "weight": 15,
+    "price": 200,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 20,
+      "max": 20
+    },
+    "traits": "",
+    "description": "The Pavise is a large, rectangular shield designed to withstand the intense heat of the desert. Its surface is coated in a reflective metal that deflects both physical attacks and the relentless rays of the sun. Warriors of Sundrathar carry this shield not only for its protective properties but also for its ability to serve as temporary cover during sieges and ambushes. The pavise is often painted with desert patterns that help its wielder blend into the surrounding dunes. The shield grants a +2-item bonus to saving throws and DB against effects with the fire trait.\n\nAgainst an attack with the fire trait, add 2 (item) to your DB as well (applied by hand).",
+    "dr": 1,
+    "hardness": 0,
+    "brokenThreshold": 0,
+    "proficiency": "",
+    "penalty": -2,
+    "defenceBonus": 2,
+    "category": "heavy",
+    "metal": true,
+    "itemLevel": 2,
+    "shieldBashDamage": "1d6",
+    "shieldBashFumbleDC": 8,
+    "shieldBashDamageType": "bludgeoning"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "conditionals": [
+        {
+          "kind": "modifier",
+          "label": "Pavise",
+          "scope": "Saving throws against fire effects",
+          "auto": true,
+          "when": {
+            "checkTypes": [
+              "save"
+            ],
+            "traits": [
+              "fire"
+            ]
+          },
+          "value": 2,
+          "type": "item"
+        },
+        {
+          "kind": "modifier",
+          "label": "Pavise",
+          "scope": "A save against a fire effect — tick if this is one",
+          "auto": false,
+          "when": {
+            "checkTypes": [
+              "save"
+            ],
+            "not": {
+              "traits": [
+                "fire"
+              ]
+            }
+          },
+          "value": 2,
+          "type": "item"
+        }
+      ]
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.26",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!JsICPT3PhdR0Vthl"
+}

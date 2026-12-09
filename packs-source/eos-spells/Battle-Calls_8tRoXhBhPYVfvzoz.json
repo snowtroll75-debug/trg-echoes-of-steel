@@ -1,0 +1,82 @@
+{
+  "_id": "8tRoXhBhPYVfvzoz",
+  "name": "Battle Calls",
+  "img": "icons/svg/holy-symbol.svg",
+  "type": "spell",
+  "system": {
+    "tradition": "arcane",
+    "category": "utility",
+    "level": 0,
+    "ppCost": 1,
+    "castAP": 1,
+    "range": "30 feet",
+    "area": "",
+    "targets": "up to 2 willing allies who can hear you",
+    "duration": "until the end of each target's next turn",
+    "defence": "",
+    "baseDamage": "",
+    "damage": {
+      "formula": "",
+      "type": "",
+      "persistent": ""
+    },
+    "casterLevelMods": [],
+    "effects": [],
+    "warps": [
+      {
+        "ppCost": 2,
+        "text": "affect one additional willing ally within range",
+        "mods": {
+          "extraTargets": 1
+        }
+      },
+      {
+        "ppCost": 4,
+        "text": "increase the DB and AB bonuses by +1 (max +3) and the Speed bonus by 5 feet (max +15 feet)",
+        "mods": {},
+        "maxTimes": 2
+      }
+    ],
+    "apOptions": [],
+    "prepared": false,
+    "sustained": false,
+    "sustainType": "",
+    "areaTargeting": "all",
+    "specialist": true,
+    "specialistClass": "Warmage",
+    "innate": false,
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "components": {
+      "somatic": false,
+      "verbal": true,
+      "material": false,
+      "focus": false
+    },
+    "traits": "Alteration, Auditory, Utility, Warmage",
+    "description": "<p><strong>BATTLE CALLS</strong> PP 1</p>\n<p><strong>ALTERATION AUDITORY UTILITY WARMAGE</strong></p>\n<p><strong>Cast</strong> 1 AP (verbal)</p>\n<p><strong>Range</strong> 30 feet; <strong>Targets</strong> up to 2 willing allies who can hear you</p>\n<p><strong>Duration</strong> until the end of each target's next turn</p>\n<p>You give a brief command charged with arcane power. Choose one of the following calls for each target:</p>\n<p><strong>Advance</strong> The target gains a +5-foot status bonus to Speed.</p>\n<p><strong>Guard</strong> The target gains a +1-status bonus to DB.</p>\n<p><strong>Strike</strong> The target gains a +1-status bonus to their next weapon attack roll; this benefit ends after that roll.</p>\n<p>Each target may benefit from only one Battle Calls spell at a time.</p>\n<p><strong>WARPING OPTIONS</strong></p>\n<p><strong>+2 PP:</strong> affect one additional willing ally within range.</p>\n<p><strong>+4 PP:</strong> increase the DB and AB bonuses by +1 (max +3) and the Speed bonus by 5 feet (max +15 feet).</p>\n<p><em>In Foundry:</em> on a successful cast, with up to two allies targeted (+1 per +2 PP warp), you choose each one's call. Advance: a status bonus to Speed; Guard: a status bonus to DB; Strike: a status bonus to the next weapon attack roll, gone after that roll. +4 PP, bought up to twice, raises the bonus by 1 (max +3) and the Speed by 5 feet (max +15). Each lasts until the end of that ally's next turn, and an ally holds one Battle Calls at a time.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosSpell": "battleCalls"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!8tRoXhBhPYVfvzoz"
+}

@@ -1,0 +1,1104 @@
+{
+ "source": "TRG Prime: Echoes of Steel V1.5",
+ "intro": "Each race has a selection of feats available to them. As long as you meet the prerequisites, you may select a racial feat at 1st level. At 5th level and then every 5 levels thereafter, you may select an additional racial feat.",
+ "order": [
+  "ADAPTIVE CAMOUFLAGE",
+  "AKINDRI SCHOLAR",
+  "ANCESTRAL WISDOM",
+  "ANCIENT BLOODLINE",
+  "ANGELIC RETRIBUTION",
+  "ARCHIVE ACCESS",
+  "ARMOURED GRACE",
+  "BEACON OF HOPE",
+  "BEASTBOND DISCIPLINE",
+  "BLOOD DEBT",
+  "BODACHI SCHOLAR",
+  "BREAK THEIR LINE",
+  "CALL OF THE WILD",
+  "CELESTIAL BLOODLINE",
+  "CELESTIAL FORTITUDE",
+  "CELESTIAL INSIGHT",
+  "CELESTIAL NAVIGATOR",
+  "CELESTIAL RESONANCE",
+  "CLAN SHIELD DISCIPLINE",
+  "CONSTRUCTED RESILIENCE",
+  "CRAG JUMPER",
+  "DAWN'S TOUCH",
+  "DIVINE SPARK",
+  "DRAZHKARIN SCHOLAR",
+  "DRILL SERGEANT'S ROAR",
+  "DUNE STRIDER",
+  "ECHOES OF THE EARTH",
+  "ECHOES OF THE GIANTS",
+  "ENGINEER'S INSTINCT",
+  "EPHEMERAL ECHO",
+  "EXPERIMENTAL RECOVERY",
+  "FORMATION FIGHTER",
+  "FROST WALKER",
+  "GIANT'S ENDURANCE",
+  "GIANT'S REACH",
+  "GODLY BLOODLINE",
+  "GUARDIAN'S ARROW",
+  "GUNFORGE RESONANCE",
+  "HARMONIOUS AURA",
+  "HEAVYFRAME MOMENTUM",
+  "HONOURABLE HERITAGE",
+  "HONOURABLE LEGACY",
+  "IMPERIAL COMMAND",
+  "IMPERIAL GRACE",
+  "INQUISITIVE MIND",
+  "IRON MARCH",
+  "JUNGLES PATH",
+  "LIGHT INCARNATE",
+  "LIGHTWOVEN",
+  "LUMINOUS RECOVERY",
+  "MAGIC CONDUIT",
+  "MAKESHIFT GENIUS",
+  "MARTIAL ARCHITECT",
+  "MASTER OF THE UNEXPECTED",
+  "MASTER'S MEASURE",
+  "MINOTH CHARGE",
+  "MINOTH RESILIENCE",
+  "MINOTH SCHOLAR",
+  "MINOTH VIGILANCE",
+  "MITHGARIM SCHOLAR",
+  "MIGHTY THROW",
+  "MOUNTAIN RESILIENCE",
+  "NATURE'S WARD",
+  "NOBLE DIPLOMACY",
+  "NOBLE GRACE",
+  "NUMARI SCHOLAR",
+  "OATHLOCKED PROTOCOL",
+  "OVERCRANK",
+  "PULSE CONDUCTION",
+  "PUNITIVE PRECISION",
+  "RADIANT AEGIS",
+  "RADIANT INTERCESSION",
+  "RAPID REGROWTH",
+  "REGAL BEARING",
+  "REGAL DEFENCE",
+  "RESOLUTE MIND",
+  "ROCKBINDER",
+  "ROOTED STANCE",
+  "SAND VEIL",
+  "SENSE OF THE HUNTER",
+  "SERAPHEL",
+  "SERAPHIC ASCENDANCE",
+  "SHIELD OF DIVINITY",
+  "SIEGEBREAKER",
+  "SMOKE WALKER",
+  "STONE'S EMBRACE",
+  "SUBJUGATOR'S GRIP",
+  "SUBROUTINE OVERRRIDE",
+  "SWORD OF DIVINITY",
+  "TITAN'S GRIP",
+  "UNDGAR SCHOLAR",
+  "VOICE OF THE WILD",
+  "VOKH-TAR'S DIRECTIVE",
+  "WARDED FLESH",
+  "WARHORN INSTINCT",
+  "WILDERNESS CLOAK",
+  "WILL OF STEEL",
+  "WISDOM OF THE ANCIENTS",
+  "WORK OF GENERATIONS"
+ ],
+ "feats": {
+  "ADAPTIVE CAMOUFLAGE": {
+   "printedName": "ADAPTIVE CAMOUFLAGE",
+   "traitsLine": "KYRAXI",
+   "prerequisites": "Phantomline heritage",
+   "flavour": "A shimmer, a breath, a glitch in the edge of sight—then silence.",
+   "text": [
+    "When benefiting from concealment, your racial bonus to Stealth checks increases to +4."
+   ]
+  },
+  "AKINDRI SCHOLAR": {
+   "printedName": "AKINDRI SCHOLAR",
+   "traitsLine": "ASTORIATH",
+   "prerequisites": "Akindri heritage",
+   "flavour": "You have dedicated yourself to the study of the spirts and the wilderness around you.",
+   "text": [
+    "You gain +1 racial bonus to Occultism and Nature checks. Additionally, you gain a +1 bonus to your racial specialist skills."
+   ]
+  },
+  "ANCESTRAL WISDOM": {
+   "printedName": "ANCESTRAL WISDOM",
+   "traitsLine": "MINOTH",
+   "prerequisites": "",
+   "flavour": "You have a deep connection to your ancestors.",
+   "text": [
+    "You gain a +2 racial bonus to all Recall Knowledge checks based around your ancestors and history."
+   ]
+  },
+  "ANCIENT BLOODLINE": {
+   "printedName": "ANCIENT BLOODLINE",
+   "traitsLine": "ASTORIATH",
+   "prerequisites": "Lightwoven or Seraphel",
+   "flavour": "You can tap into your celestial heritage to gain an edge when carrying out an action.",
+   "text": [
+    "Once per day you may make any one skill check with advantage."
+   ]
+  },
+  "ANGELIC RETRIBUTION": {
+   "printedName": "ANGELIC RETRIBUTION",
+   "traitsLine": "",
+   "prerequisites": "Seraphel, Radiant Intercession, Level 10",
+   "flavour": "The selfless act of bearing another's pain awakens the wrath of the heavens within you.",
+   "text": [
+    "When you suffer for others, radiant fire leaps from your body to smite their assailants.",
+    "You may cast Searing Light as an innate spell with the focus trait. In addition, when you take damage from Shield Other, you may as a reaction inflict 1d6 per 2 levels essence damage (basic Fort) to the attacker."
+   ]
+  },
+  "ARCHIVE ACCESS": {
+   "printedName": "ARCHIVE ACCESS",
+   "traitsLine": "CONCENTRATE KYRAXI",
+   "prerequisites": "Level 5",
+   "flavour": "Fragments of lost eras whisper in your mind. You were not made to forget.",
+   "text": [
+    "You gain a +2 racial bonus on all checks related to constructs."
+   ]
+  },
+  "ARMOURED GRACE": {
+   "printedName": "ARMOURED GRACE",
+   "traitsLine": "KYRAXI",
+   "prerequisites": "",
+   "flavour": "Your alloy limbs move with practiced exactness, your bulk honed rather than hindered.",
+   "text": [
+    "You reduce your Armour Check Penalty (ACP) by 1 when wearing medium or heavy armour."
+   ]
+  },
+  "BEACON OF HOPE": {
+   "printedName": "BEACON OF HOPE",
+   "traitsLine": "",
+   "prerequisites": "Level 5, Lightwoven, Radiant Aegis",
+   "flavour": "Your very presence kindles courage.",
+   "text": [
+    "Companions find resolve in your nearness, and the words you speak carry the weight of radiant certainty.",
+    "You may cast Heroism as an innate spell with the focus trait. In addition, allies within 10 feet of you gain a +1-status bonus on saving throws against fear while you remain conscious."
+   ]
+  },
+  "BEASTBOND DISCIPLINE": {
+   "printedName": "BEASTBOND DISCIPLINE",
+   "traitsLine": "DRAZHKARIN FOCUS",
+   "prerequisites": "Greathorned Heritage",
+   "flavour": "To command a beast, you must be fiercer than it. Your will is the leash—and the lash.",
+   "text": [
+    "**Action** 1 AP",
+    "You grant an animal companion or mount a +2-circumstance bonus to its next attack or skill check (which must be made before the end of its next turn)."
+   ]
+  },
+  "BLOOD DEBT": {
+   "printedName": "BLOOD DEBT",
+   "traitsLine": "EMOTION ORC",
+   "prerequisites": "Level 5",
+   "flavour": "To harm a member of your warband is to invite the wrath of every warrior who stands beside them.",
+   "text": [
+    "**Action** R; Trigger An enemy you can see within 30 feet damages an ally.",
+    "You designate the triggering enemy as the object of your vengeance. Until the end of your next turn, your first successful melee Strike against that creature inflicts +4 base damage. Only one creature may be designated by Blood Debt at a time; designating a new creature ends the previous designation."
+   ]
+  },
+  "BODACHI SCHOLAR": {
+   "printedName": "BODACHI SCHOLAR",
+   "traitsLine": "ASTORIATH",
+   "prerequisites": "Bodachi heritage",
+   "flavour": "You have dedicated yourself to the study of the desert, its people and their cultures.",
+   "text": [
+    "You gain +1 racial bonus to Culture and Nature checks. Additionally, you gain a +1 bonus to your racial specialist skills."
+   ]
+  },
+  "BREAK THEIR LINE": {
+   "printedName": "BREAK THEIR LINE",
+   "traitsLine": "ATTACK FLOURISH ORC",
+   "prerequisites": "",
+   "flavour": "Orcish warfare favours violence delivered with such force that an enemy formation cannot maintain its discipline.",
+   "text": [
+    "**Action** 2 AP",
+    "Make a melee Strike against a creature adjacent to at least one of its allies. If the Strike hits, you may immediately attempt to Shove the target without spending additional AP. This Shove attempt takes a −2 circumstance penalty. You must have a free hand, or another means of making a Shove attempt. The Shove does not inflict additional damage unless an existing ability specifically allows it."
+   ]
+  },
+  "CALL OF THE WILD": {
+   "printedName": "CALL OF THE WILD",
+   "traitsLine": "MITHGARIM",
+   "prerequisites": "Voice of the Wild, Level 5",
+   "flavour": "You can summon creatures to your side to aid you when in need.",
+   "text": [
+    "Once per day you can summon an animal to your side to help you. This acts as a Conjure Animal spell except an actual creature is summoned from the surrounding environment and it will arrive as quickly as it can (GM discretion). You have no control over the type of animal that is summoned but it will be one that is native to the area that you are in.",
+    "Be aware that if there are no animals within a 1-mile radius of you, this ability cannot be used."
+   ]
+  },
+  "CELESTIAL BLOODLINE": {
+   "printedName": "CELESTIAL BLOODLINE",
+   "traitsLine": "ASTORIATH",
+   "prerequisites": "Lightwoven or Seraphel, Ancient Bloodline, Level 10",
+   "flavour": "You can tap into your celestial heritage even further, aiding you with your combat prowess.",
+   "text": [
+    "You gain an additional daily use of your Ancient Bloodline ability. Furthermore, you may utilise one of your uses of this ability to gain advantage on an attack check or a saving throw."
+   ]
+  },
+  "CELESTIAL FORTITUDE": {
+   "printedName": "CELESTIAL FORTITUDE",
+   "traitsLine": "ASTORIATH",
+   "prerequisites": "Lightwoven or Seraphel",
+   "flavour": "It is said that you have an iron gut, and you never seem to fall ill.",
+   "text": [
+    "You gain a +2 racial bonus to saving throws made to resist disease and poison. Furthermore, you have Poison Resistance."
+   ]
+  },
+  "CELESTIAL INSIGHT": {
+   "printedName": "CELESTIAL INSIGHT",
+   "traitsLine": "ASTORIATH",
+   "prerequisites": "Numari heritage",
+   "flavour": "Your studies of religious text and ancient history serve you well.",
+   "text": [
+    "You gain advantage on all Recall Knowledge checks involving ancient history or theology."
+   ]
+  },
+  "CELESTIAL NAVIGATOR": {
+   "printedName": "CELESTIAL NAVIGATOR",
+   "traitsLine": "ASTORIATH",
+   "prerequisites": "Akindri and Bodachi heritage",
+   "flavour": "You know the stars and the sky so well that you can always find your way home.",
+   "text": [
+    "You gain advantage on all Sense Direction (Survival) skill checks."
+   ]
+  },
+  "CELESTIAL RESONANCE": {
+   "printedName": "CELESTIAL RESONANCE",
+   "traitsLine": "ASTORIATH",
+   "prerequisites": "Numari heritage",
+   "flavour": "You are blessed with a small amount of divine energy.",
+   "text": [
+    "Once per day, you may summon a burst of celestial energy to heal yourself and allies. This acts as an innate Cure spell which uses only the 3 AP option.",
+    "Be aware that when using this ability, the components are purely verbal."
+   ]
+  },
+  "CLAN SHIELD DISCIPLINE": {
+   "printedName": "CLAN SHIELD DISCIPLINE",
+   "traitsLine": "DEFENCE DWARF",
+   "prerequisites": "Level 5, proficiency with shields",
+   "flavour": "The shield formations of the ancient clans were built upon one principle: no warrior stands alone.",
+   "text": [
+    "**Action** R; **Trigger** An adjacent ally carrying a shield is subjected to a Shove or another effect that would forcibly move them.",
+    "While you are carrying a shield and are not flat-footed, you brace your ally against the force. The ally gains a +2-circumstance bonus to the triggering check or saving throw made to resist the forced movement (or their DC is increased by 2). This feat does not grant a DB bonus against the attack, prevent damage or replace the effects of Shielded Interpose."
+   ]
+  },
+  "CONSTRUCTED RESILIENCE": {
+   "printedName": "CONSTRUCTED RESILIENCE",
+   "traitsLine": "KYRAXI",
+   "prerequisites": "Level 5",
+   "flavour": "Blades nick. Fire scorches. But your core endures, anchored by design.",
+   "text": [
+    "Your natural base DR increases by +1."
+   ]
+  },
+  "CRAG JUMPER": {
+   "printedName": "CRAG JUMPER",
+   "traitsLine": "MITHGARIM",
+   "prerequisites": "Montarim heritage, Level 5",
+   "flavour": "Leaping across chasms is child's play for you, with your powerful legs propelling you effortlessly.",
+   "text": [
+    "When determining the DC for a High Jump or Long Jump (Athletics) check, you lower the DC by your Strength ability score."
+   ]
+  },
+  "DAWN'S TOUCH": {
+   "printedName": "DAWN'S TOUCH",
+   "traitsLine": "",
+   "prerequisites": "Lightwoven",
+   "flavour": "Compassion moves through your hands in the form of subtle, golden light.",
+   "text": [
+    "Wounds knit beneath your touch, and those on the brink of death cling to life as though the dawn itself wills them to rise again.",
+    "You may cast Stabilise as an innate spell with the focus trait."
+   ]
+  },
+  "DIVINE SPARK": {
+   "printedName": "DIVINE SPARK",
+   "traitsLine": "",
+   "prerequisites": "Lightwoven or Seraphel",
+   "flavour": "Your mental, physical or spiritual potential is much higher than mere mortals.",
+   "text": [
+    "You may select any one ability score. This ability score is granted a +1 racial bonus."
+   ]
+  },
+  "DRAZHKARIN SCHOLAR": {
+   "printedName": "DRAZHKARIN SCHOLAR",
+   "traitsLine": "DRAZHKARIN",
+   "prerequisites": "",
+   "flavour": "All things martial are where you excel.",
+   "text": [
+    "You gain +1 racial bonus to Diplomacy and Intimidate skill checks. Additionally, you gain a +2 bonus to your racial specialist skills."
+   ]
+  },
+  "DRILL SERGEANT'S ROAR": {
+   "printedName": "DRILL SERGEANT'S ROAR",
+   "traitsLine": "AUDITORY DRAZHKARIN FEAR FOCUS SAVE",
+   "prerequisites": "Intimidate 5 ranks",
+   "flavour": "Your voice was forged to break ranks. Even hardened soldiers flinch at your commands.",
+   "text": [
+    "**Action** 1 AP",
+    "You may issue a command as a roar that demoralizes enemies within 20 feet. All enemies within range must make a Will save against your Intimidate DC with the following results:",
+    "**Success** target is unaffected",
+    "**Failure** target suffers a -1-circumstance penalty to all actions until the end of their next turn.",
+    "**Fumble** as failure but the penalty is -2."
+   ]
+  },
+  "DUNE STRIDER": {
+   "printedName": "DUNE STRIDER",
+   "traitsLine": "ASTORIATH MITHGARIM",
+   "prerequisites": "Bodachi and Sundrathar heritage",
+   "flavour": "You can move across the bleak landscapes of the desert unhindered, always knowing where to place your feet.",
+   "text": [
+    "You ignore natural difficult terrain when moving through areas of desert. Furthermore, when moving in a desert, your land speed is increased by 5 feet."
+   ]
+  },
+  "ECHOES OF THE EARTH": {
+   "printedName": "ECHOES OF THE EARTH",
+   "traitsLine": "MITHGARIM",
+   "prerequisites": "",
+   "flavour": "You can sense vibrations and movements through the ground.",
+   "text": [
+    "You can feel subtle vibrations beneath your feet and gain Tremorsense."
+   ]
+  },
+  "ECHOES OF THE GIANTS": {
+   "printedName": "ECHOES OF THE GIANTS",
+   "traitsLine": "MITHGARIM",
+   "prerequisites": "Echoes of the Earth, Level 5",
+   "flavour": "he ancient voices of the giants whisper secrets of the earth to the Mithgarim, guiding their strikes and movements.",
+   "text": [
+    "You gain advantage on one attack roll, skill check, or saving throw once per day, as the whispers of the ancients guide you."
+   ]
+  },
+  "ENGINEER'S INSTINCT": {
+   "printedName": "ENGINEER'S INSTINCT",
+   "traitsLine": "DWARF",
+   "prerequisites": "Level 10, Crafting 8 ranks",
+   "flavour": "From collapsed tunnels to broken siege engines, you recognise the precise point where a structure begins to fail.",
+   "text": [
+    "You gain a +2 racial bonus to Crafting and Search (Perception) checks made to identify structural instability, mechanical defects or concealed weaknesses in constructed objects. Furthermore, when you successfully use Crafting to Repair a mundane object, you restore additional HP equal to half your level (round down), without exceeding the object's maximum HP."
+   ]
+  },
+  "EPHEMERAL ECHO": {
+   "printedName": "EPHEMERAL ECHO",
+   "traitsLine": "ELF MINOTH",
+   "prerequisites": "",
+   "flavour": "You have a curious connection to echoes of the past.",
+   "text": [
+    "Once per day, you can attune to the echoes of a historical event tied to your current location. This grants you temporary knowledge or insight related to the event, potentially revealing hidden secrets or aiding in decision-making."
+   ]
+  },
+  "EXPERIMENTAL RECOVERY": {
+   "printedName": "EXPERIMENTAL RECOVERY",
+   "traitsLine": "CHANCE GNOME FOCUS",
+   "prerequisites": "Level 10, Inquisitive Mind, Crafting 8 ranks",
+   "flavour": "A failed invention is rarely wasted. You study the mistake and put your new understanding to work immediately.",
+   "text": [
+    "**Action** R; **Trigger** You fail a Crafting or Thievery check to Repair, Disable or manipulate a mundane mechanical device.",
+    "You may reroll the triggering check with a +1-circumstance bonus but must use the new result. You cannot use this ability if the original result has already destroyed the device or made the action impossible to repeat. Experimental Recovery is a Focus ability and becomes expended when used; it can be restored using the normal Refocus rules."
+   ]
+  },
+  "FORMATION FIGHTER": {
+   "printedName": "FORMATION FIGHTER",
+   "traitsLine": "DRAZHKARIN",
+   "prerequisites": "",
+   "flavour": "A Drazhkarin alone is dangerous. A line of Drazhkarin is death made disciplined.",
+   "text": [
+    "When adjacent to an ally who, you gain a +1-circumstance bonus to your AB & DB. This bonus does not stack with multiple adjacent allies."
+   ]
+  },
+  "FROST WALKER": {
+   "printedName": "FROST WALKER",
+   "traitsLine": "ASTORIATH MITHGARIM",
+   "prerequisites": "Akindri and Tundaroth heritage",
+   "flavour": "You can move across the harsh terrain of the arctic tundra unhindered, always knowing where to step next.",
+   "text": [
+    "You ignore natural difficult terrain when moving through areas of tundra and snow. Furthermore, when moving in a tundra, your land speed is increased by 5 feet."
+   ]
+  },
+  "GIANT'S ENDURANCE": {
+   "printedName": "GIANT'S ENDURANCE",
+   "traitsLine": "MITHGARIM",
+   "prerequisites": "",
+   "flavour": "You have a giant's endurance towards fatigue and exhaustion.",
+   "text": [
+    "You may add your class bonus to any saving throws made to resist fatigue and to exhaustion checks."
+   ]
+  },
+  "GIANT'S REACH": {
+   "printedName": "GIANT'S REACH",
+   "traitsLine": "MITHGARIM",
+   "prerequisites": "Titan's Grip, Level 5",
+   "flavour": "You can step forward and strike creatures that are further away when using larger weapons.",
+   "text": [
+    "Any huge weapon that you attack with gains the Reach trait."
+   ]
+  },
+  "GODLY BLOODLINE": {
+   "printedName": "GODLY BLOODLINE",
+   "traitsLine": "ASTORIATH",
+   "prerequisites": "Lightwoven or Seraphel, Celestial Bloodline, Level 15",
+   "flavour": "Your ability to tap into your celestial heritage has reached epic proportions.",
+   "text": [
+    "You gain an additional daily use of your Ancient Bloodline ability. Furthermore, you may utilise one of your uses of this ability to gain advantage on critical injury roll."
+   ]
+  },
+  "GUARDIAN'S ARROW": {
+   "printedName": "GUARDIAN'S ARROW",
+   "traitsLine": "ELF ATTACK",
+   "prerequisites": "Level 10, proficiency with bows",
+   "flavour": "An arrow is not merely a weapon of destruction; it is a way of protecting those who cannot protect themselves.",
+   "text": [
+    "**Action** r; **Trigger** A creature within your bow's first range increment hits an ally you can see with a melee Strike.",
+    "After the triggering Strike and its damage have been resolved, you may make one ranged Strike against the attacker with a ready bow and available ammunition. The Strike takes a −2 circumstance penalty. Guardian's Arrow does not interrupt or prevent the triggering attack, and it cannot be used if you are unable to make a ranged attack."
+   ]
+  },
+  "GUNFORGE RESONANCE": {
+   "printedName": "GUNFORGE RESONANCE",
+   "traitsLine": "KYRAXI",
+   "prerequisites": "Gunwright heritage",
+   "flavour": "Your frame is tuned to the firing cycle of engineered firearms; you read pressure, timing, and wear at a glance.",
+   "text": [
+    "When you perform a full reload of a firearm you wield, reduce its total Load by 1 (minimum 1). Furthermore, once per day you may automatically succeed one FDC check when using a firearm weapon."
+   ]
+  },
+  "HARMONIOUS AURA": {
+   "printedName": "HARMONIOUS AURA",
+   "traitsLine": "ASTORIATH",
+   "prerequisites": "Numari heritage",
+   "flavour": "Your mere presence causes those around you become more confident in themselves.",
+   "text": [
+    "All allies within 15 feet of you, that can see you, gain a +1-status bonus to all saving throws."
+   ]
+  },
+  "HEAVYFRAME MOMENTUM": {
+   "printedName": "HEAVYFRAME MOMENTUM",
+   "traitsLine": "KYRAXI",
+   "prerequisites": "Warborn Heritage",
+   "flavour": "You were made to crash through enemy lines. You do not stop—you break through.",
+   "text": [
+    "If you move 10 feet or more in a straight line before making a melee attack, you gain +1 circumstance bonus to the attack roll. This bonus does not apply to attacks made as part of a charge."
+   ]
+  },
+  "HONOURABLE HERITAGE": {
+   "printedName": "HONOURABLE HERITAGE",
+   "traitsLine": "MINOTH",
+   "prerequisites": "",
+   "flavour": "Your unwavering commitment to honour has deepened your connection to your Minoth heritage.",
+   "text": [
+    "You gain a +2 racial bonus to all Charisma based skill checks when dealing with honourable individuals or situations."
+   ]
+  },
+  "HONOURABLE LEGACY": {
+   "printedName": "HONOURABLE LEGACY",
+   "traitsLine": "AURA CONCENTRATE MINOTH",
+   "prerequisites": "Honourable Heritage, Diplomacy Rank 5",
+   "flavour": "Your honourable legacy inspires others.",
+   "text": [
+    "**Action** 1 AP",
+    "You can grant allies within 10 feet a +2 circumstance to saves against effects with the fear trait. You may use this ability three times per day."
+   ]
+  },
+  "IMPERIAL COMMAND": {
+   "printedName": "IMPERIAL COMMAND",
+   "traitsLine": "ASTORIATH",
+   "prerequisites": "",
+   "flavour": "Your words carry great weight, and your orders are usually carried out without question.",
+   "text": [
+    "You gain advantage on all Command (Diplomacy) skill checks."
+   ]
+  },
+  "IMPERIAL GRACE": {
+   "printedName": "IMPERIAL GRACE",
+   "traitsLine": "ASTORIATH",
+   "prerequisites": "Imperial Command, Level 5",
+   "flavour": "You command those around you with grace and ease.",
+   "text": [
+    "The penalty for commanding multiple targets is 1 instead of 2 for you."
+   ]
+  },
+  "INQUISITIVE MIND": {
+   "printedName": "INQUISITIVE MIND",
+   "traitsLine": "GNOME",
+   "prerequisites": "",
+   "flavour": "Where others see an ordinary device, you see questions that demand answers.",
+   "text": [
+    "When examining an unfamiliar mechanical device, mundane trap or constructed mechanism, you gain a +2 racial bonus to checks made to determine how it functions. On a successful check, you may also identify one component essential to its operation. This does not automatically disable the mechanism or reveal magical properties."
+   ]
+  },
+  "IRON MARCH": {
+   "printedName": "IRON MARCH",
+   "traitsLine": "DRAZHKARIN",
+   "prerequisites": "Skuldiran Heritage",
+   "flavour": "You were taught that terrain is no excuse. A soldier marches, even though ash, mud, or bone.",
+   "text": [
+    "You treat all terrain as one step less difficult while wearing medium or heavy armour."
+   ]
+  },
+  "JUNGLES PATH": {
+   "printedName": "JUNGLES PATH",
+   "traitsLine": "MITHGARIM",
+   "prerequisites": "Jungaliath heritage",
+   "flavour": "You leave no trace of your passing.",
+   "text": [
+    "You may cast Pass without Trace as an innate spell once per day."
+   ]
+  },
+  "LIGHT INCARNATE": {
+   "printedName": "LIGHT INCARNATE",
+   "traitsLine": "",
+   "prerequisites": "Lightwoven",
+   "flavour": "At the height of your power, the Agothian spark blossoms fully within you.",
+   "text": [
+    "For a fleeting span you embody dawn itself, light flows from your being, uplifting friends and daunting foes.",
+    "You may cast Prayer as an innate spell with the focus trait. Whilst the spell is active, you glow with light as if you had cast a Light spell. Furthermore, all allies with the radius of your Prayer spell gain Fast Healing 1."
+   ]
+  },
+  "LIGHTWOVEN": {
+   "printedName": "LIGHTWOVEN",
+   "traitsLine": "ASTORIATH HERITAGE HUMAN",
+   "prerequisites": "",
+   "flavour": "The essence of the Agothians glimmers faintly in your soul, a spark of dawn carried in mortal form. Even in darkness, your eyes see with gentle light, and your presence radiates quiet reassurance.",
+   "text": [
+    "You can call upon this heritage to bless your companions in their hour of need.",
+    "You gain the Good aligned trait and Nightvision. Furthermore, you may cast Bless as an innate spell with the focus trait,"
+   ]
+  },
+  "LUMINOUS RECOVERY": {
+   "printedName": "LUMINOUS RECOVERY",
+   "traitsLine": "ASTORIATH",
+   "prerequisites": "",
+   "flavour": "You can draw upon the strength of the heavens to replenish your own reserves of power.",
+   "text": [
+    "The first Power Recovery (Meditation) check that you make each day gains advantage."
+   ]
+  },
+  "MAGIC CONDUIT": {
+   "printedName": "MAGIC CONDUIT",
+   "traitsLine": "ASTORIATH METAMAGIC",
+   "prerequisites": "Level 5",
+   "flavour": "You can draw upon the forces around you to enhance your spellcasting.",
+   "text": [
+    "When casting a spell, you may draw upon the natural forces around to enhance its power. For each additional AP you expend in your casting, you gain a +1 racial bonus to the Spellcraft check.",
+    "Be aware that you may only use this feat when casting a spell that has a casting time of either 1 or 2 AP and the maximum AP that you use to cast the spell cannot be more than 3. Furthermore, you cannot carry the actions for casting spell from one round to the next using this feat."
+   ]
+  },
+  "MAKESHIFT GENIUS": {
+   "printedName": "MAKESHIFT GENIUS",
+   "traitsLine": "GNOME MANIPULATE",
+   "prerequisites": "Level 5, Crafting 4 ranks",
+   "flavour": "Why insist upon the correct tool when a serviceable alternative is lying nearby?",
+   "text": [
+    "**Action** 2 AP; **Requirements** You have suitable mundane materials within reach.",
+    "Attempt a Crafting check against the normal DC for the task to improvise a simple, nonmagical tool with the following results:",
+    "**Critical** The tool functions for 10 minutes.",
+    "**Success** The tool functions for a single skill action.",
+    "**Partial** The tool functions for one skill action, but the associated check takes a −2 circumstance penalty.",
+    "**Failure** No functional tool is produced.",
+    "**Fumble** The improvised materials are broken or rendered unusable.",
+    "This feat cannot reproduce magical tools, specialist alchemical apparatus, complex machinery or objects whose construction requires substantial resources. An improvised tool never grants an item bonus unless the equipment rules expressly provide one."
+   ]
+  },
+  "MARTIAL ARCHITECT": {
+   "printedName": "MARTIAL ARCHITECT",
+   "traitsLine": "DRAZHKARIN",
+   "prerequisites": "Level 5",
+   "flavour": "Your mind was sharpened on a hundred war maps. You see angles where others see chaos.",
+   "text": [
+    "You may spend 10 minutes observing a battlefield (or reviewing a map) to designate up to 3 zones (20x20 feet each) as Tactical Grounds. Allies in these zones gain +1 to attack rolls during the first round of combat."
+   ]
+  },
+  "MASTER OF THE UNEXPECTED": {
+   "printedName": "MASTER OF THE UNEXPECTED",
+   "traitsLine": "GNOME",
+   "prerequisites": "Level 15, Makeshift Genius, Experimental Recovery",
+   "flavour": "After a lifetime of experiments, even unfamiliar mechanisms reveal their possibilities to you.",
+   "text": [
+    "Whenever you achieve a critical success on a Crafting check to Repair or construct a mundane mechanical device, choose one benefit for that project: reduce the remaining work time by 25%; reduce the mundane material cost of the remaining work by 10%; or grant the completed or repaired object temporary HP equal to half your level (round down). These temporary HP last until depleted or until the next substantial repair. You may select only one benefit per project. This feat does not improve magical item creation or permanently change an item's statistics."
+   ]
+  },
+  "MASTER'S MEASURE": {
+   "printedName": "MASTER'S MEASURE",
+   "traitsLine": "DWARF",
+   "prerequisites": "",
+   "flavour": "A misplaced rivet or uneven edge reveals an object's history to an experienced dwarven eye.",
+   "text": [
+    "You gain a +2 racial bonus to checks made to Appraise or examine manufactured objects, including weapons, armour, tools and mechanisms. When you successfully examine such an object, you may identify one significant structural weakness, evidence of repair or unusual construction technique, if present. This does not automatically reveal magical properties."
+   ]
+  },
+  "MINOTH CHARGE": {
+   "printedName": "MINOTH CHARGE",
+   "traitsLine": "MINOTH",
+   "prerequisites": "Str 2+",
+   "flavour": "Channelling your immense strength, you can make a powerful charge attack.",
+   "text": [
+    "When you use the Charge action to attack with your horns the additional base damage is doubled on a successful hit. After using this ability however, you are left off balance and gain the flat-footed condition until the end of your next turn."
+   ]
+  },
+  "MINOTH RESILIENCE": {
+   "printedName": "MINOTH RESILIENCE",
+   "traitsLine": "MINOTH",
+   "prerequisites": "",
+   "flavour": "The innate resilience of your people runs through your veins.",
+   "text": [
+    "You gain an additional hit point for each character level you possess. Furthermore, you gain a +1 racial bonus to all Fortitude saving throws."
+   ]
+  },
+  "MINOTH SCHOLAR": {
+   "printedName": "MINOTH SCHOLAR",
+   "traitsLine": "MINOTH",
+   "prerequisites": "",
+   "flavour": "You have studied the ways of your people in great depth.",
+   "text": [
+    "You gain +1 racial bonus to Culture and Mental Focus skill checks. Additionally, you gain a +2 bonus to your racial specialist skills."
+   ]
+  },
+  "MINOTH VIGILANCE": {
+   "printedName": "MINOTH VIGILANCE",
+   "traitsLine": "MINOTH",
+   "prerequisites": "",
+   "flavour": "You are extremely hard to surprise.",
+   "text": [
+    "Your vigilant nature grants you a +1 racial bonus to Perception checks and +10 to Initiative checks."
+   ]
+  },
+  "MITHGARIM SCHOLAR": {
+   "printedName": "MITHGARIM SCHOLAR",
+   "traitsLine": "MITHGARIM",
+   "prerequisites": "",
+   "flavour": "You have a greater understanding of your people and the natural things of the world.",
+   "text": [
+    "You gain +1 racial bonus to Culture and Nature checks. Additionally, you gain a +1 bonus to your racial specialist skills."
+   ]
+  },
+  "MIGHTY THROW": {
+   "printedName": "MIGHTY THROW",
+   "traitsLine": "MITHGARIM",
+   "prerequisites": "",
+   "flavour": "You can launch things much further than others of your kind.",
+   "text": [
+    "The range of all thrown weapons is doubled for you."
+   ]
+  },
+  "MOUNTAIN RESILIENCE": {
+   "printedName": "MOUNTAIN RESILIENCE",
+   "traitsLine": "MITHGARIM",
+   "prerequisites": "Montarim heritage, Level 5",
+   "flavour": "Your skin is hard and has a slightly rock-like appearance.",
+   "text": [
+    "You gain physical resistance against all non-magical attacks."
+   ]
+  },
+  "NATURE'S WARD": {
+   "printedName": "NATURE'S WARD",
+   "traitsLine": "MITHGARIM",
+   "prerequisites": "Jungaliath heritage, Level 5",
+   "flavour": "You can cause your skin to row vines, becoming tougher to penetrate.",
+   "text": [
+    "You may cast Barkskin as an innate spell with the focus trait."
+   ]
+  },
+  "NOBLE DIPLOMACY": {
+   "printedName": "NOBLE DIPLOMACY",
+   "traitsLine": "ASTORIATH",
+   "prerequisites": "Numari or Undgar heritage",
+   "flavour": "You can relate to others and convince them that you're your cause is just.",
+   "text": [
+    "You gain advantage on all Make an Impression and Request (Diplomacy) skill checks."
+   ]
+  },
+  "NOBLE GRACE": {
+   "printedName": "NOBLE GRACE",
+   "traitsLine": "ASTORIATH",
+   "prerequisites": "Noble Diplomacy, Level 5",
+   "flavour": "You can relate to others and convince them that you're your cause is just.",
+   "text": [
+    "When using the Make an Impression and Request (Diplomacy) actions, you may affect multiple targets. Each additional target apples a -1 penalty to your skill check."
+   ]
+  },
+  "NUMARI SCHOLAR": {
+   "printedName": "NUMARI SCHOLAR",
+   "traitsLine": "ASTORIATH",
+   "prerequisites": "",
+   "flavour": "You have dedicated yourself to the study of the gods and the culture of your people.",
+   "text": [
+    "You gain +1 racial bonus to Culture and Religion checks. Additionally, you gain a +1 bonus to your racial specialist skills."
+   ]
+  },
+  "OATHLOCKED PROTOCOL": {
+   "printedName": "OATHLOCKED PROTOCOL",
+   "traitsLine": "KYRAXI",
+   "prerequisites": "Ironvow heritage",
+   "flavour": "A vow written in light and crystal cannot be broken. Your will is its seal.",
+   "text": [
+    "When under the effects of Sanctuary, you gain a +1 bonus to your Defence Bonus (DB)."
+   ]
+  },
+  "OVERCRANK": {
+   "printedName": "OVERCRANK",
+   "traitsLine": "CONCENTRATE KYRAXI",
+   "prerequisites": "Con 2+",
+   "flavour": "You engage override sequences in your limbs, driving forward with unnatural force.",
+   "text": [
+    "**Action** 1 AP",
+    "You may increase your movement speed by +10 feet for 1 minute. When the minute ends, your movement speed is reduced by 5 for the next ten minutes as the power recharges."
+   ]
+  },
+  "PULSE CONDUCTION": {
+   "printedName": "PULSE CONDUCTION",
+   "traitsLine": "KYRAXI",
+   "prerequisites": "Voltcore heritage",
+   "flavour": "Lightning dances through your veins—less weapon, more language.",
+   "text": [
+    "When you take electricity damage, the next spell that you cast with the electricity trait before the end of your next turn inflicts +2 damage per die."
+   ]
+  },
+  "PUNITIVE PRECISION": {
+   "printedName": "PUNITIVE PRECISION",
+   "traitsLine": "DRAZHKARIN",
+   "prerequisites": "Level 10",
+   "flavour": "You were taught to exploit weakness without hesitation. A stumble, a fear, a misstep—all punished.",
+   "text": [
+    "When attacking a creature suffering from any condition (fear, prone, restrained, etc.), you gain +1 bonus to base damage."
+   ]
+  },
+  "RADIANT AEGIS": {
+   "printedName": "RADIANT AEGIS",
+   "traitsLine": "",
+   "prerequisites": "Lightwoven or Seraphel",
+   "flavour": "A shield of luminous force unfurls around you, a reflection of the eternal guardianship of the Agothians.",
+   "text": [
+    "The wicked recoil as the light pushes against them, and your allies stand safer within its embrace.",
+    "You may cast Protection as an innate spell with the focus trait. If you cast the spell on yourself, you may also target an adjacent ally."
+   ]
+  },
+  "RADIANT INTERCESSION": {
+   "printedName": "RADIANT INTERCESSION",
+   "traitsLine": "CONVICTION",
+   "prerequisites": "Seraphel, Warded Flesh, Level 5",
+   "flavour": "Your angelic heritage drives you to step between allies and harm with a speed that defies thought.",
+   "text": [
+    "You interpose not only your body, but also a veil of protective radiance.",
+    "You may cast Shield Other as an innate spell with the focus trait. In addition, when an adjacent ally is targeted by a melee attack, you may use conviction point to force the attacker to reroll the attack roll."
+   ]
+  },
+  "RAPID REGROWTH": {
+   "printedName": "RAPID REGROWTH",
+   "traitsLine": "MITHGARIM",
+   "prerequisites": "",
+   "flavour": "You can draw upon the natural world around you to assist with healing.",
+   "text": [
+    "When resting in a natural, outdoor environment (GM discretion), your HP recovery is 50% higher. You also gain a +2 racial bonus to any Fatigue Recovery checks, or any other checks made to recover from injury.",
+    "Be aware that this feat does not lower the flat check required to stop bleeding."
+   ]
+  },
+  "REGAL BEARING": {
+   "printedName": "REGAL BEARING",
+   "traitsLine": "ASTORIATH",
+   "prerequisites": "Numari or Undgar heritage",
+   "flavour": "You carry the bloodline of not just celestial beings, but of the kings of man.",
+   "text": [
+    "Increase your racial bonus to Charisma by +1."
+   ]
+  },
+  "REGAL DEFENCE": {
+   "printedName": "REGAL DEFENCE",
+   "traitsLine": "ASTORIATH",
+   "prerequisites": "Numari or Undgar heritage, Level 10",
+   "flavour": "You fight with honour and valour. When encountering those that don't, you have techniques that will make them think twice.",
+   "text": [
+    "Any creature that attacks you whilst gaining a circumstance bonus for you being Flanked (CRB 201), provokes a reaction from you (if you have one). Furthermore, you may still use reactions if you are flat-footed as long as you have already acted in the combat."
+   ]
+  },
+  "RESOLUTE MIND": {
+   "printedName": "RESOLUTE MIND",
+   "traitsLine": "MINOTH",
+   "prerequisites": "Wis 2+",
+   "flavour": "Your mind is tough and you can shrug off mental intrusion better than others.",
+   "text": [
+    "Your focused mind grants you advantage on saving throws against effects with the emotion of fear traits."
+   ]
+  },
+  "ROCKBINDER": {
+   "printedName": "ROCKBINDER",
+   "traitsLine": "MITHGARIM",
+   "prerequisites": "Level 5.",
+   "flavour": "With a touch, you can cause the stone itself to rise and encase your enemies, binding them as securely as any shackles.",
+   "text": [
+    "Once per day, you can cast the entangle spell as an innate spell, but it only affects creatures that are touching the ground, and the effect resembles grasping stones and earth."
+   ]
+  },
+  "ROOTED STANCE": {
+   "printedName": "ROOTED STANCE",
+   "traitsLine": "MITHGARIM",
+   "prerequisites": "Montarim or Tundaroth heritage.",
+   "flavour": "You are very hard to move or restrain against your will.",
+   "text": [
+    "The DC to grapple, shove or trip you is increased by +2. Furthermore, you gain a +2 racial bonus on all saving throws made against effects that attempt to hamper your movement in any way."
+   ]
+  },
+  "SAND VEIL": {
+   "printedName": "SAND VEIL",
+   "traitsLine": "ASTORIATH MITHGARIM",
+   "prerequisites": "Bodachi and Sundrathar heritage",
+   "flavour": "You can conceal yourself when in a desert environment.",
+   "text": [
+    "You may cast Concealing Terrain as an innate spell three times per day. You can only effect yourself and the spell can only be used if you are in a desert or similar environment (GM discretion)."
+   ]
+  },
+  "SENSE OF THE HUNTER": {
+   "printedName": "SENSE OF THE HUNTER",
+   "traitsLine": "ASTORIATH",
+   "prerequisites": "Akindri heritage, Level 5",
+   "flavour": "You are truly at home when in the wilderness and the spirit of nature becomes one with you..",
+   "text": [
+    "You may cast Hunters Spirit once per day as an innate spell."
+   ]
+  },
+  "SERAPHEL": {
+   "printedName": "SERAPHEL",
+   "traitsLine": "ASTORIATH HERITAGE HUMAN",
+   "prerequisites": "",
+   "flavour": "The essence of the Agothians glimmers faintly in your soul, a spark of dawn carried in mortal form. Even in darkness, your eyes see with gentle light, and your presence radiates quiet reassurance.",
+   "text": [
+    "When danger comes, your first thought is not of yourself, but of those you protect.",
+    "You gain the Good aligned trait and Nightvision. Furthermore, you may cast Sanctuary as an innate spell with the focus trait."
+   ]
+  },
+  "SERAPHIC ASCENDANCE": {
+   "printedName": "SERAPHIC ASCENDANCE",
+   "traitsLine": "",
+   "prerequisites": "Seraphel, Angelic Retribution, Level 15",
+   "flavour": "At the height of your inheritance, wings of living light unfurl from your back. For a brief span, you are a true guardian of heaven's host, untouchable by fear and a bulwark of courage for all who stand beside you.",
+   "text": [
+    "You may cast Fly as an innate spell with the focus trait. Whilst the spell is running, angelic wings of light erupt from your body, and you gain immunity to the frightened condition."
+   ]
+  },
+  "SHIELD OF DIVINITY": {
+   "printedName": "SHIELD OF DIVINITY",
+   "traitsLine": "ASTORIATH",
+   "prerequisites": "Level 5",
+   "flavour": "You carry the bloodline of the ancestors and can use this to defend yourself in times of need.",
+   "text": [
+    "You may cast Shield of Faith once per day as an innate spell."
+   ]
+  },
+  "SIEGEBREAKER": {
+   "printedName": "SIEGEBREAKER",
+   "traitsLine": "ORC ATTACK",
+   "prerequisites": "Level 15, Athletics 12 ranks",
+   "flavour": "Your people have spent generations tearing down gates and the symbols of their enemies' power.",
+   "text": [
+    "When making a melee Strike against an unattended object, barricade, gate or nonmagical structure, ignore 3 points of its Damage Reduction. On a critical hit against an unattended structure, deal additional damage equal to your Strength modifier (minimum 1). This feat does not bypass magical protection, special immunities or the rules governing attacks against creatures and constructs."
+   ]
+  },
+  "SMOKE WALKER": {
+   "printedName": "SMOKE WALKER",
+   "traitsLine": "DRAZHKARIN",
+   "prerequisites": "Ashmarcher Heritage",
+   "flavour": "Where others cough and falter, you glide. Smoke is your curtain—and your cradle.",
+   "text": [
+    "You are not affected by the concealment penalties of smoke, fog, or magical obscuration when making Stealth checks or targeting enemies."
+   ]
+  },
+  "STONE'S EMBRACE": {
+   "printedName": "STONE'S EMBRACE",
+   "traitsLine": "MITHGARIM",
+   "prerequisites": "Level 5",
+   "flavour": "Born from the heart of the mountains, you can draw upon the enduring strength of stone, fortifying their resolve and their flesh in the heat of battle.",
+   "text": [
+    "You gain temporary hit points equal to twice your level when you drop below half your total hit points. This ability can be used once per day."
+   ]
+  },
+  "SUBJUGATOR'S GRIP": {
+   "printedName": "SUBJUGATOR'S GRIP",
+   "traitsLine": "DRAZHKARIN",
+   "prerequisites": "Blackiron Heritage",
+   "flavour": "Fear weakens the spine—and you know how to break what remains.",
+   "text": [
+    "When grappling a creature affected by a fear effect, you gain a +2 racial bonus to your Grapple checks against them."
+   ]
+  },
+  "SUBROUTINE OVERRRIDE": {
+   "printedName": "SUBROUTINE OVERRRIDE",
+   "traitsLine": "CONVICTION KYRAXI",
+   "prerequisites": "",
+   "flavour": "Some Kyraxi unlock dormant systems deep within their minds—old wartime routines rewritten for survival.",
+   "text": [
+    "When you fail a saving throw, you may use a conviction point reroll it. If you succeed, you cannot take reactions until the end of your next turn."
+   ]
+  },
+  "SWORD OF DIVINITY": {
+   "printedName": "SWORD OF DIVINITY",
+   "traitsLine": "ASTORIATH",
+   "prerequisites": "",
+   "flavour": "You carry the bloodline of the ancestors and can use this to enhance your attacks in times of need.",
+   "text": [
+    "You may cast Divine Favour once per day as an innate spell."
+   ]
+  },
+  "TITAN'S GRIP": {
+   "printedName": "TITAN'S GRIP",
+   "traitsLine": "MITHGARIM",
+   "prerequisites": "",
+   "flavour": "You can handle heavier objects with ease.",
+   "text": [
+    "You can wield weapons that a size bigger than usual by taking a -2-attack penalty. This means that you wield a large weapon 1-handed with a -2 penalty or a huge weapon 2-handed."
+   ]
+  },
+  "UNDGAR SCHOLAR": {
+   "printedName": "UNDGAR SCHOLAR",
+   "traitsLine": "ASTORIATH",
+   "prerequisites": "",
+   "flavour": "You have dedicated yourself to the study of your people's history and the planes beyond this one.",
+   "text": [
+    "You gain +1 racial bonus to Culture and Planes checks. Additionally, you gain a +1 bonus to your racial specialist skills."
+   ]
+  },
+  "VOICE OF THE WILD": {
+   "printedName": "VOICE OF THE WILD",
+   "traitsLine": "MITHGARIM",
+   "prerequisites": "",
+   "flavour": "You have always been able to hear the voices of the birds and other natural creatures.",
+   "text": [
+    "You can converse with animals as if using the speak to animals' spell."
+   ]
+  },
+  "VOKH-TAR'S DIRECTIVE": {
+   "printedName": "VOKH-TAR'S DIRECTIVE",
+   "traitsLine": "DRAZHKARIN",
+   "prerequisites": "Vokh-Tar Heritage",
+   "flavour": "A true Vokh-Tar speaks, and the field moves as one. Even spells become orders.",
+   "text": [
+    "When you cast Battle Calls, choose one affected ally. That ally may take a 5-foot step as a free action, at any point before the end of their next turn."
+   ]
+  },
+  "WARDED FLESH": {
+   "printedName": "WARDED FLESH",
+   "traitsLine": "SERAPHEL",
+   "prerequisites": "Seraphel",
+   "flavour": "The eternal guardianship of the angels is etched into your very skin.",
+   "text": [
+    "Your flesh resists harm instinctively, and when you shield another, your body accepts the burden without hesitation.",
+    "You gain Resistance as an innate spell with the focus trait. When you cast this spell on an ally, you may choose to absorb half of the damage they take from the first attack they take whilst the spell is running."
+   ]
+  },
+  "WARHORN INSTINCT": {
+   "printedName": "WARHORN INSTINCT",
+   "traitsLine": "ORC AUDITORY EMOTION",
+   "prerequisites": "Level 10, Intimidate 8 ranks",
+   "flavour": "You recognise the instant an enemy falters and call your companions to exploit the opening.",
+   "text": [
+    "**Action** R; **Trigger** You critically hit an enemy with a melee Strike.",
+    "Choose one ally within 30 feet who can hear you. Before the end of that ally's next turn, they gain a +2-circumstance bonus to their next Demoralise (Intimidate) check against the creature you critically hit. If the ally instead makes a melee Strike against that creature before the bonus is used, they gain a +1-circumstance bonus to that attack roll. Only one of these benefits may be used, and a creature may have only one active Warhorn Instinct bonus at a time."
+   ]
+  },
+  "WILDERNESS CLOAK": {
+   "printedName": "WILDERNESS CLOAK",
+   "traitsLine": "MITHGARIM",
+   "prerequisites": "",
+   "flavour": "You have the ability to blend seamlessly into natural surroundings, gaining stealth in wooded or rocky areas.",
+   "text": [
+    "You may cast Concealing Terrain once per day as an innate spell."
+   ]
+  },
+  "WILL OF STEEL": {
+   "printedName": "WILL OF STEEL",
+   "traitsLine": "CONVICTION DRAZHKARIN",
+   "prerequisites": "Level 5",
+   "flavour": "Your thoughts are armour. Your emotions are caged. What others call 'willpower,' you call 'training.'",
+   "text": [
+    "If you fail a saving throw against a charm, fear, or emotion effect, you may reroll with advantage by using a point of conviction."
+   ]
+  },
+  "WISDOM OF THE ANCIENTS": {
+   "printedName": "WISDOM OF THE ANCIENTS",
+   "traitsLine": "ASTORIATH",
+   "prerequisites": "Akindri and Bodachi heritage, Meditation 5 ranks",
+   "flavour": "You can commune with the spirits of your elders and receive answers and insight.",
+   "text": [
+    "Once per day, you may cast any one spell of the Insight school which has a total PP cost of less than your level, by quietly meditating for 10 minutes. Instead of a spellcraft check you instead make a Meditation skill check to cast the spell."
+   ]
+  },
+  "WORK OF GENERATIONS": {
+   "printedName": "WORK OF GENERATIONS",
+   "traitsLine": "DWARF",
+   "prerequisites": "Level 15, Master's Measure, Crafting 12 ranks",
+   "flavour": "Your greatest works are completed through generations of patient instruction and shared labour.",
+   "text": [
+    "When you successfully Aid another creature's Crafting check, increase the circumstance bonus that creature receives from your Aid by 2; this increase does not stack with another bonus that improves Aid for the same check.",
+    "When you and another creature with at least 5 Crafting ranks work together continuously to Repair a nonmagical object, reduce the total repair time by 25%. This does not reduce material costs or allow either worker to exceed their normal Crafting capabilities."
+   ]
+  }
+ },
+ "existing": {
+  "Astoriath": [
+   "Ageless Knowledge",
+   "Beastman (Akindri)",
+   "Component Savant (Numari & Undgar)",
+   "Half-Elf",
+   "Half-Ogre (Akindri)",
+   "Half-Orc"
+  ],
+  "Drazhkarin": [
+   "Fast Healer",
+   "Focused Pursuit",
+   "Hammerhands",
+   "Incredible Tenacity",
+   "Iron Walker",
+   "Tusks",
+   "Unyielding Tenacity"
+  ],
+  "Kyraxi": [
+   "Ambitious",
+   "Big Menacing Fella (or lass)",
+   "Chronal Awareness (EA)",
+   "Chronal Echo (EA)",
+   "Exceptional Training",
+   "Fast Healer",
+   "Hammerhands",
+   "Mental Fortress",
+   "Physical Might"
+  ],
+  "Minoth": [
+   "Big Menacing Fella",
+   "Incredible Tenacity",
+   "Iron Hide",
+   "Unyielding Tenacity"
+  ],
+  "Mithgarim": [
+   "Ambitious",
+   "Beastman",
+   "Big Menacing Fella (or lass)",
+   "Half-Ogre",
+   "Half-Orc",
+   "Hammerhands",
+   "Sure Footed"
+  ]
+ },
+ "spells": {
+  "Searing Light": [
+   "**SEARING LIGHT PP 6**",
+   "**ATTACK ESSENCE INVOCATION LIGHT**",
+   "**Tradition** divinity, verdant",
+   "**Cast** 2 AP (somatic, verbal)",
+   "**Range** 60 feet; **Targets** 1 creature",
+   "**Base Damage** 1d8",
+   "A brilliant ray of radiance erupts from your hand. On a successful spell attack, the target takes 4d8 essence damage, or 6d8 essence damage if the target is undead.",
+   "WARPING OPTIONS",
+   "**+2 PP:** increase the damage by 1d8, or by 2d8 against undead creatures."
+  ],
+  "Shield Other": [
+   "**SHIELD OTHER PP 4**",
+   "**UTILITY WARDING**",
+   "**Tradition** arcane, divinity",
+   "**Cast** 2 AP (somatic, verbal)",
+   "**Range** 30 feet; **Targets** 1 willing creature other than you",
+   "**Duration** 1 minute (D)",
+   "A shimmering ward binds your companion's welfare to your own. Whenever the target would lose HP from damage, after applying all defences (including temporary HP), transfer half of that HP damage (rounded down) to yourself. The target takes the remainder.",
+   "Deduct transferred damage directly from your HP; it cannot be reduced, absorbed or redirected. It inflicts no separate critical injury or condition. Resolve the original critical injury and other effects against the target as if no damage had been transferred.",
+   "The spell ends if either creature dies, you become unconscious or the target moves beyond range. You may maintain only one Shield Other at a time; a creature may benefit from only one such ward.",
+   "WARPING OPTIONS",
+   "**+2 PP:** increase the range by 30 feet (max 90 feet).",
+   "**+4 PP:** increase the duration to 10 minutes (select once)."
+  ]
+ }
+}

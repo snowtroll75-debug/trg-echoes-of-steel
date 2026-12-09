@@ -1,0 +1,77 @@
+{
+  "_id": "Dsn8jFOBB30cBUd9",
+  "name": "Silent Step",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "General",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Stealth 6 ranks",
+    "active": true,
+    "description": "<p><em>You know how to move like a shadow, even across unstable or noisy ground.</em></p>\n<p><strong>Prerequisites</strong> Stealth 6 ranks</p>\n<p>You ignore movement-based penalties to Stealth checks caused by difficult terrain, light underbrush, shallow water, or loose surfaces (such as gravel, broken stone, or leaves).</p>\n<p><em>By hand: ignore Stealth penalties from difficult terrain, light underbrush, shallow water or loose surfaces.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [
+    {
+      "_id": "pRNW6ygoXc2soyxg",
+      "name": "Silent Step: quiet ground",
+      "img": "icons/svg/book.svg",
+      "transfer": true,
+      "disabled": false,
+      "changes": [],
+      "flags": {
+        "trg-prime": {
+          "featNote": true
+        }
+      },
+      "type": "base",
+      "system": {},
+      "origin": null,
+      "duration": {},
+      "statuses": [],
+      "description": "You ignore movement-based penalties to Stealth from difficult terrain, light underbrush, shallow water or loose surfaces.",
+      "tint": "#ffffff",
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "trg-prime",
+        "systemVersion": "3.721.2",
+        "createdTime": 1789000000000,
+        "modifiedTime": 1789000000000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!items.effects!Dsn8jFOBB30cBUd9.pRNW6ygoXc2soyxg"
+    }
+  ],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!Dsn8jFOBB30cBUd9"
+}

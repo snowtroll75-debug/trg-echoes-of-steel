@@ -1,0 +1,49 @@
+{
+  "_id": "jxDA2bqSuwWKlB1G",
+  "name": "Cataclysmic Follow-Through",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "BAB +14, Point Blank Devastation",
+    "active": true,
+    "description": "<p><strong>ATTACK FLOURISH WARMAGE</strong></p>\n<p><strong>Prerequisites</strong> BAB +14, Point Blank Devastation</p>\n<p><strong>Requirements</strong> you are wielding your Arcane Armament.</p>\n<p><strong>Action</strong> Free (0 AP); <strong>Trigger</strong> an Invocation spell that you cast inflicts HP damage upon an enemy within the melee reach of your Arcane Armament.</p>\n<p>You may make a melee Strike with your Arcane Armament against one creature damaged by the triggering spell and currently within your reach. This Strike uses your current Multiple Attack Penalty normally. The Strike may trigger Arcane Impact normally.</p>\n<p>Be aware that Cataclysmic Follow-Through cannot be combined with another ability that grants additional weapon Strikes as part of the same triggering spell.</p>\n<p><em>Offered on screen: when an Invocation spell of yours damages an enemy within your Arcane Armament's reach, a free Strike with the Armament against it.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "Warmage",
+    "sourceArchetype": "",
+    "traits": "Attack, Flourish, Warmage",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosClassFeat": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!jxDA2bqSuwWKlB1G"
+}

@@ -1,0 +1,119 @@
+{
+  "_id": "SIL9nT6chhjL9iBq",
+  "name": "Giant's Endurance",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Racial",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "",
+    "active": true,
+    "description": "<p><strong>MITHGARIM</strong></p>\n<p><em>You have a giant's endurance towards fatigue and exhaustion.</em></p>\n<p>You may add your class bonus to any saving throws made to resist fatigue and to exhaustion checks.</p>\n<p><em>Applied automatically: + your class bonus on saving throws against fatigue effects (offered as a tick box on other saves).</em></p>\n<p><em>By hand: on an Exhaustion check (which opens no dialog), give your class bonus as its Situational modifier.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "Mithgarim",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [
+    {
+      "_id": "ioxIYksasmzTmbx6",
+      "name": "Giant's Endurance: exhaustion",
+      "img": "icons/svg/book.svg",
+      "transfer": true,
+      "disabled": false,
+      "changes": [],
+      "flags": {
+        "trg-prime": {
+          "featNote": true
+        }
+      },
+      "type": "base",
+      "system": {},
+      "origin": null,
+      "duration": {},
+      "statuses": [],
+      "description": "Add your class bonus to Exhaustion checks (by hand: the Situational modifier).",
+      "tint": "#ffffff",
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "trg-prime",
+        "systemVersion": "3.721.2",
+        "createdTime": 1789000000000,
+        "modifiedTime": 1789000000000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!items.effects!SIL9nT6chhjL9iBq.ioxIYksasmzTmbx6"
+    }
+  ],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosRacialFeat": true,
+      "conditionals": [
+        {
+          "kind": "modifier",
+          "label": "Giant's Endurance",
+          "scope": "Saving throws against fatigue",
+          "auto": true,
+          "when": {
+            "checkTypes": [
+              "save"
+            ],
+            "traits": [
+              "fatigue",
+              "fatigued"
+            ]
+          },
+          "valueFrom": "classBonus",
+          "type": "untyped"
+        },
+        {
+          "kind": "modifier",
+          "label": "Giant's Endurance",
+          "scope": "A saving throw against fatigue — tick if this roll is one",
+          "auto": false,
+          "when": {
+            "checkTypes": [
+              "save"
+            ],
+            "not": {
+              "traits": [
+                "fatigue",
+                "fatigued"
+              ]
+            }
+          },
+          "valueFrom": "classBonus",
+          "type": "untyped"
+        }
+      ]
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!SIL9nT6chhjL9iBq"
+}

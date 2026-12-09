@@ -1,0 +1,52 @@
+{
+  "_id": "UziuECjpCfCgr3vP",
+  "name": "Verdant Fang",
+  "img": "systems/trg-prime/assets/weapons/spear.png",
+  "type": "weapon",
+  "system": {
+    "quantity": 1,
+    "weight": 4,
+    "price": 50,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "traits": "Exotic, Jungaliath, Agile, Finesse, Hand & a Half, Thrown 20 ft",
+    "description": "The Verdant Fang is a lightweight spear crafted from the dense flora of the jungle, favoured by the silent hunters of the Jungaliath. Its long, slender design allows for quick strikes and precision when thrown, and its natural materials blend with the forest, giving its wielder a distinct advantage in stealth. Whether used in ambushes or thrown from treetops, the Verdant Fang strikes with deadly accuracy. The spear's design reflects the deep connection the Jungaliath have with their environment, allowing them to move as one with the jungle while hunting or defending their homes.",
+    "attackBonus": 0,
+    "damage": "1d8",
+    "damageType": "piercing",
+    "baseDamage": 0,
+    "hands": 1,
+    "range": "",
+    "armourRending": 0,
+    "proficiency": "",
+    "fumbleDC": 16,
+    "attackMode": "melee",
+    "rangeIncrement": 0,
+    "group": "Spear",
+    "category": "Exotic",
+    "size": "medium",
+    "itemLevel": 0
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!UziuECjpCfCgr3vP"
+}

@@ -1,0 +1,51 @@
+{
+  "_id": "9VSrDfVN4uUmoQqV",
+  "name": "Pressure Point Mastery",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "BAB +12, Vital Strike",
+    "active": true,
+    "description": "<p><strong>IRON VEIL DISCIPLE MARTIAL</strong></p>\n<p><strong>Prerequisites</strong> BAB +12, Vital Strike</p>\n<p>Your strikes disrupt the body more than they harm it. When you inflict a critical with a melee attack, you may choose to forgo weapon damage and instead increase the severity of the critical by one step.</p>\n<p><em>Offered on screen: on a melee critical below Deadly, before damage: the Strike deals no damage at all and its critical is one severity higher (TRG Prime 3.721.22). With Ambush Predator both raises apply, to Deadly at most.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Iron Veil Disciple, Martial",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosClassFeat": true,
+      "eosArchetypeFeat": true,
+      "eosBlock8b": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!9VSrDfVN4uUmoQqV"
+}

@@ -1,0 +1,49 @@
+{
+  "_id": "kAN5VXUZ962FcjHO",
+  "name": "Wild Lunge",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "",
+    "active": true,
+    "description": "<p><strong>BEASTWALKER</strong></p>\n<p>When you Strike with a melee Natural Attack at the end of a move during Animal Shift (minimum 10 ft.), you gain a +2-circumstance bonus to your attack bonus for that Strike. If it hits, the target must succeed a level-based Fortitude save or become Flat-Footed until the end of their next turn.</p>\n<p><em>Use: after a move of 10 feet or more in Animal Shift: your next melee natural attack this turn has +2 circumstance; if it hits, the target makes a level-based Fortitude save or is Flat-Footed until the end of its next turn.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "Beastwalker",
+    "sourceArchetype": "",
+    "traits": "Beastwalker",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosClassFeat": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!kAN5VXUZ962FcjHO"
+}

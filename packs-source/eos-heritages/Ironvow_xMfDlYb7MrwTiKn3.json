@@ -1,0 +1,65 @@
+{
+  "_id": "xMfDlYb7MrwTiKn3",
+  "name": "Ironvow",
+  "img": "icons/svg/mystery-man.svg",
+  "type": "heritage",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Heritage",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "",
+    "active": true,
+    "description": "<p>Designed as oath-bound protectors and ceremonial guardians, Ironvow Kyraxi are programmed for absolute loyalty. Their internal codex's bind them to promises as if written into their very structure.</p>\n<p>You may cast Sanctuary as an innate spell with the focus trait and gain advantage on saving throws against effects with the emotion trait.</p>\n<p><em>Granted: Sanctuary as an innate spell with the Focus trait.</em></p>\n<p><em>Applied automatically: advantage on saving throws against effects with the Emotion trait.</em></p>",
+    "sourceRace": "Kyraxi",
+    "abilityModifiers": "",
+    "grantedFeats": "",
+    "grantedSpells": "Sanctuary",
+    "grantedWeapons": "",
+    "racialAbilities": "",
+    "removedAbilities": "",
+    "loyalties": "",
+    "specialistSkills": "",
+    "coreLanguages": "",
+    "additionalLanguages": "",
+    "languageChoices": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "grantInnate": true,
+      "conditionals": [
+        {
+          "kind": "advantage",
+          "label": "Ironvow",
+          "scope": "Saving throws against emotion effects",
+          "auto": true,
+          "when": {
+            "checkTypes": [
+              "save"
+            ],
+            "traits": [
+              "emotion"
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!xMfDlYb7MrwTiKn3"
+}

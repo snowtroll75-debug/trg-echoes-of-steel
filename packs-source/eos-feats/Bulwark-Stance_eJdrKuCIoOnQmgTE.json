@@ -1,0 +1,50 @@
+{
+  "_id": "eJdrKuCIoOnQmgTE",
+  "name": "Bulwark Stance",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "BAB +6",
+    "active": true,
+    "description": "<p><strong>AEGIS CLASS STANCE</strong></p>\n<p><em>Rooted like an ancient stone, you adopt a stance of immovable defence, shielding yourself and those around you.</em></p>\n<p><strong>Prerequisites</strong> BAB +6</p>\n<p><strong>Action</strong> 1 AP</p>\n<p>While in this stance you gain the following benefits:</p>\n<p>-   Your Shield DB increases by +1</p>\n<p>-   Your Shield DR increases by +1</p>\n<p>-   Allies adjacent to you gain a +2-dodge bonus to DB as long as they remain adjacent and you are not flat-footed</p>\n<p>This stance ends if you are knocked prone, drop your shield, or choose to exit it (free action).</p>\n<p><em>The shield's DR, Graham's of 4 December 2026: \"CR should be DR\" (printed \"Your Shield CR increases by +1\").</em></p>\n<p><em>Use: enter the stance (the core's stance rules). Your shield's DB +1 and its DR +1 (TRG Prime 3.721.16); allies beside you +2 dodge DB while you are not Flat-Footed. It ends if you fall Prone (see Resolute Ward), drop your shield or leave it.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Aegis, Stance",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosClassFeat": true,
+      "eosArchetypeFeat": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!eJdrKuCIoOnQmgTE"
+}

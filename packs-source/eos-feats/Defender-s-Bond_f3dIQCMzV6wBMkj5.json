@@ -1,0 +1,50 @@
+{
+  "_id": "f3dIQCMzV6wBMkj5",
+  "name": "Defender's Bond",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Handle Animal 6 ranks",
+    "active": true,
+    "description": "<p><strong>CAVALIER CLASS</strong></p>\n<p><em>You and your steed are battle-bonded, protecting one another instinctively in the midst of combat.</em></p>\n<p><strong>Prerequisites</strong> Handle Animal 6 ranks</p>\n<p>While you are mounted you gain the following benefits:</p>\n<p>-   When you use Fight Defensively, your mount also gains the same DB bonus.</p>\n<p>-   When your mount would be targeted by an attack, you may spend your Reaction to grant it +2 Dodge bonus to DB against that attack.</p>\n<p>-   If you use Aid Defence targeting your mount, the bonus granted increases by +2.</p>\n<p><em>Applied automatically: mounted, Fight Defensively gives your mount the same DB bonus.</em></p>\n<p><em>Offered on screen: when your mount is attacked, your reaction for +2 dodge DB to it against that attack; your Aid Defensive on your mount gives +2 more.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Cavalier",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosClassFeat": true,
+      "eosArchetypeFeat": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!f3dIQCMzV6wBMkj5"
+}

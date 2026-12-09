@@ -1,0 +1,97 @@
+{
+  "_id": "giXkQHe0u666oygt",
+  "name": "Mountain Warrior",
+  "img": "icons/svg/book.svg",
+  "type": "background",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Background",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "",
+    "active": true,
+    "description": "<p>From the mighty mountain clans, you are as unyielding as the peaks that are your home. You've delved into the deepest mines and scaled the highest cliffs. In battle, you stand firm, like the rock beneath your feet, unmovable and formidable.</p>\n<p><strong>BONUS FEAT</strong></p>\n<p>Rock Climber</p>\n<p><strong>SKILL BONUSES</strong></p>\n<p>Climbing, Crafting, Survival</p>\n<p><strong>SPECIALIST SKILL</strong></p>\n<p>Tunnel Fighting</p>\n<p><em>Granted when the background is added: the Rock Climber feat, +1 class bonus to Climbing, Crafting, Survival, the Tunnel Fighting specialist skill, and a wealth modifier of 0 (Chapter 6).</em></p>",
+    "grantedFeats": "Rock Climber",
+    "grantedSpells": "",
+    "skillBonuses": "Climbing, Crafting, Survival",
+    "specialistSkill": "Tunnel Fighting",
+    "special": "",
+    "coreLanguages": "",
+    "additionalLanguages": "",
+    "languageChoices": "",
+    "wealth": "0"
+  },
+  "effects": [
+    {
+      "_id": "8lbjeYAm3rf4XOCZ",
+      "name": "Mountain Warrior: skill bonuses",
+      "img": "icons/svg/upgrade.svg",
+      "transfer": true,
+      "disabled": false,
+      "changes": [
+        {
+          "key": "system.skills.climbing.class",
+          "mode": 0,
+          "value": "1",
+          "priority": 20
+        },
+        {
+          "key": "system.skills.crafting.class",
+          "mode": 0,
+          "value": "1",
+          "priority": 20
+        },
+        {
+          "key": "system.skills.survival.class",
+          "mode": 0,
+          "value": "1",
+          "priority": 20
+        }
+      ],
+      "flags": {
+        "trg-prime": {
+          "featPassive": true
+        }
+      },
+      "type": "base",
+      "system": {},
+      "origin": null,
+      "duration": {},
+      "statuses": [],
+      "description": "+1 class bonus to Climbing, Crafting, Survival.",
+      "tint": "#ffffff",
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "trg-prime",
+        "systemVersion": "3.721.2",
+        "createdTime": 1789000000000,
+        "modifiedTime": 1789000000000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!items.effects!giXkQHe0u666oygt.8lbjeYAm3rf4XOCZ"
+    }
+  ],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "grantedSpecialistSkills": "Tunnel Fighting"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!giXkQHe0u666oygt"
+}

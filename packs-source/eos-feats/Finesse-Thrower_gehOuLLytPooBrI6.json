@@ -1,0 +1,49 @@
+{
+  "_id": "gehOuLLytPooBrI6",
+  "name": "Finesse Thrower",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Dex at least 1 higher than Str",
+    "active": true,
+    "description": "<p><strong>EXPERT MARTIAL</strong></p>\n<p><em>You have honed your aim with thrown weapons.</em></p>\n<p><strong>Prerequisites</strong> Dex at least 1 higher than Str</p>\n<p>When you attack with a thrown weapon that is your size or smaller, you can add your Dex to damage rolls instead of Str.</p>\n<p><em>Applied automatically: a thrown Strike with a weapon your size or smaller adds your Dexterity to damage when it is higher than your Strength (TRG Prime 3.721.14). Prerequisite checked by the module.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Expert, Martial",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosClassFeat": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!gehOuLLytPooBrI6"
+}

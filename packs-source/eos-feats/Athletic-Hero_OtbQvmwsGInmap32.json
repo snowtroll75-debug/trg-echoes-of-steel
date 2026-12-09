@@ -1,0 +1,61 @@
+{
+  "_id": "OtbQvmwsGInmap32",
+  "name": "Athletic Hero",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "General",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Athletics 5 ranks, Athletics is a class skill",
+    "active": true,
+    "description": "<p><strong>CONVICTION</strong></p>\n<p><em>Your determination and physical prowess enable you to overcome setbacks, ensuring that every effort counts, even those that fall short.</em></p>\n<p><strong>Prerequisites</strong> Athletics 5 ranks, Athletics is a class skill.</p>\n<p>When you use a conviction point to reroll an Athletics check and the reroll still results in a failure, the conviction point is not expended.</p>\n<p><em>In Foundry: the core's conviction has no reroll, so the reroll is conviction's Advantage (Graham, 9 December 2026, as Inner Tempest's Adaptive Mind). Spend it on the check; if the result is not a Success or better (a Partial, Failure, Fumble or Blunder), the point is given back.</em></p>\n<p><em>The prerequisite's \"is a class skill\" is checked when the feat is picked.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Conviction",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosBlock": "13",
+      "convictionRefund": {
+        "skills": [
+          "athletics"
+        ],
+        "degrees": [
+          "partial",
+          "failure",
+          "fumble",
+          "blunder"
+        ],
+        "label": "Athletic Hero"
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!OtbQvmwsGInmap32"
+}

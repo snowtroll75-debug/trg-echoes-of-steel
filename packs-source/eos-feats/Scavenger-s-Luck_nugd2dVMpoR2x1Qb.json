@@ -1,0 +1,45 @@
+{
+  "_id": "nugd2dVMpoR2x1Qb",
+  "name": "Scavenger's Luck",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "General",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "",
+    "active": true,
+    "description": "<p><strong>CHANCE</strong></p>\n<p><em>Your knack for finding valuable things in unexpected places is uncanny.</em></p>\n<p>Once per day, when looting a body, scavenging a ruin, or searching an area, you can reroll a failed check to locate hidden or valuable items. You must take the result of the second roll, even if it's worse. Additionally, when you succeed on such a check, you find an extra item or additional resources that are worth 50% more than the base find.</p>\n<p><em>Tracked: one use a day, restored by Daily Preparation.</em></p>\n<p><em>By hand: the reroll and the extra find.</em></p>",
+    "usesPerDay": "1",
+    "bonusUses": 0,
+    "usesValue": 1,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Chance",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!nugd2dVMpoR2x1Qb"
+}

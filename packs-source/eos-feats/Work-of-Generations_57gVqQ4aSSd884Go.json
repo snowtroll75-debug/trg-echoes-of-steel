@@ -1,0 +1,81 @@
+{
+  "_id": "57gVqQ4aSSd884Go",
+  "name": "Work of Generations",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Racial",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Level 15, Master's Measure, Crafting 12 ranks",
+    "active": true,
+    "description": "<p><strong>DWARF</strong></p>\n<p><em>Your greatest works are completed through generations of patient instruction and shared labour.</em></p>\n<p><strong>Prerequisites</strong> Level 15, Master's Measure, Crafting 12 ranks</p>\n<p>When you successfully Aid another creature's Crafting check, increase the circumstance bonus that creature receives from your Aid by 2; this increase does not stack with another bonus that improves Aid for the same check.</p>\n<p>When you and another creature with at least 5 Crafting ranks work together continuously to Repair a nonmagical object, reduce the total repair time by 25%. This does not reduce material costs or allow either worker to exceed their normal Crafting capabilities.</p>\n<p><em>By hand: your Aid on a Crafting check gives 2 more; shared repair time 25% shorter.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "Dwarf",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [
+    {
+      "_id": "YbI0IhDwZsBvdNVn",
+      "name": "Work of Generations: crafting together",
+      "img": "icons/svg/book.svg",
+      "transfer": true,
+      "disabled": false,
+      "changes": [],
+      "flags": {
+        "trg-prime": {
+          "featNote": true
+        }
+      },
+      "type": "base",
+      "system": {},
+      "origin": null,
+      "duration": {},
+      "statuses": [],
+      "description": "Your Aid on Crafting gives +2 more; repairing together with a 5-rank crafter takes 25% less time.",
+      "tint": "#ffffff",
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "trg-prime",
+        "systemVersion": "3.721.2",
+        "createdTime": 1789000000000,
+        "modifiedTime": 1789000000000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!items.effects!57gVqQ4aSSd884Go.YbI0IhDwZsBvdNVn"
+    }
+  ],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosRacialFeat": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!57gVqQ4aSSd884Go"
+}

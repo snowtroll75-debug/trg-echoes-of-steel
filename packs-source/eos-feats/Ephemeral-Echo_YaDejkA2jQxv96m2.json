@@ -1,0 +1,49 @@
+{
+  "_id": "YaDejkA2jQxv96m2",
+  "name": "Ephemeral Echo",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Racial",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "",
+    "active": true,
+    "description": "<p><strong>ELF MINOTH</strong></p>\n<p><em>You have a curious connection to echoes of the past.</em></p>\n<p>Once per day, you can attune to the echoes of a historical event tied to your current location. This grants you temporary knowledge or insight related to the event, potentially revealing hidden secrets or aiding in decision-making.</p>\n<p><em>Use (once a day): a card for the GM, who gives the insight.</em></p>",
+    "usesPerDay": "1",
+    "bonusUses": 0,
+    "usesValue": 1,
+    "sourceRace": "Elf, Minoth",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosRacialFeat": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!YaDejkA2jQxv96m2"
+}

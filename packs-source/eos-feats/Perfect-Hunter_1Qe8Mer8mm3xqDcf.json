@@ -1,0 +1,51 @@
+{
+  "_id": "1Qe8Mer8mm3xqDcf",
+  "name": "Perfect Hunter",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Stealth 18 ranks, Ambush Predator, Precise Shot",
+    "active": true,
+    "description": "<p><strong>GHOSTWOOD STALKER FLOURISH</strong></p>\n<p><strong>Prerequisites</strong> Stealth 18 ranks, Ambush Predator, Precise Shot</p>\n<p>If you hit your Hunted Prey with a ranged weapon Strike while you are undetected, and the target is Flat-Footed, the target must make a Fortitude saving throw with the following results against your Attack DC:</p>\n<p><strong>Success</strong> The attack is resolved normally.</p>\n<p><strong>Partial</strong> The damage of your attack is increased by 50%.</p>\n<p><strong>Failure</strong> The target is immediately reduced to 1 HP.</p>\n<p><strong>Fumble</strong> The target is immediately reduced to 0 HP and gains the dying condition.</p>\n<p><strong>Blunder</strong> The attack kills the target instantly. Treat as an UM 100 on the critical roll.</p>\n<p><em>Failure and Fumble as Graham rewrote them on 6 December 2026 (printed: Failure 0 HP and dying; Fumble \"Death's Door\").</em></p>\n<p><em>Applied automatically: Declare \"undetected by your prey\" with Ghostwood Stalker's button as your turn starts (the GM allows it); the mark lasts the turn. A ranged hit on your Flat-Footed hunted prey, once a turn (Flourish): it rolls a Fortitude save against your Attack DC. A Partial deals half the Strike's damage again. A Failure, Fumble or Blunder is put to the GM to confirm before it is applied; against a player's character it is applied by hand.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Ghostwood Stalker, Flourish",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosClassFeat": true,
+      "eosArchetypeFeat": true,
+      "eosBlock8b": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!1Qe8Mer8mm3xqDcf"
+}

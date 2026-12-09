@@ -1,0 +1,98 @@
+{
+  "_id": "Q2d9DlP01amKKqD4",
+  "name": "Quaerelin",
+  "img": "icons/svg/mystery-man.svg",
+  "type": "heritage",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Heritage",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "",
+    "active": true,
+    "description": "<p>Quaerelin are at home near water's edge, and they harness the power of the tides to their advantage usually becoming sailors or privateers.</p>\n<p>You have a +2 racial bonus to all Swim (Athletics) skill checks. Furthermore, you gain Sailing as an additional specialist skill. Finally, you can hold your breath for twice the usual amount of time when underwater.</p>\n<p><em>Applied automatically: +2 racial on Swim (Athletics) checks, and the Sailing specialist skill.</em></p>\n<p><em>By hand: you hold your breath for twice the usual time.</em></p>",
+    "sourceRace": "Minoth",
+    "abilityModifiers": "",
+    "grantedFeats": "",
+    "grantedSpells": "",
+    "grantedWeapons": "",
+    "racialAbilities": "",
+    "removedAbilities": "",
+    "loyalties": "",
+    "specialistSkills": "Sailing",
+    "coreLanguages": "",
+    "additionalLanguages": "",
+    "languageChoices": ""
+  },
+  "effects": [
+    {
+      "_id": "OfnpMAJaicQJr8nE",
+      "name": "Quaerelin: breath",
+      "img": "icons/svg/book.svg",
+      "transfer": true,
+      "disabled": false,
+      "changes": [],
+      "flags": {
+        "trg-prime": {
+          "featNote": true
+        }
+      },
+      "type": "base",
+      "system": {},
+      "origin": null,
+      "duration": {},
+      "statuses": [],
+      "description": "You can hold your breath for twice the usual time underwater.",
+      "tint": "#ffffff",
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "trg-prime",
+        "systemVersion": "3.721.2",
+        "createdTime": 1789000000000,
+        "modifiedTime": 1789000000000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!items.effects!Q2d9DlP01amKKqD4.OfnpMAJaicQJr8nE"
+    }
+  ],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "conditionals": [
+        {
+          "kind": "modifier",
+          "label": "Quaerelin",
+          "scope": "Swim (Athletics) checks",
+          "auto": true,
+          "when": {
+            "checkTypes": [
+              "skill"
+            ],
+            "actions": [
+              "swim"
+            ]
+          },
+          "value": 2,
+          "type": "race"
+        }
+      ]
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!Q2d9DlP01amKKqD4"
+}

@@ -1,0 +1,49 @@
+{
+  "_id": "EkWAprmmbq5LTvpe",
+  "name": "Subroutine Override",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Racial",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "",
+    "active": true,
+    "description": "<p><strong>CONVICTION KYRAXI</strong></p>\n<p><em>Some Kyraxi unlock dormant systems deep within their minds—old wartime routines rewritten for survival.</em></p>\n<p>When you fail a saving throw, you may use a conviction point reroll it. If you succeed, you cannot take reactions until the end of your next turn.</p>\n<p><em>Offered on screen: after a failed saving throw, spend a Conviction point to reroll. If the reroll succeeds, you cannot take reactions until the end of your next turn.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "Kyraxi",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Conviction",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosRacialFeat": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!EkWAprmmbq5LTvpe"
+}

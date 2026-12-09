@@ -1,0 +1,63 @@
+{
+  "_id": "NlEguLkXUztC1H6s",
+  "name": "Gallows Pike",
+  "img": "systems/trg-prime/assets/weapons/heavy-crossbow.png",
+  "type": "weapon",
+  "system": {
+    "quantity": 1,
+    "weight": 16,
+    "price": 900,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "traits": "Exotic, AR 2, Ballistic, Deadly, Range 180, Unsteady, Load 3",
+    "description": "<p>The Gallows Pike is a hybrid of rifle and polearm: a long-barrelled hunting rifle mounted on a spiked rest that anchors against the ground or a vehicle. Designed to bring down heavy or mounted targets, its projectiles are dense, often hardened or barbed, and the rifle's ballistics favour kinetic penetration over spread. The long stock and bracing spike turn every shot into an anchored thrust of energy; hunters deploy the Pike to hold a line against charges or to take down creatures whose mass makes conventional rifles ineffective.</p>\n<p><em>Load 3, Capacity 1: reloaded for 3 AP after every shot.</em></p>\n<p><em>Loaded with one kind of round and one propellant, chosen as the reload completes; each shot spends one of each.</em></p>\n<p><em>A fumble is rolled on the Firearm Fumble/Misfire table.</em></p>",
+    "attackBonus": 0,
+    "damage": "2d10",
+    "damageType": "piercing",
+    "baseDamage": 0,
+    "hands": 1,
+    "range": "180 ft",
+    "armourRending": 2,
+    "proficiency": "",
+    "fumbleDC": 16,
+    "attackMode": "missile",
+    "rangeIncrement": 180,
+    "group": "Support",
+    "category": "Exotic",
+    "size": "huge",
+    "itemLevel": 5,
+    "ammunitionFamily": "Rifle",
+    "loaded": false,
+    "magazine": 0,
+    "reloadProgress": 0
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosFirearm": true,
+      "eosCapacity": 1,
+      "eosLoad": 3
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.28",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "exportSource": null
+  },
+  "_key": "!items!NlEguLkXUztC1H6s"
+}

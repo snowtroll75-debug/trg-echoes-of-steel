@@ -1,0 +1,50 @@
+{
+  "_id": "tC5IGjvvrM8vsRVm",
+  "name": "Marshal",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Archetype",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Non-Warlord, Diplomacy 2 ranks, Cha +3",
+    "active": true,
+    "description": "<p><strong>Prerequisites</strong> non-warlord, Diplomacy 2 ranks, Charisma 15</p>\n<p>Though not a warlord, you have developed the ability inspire and command your allies. You gain the Commanding Presence class ability.</p>\n<p>Furthermore, you may select either Culture, Deception, Diplomacy or Linguistics as a Class skill.</p>\n<p>Finally, you may also learn feats which have the Warlord (Martial) trait.</p>\n<p><strong>Progression Requirements</strong> Selected Class skill +10 ranks</p>\n<p><em>Prerequisites read as \"Non-Warlord, Diplomacy 2 ranks, Cha +3\". Charisma +3, Graham's of 5 December 2026 (printed \"Charisma 15\", left from an earlier d100 version).</em></p>\n<p><em>Progression read as \"Culture, Deception, Diplomacy or Linguistics +10 ranks\". Printed \"Selected Class skill +10 ranks\": the picker counts any of the four the archetype offers; the one you selected is the GM's to hold you to.</em></p>\n<p><em>Use: choose your class skill.</em></p>\n<p><em>Applied automatically: you gain Commanding Presence; Warlord (Martial) feats are open to you.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "Commanding Presence",
+    "grantedFeats": "",
+    "progressionRequirements": "Culture, Deception, Diplomacy or Linguistics +10 ranks"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosArchetype": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!tC5IGjvvrM8vsRVm"
+}

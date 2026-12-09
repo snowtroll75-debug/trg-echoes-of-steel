@@ -1,0 +1,50 @@
+{
+  "_id": "N6EOejDgLl4A3VGC",
+  "name": "Seraphic Ascendance",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Racial",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Seraphel, Angelic Retribution, Level 15",
+    "active": true,
+    "description": "<p><em>At the height of your inheritance, wings of living light unfurl from your back. For a brief span, you are a true guardian of heaven's host, untouchable by fear and a bulwark of courage for all who stand beside you.</em></p>\n<p><strong>Prerequisites</strong> Seraphel, Angelic Retribution, Level 15</p>\n<p>You may cast Fly as an innate spell with the focus trait. Whilst the spell is running, angelic wings of light erupt from your body, and you gain immunity to the frightened condition.</p>\n<p><em>Granted: Fly as an innate spell with the Focus trait.</em></p>\n<p><em>Applied by the module when that Fly is cast on you: immunity to Frightened until it ends.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "Seraphel",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "Fly",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosRacialFeat": true,
+      "grantInnate": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!N6EOejDgLl4A3VGC"
+}

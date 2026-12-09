@@ -1,0 +1,55 @@
+{
+  "_id": "CBxqQGaI7yhswRHz",
+  "name": "Incendiary Rounds (Rifle) (5)",
+  "type": "ammunition",
+  "img": "icons/svg/item-bag.svg",
+  "system": {
+    "quantity": 5,
+    "weight": 2,
+    "price": 40,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "traits": "",
+    "description": "<p>Containing a volatile alchemical substance, these rounds erupt in a flash of intense heat upon striking their target. Attacks made using incendiary rounds inflict an additional 1d6 secondary fire damage. If the attack inflicts a critical injury, the target also takes 1d4 recurring fire damage.</p>\n<p><em>Made for rifles and support weapons: specialist ammunition \"must be purchased or crafted for the appropriate weapon type and calibre\".</em></p>\n<p><em>Applied automatically: +1d6 fire damage; on a critical injury the target takes 1d4 recurring fire damage.</em></p>\n<p><em>Never recovered after a fight: \"it is impossible to recover working ammunition\".</em></p>",
+    "damage": "",
+    "armourRending": 0,
+    "compatibleWeaponGroup": "Rifle",
+    "itemLevel": 0,
+    "damageTypeOverride": "",
+    "rangeIncrementBonus": 0,
+    "damageModifier": 0,
+    "extraDamage": "1d6",
+    "extraDamageType": "fire",
+    "splashDamage": 0,
+    "allowsSubdual": false,
+    "batchSize": 5
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "noRecovery": true,
+      "eosRound": "incendiary"
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.28",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "exportSource": null
+  },
+  "_key": "!items!CBxqQGaI7yhswRHz"
+}

@@ -1,0 +1,50 @@
+{
+  "_id": "BxCLmrSyreTGLnA6",
+  "name": "Iron Crossguard",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "BAB +6",
+    "active": true,
+    "description": "<p><strong>DEFENCE VANGUARD</strong></p>\n<p><strong>Prerequisites</strong> BAB +6</p>\n<p><strong>Requirements</strong> you are wielding a two-handed melee weapon.</p>\n<p>Your weapon is too large to be called a shield, but a wall of steel between yourself and death serves much the same purpose. When using Fight Defensively or Full Defence, the additional +1 dodge bonus to DB granted by Vanguard increases to +2.</p>\n<p>Furthermore, while using Full Defence with a two-handed melee weapon, you gain CR 1 against melee attacks.</p>\n<p>Be aware that you lose these benefits if you cease wielding the weapon in two hands.</p>\n<p><em>Applied automatically: with a two-handed melee weapon: Vanguard's +1 dodge in Fight Defensively and Full Defence becomes +2; in Full Defence, CR 1 against melee attacks (TRG Prime 3.721.16).</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Defence, Vanguard",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosClassFeat": true,
+      "eosArchetypeFeat": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!BxCLmrSyreTGLnA6"
+}

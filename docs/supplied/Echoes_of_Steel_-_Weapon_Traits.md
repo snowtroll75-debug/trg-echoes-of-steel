@@ -1,0 +1,3 @@
+**Staggering:** Weapons with the Staggering trait are designed to deliver blows of considerable impact. When you inflict a critical injury of Serious severity or higher with such a weapon and deal HP damage, the target must make a Fortitude saving throw against your Attack DC. On a failure or worse, the target is Stunned 1. If the critical injury also inflicts the Stunned condition, apply only the higher value.
+
+**Stormlash:** Stormlash weapons build up a static charge which is discharged upon impact. A weapon with this trait deals 1 base secondary electricity damage on a successful hit. This damage is non-magical and follows the normal rules for secondary damage.

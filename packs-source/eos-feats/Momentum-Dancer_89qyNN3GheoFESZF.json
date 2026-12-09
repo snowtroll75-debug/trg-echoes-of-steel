@@ -1,0 +1,49 @@
+{
+  "_id": "89qyNN3GheoFESZF",
+  "name": "Momentum Dancer",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "",
+    "active": true,
+    "description": "<p><strong>BRAVO</strong></p>\n<p>When you move at least 10 feet on your turn, you gain a +1-status bonus to AB with your next melee attack that round. If you moved through an enemy's threatened square during that movement, you also gain +1d4 precision damage on your next melee Strike.</p>\n<p><em>Applied automatically: having moved 10 feet this turn, +1 status on your first melee attack that turn.</em></p>\n<p><em>By hand: +1d4 precision damage on that Strike if the move passed through a threatened square.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "Bravo",
+    "sourceArchetype": "",
+    "traits": "Bravo",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosClassFeat": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!89qyNN3GheoFESZF"
+}

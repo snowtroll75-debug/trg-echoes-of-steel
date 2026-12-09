@@ -1,0 +1,49 @@
+{
+  "_id": "S5BrmkBTD1WTNCbz",
+  "name": "Beast Shift",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "BAB +12, Nature 12 ranks",
+    "active": true,
+    "description": "<p><strong>BEASTWALKER</strong></p>\n<p><strong>Prerequisites</strong> BAB +12, Nature 12 ranks</p>\n<p>You may use your Animal Shift ability to transform into a beast as if using the Shape of the Beast spell.</p>\n<p><em>Use: Animal Shift offers Shape of the Beast as well as Shape of the Animal; either is cast as an innate spell, warped to your level (Graham, 4 December 2026).</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "Beastwalker",
+    "sourceArchetype": "",
+    "traits": "Beastwalker",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosClassFeat": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!S5BrmkBTD1WTNCbz"
+}

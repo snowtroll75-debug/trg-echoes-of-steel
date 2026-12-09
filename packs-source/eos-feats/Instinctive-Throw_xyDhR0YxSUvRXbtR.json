@@ -1,0 +1,51 @@
+{
+  "_id": "xyDhR0YxSUvRXbtR",
+  "name": "Instinctive Throw",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Combat Awareness, Surprise Attack, Quick Draw, BAB +10",
+    "active": true,
+    "description": "<p><strong>HURLING MASTER</strong></p>\n<p><em>You can launch a thrown weapon at the first sign of danger.</em></p>\n<p><strong>Prerequisites</strong> Combat Awareness, Surprise Attack, Quick Draw, BAB +10</p>\n<p><strong>Action</strong> Free; <strong>Trigger</strong> you roll initiative.</p>\n<p>You may make a thrown attack against any one target you are aware before the combat begins.</p>\n<p><em>Offered on screen: as you roll initiative, unless you are surprised: select a creature you were aware of before the combat began and answer Yes for a thrown Strike at it, free.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Hurling Master",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosClassFeat": true,
+      "eosArchetypeFeat": true,
+      "eosBlock8b": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!xyDhR0YxSUvRXbtR"
+}

@@ -1,0 +1,50 @@
+{
+  "_id": "1yGjGfXcg3JIXzHw",
+  "name": "Full Metal Crafting",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "General",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "",
+    "active": true,
+    "description": "<p><strong>RARE</strong></p>\n<p><em>You can create both firearms, firearm ammunition and propellants.</em></p>\n<p>You gain Gunsmithing as a Create specialty and may make Firearm items using any of the skills normally allowed to do so. Each item requires a formula for you to be able to make it.</p>\n<p><em>Applied automatically: the Gunsmithing specialist skill is added to your sheet (Graham, 7 December 2026: repairing a firearm \"requires the Gunsmithing specialist skill\").</em></p>\n<p><em>By hand: the formula each item needs.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Rare",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosBlock10b": true,
+      "grantedSpecialistSkills": "Gunsmithing"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!1yGjGfXcg3JIXzHw"
+}

@@ -1,0 +1,52 @@
+{
+  "_id": "dqGtONJwkBU2uDUG",
+  "name": "Windcutter",
+  "img": "systems/trg-prime/assets/weapons/shuriken.png",
+  "type": "weapon",
+  "system": {
+    "quantity": 1,
+    "weight": 1,
+    "price": 10,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "traits": "Finesse, Thrown 20 ft",
+    "description": "The Windcutter is a sharp-edged throwing disc that slices through the air with deadly precision. Its aerodynamic design allows it to fly at great distances, and its light weight makes it easy to carry multiple chakrams at once.",
+    "attackBonus": 0,
+    "damage": "1d6",
+    "damageType": "slashing",
+    "baseDamage": 0,
+    "hands": 1,
+    "range": "",
+    "armourRending": 0,
+    "proficiency": "",
+    "fumbleDC": 8,
+    "attackMode": "melee",
+    "rangeIncrement": 0,
+    "group": "Knife",
+    "category": "Simple",
+    "size": "small",
+    "itemLevel": 0
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!dqGtONJwkBU2uDUG"
+}

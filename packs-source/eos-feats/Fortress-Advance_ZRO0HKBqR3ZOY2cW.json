@@ -1,0 +1,50 @@
+{
+  "_id": "ZRO0HKBqR3ZOY2cW",
+  "name": "Fortress Advance",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "BAB +10, Ironwall Stance",
+    "active": true,
+    "description": "<p><strong>ARMOUR MASTER MOVE</strong></p>\n<p><em>You are a mobile bastion, striding forward with purpose through storms of arrows and blades.</em></p>\n<p><strong>Prerequisites</strong> BAB +10, Ironwall Stance</p>\n<p><strong>Requirements</strong> wearing any medium or heavy armour</p>\n<p><strong>Action</strong> 2 AP</p>\n<p>Stride up to your speed. Until the start of your next turn, you gain the following benefits:</p>\n<p>-   You gain Lesser Cover (+2 DB) against attacks.</p>\n<p>-   Allies who follow your path (same squares) gain +1 DR until the start of their next turn.</p>\n<p>If you are wielding a heavy or tower shield, instead gain Standard Cover (+4 DB) and all allies who follow gain Lesser Cover (+2 DB).</p>\n<p><em>Use: 2 AP, in medium or heavy armour: Stride up to your Speed, then Lesser Cover (+2 DB) until the start of your next turn, Standard Cover (+4) with a heavy or tower shield.</em></p>\n<p><em>By hand: the allies who follow your path.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Armour Master, Move",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosClassFeat": true,
+      "eosArchetypeFeat": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!ZRO0HKBqR3ZOY2cW"
+}

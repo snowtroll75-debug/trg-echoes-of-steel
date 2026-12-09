@@ -1,0 +1,58 @@
+{
+  "_id": "loVn027WNR0DFxaC",
+  "name": "Aethiric Vision",
+  "img": "icons/svg/book.svg",
+  "type": "gear",
+  "system": {
+    "quantity": 1,
+    "weight": 0,
+    "price": 24000,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "traits": "Insight, Invested",
+    "description": "Usage inscribed onto armour\n\nGlimmering with a faint ethereal light, this rune enhances the wearer's eyes, revealing the hidden truths of the world beyond.\n\nThe wearer of the armour gains the benefit of a constant see invisible spell (warped by +4 PP).\n\nApplied for you while the armour is worn: invisible creatures are seen clearly (See Invisible with its +4 PP warp).",
+    "slot": "",
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "itemSize": "medium",
+    "itemLevel": 11,
+    "heldHands": 0,
+    "formulae": "",
+    "gearCategory": "Rune",
+    "gearCategoryInferred": false
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "rune": {
+        "key": "eosAethiricVision",
+        "tier": 1,
+        "on": [
+          "armour"
+        ]
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!loVn027WNR0DFxaC"
+}

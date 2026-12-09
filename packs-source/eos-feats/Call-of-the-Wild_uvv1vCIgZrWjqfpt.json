@@ -1,0 +1,49 @@
+{
+  "_id": "uvv1vCIgZrWjqfpt",
+  "name": "Call of the Wild",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Racial",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Voice of the Wild, Level 5",
+    "active": true,
+    "description": "<p><strong>MITHGARIM</strong></p>\n<p><em>You can summon creatures to your side to aid you when in need.</em></p>\n<p><strong>Prerequisites</strong> Voice of the Wild, Level 5</p>\n<p>Once per day you can summon an animal to your side to help you. This acts as a Conjure Animal spell except an actual creature is summoned from the surrounding environment and it will arrive as quickly as it can (GM discretion). You have no control over the type of animal that is summoned but it will be one that is native to the area that you are in.</p>\n<p>Be aware that if there are no animals within a 1-mile radius of you, this ability cannot be used.</p>\n<p><em>Use (once a day): a card for the GM. An animal native to the area answers (none within a mile: no use is spent); the GM places it.</em></p>",
+    "usesPerDay": "1",
+    "bonusUses": 0,
+    "usesValue": 1,
+    "sourceRace": "Mithgarim",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosRacialFeat": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!uvv1vCIgZrWjqfpt"
+}

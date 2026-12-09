@@ -1,0 +1,63 @@
+{
+  "_id": "DejBolgQpT14BX4r",
+  "name": "Ironclad Arquebus",
+  "img": "systems/trg-prime/assets/weapons/heavy-crossbow.png",
+  "type": "weapon",
+  "system": {
+    "quantity": 1,
+    "weight": 18,
+    "price": 850,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "traits": "Exotic, AR 3, Ballistic, Clumsy, Range 120, Unsteady, Load 3",
+    "description": "<p>The Ironclad is a purpose-built tool for anti-material tasks, engineered with a reinforced chamber, thick-walled barrel, and heavy driving bands to transfer massive energy to dense projectiles. It fires large-calibre slugs capable of shearing iron fixtures, cracking timbers, and blowing holes in makeshift fortifications. The weapon's construction is deliberately conservative: heavy metals, overbuilt locking lugs, and multiple breech seals to ensure containment of the extraordinary pressures involved. Firing the Ironclad is an event — the shooter must brace against a solid surface, and most users employ rests, scaffolding, or strapped harnesses to mitigate the recoil.</p>\n<p><em>Load 3, Capacity 1: reloaded for 3 AP after every shot.</em></p>\n<p><em>Loaded with one kind of round and one propellant, chosen as the reload completes; each shot spends one of each.</em></p>\n<p><em>A fumble is rolled on the Firearm Fumble/Misfire table.</em></p>",
+    "attackBonus": 0,
+    "damage": "2d10",
+    "damageType": "piercing",
+    "baseDamage": 0,
+    "hands": 1,
+    "range": "120 ft",
+    "armourRending": 3,
+    "proficiency": "",
+    "fumbleDC": 18,
+    "attackMode": "missile",
+    "rangeIncrement": 120,
+    "group": "Support",
+    "category": "Exotic",
+    "size": "huge",
+    "itemLevel": 4,
+    "ammunitionFamily": "Rifle",
+    "loaded": false,
+    "magazine": 0,
+    "reloadProgress": 0
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosFirearm": true,
+      "eosCapacity": 1,
+      "eosLoad": 3
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.28",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "exportSource": null
+  },
+  "_key": "!items!DejBolgQpT14BX4r"
+}

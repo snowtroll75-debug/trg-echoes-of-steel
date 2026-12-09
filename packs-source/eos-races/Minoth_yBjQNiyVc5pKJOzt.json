@@ -1,0 +1,151 @@
+{
+  "_id": "yBjQNiyVc5pKJOzt",
+  "name": "Minoth",
+  "img": "icons/svg/mystery-man.svg",
+  "type": "race",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Race",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "",
+    "active": true,
+    "description": "<p><em>The Minoth, a race of imposing and honourable beings, bear the indomitable strength and striking features of their bull-like heritage. These formidable beings are known for their commitment to a strict code of honour, reverence for ancestral spirits, and their unwavering dedication to principles that guide their way of life.</em></p>\n<p>Minoth society is structured around clans, each led by a respected chieftain. These clans are bound by their shared code of honour and responsibility to protect their territories. Minoth live in both rugged mountain strongholds and sprawling grassy plains, adapting to the diverse landscapes they call home. Their values centre around family, community, and the preservation of their honour.</p>\n<p><strong>DESCRIPTION</strong></p>\n<p>Minoth are a formidable and physically imposing humanoid race, characterized by their distinct bull-like features. On average, they stand between 6 to 7 feet tall, with males typically being taller and more robust than females. Their average weight ranges from 250 to 400 pounds, with males being heavier due to their muscular builds.</p>\n<p>The hallmark of a Minoth's appearance is their large, bull-like head, which sits atop a powerful neck. Their heads are adorned with a pair of grand, spiralling horns that curve outward and then back in, often reaching lengths of 2 to 4 feet. These horns are not only striking but also serve as formidable natural weapons, capable of delivering powerful charges. Minoth have dense, coarse fur that covers their bodies, providing protection against harsh climates. Minoth possess large, expressive eyes that are typically shades of deep brown, amber, or mahogany. Their eyes convey a wide range of emotions, from determination and resolve to empathy and kindness. They are known for their keen, perceptive gaze that reflects their strong connection to their surroundings.</p>\n<p><strong>RACIAL MECHANICS</strong></p>\n<p><strong>Ability Modifiers</strong> Str +2, Con +1, Dex -1, Wis +1, Cha -1 <strong>Size:</strong> Medium; <strong>Speed:</strong> 30 feet <strong>Power Points:</strong> 0</p>\n<p><strong>LANGUAGES</strong></p>\n<p><strong>Core Languages:</strong> Low Tongue, Mesnic <strong>Additional Languages:</strong> Choose from any common or regional language.</p>\n<p><strong>SPECIALIST SKILLS</strong></p>\n<p>You gain Minoth Lore as a specialist skill.</p>\n<p><strong>OTHER ABILITIES</strong></p>\n<p><strong>Ancestral Guidance:</strong> It is believed that every Minoth is guided by an ancestral guardian. This guidance increases both their conviction pool and maximum conviction by 1 point.</p>\n<p><strong>Darkvision:</strong> You can see in darkness without the need of a light source, though your vision in darkness is in black and white.</p>\n<p><strong>Minoth Horns:</strong> Your horns grant you a natural medium slam attack. When using your horns to attack as part of a charge action, you inflict an additional die of base damage.</p>\n<p><strong>Precise Crafting:</strong> You gain a +1 racial bonus to all Crafting skill checks.</p>\n<p><em>Granted when the race is added: Minoth Lore as a specialist skill; Ancestral Guidance (+1 conviction), Darkvision, Minoth Horns and Precise Crafting as ability items, and the Horns (Minoth) natural attack.</em></p>",
+    "abilityModifiers": "Str +2, Con +1, Dex -1, Wis +1, Cha -1",
+    "maximumSize": "",
+    "languages": "Core: Low Tongue, Mesnic. Additional: common, regional.",
+    "coreLanguages": "Low Tongue, Mesnic",
+    "additionalLanguages": "common, regional",
+    "languageChoices": "",
+    "grantedFeats": "",
+    "racialAbilities": "Ancestral Guidance, Darkvision, Minoth Horns, Precise Crafting",
+    "grantedWeapons": "Horns (Minoth)",
+    "grantedSpells": "",
+    "specialistSkills": "Minoth Lore"
+  },
+  "effects": [
+    {
+      "_id": "XrksjJe3Fn5nY5Is",
+      "name": "Minoth: ability modifiers",
+      "img": "icons/svg/upgrade.svg",
+      "transfer": true,
+      "disabled": false,
+      "changes": [
+        {
+          "key": "system.attributes.strength.racial",
+          "mode": 2,
+          "value": "2",
+          "priority": 20
+        },
+        {
+          "key": "system.attributes.constitution.racial",
+          "mode": 2,
+          "value": "1",
+          "priority": 20
+        },
+        {
+          "key": "system.attributes.dexterity.racial",
+          "mode": 2,
+          "value": "-1",
+          "priority": 20
+        },
+        {
+          "key": "system.attributes.wisdom.racial",
+          "mode": 2,
+          "value": "1",
+          "priority": 20
+        },
+        {
+          "key": "system.attributes.charisma.racial",
+          "mode": 2,
+          "value": "-1",
+          "priority": 20
+        }
+      ],
+      "flags": {
+        "trg-prime": {
+          "featPassive": true
+        }
+      },
+      "type": "base",
+      "system": {},
+      "origin": null,
+      "duration": {},
+      "statuses": [],
+      "description": "Str +2, Con +1, Dex -1, Wis +1, Cha -1",
+      "tint": "#ffffff",
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "trg-prime",
+        "systemVersion": "3.721.2",
+        "createdTime": 1789000000000,
+        "modifiedTime": 1789000000000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!items.effects!yBjQNiyVc5pKJOzt.XrksjJe3Fn5nY5Is"
+    },
+    {
+      "_id": "Se2IfXcooxpIdFkm",
+      "name": "Minoth: size and speed",
+      "img": "icons/svg/upgrade.svg",
+      "transfer": true,
+      "disabled": false,
+      "changes": [
+        {
+          "key": "system.identity.size",
+          "mode": 5,
+          "value": "medium",
+          "priority": 10
+        },
+        {
+          "key": "system.combat.movement.land",
+          "mode": 5,
+          "value": "30",
+          "priority": 10
+        }
+      ],
+      "flags": {
+        "trg-prime": {
+          "featPassive": true
+        }
+      },
+      "type": "base",
+      "system": {},
+      "origin": null,
+      "duration": {},
+      "statuses": [],
+      "description": "Medium size and a base land speed of 30 feet.",
+      "tint": "#ffffff",
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "trg-prime",
+        "systemVersion": "3.721.2",
+        "createdTime": 1789000000000,
+        "modifiedTime": 1789000000000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!items.effects!yBjQNiyVc5pKJOzt.Se2IfXcooxpIdFkm"
+    }
+  ],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!yBjQNiyVc5pKJOzt"
+}

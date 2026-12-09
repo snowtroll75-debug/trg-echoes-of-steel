@@ -1,0 +1,49 @@
+{
+  "_id": "oeC3tZoPVkG65L0K",
+  "name": "Brace Against",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "General",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Athletics 2 ranks, Athletics is a class skill",
+    "active": true,
+    "description": "<p><em>Your mastery of athletic prowess grants you the ability to become a stalwart bastion, unyielding against physical forces and formidable in resisting attempts to move or reposition you.</em></p>\n<p><strong>Prerequisites</strong> Athletics 2 ranks, Athletics is a class skill.</p>\n<p><strong>Action</strong> Reaction; <strong>Trigger</strong> An opponent attempts to Shove you, or you are targeted by a similar effect that would move you against your will.</p>\n<p>You can make a Weightlifting (Athletics) check. If your result exceeds the attacker's check result, you negate the attempt to move you.</p>\n<p><em>In Foundry (TRG Prime 3.721.33): when a check would push you (a Shove, or the like, R6), you are asked whether to Brace. Your reaction is spent and you roll Weightlifting (Athletics); a result higher than the attacker's negates the push, and nothing moves.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosBlock": "13"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!oeC3tZoPVkG65L0K"
+}

@@ -1,0 +1,50 @@
+{
+  "_id": "a8ao7I2nxc2DOMxD",
+  "name": "Ironwall Stance",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "BAB +6",
+    "active": true,
+    "description": "<p><strong>ARMOUR MASTER STANCE</strong></p>\n<p><em>You root yourself like an immovable bulwark—enemies strike at you in vain.</em></p>\n<p><strong>Prerequisites</strong> BAB +6</p>\n<p><strong>Requirements</strong> base DR 4+ from worn armour</p>\n<p>While in this stance:</p>\n<p>-   You gain Stability (+4 bonus to checks and saves to resist being moved, shoved, or tripped).</p>\n<p>-   You gain +2 base DR against the first melee attack made against you each round.</p>\n<p>-   You may not take the Stride or Tumble actions while in this stance.</p>\n<p><em>Use: with base DR 4 or more from worn armour, enter the stance (the core's stance rules): +4 against Shove and Trip (the defence channel; a tick box on your checks and saves to resist being moved); +2 base DR against the first melee attack made against you each round; Stride and Tumble are refused while it holds (TRG Prime 3.721.16).</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Armour Master, Stance",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosClassFeat": true,
+      "eosArchetypeFeat": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!a8ao7I2nxc2DOMxD"
+}

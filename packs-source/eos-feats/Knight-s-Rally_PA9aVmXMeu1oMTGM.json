@@ -1,0 +1,50 @@
+{
+  "_id": "PA9aVmXMeu1oMTGM",
+  "name": "Knight's Rally",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Diplomacy 12 ranks",
+    "active": true,
+    "description": "<p><strong>CAVALIER CLASS CONCCENTRATE FOCUS</strong></p>\n<p><em>Your presence on the battlefield inspires your allies and reinforces your steed's courage alike.</em></p>\n<p><strong>Prerequisites</strong> Diplomacy 12 ranks</p>\n<p><strong>Action</strong> 1 AP</p>\n<p>All allies within 30 feet who can see or hear you may immediately:</p>\n<p>-   Reroll a failed saving throw vs Fear or Morale effects.</p>\n<p>-   Gain +1 luck bonus to DB until the beginning of your next turn.</p>\n<p>-   Gain +1 luck bonus to AB until the beginning of your next turn.</p>\n<p>Furthermore, if an affected ally is mounted, their mount also gains the bonus and a +10 ft. bonus to speed until the beginning of your next turn.</p>\n<p><em>Use: 1 AP (Concentrate): allies within 30 feet gain +1 luck to DB and attack rolls until the start of your next turn, and a mounted ally's mount the same and +10 feet Speed; until then, an ally who fails a save against Fear or Morale is offered its reroll at once (Graham, 4 December 2026).</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Cavalier, Concentrate, Focus",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosClassFeat": true,
+      "eosArchetypeFeat": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!PA9aVmXMeu1oMTGM"
+}

@@ -1,0 +1,54 @@
+{
+  "_id": "xJtAwEZWxvR2mN8m",
+  "name": "Dervish",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Archetype",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Level 1 only",
+    "active": true,
+    "description": "<p><strong>BARD</strong></p>\n<p><em>You feel the power of the gods in your soul and in your heart. When the calling comes, you must release yourself in the fervour of this greatness.</em></p>\n<p><strong>Prerequisites</strong> Level 1 only</p>\n<p>Not all bards inspire others with their performances. Dervish dancers enter a near-mystical trance that allows them to push their bodies beyond normal limits. A dervish may use their Perform skill (dance) instead of Mental Focus to Invoke Rage and Revoke Rage. This works exactly as described in the Core Rulebook except that you may cast bardic Specialist Spells whilst in rage.</p>\n<p>You become a divinity caster instead of ethereal but still use charisma as your casting ability score.</p>\n<p><strong>Progression Requirements</strong> Perform & Religion +10 ranks each.</p>\n<p><em>Applied automatically: Invoke Rage and Revoke Rage are rolled with Perform; your tradition is divinity, your casting ability still Charisma; while raging you may cast, and only your bardic specialist spells (any other spell is refused).</em></p>\n<p><em>By hand: the spells you know from the ethereal tradition before taking the feat are not changed; it is taken at 1st level.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Bard",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": "",
+    "progressionRequirements": "Perform and Religion both +10 ranks"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosArchetype": true,
+      "classMagic": {
+        "tradition": "divinity"
+      },
+      "castsWhileRaging": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!xJtAwEZWxvR2mN8m"
+}

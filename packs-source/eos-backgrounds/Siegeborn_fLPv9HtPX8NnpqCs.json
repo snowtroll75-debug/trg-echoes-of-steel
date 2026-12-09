@@ -1,0 +1,97 @@
+{
+  "_id": "fLPv9HtPX8NnpqCs",
+  "name": "Siegeborn",
+  "img": "icons/svg/book.svg",
+  "type": "background",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Background",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "",
+    "active": true,
+    "description": "<p>The pounding of hammers, the creak of winches, and the crash of stone against stone were the sounds of your youth. Perhaps you were the child of masons or soldiers, raised in the shadow of towering fortifications. Or maybe you learned your craft in war itself, heaving timbers into place under a hail of arrows or crawling through tunnels as a sapper in the dark. The life of a siege taught you that victory is not won only with swords---it is claimed with patient preparation, cunning construction, and the iron will to endure until walls crumble.</p>\n<p><strong>BONUS FEAT</strong></p>\n<p>Siege Savant</p>\n<p><strong>SKILL BONUSES</strong></p>\n<p>Athletics, Crafting, Survival</p>\n<p><strong>SPECIALIST SKILL</strong></p>\n<p>Siegecraft Lore</p>\n<p><em>Granted when the background is added: the Siege Savant feat, +1 class bonus to Athletics, Crafting, Survival, the Siegecraft Lore specialist skill, and a wealth modifier of +1 (Chapter 6).</em></p>",
+    "grantedFeats": "Siege Savant",
+    "grantedSpells": "",
+    "skillBonuses": "Athletics, Crafting, Survival",
+    "specialistSkill": "Siegecraft Lore",
+    "special": "",
+    "coreLanguages": "",
+    "additionalLanguages": "",
+    "languageChoices": "",
+    "wealth": "1"
+  },
+  "effects": [
+    {
+      "_id": "1na0gVm7e4owWuP8",
+      "name": "Siegeborn: skill bonuses",
+      "img": "icons/svg/upgrade.svg",
+      "transfer": true,
+      "disabled": false,
+      "changes": [
+        {
+          "key": "system.skills.athletics.class",
+          "mode": 0,
+          "value": "1",
+          "priority": 20
+        },
+        {
+          "key": "system.skills.crafting.class",
+          "mode": 0,
+          "value": "1",
+          "priority": 20
+        },
+        {
+          "key": "system.skills.survival.class",
+          "mode": 0,
+          "value": "1",
+          "priority": 20
+        }
+      ],
+      "flags": {
+        "trg-prime": {
+          "featPassive": true
+        }
+      },
+      "type": "base",
+      "system": {},
+      "origin": null,
+      "duration": {},
+      "statuses": [],
+      "description": "+1 class bonus to Athletics, Crafting, Survival.",
+      "tint": "#ffffff",
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "trg-prime",
+        "systemVersion": "3.721.2",
+        "createdTime": 1789000000000,
+        "modifiedTime": 1789000000000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!items.effects!fLPv9HtPX8NnpqCs.1na0gVm7e4owWuP8"
+    }
+  ],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "grantedSpecialistSkills": "Siegecraft Lore"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!fLPv9HtPX8NnpqCs"
+}

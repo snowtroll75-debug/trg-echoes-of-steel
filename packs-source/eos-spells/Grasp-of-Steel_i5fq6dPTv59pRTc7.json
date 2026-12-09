@@ -1,0 +1,161 @@
+{
+  "_id": "i5fq6dPTv59pRTc7",
+  "name": "Grasp of Steel",
+  "img": "icons/svg/holy-symbol.svg",
+  "type": "spell",
+  "system": {
+    "tradition": "arcane, verdant",
+    "category": "utility",
+    "level": 0,
+    "ppCost": 2,
+    "castAP": 2,
+    "range": "touch",
+    "area": "",
+    "targets": "1 willing creature",
+    "duration": "1 minute",
+    "defence": "",
+    "baseDamage": "",
+    "damage": {
+      "formula": "",
+      "type": "",
+      "persistent": ""
+    },
+    "casterLevelMods": [],
+    "effects": [
+      {
+        "kind": "conditional",
+        "label": "Grasp of Steel",
+        "target": "targets",
+        "grants": [
+          {
+            "kind": "modifier",
+            "value": 2,
+            "type": "status",
+            "label": "Grasp of Steel",
+            "scope": "Disarm, Grapple and Shove checks",
+            "when": {
+              "actions": [
+                "disarmAttack",
+                "grappleAttack",
+                "shoveAttack"
+              ]
+            },
+            "auto": true
+          },
+          {
+            "kind": "modifier",
+            "value": 2,
+            "type": "status",
+            "label": "Grasp of Steel (resisting)",
+            "scope": "saving throws to resist being disarmed, grappled or shoved",
+            "when": {
+              "checkTypes": [
+                "save"
+              ]
+            },
+            "auto": false
+          },
+          {
+            "kind": "modifier",
+            "value": 2,
+            "type": "status",
+            "label": "Grasp of Steel (resisting)",
+            "scope": "Escape checks to resist being grappled",
+            "when": {
+              "actions": [
+                "escape"
+              ]
+            },
+            "auto": false
+          }
+        ]
+      },
+      {
+        "kind": "defenceDC",
+        "target": "targets",
+        "dc": "attackDC",
+        "value": 2,
+        "bonusType": "status",
+        "label": "Grasp of Steel",
+        "actions": [
+          "disarmAttack"
+        ],
+        "scope": "be disarmed"
+      },
+      {
+        "kind": "defenceDC",
+        "target": "targets",
+        "dc": "fortitudeDC",
+        "value": 2,
+        "bonusType": "status",
+        "label": "Grasp of Steel",
+        "actions": [
+          "grappleAttack",
+          "shoveAttack"
+        ],
+        "scope": "be grappled or shoved"
+      }
+    ],
+    "warps": [
+      {
+        "ppCost": 4,
+        "text": "increase the bonus by +1 (max +4)",
+        "mods": {
+          "bonusValue": 1,
+          "bonusMax": 4
+        },
+        "maxTimes": 2
+      },
+      {
+        "ppCost": 2,
+        "text": "increase the duration to 10 minutes (select once)",
+        "mods": {
+          "durationText": "10 minutes",
+          "once": true
+        },
+        "maxTimes": 1
+      }
+    ],
+    "apOptions": [],
+    "prepared": false,
+    "sustained": false,
+    "sustainType": "",
+    "areaTargeting": "all",
+    "specialist": false,
+    "specialistClass": "",
+    "innate": false,
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "components": {
+      "somatic": true,
+      "verbal": true,
+      "material": false,
+      "focus": false
+    },
+    "traits": "Alteration, Utility",
+    "description": "<p><strong>GRASP OF STEEL</strong> PP 2</p>\n<p><strong>ALTERATION UTILITY</strong></p>\n<p><strong>Tradition</strong> arcane, verdant</p>\n<p><strong>Cast</strong> 2 AP (somatic, verbal)</p>\n<p><strong>Range</strong> touch; <strong>Targets</strong> 1 willing creature</p>\n<p><strong>Duration</strong> 1 minute</p>\n<p>The target's grip becomes as resolute as a smith's vice. The target gains a +2-status bonus to Disarm, Grapple and Shove checks, and to checks and saving throws made to resist being disarmed, grappled or shoved. When another creature attempts one of these manoeuvres against a fixed DC, increase that DC by the spell's bonus instead (not both).</p>\n<p><strong>WARPING OPTIONS</strong></p>\n<p><strong>+4 PP:</strong> increase the bonus by +1 (max +4).</p>\n<p><strong>+2 PP:</strong> increase the duration to 10 minutes (select once).</p>\n<p><em>In Foundry:</em> the target's Disarm, Grapple and Shove checks take the status bonus automatically. The DC another creature rolls against to disarm, grapple or shove the target rises by the same amount (its Attack DC for Disarm, its Fortitude DC for Grapple and Shove). Where the target itself rolls to resist (a save, or an Escape), the bonus is a tick box on that roll. Both warps.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosSpell": "graspOfSteel"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!i5fq6dPTv59pRTc7"
+}

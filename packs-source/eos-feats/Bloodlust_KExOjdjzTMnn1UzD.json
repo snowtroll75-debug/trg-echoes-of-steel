@@ -1,0 +1,49 @@
+{
+  "_id": "KExOjdjzTMnn1UzD",
+  "name": "Bloodlust",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "BAB +6",
+    "active": true,
+    "description": "<p><strong>BERSERKER FLOURISH RAGE</strong></p>\n<p><strong>Prerequisites</strong> BAB +6</p>\n<p><strong>Action</strong> 0 AP; <strong>Trigger</strong> Your melee Strike incapacitates a target and there is another within your melee range.</p>\n<p>You can make one additional melee attack as a free 0 AP action. This strike uses your current multiple attack penalty but does not count towards increasing it further.</p>\n<p><em>Offered on screen: when your melee Strike incapacitates a creature and another is within your melee reach, a free Strike against it at your current multiple attack penalty, which it does not raise.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "Berserker",
+    "sourceArchetype": "",
+    "traits": "Berserker, Flourish, Rage",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosClassFeat": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!KExOjdjzTMnn1UzD"
+}

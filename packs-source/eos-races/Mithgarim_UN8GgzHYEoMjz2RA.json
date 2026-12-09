@@ -1,0 +1,228 @@
+{
+  "_id": "UN8GgzHYEoMjz2RA",
+  "name": "Mithgarim",
+  "img": "icons/svg/mystery-man.svg",
+  "type": "race",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Race",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "",
+    "active": true,
+    "description": "<p><em>Beneath the shadow of the ancient monoliths---relics of the Elder-giants---stands a Mithgarim warrior, her eyes reflecting the dying light of the sun as it sets over the rugged landscape. Clad in armour crafted from the bones of the earth and the scales of desert drakes, she raises her voice in a song of her people, a melody as old as the winds that sculpt the mountains. The campfires crackle as the night deepens, and around her, the tribe gathers, their faces illuminated by the firelight. Each warrior bears the marks of their heritage; from the intricate tattoos spiralling up the arms of the Sundrathar to the frost-kissed hair of the Tundraroth. They share tales of battles fought and enemies bested, their laughter echoing against stone and sky.</em></p>\n<p>The Mithgarim trace their origins to an age when the world was still wild, ruled by colossal giants and untamed magic. During this tumultuous era, a faction of giants, known as the Eldergiants, sought to expand their dominion over the lesser races. Yet, instead of subjugation, they found admiration and loyalty among the human tribes they encountered. Alliances formed, leading to a mingling of bloodlines that birthed the first of the Mithgarim. These Giantkin inherited the formidable size and strength of their giant forebears along with the cunning and adaptability of humans.</p>\n<p>As ages passed, internal conflicts and a growing need for land drove the Mithgarim to migrate across vast and diverse landscapes. This migration led to the formation of distinct tribes, each adapting to their specific environment. These tribes, though united by common ancestry, developed unique traditions, combat styles, and survival strategies that deeply influenced their cultural identity.</p>\n<p>Mithgarim society is tribal and hierarchical, deeply rooted in the belief of strength and honour. Their leaders, known as War-Kings or War-Queens, are chosen through trials of combat and leadership. The society places a high value on martial prowess, and all Mithgarim are trained from a young age to handle weapons. Feasts, storytelling, and contests of strength are commonplace during their gatherings, where tales of giants and ancient wars are passed down through generations. The Mithgarim worship the ancient giants as demi-gods, embodying the natural forces of the world. Their religion is animistic and elemental, with a pantheon of giant-gods representing earth, wind, fire, and water. Rituals and sacrifices are performed to gain favour or guidance from these ancient spirits, particularly before going to war or during times of crisis.</p>\n<p><strong>PHYSICAL DESCRIPTION</strong></p>\n<p>The Mithgarim are towering humanoids, each standing between eight and nine feet tall with muscular, broad-shouldered builds that radiate raw strength. Their skin takes on the hues of their respective habitats---ranging from the deep, sandy browns of the desert-dwelling Sundrathar to the pale blues and whites of the Tundraroth from the icy tundra. Their eyes, large and commanding, vary in colour from the icy blues reflective of mountainous vistas to the fiery reds and oranges that mirror the volcanic heart of the jungle. Their hair, thick and often long, is worn as a symbol of pride and prowess, with colours that blend with their environment, aiding them in their respective stealth and hunting techniques. Mithgarim can live up to 150 years, with their aging process marked by a gradual increase in their already impressive strength and a deepening wisdom that solidifies their roles as leaders and sages within their communities.</p>\n<p>Each heritage---Sundrathar, Jungaliath, Montarim, and Tundraroth---brings its unique traditions, values, and customs, weaving a rich tapestry of culture that is both unified and wonderfully varied.</p>\n<p><strong>RACIAL MECHANICS</strong></p>\n<p><strong>Ability Modifiers</strong> Str +2, Con +1, Int -1, Wis +1, Cha -1</p>\n<p><strong>Hit Points:</strong> +1; <strong>Death State:</strong> +1; <strong>Size:</strong> Large; <strong>Speed:</strong> 30 feet <strong>Power Points:</strong> +0</p>\n<p><strong>LANGUAGES</strong></p>\n<p><strong>Core Languages:</strong> Gantish</p>\n<p><strong>Additional Languages:</strong> Choose from any other language that is not rare.</p>\n<p><strong>SPECIALIST SKILLS</strong></p>\n<p>You gain the Giant Lore specialist skill.</p>\n<p><strong>OTHER ABILITIES</strong></p>\n<p><strong>Nightvision:</strong> You can see in dark areas and with a small amount of light can see pretty well.</p>\n<p><strong>Giant's Resilience:</strong> You have a natural tolerance to disease and poison and gain a +2 racial bonus to all saving throws made against such things.</p>\n<p><strong>Sundrathar Heritage:</strong> At the heart of Mithgarim civilization, the Sundrathar are the quintessence of endurance and adaptability. They inhabit sprawling desert settlements where survival skills, resource management, and mirage-crafting converge in stunning displays of cultural achievement. Their society is structured around a fluid hierarchy that values resilience and tactical acumen, hosting grand ceremonies and festivals that align with the harsh desert climate they have mastered. Sundrathar architecture is dominated by structures built from sandstone and hardened clay, reflecting their resourceful nature and harmonious relationship with the desert.</p>\n<p><strong>Jungaliath Heritage:</strong> In stark contrast to their Sundrathar brethren, the Jungaliath thrive in the dense, unyielding jungles. Their culture celebrates stealth and symbiosis, valuing tales of silent hunts and kinship with the jungle beasts. Jungaliath society is less hierarchical and more integrated with the natural world, with leadership earned through understanding and leveraging the jungle's resources. Their festivals are vibrant, often marked by colourful displays of flora and fauna, and storytelling sessions that narrate the legends of their ancient, wild ancestors.</p>\n<p><strong>Montarim Heritage:</strong> The Montarim navigate the towering mountains, their culture shaped by the rugged terrain and the challenge of the peaks. They are known for their fortitude and the ability to endure where few others dare to tread. The Montarim social order is steadfast, with leadership roles often inherited by those who can best navigate the perilous heights. Their celebrations are stoic, centred around bonfires that pierce the cold mountain air, involving rituals that echo the indomitable spirit of their mountainous home.</p>\n<p><strong>Tundraroth Heritage:</strong> As a blend of survivalist traits from the mountains and deserts, the Tundraroth bridge the gap between the endurance of the high peaks and the adaptability of arid expanses. They are hunters and gatherers, equally adept in the frozen tundra and the shifting sands. Tundraroth celebrations and cultural practices mix the rugged traditions of the Montarim with the strategic, resourceful ceremonies of the Sundrathar, showcasing their unique dual heritage.</p>\n<p><em>Granted when the race is added: Large size, Death State +1, +1 Hit Point per level (kept in step with your level by the module), Giant Lore as a specialist skill; Nightvision and Giant's Resilience as ability items.</em></p>",
+    "abilityModifiers": "Str +2, Con +1, Int -1, Wis +1, Cha -1",
+    "maximumSize": "",
+    "languages": "Core: Gantish. Additional: common, uncommon.",
+    "coreLanguages": "Gantish",
+    "additionalLanguages": "common, uncommon",
+    "languageChoices": "",
+    "grantedFeats": "",
+    "racialAbilities": "Nightvision, Giant's Resilience",
+    "grantedWeapons": "",
+    "grantedSpells": "",
+    "specialistSkills": "Giant Lore"
+  },
+  "effects": [
+    {
+      "_id": "PJ7Dj1Q59uG1TY8g",
+      "name": "Mithgarim: ability modifiers",
+      "img": "icons/svg/upgrade.svg",
+      "transfer": true,
+      "disabled": false,
+      "changes": [
+        {
+          "key": "system.attributes.strength.racial",
+          "mode": 2,
+          "value": "2",
+          "priority": 20
+        },
+        {
+          "key": "system.attributes.constitution.racial",
+          "mode": 2,
+          "value": "1",
+          "priority": 20
+        },
+        {
+          "key": "system.attributes.intelligence.racial",
+          "mode": 2,
+          "value": "-1",
+          "priority": 20
+        },
+        {
+          "key": "system.attributes.wisdom.racial",
+          "mode": 2,
+          "value": "1",
+          "priority": 20
+        },
+        {
+          "key": "system.attributes.charisma.racial",
+          "mode": 2,
+          "value": "-1",
+          "priority": 20
+        }
+      ],
+      "flags": {
+        "trg-prime": {
+          "featPassive": true
+        }
+      },
+      "type": "base",
+      "system": {},
+      "origin": null,
+      "duration": {},
+      "statuses": [],
+      "description": "Str +2, Con +1, Int -1, Wis +1, Cha -1",
+      "tint": "#ffffff",
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "trg-prime",
+        "systemVersion": "3.721.2",
+        "createdTime": 1789000000000,
+        "modifiedTime": 1789000000000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!items.effects!UN8GgzHYEoMjz2RA.PJ7Dj1Q59uG1TY8g"
+    },
+    {
+      "_id": "Z8IZrEzA3plCtYJY",
+      "name": "Mithgarim: size and speed",
+      "img": "icons/svg/upgrade.svg",
+      "transfer": true,
+      "disabled": false,
+      "changes": [
+        {
+          "key": "system.identity.size",
+          "mode": 5,
+          "value": "large",
+          "priority": 10
+        },
+        {
+          "key": "system.combat.movement.land",
+          "mode": 5,
+          "value": "30",
+          "priority": 10
+        }
+      ],
+      "flags": {
+        "trg-prime": {
+          "featPassive": true
+        }
+      },
+      "type": "base",
+      "system": {},
+      "origin": null,
+      "duration": {},
+      "statuses": [],
+      "description": "Large size and a base land speed of 30 feet.",
+      "tint": "#ffffff",
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "trg-prime",
+        "systemVersion": "3.721.2",
+        "createdTime": 1789000000000,
+        "modifiedTime": 1789000000000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!items.effects!UN8GgzHYEoMjz2RA.Z8IZrEzA3plCtYJY"
+    },
+    {
+      "_id": "gXHVYVhgoayJsn0W",
+      "name": "Mithgarim: Death State +1",
+      "img": "icons/svg/upgrade.svg",
+      "transfer": true,
+      "disabled": false,
+      "changes": [
+        {
+          "key": "system.combat.deathState",
+          "mode": 2,
+          "value": "1",
+          "priority": 20
+        }
+      ],
+      "flags": {
+        "trg-prime": {
+          "featPassive": true
+        }
+      },
+      "type": "base",
+      "system": {},
+      "origin": null,
+      "duration": {},
+      "statuses": [],
+      "description": "Death State +1.",
+      "tint": "#ffffff",
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "trg-prime",
+        "systemVersion": "3.721.2",
+        "createdTime": 1789000000000,
+        "modifiedTime": 1789000000000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!items.effects!UN8GgzHYEoMjz2RA.gXHVYVhgoayJsn0W"
+    },
+    {
+      "_id": "9kG9bH7KeFYmsKFC",
+      "name": "Mithgarim: Hit Points +1 per level",
+      "img": "icons/svg/upgrade.svg",
+      "transfer": true,
+      "disabled": false,
+      "changes": [
+        {
+          "key": "system.resources.hp.other",
+          "mode": 2,
+          "value": "1",
+          "priority": 20
+        }
+      ],
+      "flags": {
+        "trg-prime": {
+          "featPassive": true,
+          "eosHpPerLevel": 1
+        }
+      },
+      "type": "base",
+      "system": {},
+      "origin": null,
+      "duration": {},
+      "statuses": [],
+      "description": "+1 Hit Point per level (racial).",
+      "tint": "#ffffff",
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "trg-prime",
+        "systemVersion": "3.721.2",
+        "createdTime": 1789000000000,
+        "modifiedTime": 1789000000000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!items.effects!UN8GgzHYEoMjz2RA.9kG9bH7KeFYmsKFC"
+    }
+  ],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!UN8GgzHYEoMjz2RA"
+}

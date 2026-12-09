@@ -1,0 +1,51 @@
+{
+  "_id": "IOUr6MDPxx1EEaLE",
+  "name": "Leverage the Blade",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "BAB +2",
+    "active": true,
+    "description": "<p><strong>LONGARM DISCIPLE ATTACK FLOURISH</strong></p>\n<p><strong>Prerequisites</strong> BAB +2</p>\n<p><strong>Action</strong> R; <strong>Trigger</strong> You hit a creature with a melee weapon that has the Reach trait.</p>\n<p>You've learned to apply force and timing to disrupt your opponent's stance using your weapon alone. You may attempt a Trip or Shove action against that creature, using your current MAP.</p>\n<p><em>Offered on screen: when you hit with a melee weapon that has the Reach trait, once a turn (Flourish): your reaction for the core's Trip or Shove against that creature at 0 AP, at your multiple attack penalty as it stands.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Longarm Disciple, Attack, Flourish",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosClassFeat": true,
+      "eosArchetypeFeat": true,
+      "eosBlock8b": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!IOUr6MDPxx1EEaLE"
+}

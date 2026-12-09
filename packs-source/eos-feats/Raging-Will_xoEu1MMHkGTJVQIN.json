@@ -1,0 +1,85 @@
+{
+  "_id": "xoEu1MMHkGTJVQIN",
+  "name": "Raging Will",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "BAB +10",
+    "active": true,
+    "description": "<p><strong>BERSERKER</strong></p>\n<p><strong>Prerequisites</strong> BAB +10</p>\n<p>You've honed your mental discipline, allowing you to end your rage for one less AP. Furthermore, you can use this feat to immediately end your rage if you are subjected to an effect with the mental trait.</p>\n<p><em>Applied automatically: Revoke Rage costs 1 AP less when it ends your rage (TRG Prime 3.721.14).</em></p>\n<p><em>Use: end your rage at once when a mental effect reaches you (the GM says when).</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "Berserker",
+    "sourceArchetype": "",
+    "traits": "Berserker",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [
+    {
+      "_id": "8D678Jgmjl2CWDLP",
+      "name": "Raging Will: rage",
+      "img": "icons/svg/upgrade.svg",
+      "transfer": true,
+      "disabled": false,
+      "changes": [],
+      "flags": {
+        "trg-prime": {
+          "featPassive": true,
+          "rageRules": {
+            "revokeApReduction": 1,
+            "label": "Raging Will"
+          }
+        }
+      },
+      "type": "base",
+      "system": {},
+      "origin": null,
+      "duration": {},
+      "statuses": [],
+      "description": "Revoke Rage costs 1 AP less.",
+      "tint": "#ffffff",
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "trg-prime",
+        "systemVersion": "3.721.2",
+        "createdTime": 1789000000000,
+        "modifiedTime": 1789000000000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!items.effects!xoEu1MMHkGTJVQIN.8D678Jgmjl2CWDLP"
+    }
+  ],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosClassFeat": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!xoEu1MMHkGTJVQIN"
+}

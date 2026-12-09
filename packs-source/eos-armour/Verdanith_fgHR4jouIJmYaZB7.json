@@ -1,0 +1,71 @@
+{
+  "_id": "fgHR4jouIJmYaZB7",
+  "name": "Verdanith",
+  "img": "systems/trg-prime/assets/armour/reinforced-leather.png",
+  "type": "armour",
+  "system": {
+    "quantity": 1,
+    "weight": 12,
+    "price": 250,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 30,
+      "max": 30
+    },
+    "traits": "Jungaliath",
+    "description": "The Verdanith Cuirass is a masterwork of jungle-born craftsmanship, fashioned from the resilient leather of jungle beasts and interwoven with tough vines that grow only in the deepest parts of the rainforest. Its natural materials allow the armour to blend seamlessly with the vibrant and lush environment, offering exceptional camouflage. The cuirass is lightweight yet durable, providing flexibility for swift movement through dense foliage while protecting vital areas. Each Verdanith Cuirass is custom fitted for its wearer and is often adorned with markings that signify both the warrior's rank and connection to the wild, making it a perfect combination of form and function for the stealthy hunters of the Jungaliath.\n\n+1 stealth in jungle (an item bonus).",
+    "category": "Light",
+    "material": "",
+    "isHelmet": false,
+    "dr": 2,
+    "hardness": 0,
+    "penalty": 0,
+    "proficiency": "",
+    "maxDexBonus": 6,
+    "speedPenalty": 0,
+    "itemLevel": 2,
+    "coversTorso": true,
+    "coversArms": false,
+    "coversLegs": false
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "conditionals": [
+        {
+          "kind": "modifier",
+          "label": "Verdanith",
+          "scope": "Stealth in jungle — tick if you are",
+          "auto": false,
+          "when": {
+            "checkTypes": [
+              "skill"
+            ],
+            "subjects": [
+              "stealth"
+            ]
+          },
+          "value": 1,
+          "type": "item"
+        }
+      ]
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.26",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!fgHR4jouIJmYaZB7"
+}

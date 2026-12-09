@@ -1,0 +1,49 @@
+{
+  "_id": "xzOXBIOpKy141EWi",
+  "name": "Shield Wall Doctrine",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Warfare Lore, Diplomacy 3 ranks",
+    "active": true,
+    "description": "<p><strong>MARTIAL</strong></p>\n<p><strong>Prerequisites</strong> Warfare, Diplomacy 3 ranks</p>\n<p>When commanding a unit and using the Hold Ground command, you can form a shield wall. This increases the unit's DB by +2 until the beginning of their next turn.</p>\n<p><em>Printed \"Warfare\": the Warfare specialist skill (Graham's R15, 9 December 2026).</em></p>\n<p><em>On the unit sheet: when the unit you command is given Hold Ground, a shield wall adds +2 DB until its next Command Phase, beside Hold Ground's own +4.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Martial",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosMassCombat": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!xzOXBIOpKy141EWi"
+}

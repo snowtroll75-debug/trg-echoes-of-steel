@@ -1,0 +1,51 @@
+{
+  "_id": "q2jkaUPQqH8YLWKF",
+  "name": "Twin Throw",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Dex +3, BAB +4, Double Stance",
+    "active": true,
+    "description": "<p><strong>HURLING MASTER</strong></p>\n<p><em>You can hurl multiple weapons at the same time.</em></p>\n<p><strong>Prerequisites</strong> Dex +3, BAB +4, Double Stance</p>\n<p>You can use the Double Slice action with thrown weapons whist using Double Stance. This action requires 3 AP as the base action rather than the 2 AP usually granted when using the Double Stance feat.</p>\n<p><em>Use: 3 AP, in Double Stance, two thrown weapons ready, a target selected: two thrown Strikes at it, both at your multiple attack penalty as it stands, −2 circumstance on the second unless that weapon is Agile; one critical only, DR met once; they count as two attacks. A fumbled first Strike means the second is not made.</em></p>\n<p><em>By hand: \"if either attack fumbles, the other automatically misses\" when it is the second that fumbles.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Hurling Master",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosClassFeat": true,
+      "eosArchetypeFeat": true,
+      "eosBlock8b": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!q2jkaUPQqH8YLWKF"
+}

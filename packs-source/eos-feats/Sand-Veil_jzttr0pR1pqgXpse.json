@@ -1,0 +1,53 @@
+{
+  "_id": "jzttr0pR1pqgXpse",
+  "name": "Sand Veil",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Racial",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Bodachi and Sundrathar heritage",
+    "active": true,
+    "description": "<p><strong>ASTORIATH MITHGARIM</strong></p>\n<p><em>You can conceal yourself when in a desert environment.</em></p>\n<p><strong>Prerequisites</strong> Bodachi and Sundrathar heritage</p>\n<p>You may cast Concealing Terrain as an innate spell three times per day. You can only effect yourself and the spell can only be used if you are in a desert or similar environment (GM discretion).</p>\n<p><em>Granted: Concealing Terrain (Sand Veil), an innate spell three times a day: yourself only; a desert or similar is the GM's.</em></p>\n<p><em>Prerequisite: Bodachi or Sundrathar heritage (\"either or\").</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "Astoriath, Mithgarim",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "Concealing Terrain (Sand Veil)",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosRacialFeat": true,
+      "grantInnate": true,
+      "grantedSpellUses": {
+        "Concealing Terrain (Sand Veil)": "3"
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!jzttr0pR1pqgXpse"
+}

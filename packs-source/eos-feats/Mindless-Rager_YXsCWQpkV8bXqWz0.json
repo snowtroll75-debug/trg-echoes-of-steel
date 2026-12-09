@@ -1,0 +1,88 @@
+{
+  "_id": "YXsCWQpkV8bXqWz0",
+  "name": "Mindless Rager",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Archetype",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "",
+    "active": true,
+    "description": "<p><strong>BERSERKER</strong></p>\n<p><em>Some Berserkers learn to harness their fury. You have chosen the opposite path. When the blood begins to pound in your ears, reason, restraint, and even recognition of friend and foe disappear beneath an overwhelming need to destroy.</em></p>\n<p>When you select this feat, your Invoke Rage action is permanently replaced by Invoke Mindless Rage (see Chapter 4). You cannot choose to invoke a normal, controlled Rage.</p>\n<p><strong>Progression Requirements</strong> BAB +10.</p>\n<p>Mindless Rager fundamentally changes the Berserker's relationship with Rage. Once this feat is selected, Invoke Mindless Rage replaces Invoke Rage permanently.</p>\n<p>Abilities that modify Invoke Rage, Rage duration, or effects whilst raging continue to function unless they specifically require the Berserker to voluntarily end their Rage or exercise deliberate control over it.</p>\n<p>A Berserker in a Mindless Rage is still capable of using Rage actions and making tactical choices concerning how they attack, but they have no control over whom they attack.</p>\n<p>The GM should randomly determine eligible targets whenever more than one creature could be attacked. The Berserker's player then decides how their character attempts to destroy that target.</p>\n<p><em>Applied automatically: Invoke Rage is refused; you rage by Invoke Mindless Rage.</em></p>\n<p><em>Use: \"Who do I attack?\": one creature picked at random from those you could attack, allies included, and named on a card (Graham, 5 December 2026).</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Berserker",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "Invoke Mindless Rage",
+    "grantedFeats": "",
+    "progressionRequirements": "BAB +10"
+  },
+  "effects": [
+    {
+      "_id": "93bkw4rX0Ii9uwin",
+      "name": "Mindless Rager: rage",
+      "img": "icons/svg/upgrade.svg",
+      "transfer": true,
+      "disabled": false,
+      "changes": [],
+      "flags": {
+        "trg-prime": {
+          "featPassive": true,
+          "forbiddenActions": {
+            "actions": [
+              "invokeRage"
+            ],
+            "label": "Mindless Rager"
+          }
+        }
+      },
+      "type": "base",
+      "system": {},
+      "origin": null,
+      "duration": {},
+      "statuses": [],
+      "description": "Invoke Mindless Rage replaces Invoke Rage.",
+      "tint": "#ffffff",
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "trg-prime",
+        "systemVersion": "3.721.2",
+        "createdTime": 1789000000000,
+        "modifiedTime": 1789000000000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!items.effects!YXsCWQpkV8bXqWz0.93bkw4rX0Ii9uwin"
+    }
+  ],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosArchetype": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!YXsCWQpkV8bXqWz0"
+}

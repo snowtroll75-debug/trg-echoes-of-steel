@@ -1,0 +1,85 @@
+{
+  "_id": "oPzRnnfmPwlRmq9w",
+  "name": "Anchor the Advance",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "BAB +12, Hampering Strike",
+    "active": true,
+    "description": "<p><strong>FIGHTER WARLORD</strong></p>\n<p><strong>Prerequisites</strong> BAB +12, Hampering Strike</p>\n<p>Your precision disrupts both momentum and morale. When you use Hold the Line, the triggering Attack of Opportunity now inflicts normal damage on a hit (including any criticals), and the target's movement is still halved until the end of their next turn.</p>\n<p><em>Applied automatically: Hold the Line's attack deals its damage (criticals included) and still halves the movement (TRG Prime 3.721.14).</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "Warlord",
+    "sourceArchetype": "",
+    "traits": "Fighter, Warlord",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [
+    {
+      "_id": "xMHI5xWHNn9wy4xg",
+      "name": "Anchor the Advance: hold the line",
+      "img": "icons/svg/upgrade.svg",
+      "transfer": true,
+      "disabled": false,
+      "changes": [],
+      "flags": {
+        "trg-prime": {
+          "featPassive": true,
+          "opportunityOnMovement": {
+            "label": "Hold the Line",
+            "damageMode": "normal"
+          }
+        }
+      },
+      "type": "base",
+      "system": {},
+      "origin": null,
+      "duration": {},
+      "statuses": [],
+      "description": "Hold the Line's hit deals normal damage.",
+      "tint": "#ffffff",
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "trg-prime",
+        "systemVersion": "3.721.2",
+        "createdTime": 1789000000000,
+        "modifiedTime": 1789000000000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!items.effects!oPzRnnfmPwlRmq9w.xMHI5xWHNn9wy4xg"
+    }
+  ],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosClassFeat": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!oPzRnnfmPwlRmq9w"
+}

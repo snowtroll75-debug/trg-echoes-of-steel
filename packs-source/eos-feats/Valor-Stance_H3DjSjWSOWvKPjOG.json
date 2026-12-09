@@ -1,0 +1,50 @@
+{
+  "_id": "H3DjSjWSOWvKPjOG",
+  "name": "Valor Stance",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "BAB +6",
+    "active": true,
+    "description": "<p><strong>CAVALIER CLASS STANCE</strong></p>\n<p><em>Your presence on the battlefield radiates honour and discipline. You hold your ground as a knight should—unmoving, unyielding, undeniable.</em></p>\n<p><strong>Prerequisites</strong> BAB +6</p>\n<p>Whilst in this stance you gain +1 DR and a +1-luck bonus to saving throws against effects with the mental trait. Furthermore, adjacent allies gain a +1-luck bonus to DB.</p>\n<p>Such valour come at a cost however and you cannot take either the Full Defence or Tumble (Acrobatics) actions whilst in this stance.</p>\n<p>This stance ends if you drop prone or take more than one action with the Movement trait during your turn.</p>\n<p><em>Use: enter the stance (the core's stance rules): +1 DR, +1 luck to saves against Mental effects; allies beside you +1 luck DB. Full Defence and Tumble are refused while it holds (TRG Prime 3.721.16). It ends if you fall Prone.</em></p>\n<p><em>By hand: ending it when you take a second Movement action in a turn.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Cavalier, Stance",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosClassFeat": true,
+      "eosArchetypeFeat": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!H3DjSjWSOWvKPjOG"
+}

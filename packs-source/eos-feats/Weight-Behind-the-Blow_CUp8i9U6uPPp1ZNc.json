@@ -1,0 +1,50 @@
+{
+  "_id": "CUp8i9U6uPPp1ZNc",
+  "name": "Weight Behind the Blow",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "BAB +10",
+    "active": true,
+    "description": "<p><strong>VANGUARD</strong></p>\n<p><strong>Prerequisites</strong> BAB +10</p>\n<p>You put your full power behind your strikes. When you use a two-handed melee weapon, you deal +2 base damage on a hit.</p>\n<p>On a critical hit, you may also choose to push the target 5 feet (Fort negates, no action required).</p>\n<p><em>Applied automatically: +2 damage with a two-handed melee weapon.</em></p>\n<p><em>Offered on screen: on a critical with one, a push of 5 feet: the target's Fortitude save against your Level DC negates it (Graham, 4 December 2026); the push itself by hand.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Vanguard",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosClassFeat": true,
+      "eosArchetypeFeat": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!CUp8i9U6uPPp1ZNc"
+}

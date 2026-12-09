@@ -1,0 +1,85 @@
+{
+  "_id": "cY9zzmx2D8y4PDwU",
+  "name": "Titan's Grip",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Racial",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "",
+    "active": true,
+    "description": "<p><strong>MITHGARIM</strong></p>\n<p><em>You can handle heavier objects with ease.</em></p>\n<p>You can wield weapons that a size bigger than usual by taking a -2-attack penalty. This means that you wield a large weapon 1-handed with a -2 penalty or a huge weapon 2-handed.</p>\n<p><em>Applied automatically, relative to your size: a weapon two sizes larger than you (Gargantuan, for a Large Mithgarim) can be held in two hands, at -2 to attack.</em></p>\n<p><em>Use: choose a weapon one size larger than you (Huge, for a Mithgarim) to hold in one hand, at -2 to attack; press again to go back to two hands, with no penalty.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "Mithgarim",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [
+    {
+      "_id": "nGC6kRwIBFHDAx6C",
+      "name": "Titan's Grip: oversized grip",
+      "img": "icons/svg/upgrade.svg",
+      "transfer": true,
+      "disabled": false,
+      "changes": [],
+      "flags": {
+        "trg-prime": {
+          "featPassive": true,
+          "oversizedGrip": {
+            "penalty": 2,
+            "label": "Titan's Grip"
+          }
+        }
+      },
+      "type": "base",
+      "system": {},
+      "origin": null,
+      "duration": {},
+      "statuses": [],
+      "description": "Weapons one size larger in one hand, or two sizes larger in two, at -2 to attack.",
+      "tint": "#ffffff",
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "trg-prime",
+        "systemVersion": "3.721.2",
+        "createdTime": 1789000000000,
+        "modifiedTime": 1789000000000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!items.effects!cY9zzmx2D8y4PDwU.nGC6kRwIBFHDAx6C"
+    }
+  ],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosRacialFeat": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!cY9zzmx2D8y4PDwU"
+}

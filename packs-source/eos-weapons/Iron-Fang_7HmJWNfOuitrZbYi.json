@@ -1,0 +1,52 @@
+{
+  "_id": "7HmJWNfOuitrZbYi",
+  "name": "Iron Fang",
+  "img": "systems/trg-prime/assets/weapons/long-spear.png",
+  "type": "weapon",
+  "system": {
+    "quantity": 1,
+    "weight": 9,
+    "price": 30,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "traits": "AR 4, Brace",
+    "description": "The Iron Fang is a long, iron-tipped spear designed for defensive formations. Its heavy, reinforced shaft makes it ideal for bracing against incoming cavalry or charging enemies, while its sharpened tip can pierce even the toughest armour. Used both offensively and defensively, it is a versatile weapon for disciplined warriors.",
+    "attackBonus": 0,
+    "damage": "1d10",
+    "damageType": "piercing",
+    "baseDamage": 0,
+    "hands": 1,
+    "range": "",
+    "armourRending": 4,
+    "proficiency": "",
+    "fumbleDC": 20,
+    "attackMode": "melee",
+    "rangeIncrement": 0,
+    "group": "Polearm/Spear",
+    "category": "Martial",
+    "size": "large",
+    "itemLevel": 0
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!7HmJWNfOuitrZbYi"
+}

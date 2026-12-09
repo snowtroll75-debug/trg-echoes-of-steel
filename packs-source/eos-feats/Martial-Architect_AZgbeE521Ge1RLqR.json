@@ -1,0 +1,49 @@
+{
+  "_id": "AZgbeE521Ge1RLqR",
+  "name": "Martial Architect",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Racial",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Level 5",
+    "active": true,
+    "description": "<p><strong>DRAZHKARIN</strong></p>\n<p><em>Your mind was sharpened on a hundred war maps. You see angles where others see chaos.</em></p>\n<p><strong>Prerequisites</strong> Level 5</p>\n<p>You may spend 10 minutes observing a battlefield (or reviewing a map) to designate up to 3 zones (20x20 feet each) as Tactical Grounds. Allies in these zones gain +1 to attack rolls during the first round of combat.</p>\n<p><em>Use: after 10 minutes, mark up to three 20 × 20 ft Tactical Grounds on the map (a drawing will do). When the next encounter begins, your allies get a tick box on their attack rolls in round 1: +1 while standing in one.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "Drazhkarin",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosRacialFeat": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!AZgbeE521Ge1RLqR"
+}

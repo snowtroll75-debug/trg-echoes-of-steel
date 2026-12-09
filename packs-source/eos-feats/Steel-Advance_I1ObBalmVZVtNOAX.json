@@ -1,0 +1,49 @@
+{
+  "_id": "I1ObBalmVZVtNOAX",
+  "name": "Steel Advance",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "BAB +6",
+    "active": true,
+    "description": "<p><strong>FIGHTER FLOURISH WARLORD</strong></p>\n<p><strong>Prerequisites</strong> BAB +6</p>\n<p><strong>Action</strong> R; <strong>Trigger</strong> You successfully hit a creature with a melee attack</p>\n<p>You may immediately take a Step action and force the target to make a Fortitude save against your Attack DC with the following results:</p>\n<p><strong>Failure</strong> The creature is pushed 5 feet.</p>\n<p><strong>Fumble</strong> The creature is pushed 10 feet.</p>\n<p><strong>Blunder</strong> The creature is pushed 10 feet and falls prone.</p>\n<p><em>The last row is printed as a second Fumble; Graham, 4 December 2026: it is the Blunder.</em></p>\n<p><em>Offered on screen: when your melee attack hits, your reaction for a Step and a Fortitude save against your Attack DC: pushed 5 feet on a Failure, 10 on a Fumble, 10 and prone on a Blunder (prone applied; the push by hand).</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "Warlord",
+    "sourceArchetype": "",
+    "traits": "Fighter, Flourish, Warlord",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosClassFeat": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!I1ObBalmVZVtNOAX"
+}

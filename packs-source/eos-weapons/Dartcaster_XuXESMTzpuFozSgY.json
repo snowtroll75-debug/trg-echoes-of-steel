@@ -1,0 +1,53 @@
+{
+  "_id": "XuXESMTzpuFozSgY",
+  "name": "Dartcaster",
+  "img": "systems/trg-prime/assets/weapons/hand-crossbow.png",
+  "type": "weapon",
+  "system": {
+    "quantity": 1,
+    "weight": 6,
+    "price": 100,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "traits": "Exotic, Kyraxi, Adaptive, Load 1, Agile, Range 40",
+    "description": "A complex launcher powered by internal springs and crystalline shards, the Dartcaster is a marvel of Kyraxi ingenuity. It fires razor-sharp darts tipped with crystal cores that resonate on impact, shifting damage type depending on how the wielder tunes the mechanism.",
+    "attackBonus": 0,
+    "damage": "1d8",
+    "damageType": "piercing",
+    "baseDamage": 0,
+    "hands": 1,
+    "range": "40 ft",
+    "armourRending": 0,
+    "proficiency": "",
+    "fumbleDC": 16,
+    "attackMode": "missile",
+    "rangeIncrement": 40,
+    "group": "Dart",
+    "category": "Exotic",
+    "size": "medium",
+    "itemLevel": 1,
+    "ammunitionFamily": "Blowgun"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!XuXESMTzpuFozSgY"
+}

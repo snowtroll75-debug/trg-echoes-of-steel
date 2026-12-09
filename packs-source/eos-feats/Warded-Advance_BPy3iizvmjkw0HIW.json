@@ -1,0 +1,49 @@
+{
+  "_id": "BPy3iizvmjkw0HIW",
+  "name": "Warded Advance",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "BAB +8",
+    "active": true,
+    "description": "<p><strong>FLOURISH MOVEMENT WARMAGE</strong></p>\n<p><strong>Prerequisites</strong> BAB +8</p>\n<p><strong>Action</strong> R; <strong>Trigger</strong> you successfully cast a Warding spell that targets yourself.</p>\n<p>After successfully casting the triggering spell, you may immediately move up to half your Speed. This movement does not provoke reactions caused by movement.</p>\n<p><em>Offered on screen: after a Warding spell you cast on yourself succeeds, a move of half your Speed that provokes no reactions.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "Warmage",
+    "sourceArchetype": "",
+    "traits": "Flourish, Movement, Warmage",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosClassFeat": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!BPy3iizvmjkw0HIW"
+}

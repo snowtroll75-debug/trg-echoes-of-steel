@@ -1,0 +1,52 @@
+{
+  "_id": "ebtG4naPcv3D2FyF",
+  "name": "Slingblade",
+  "img": "systems/trg-prime/assets/weapons/sling.png",
+  "type": "weapon",
+  "system": {
+    "quantity": 1,
+    "weight": 2,
+    "price": 6,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "traits": "Concealable, Range 20, Versatile B",
+    "description": "The Sling Blade is a small, sharpened metal wedge or blade fitted to a sling strap, designed to be hurled in tight arcs. Unlike ordinary slings, it strikes with cutting force rather than blunt impact. Favoured by brigands and scouts for its concealable nature and simple construction, it is easy to craft yet dangerous at close range.",
+    "attackBonus": 0,
+    "damage": "1d6",
+    "damageType": "slashing",
+    "baseDamage": 0,
+    "hands": 1,
+    "range": "20 ft",
+    "armourRending": 0,
+    "proficiency": "",
+    "fumbleDC": 20,
+    "attackMode": "missile",
+    "rangeIncrement": 20,
+    "group": "Sling",
+    "category": "Simple",
+    "size": "medium",
+    "itemLevel": 0
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!ebtG4naPcv3D2FyF"
+}

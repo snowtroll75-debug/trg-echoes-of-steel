@@ -1,0 +1,52 @@
+{
+  "_id": "RkDV0w6VKfVvb6di",
+  "name": "Warlord's Resolve",
+  "img": "icons/svg/book.svg",
+  "type": "ability",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Class",
+    "tier": "",
+    "level": 1,
+    "prerequisites": "Warlord 1st level",
+    "active": true,
+    "description": "<p>You have a far greater pool of conviction than other characters which you may use beyond its core uses. You increase both your conviction pool and conviction points by an amount equal to your Charisma.</p>\n<p>Due to your strategic nature of character, you regain a point of conviction each time you enter a strategic situation (usually combat GM discretion).</p>\n<p><em>In Foundry:</em> applied by the module: your conviction pool and points are raised by your Charisma, kept in step as it changes. You regain 1 conviction (never above your pool) when an encounter you are in begins; for any other strategic situation the GM presses Use here.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "Warlord",
+    "traits": "",
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "classAbility": {
+        "class": "Warlord",
+        "level": 1
+      },
+      "convictionPool": 0,
+      "eosWarlordsResolve": true,
+      "eosAutomation": "warlordsResolve"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!RkDV0w6VKfVvb6di"
+}

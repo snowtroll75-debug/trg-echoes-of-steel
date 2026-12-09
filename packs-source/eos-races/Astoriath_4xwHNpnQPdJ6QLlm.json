@@ -1,0 +1,177 @@
+{
+  "_id": "4xwHNpnQPdJ6QLlm",
+  "name": "Astoriath",
+  "img": "icons/svg/mystery-man.svg",
+  "type": "race",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Race",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "",
+    "active": true,
+    "description": "<p><em>In the legendary lands of Traris, the Astoriath stand as paragons of nobility, their heritage spun from the radiance of the heavens themselves. Born of celestial blood, they rise above their mortal kin, tall and resplendent, bearing an aura that speaks of destiny fulfilled. Theirs is a lineage etched in divine fire, tempered by centuries of wisdom and the grace to command both loyalty and awe. Their voices carry the weight of ancient authority, able to quell dissent or rouse nations with equal ease. Within their gleaming citadels---fortresses of knowledge and sorcery that shine as beacons across the realm---the past and future converge in harmony. To behold an Astoriath is to glimpse the echo of the stars, rulers by birthright and rivals feared in equal measure, ever entwined in the shifting dance of power and politics.</em></p>\n<p>The Astoriath, exalted as celestial scions, govern the grandest realms with an authority that feels as though it were ordained by the stars themselves. Known as High Men, they are not merely rulers by conquest but by divine inheritance, believed to descend directly from celestial beings. Their presence throughout history has ushered in eras of enlightenment and prosperity, with their reigns often remembered as golden ages. Societies under their guidance are built upon the pillars of wisdom and justice, shaping both the political order and the magical currents of the world. The Astoriath wield a rare fusion of ancient sorcery and refined craft, a testament to their intellect and cultural ascendance. Frequently they serve as arbiters among other peoples, their judgments carrying the weight of both reverence and fear, as though the heavens themselves spoke through them. Their storied past is rich with legends of ancestors who once walked beside the gods, and such tales continue to bind their fate to celestial omens and prophecies that echo through the ages.</p>\n<p><strong>PHYSICAL DESCRIPTION</strong></p>\n<p>The Astoriath are a race of striking presence, their very bearing suffused with an aura of majesty that commands reverence. Standing most often above six feet in height, they possess physiques both strong and graceful, weighing between 180 and 240 pounds. Their skin carries a subtle radiance, ranging from pale ivory to warm olive tones, as though touched by inner starlight. Flowing locks of hair crown them in shades from burnished gold to deepest black, a living emblem of their noble lineage. Their eyes, glimmering with the spark of celestial magic, span an enchanting spectrum of hues---from emerald and sapphire to amethyst and violet---each gaze a reminder of their divine heritage. Blessed with lifespans reaching two and a half centuries, the Astoriath embody endurance as much as elegance, their longevity granting them the power to shape dynasties, guide empires, and weave their influence through the unfolding of ages.</p>\n<p><strong>Numari Heritage:</strong> At the heart of Astoriath civilization, the Numari embody refinement and order. They dwell in vast, gleaming cities where art, scholarship, and magic converge into masterpieces of culture and progress. Their society rests upon a structured hierarchy that prizes lineage, intellect, and eloquence, with great ceremonies and festivals aligned to the movements of the heavens they revere. Numari architecture dominates the horizon with its sweeping towers, graceful arches, and celestial motifs, each design a testament to their divine inheritance and cultivated taste.</p>\n<p><strong>Akindri Heritage:</strong> In striking contrast, the Akindri flourish in the rugged northern reaches, their culture forged by wind, stone, and storm. Strength and endurance form the foundation of their values, with heroism celebrated through story and song. Their society favours communal bonds over rigid hierarchy, and leadership is earned by deeds---whether feats of arms, resilience, or service to kin. Their festivals are bold and boisterous, brimming with contests of skill, wrestling bouts, and recitations of ancestral sagas that honour their storied troll-blooded origins.</p>\n<p><strong>Bodach Heritage:</strong> The Bodach make their lives among the endless deserts, shaped by sun, sand, and survival. Resourceful and resilient, they endure where others would falter, guided by traditions honed across generations. Their leadership is fluid, shifting to those most capable of steering the tribe through hardship, be it drought, storm, or shifting dunes. Their gatherings bloom like rare oases---vivid celebrations of music, rhythm, and dance, imbued with the mystic echoes of the desert itself, a reminder that beauty may be found even in the harshest of realms.</p>\n<p><strong>Undgar Heritage:</strong> Born of Numari grace and Akindri vigour, the Undgar embody the strength of both bloodlines. They walk comfortably between courts and frontiers, as skilled in diplomacy as in battle. Versatile and pragmatic, they serve as bridges between traditions, blending ceremony with camaraderie, grandeur with grit. Their festivals mirror this duality---equal parts stately rituals drawn from Numari tradition and the spirited contests of the Akindri---each celebration a living symbol of their balanced heritage.</p>\n<p>Within Astoriath society, these heritages coexist in dynamic harmony, their contrasts shaping resilience and their union fostering unity. The Numari bring wisdom, the Akindri strength, the Bodach resilience, and the Undgar adaptability. Together they weave a culture that embodies both celestial grace and earthly determination, a shining model of civilization whose influence endures across ages.</p>\n<p><strong>RACIAL MECHANICS</strong></p>\n<p><strong>Ability Modifiers</strong> Str +1, Con +1, Cha +1</p>\n<p><strong>Death State:</strong> +1; <strong>Size:</strong> Medium; <strong>Speed:</strong> 25 feet <strong>Power Points:</strong> +1</p>\n<p><strong>LANGUAGES</strong></p>\n<p><strong>Core Languages:</strong> High Tongue</p>\n<p><strong>Additional Languages:</strong> Choose from any other language that is not rare.</p>\n<p><strong>SPECIALIST SKILLS</strong></p>\n<p>You gain the Leadership specialist skill.</p>\n<p><strong>OTHER ABILITIES</strong></p>\n<p><strong>Unshaken Resolve:</strong> The Astoriath carry themselves with a certainty that borders on divine. Whenever you roll a saving throw against a fear or mental effect, treat any partial failure as a success instead.</p>\n<p><em>Granted when the race is added: Death State +1, +1 Power Point per level, the Leadership specialist skill and Unshaken Resolve as an ability item.</em></p>",
+    "abilityModifiers": "Str +1, Con +1, Cha +1",
+    "maximumSize": "",
+    "languages": "Core: High Tongue. Additional: common, uncommon.",
+    "coreLanguages": "High Tongue",
+    "additionalLanguages": "common, uncommon",
+    "languageChoices": "",
+    "grantedFeats": "",
+    "racialAbilities": "Unshaken Resolve",
+    "grantedWeapons": "",
+    "grantedSpells": "",
+    "specialistSkills": "Leadership"
+  },
+  "effects": [
+    {
+      "_id": "626bKBzMjbQSNGoa",
+      "name": "Astoriath: ability modifiers",
+      "img": "icons/svg/upgrade.svg",
+      "transfer": true,
+      "disabled": false,
+      "changes": [
+        {
+          "key": "system.attributes.strength.racial",
+          "mode": 2,
+          "value": "1",
+          "priority": 20
+        },
+        {
+          "key": "system.attributes.constitution.racial",
+          "mode": 2,
+          "value": "1",
+          "priority": 20
+        },
+        {
+          "key": "system.attributes.charisma.racial",
+          "mode": 2,
+          "value": "1",
+          "priority": 20
+        }
+      ],
+      "flags": {
+        "trg-prime": {
+          "featPassive": true
+        }
+      },
+      "type": "base",
+      "system": {},
+      "origin": null,
+      "duration": {},
+      "statuses": [],
+      "description": "Str +1, Con +1, Cha +1",
+      "tint": "#ffffff",
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "trg-prime",
+        "systemVersion": "3.721.2",
+        "createdTime": 1789000000000,
+        "modifiedTime": 1789000000000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!items.effects!4xwHNpnQPdJ6QLlm.626bKBzMjbQSNGoa"
+    },
+    {
+      "_id": "uongAnJsy55kNPLr",
+      "name": "Astoriath: size and speed",
+      "img": "icons/svg/upgrade.svg",
+      "transfer": true,
+      "disabled": false,
+      "changes": [
+        {
+          "key": "system.identity.size",
+          "mode": 5,
+          "value": "medium",
+          "priority": 10
+        },
+        {
+          "key": "system.combat.movement.land",
+          "mode": 5,
+          "value": "25",
+          "priority": 10
+        }
+      ],
+      "flags": {
+        "trg-prime": {
+          "featPassive": true
+        }
+      },
+      "type": "base",
+      "system": {},
+      "origin": null,
+      "duration": {},
+      "statuses": [],
+      "description": "Medium size and a base land speed of 25 feet.",
+      "tint": "#ffffff",
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "trg-prime",
+        "systemVersion": "3.721.2",
+        "createdTime": 1789000000000,
+        "modifiedTime": 1789000000000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!items.effects!4xwHNpnQPdJ6QLlm.uongAnJsy55kNPLr"
+    },
+    {
+      "_id": "d5QNeGZJVoaIAmBx",
+      "name": "Astoriath: Death State +1",
+      "img": "icons/svg/upgrade.svg",
+      "transfer": true,
+      "disabled": false,
+      "changes": [
+        {
+          "key": "system.combat.deathState",
+          "mode": 2,
+          "value": "1",
+          "priority": 20
+        }
+      ],
+      "flags": {
+        "trg-prime": {
+          "featPassive": true
+        }
+      },
+      "type": "base",
+      "system": {},
+      "origin": null,
+      "duration": {},
+      "statuses": [],
+      "description": "Death State +1.",
+      "tint": "#ffffff",
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "trg-prime",
+        "systemVersion": "3.721.2",
+        "createdTime": 1789000000000,
+        "modifiedTime": 1789000000000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!items.effects!4xwHNpnQPdJ6QLlm.d5QNeGZJVoaIAmBx"
+    }
+  ],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!4xwHNpnQPdJ6QLlm"
+}

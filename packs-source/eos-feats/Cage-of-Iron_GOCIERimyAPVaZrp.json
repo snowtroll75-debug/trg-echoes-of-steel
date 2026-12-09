@@ -1,0 +1,49 @@
+{
+  "_id": "GOCIERimyAPVaZrp",
+  "name": "Cage of Iron",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "BAB +2",
+    "active": true,
+    "description": "<p><strong>FIGHTER WARLORD</strong></p>\n<p><strong>Prerequisites</strong> BAB +2</p>\n<p>You turn your armour into a battlefield anchor, punishing those who underestimate your presence. Enemies that fumble a melee attack against you become Off-Target until the end of their next turn.</p>\n<p><em>Applied automatically: an enemy that fumbles a melee attack against you is Off-Target until the end of its next turn.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "Warlord",
+    "sourceArchetype": "",
+    "traits": "Fighter, Warlord",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosClassFeat": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!GOCIERimyAPVaZrp"
+}

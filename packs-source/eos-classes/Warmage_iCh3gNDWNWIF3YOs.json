@@ -1,0 +1,316 @@
+{
+  "_id": "iCh3gNDWNWIF3YOs",
+  "name": "Warmage",
+  "img": "icons/svg/book.svg",
+  "type": "class",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "",
+    "tier": "Adept/Martial",
+    "level": 0,
+    "prerequisites": "",
+    "active": true,
+    "description": "<p><strong>CLASS TYPE</strong></p>\n<p>Adept/Martial</p>\n<p><strong>DESCRIPTION</strong></p>\n<p>You were not taught magic through dusty tomes, carefully copied formulae, or years spent debating arcane theory. Magic came to you instinctively—a force that answered anger, danger, determination, and the brutal clarity of battle. Where a Wizard studies how fire is created, you point at the enemy and make them burn.</p>\n<p>Warmages are warriors first and spellcasters second. You train with sword, axe, bow, armour, and shield, learning to survive in the heart of battle before turning your natural arcane talent into another weapon in your arsenal. Your magic is direct and practical: strengthen your body, destroy your enemies, or protect yourself long enough to destroy them.</p>\n<p>You have little interest in the subtler applications of arcane magic. Illusions, divinations, enchantments, teleportation, and manipulation of the soul are concerns for other spellcasters. Your talents manifest through Alteration, Invocation, and Warding—the three schools most suited to surviving and winning a battle.</p>\n<p>An Invocation spell is artillery. An Alteration spell turns you into a better weapon. A Warding spell keeps you standing while everyone else tries to kill you.</p>\n<p>You may want to play a Warmage if you enjoy frontline combat, destructive magic, magical enhancement, and having the option to answer a tactical problem with either steel or raw arcane force.</p>\n<p>A Warmage is not a Wizard who happens to carry a sword. A Warmage is a warrior who happens to be able to throw a fireball.</p>\n<p><strong>KEY ABILITY SCORES</strong></p>\n<p>Charisma (min +2), Strength, Dexterity</p>\n<p><strong>PROFICIENCIES</strong></p>\n<p>You are proficient in the use of all light and medium armour and shields (except tower shields). You are proficient with all simple and martial weapons.</p>\n<p><strong>CLASS SKILLS</strong></p>\n<p>Arcana, Athletics, Climbing, Crafting, Intimidate, Meditation, Mental Focus, Perception, Sense Motive, Survival</p>\n<p><strong>SKILL POINTS</strong></p>\n<p>4 + Int per level</p>\n<p><strong>HIT POINTS</strong></p>\n<p>10 + Con per level</p>\n<p><strong>BONUS FEATS</strong></p>\n<p>At 1st level you gain one bonus class feat. You must meet its prerequisites or match the appropriate class traits (Warmage or Martial). You gain an additional bonus class feat at 3rd level and every 3 levels thereafter.</p>\n<p><strong>MAGICAL TRADITION</strong></p>\n<p>You are an arcane, instinctive spell caster and draw your spells from the Arcane tradition.</p>\n<p>Unlike other arcane casters, your magical talent is extremely narrow. You may only select Warmage spells belonging to one of the following schools:</p>\n<p><em>Alteration, Invocation, Warding</em></p>\n<p>At 1st level you may select any two PP 2 Arcane spells belonging to these schools and add them to your spell repertoire. At 3rd level and then every two levels thereafter (5th, 7th etc) you may select one additional Arcane spell from Alteration, Invocation, or Warding and add it to your repertoire.</p>\n<p>You may cast these spells as long as you meet the casting requirements and do not need to memorise your spells.</p>\n<p>At 5th level and then every two levels thereafter, you may swap any one spell from your repertoire for a new spell.</p>\n<p>Spells gained independently from racial abilities, innate spells, another spellcasting class, magic items, or similar sources are unaffected.</p>\n<p><strong>MAGICAL ABILITY SCORE</strong></p>\n<p>Your charisma is your magical ability score. You add your Cha to your Spellcraft bonus and as a static bonus to your PP.</p>\n<p><strong>SPECIALIST SPELLS</strong></p>\n<p>At 1st level you may select any one PP 1 Warmage Specialist Spell. You may learn additional Warmage Specialist Spells by purchasing the Specialist Spell feat.</p>\n<p>Warmage Specialist Spells are detailed in Chapter 9 – Grimoire.</p>\n<p><em>In Foundry:</em> the repertoire's picks and swaps offer only spells of the Alteration, Invocation and Warding schools (the core's school limit, 3.721.10).</p>",
+    "classType": "Adept/Martial",
+    "keyAbilityScores": "Charisma (min +2), Strength, Dexterity",
+    "classSkills": "Arcana, Athletics, Climbing, Crafting, Intimidate, Meditation, Mental Focus, Perception, Sense Motive, Survival",
+    "grantedFeats": "",
+    "classAbilities": "1: Arcane Resolve, 1: Arcane Armament, 1: Battle Casting, 1: Arcane Impact, 1: Arcane Momentum, 1: Specialist Spells",
+    "proficiencies": "You are proficient in the use of all light and medium armour and shields (except tower shields). You are proficient with all simple and martial weapons.",
+    "hitPoints": 10,
+    "skillPoints": 4,
+    "magicalTradition": "arcane",
+    "magicalAbility": "charisma",
+    "casterStyle": "instinctive",
+    "repertoireCategory": "",
+    "memorisationStyle": "",
+    "cantripsPerDay": 0,
+    "spellBookFirstPicks": 0,
+    "grantedGear": "",
+    "grantedSpells": "",
+    "progression": [
+      {
+        "level": 1,
+        "bab": 1,
+        "bdb": 1,
+        "fortitude": 6,
+        "reflex": 3,
+        "will": 0,
+        "bonusFeats": 1,
+        "casterLevel": 1,
+        "pp": 2,
+        "bsb": 0
+      },
+      {
+        "level": 2,
+        "bab": 2,
+        "bdb": 2,
+        "fortitude": 7,
+        "reflex": 4,
+        "will": 1,
+        "bonusFeats": 1,
+        "casterLevel": 1,
+        "pp": 4,
+        "bsb": 1
+      },
+      {
+        "level": 3,
+        "bab": 3,
+        "bdb": 3,
+        "fortitude": 8,
+        "reflex": 5,
+        "will": 2,
+        "bonusFeats": 2,
+        "casterLevel": 2,
+        "pp": 6,
+        "bsb": 2
+      },
+      {
+        "level": 4,
+        "bab": 4,
+        "bdb": 4,
+        "fortitude": 9,
+        "reflex": 6,
+        "will": 3,
+        "bonusFeats": 2,
+        "casterLevel": 3,
+        "pp": 8,
+        "bsb": 3
+      },
+      {
+        "level": 5,
+        "bab": 5,
+        "bdb": 5,
+        "fortitude": 10,
+        "reflex": 7,
+        "will": 4,
+        "bonusFeats": 2,
+        "casterLevel": 3,
+        "pp": 10,
+        "bsb": 3
+      },
+      {
+        "level": 6,
+        "bab": 6,
+        "bdb": 6,
+        "fortitude": 11,
+        "reflex": 8,
+        "will": 5,
+        "bonusFeats": 3,
+        "casterLevel": 4,
+        "pp": 12,
+        "bsb": 4
+      },
+      {
+        "level": 7,
+        "bab": 7,
+        "bdb": 7,
+        "fortitude": 12,
+        "reflex": 9,
+        "will": 6,
+        "bonusFeats": 3,
+        "casterLevel": 5,
+        "pp": 14,
+        "bsb": 5
+      },
+      {
+        "level": 8,
+        "bab": 8,
+        "bdb": 8,
+        "fortitude": 13,
+        "reflex": 10,
+        "will": 7,
+        "bonusFeats": 3,
+        "casterLevel": 6,
+        "pp": 16,
+        "bsb": 6
+      },
+      {
+        "level": 9,
+        "bab": 9,
+        "bdb": 9,
+        "fortitude": 14,
+        "reflex": 11,
+        "will": 8,
+        "bonusFeats": 4,
+        "casterLevel": 6,
+        "pp": 18,
+        "bsb": 6
+      },
+      {
+        "level": 10,
+        "bab": 10,
+        "bdb": 10,
+        "fortitude": 15,
+        "reflex": 12,
+        "will": 9,
+        "bonusFeats": 4,
+        "casterLevel": 7,
+        "pp": 20,
+        "bsb": 7
+      },
+      {
+        "level": 11,
+        "bab": 11,
+        "bdb": 11,
+        "fortitude": 16,
+        "reflex": 13,
+        "will": 10,
+        "bonusFeats": 4,
+        "casterLevel": 8,
+        "pp": 22,
+        "bsb": 8
+      },
+      {
+        "level": 12,
+        "bab": 12,
+        "bdb": 12,
+        "fortitude": 17,
+        "reflex": 14,
+        "will": 11,
+        "bonusFeats": 5,
+        "casterLevel": 9,
+        "pp": 24,
+        "bsb": 9
+      },
+      {
+        "level": 13,
+        "bab": 13,
+        "bdb": 13,
+        "fortitude": 18,
+        "reflex": 15,
+        "will": 12,
+        "bonusFeats": 5,
+        "casterLevel": 9,
+        "pp": 26,
+        "bsb": 9
+      },
+      {
+        "level": 14,
+        "bab": 14,
+        "bdb": 14,
+        "fortitude": 19,
+        "reflex": 16,
+        "will": 13,
+        "bonusFeats": 5,
+        "casterLevel": 10,
+        "pp": 28,
+        "bsb": 10
+      },
+      {
+        "level": 15,
+        "bab": 15,
+        "bdb": 15,
+        "fortitude": 20,
+        "reflex": 17,
+        "will": 14,
+        "bonusFeats": 6,
+        "casterLevel": 11,
+        "pp": 30,
+        "bsb": 11
+      },
+      {
+        "level": 16,
+        "bab": 16,
+        "bdb": 16,
+        "fortitude": 21,
+        "reflex": 18,
+        "will": 15,
+        "bonusFeats": 6,
+        "casterLevel": 12,
+        "pp": 32,
+        "bsb": 12
+      },
+      {
+        "level": 17,
+        "bab": 17,
+        "bdb": 17,
+        "fortitude": 22,
+        "reflex": 19,
+        "will": 16,
+        "bonusFeats": 6,
+        "casterLevel": 12,
+        "pp": 34,
+        "bsb": 12
+      },
+      {
+        "level": 18,
+        "bab": 18,
+        "bdb": 18,
+        "fortitude": 23,
+        "reflex": 20,
+        "will": 17,
+        "bonusFeats": 7,
+        "casterLevel": 13,
+        "pp": 36,
+        "bsb": 13
+      },
+      {
+        "level": 19,
+        "bab": 19,
+        "bdb": 19,
+        "fortitude": 24,
+        "reflex": 21,
+        "will": 18,
+        "bonusFeats": 7,
+        "casterLevel": 14,
+        "pp": 38,
+        "bsb": 14
+      },
+      {
+        "level": 20,
+        "bab": 20,
+        "bdb": 20,
+        "fortitude": 25,
+        "reflex": 22,
+        "will": 19,
+        "bonusFeats": 7,
+        "casterLevel": 15,
+        "pp": 40,
+        "bsb": 15
+      }
+    ],
+    "cantripsKnown": 0,
+    "wealth": "1"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "abilityLevels": {
+        "Arcane Resolve": 1,
+        "Arcane Armament": 1,
+        "Battle Casting": 1,
+        "Arcane Impact": 1,
+        "Arcane Momentum": 1,
+        "Specialist Spells": 1
+      },
+      "bonusFeatsNote": "At 1st level you gain one bonus class feat. You must meet its prerequisites or match the appropriate class traits (Warmage or Martial). You gain an additional bonus class feat at 3rd level and every 3 levels thereafter.",
+      "minimumAbilities": {
+        "charisma": 2
+      },
+      "repertoire": {
+        "traitsAny": [
+          "Alteration",
+          "Invocation",
+          "Warding"
+        ]
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!iCh3gNDWNWIF3YOs"
+}

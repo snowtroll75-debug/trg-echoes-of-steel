@@ -1,0 +1,43 @@
+{
+  "_id": "SW1MHCEpHmkpSsAQ",
+  "name": "Mobile Strike",
+  "img": "icons/svg/aura.svg",
+  "type": "ability",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Racial",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "",
+    "active": true,
+    "description": "<p><strong>Mobile Strike</strong> (Attack, Movement)</p>\n<p>Action 2 AP</p>\n<p>Your constant movement throws your target off balance. You take a movement action immediately followed by a melee strike. This movement does not provoke reactions, and your target is considered to be flanked.</p>\n<p><em>Use: 2 AP. Target the creature, press Use, move your token (the move provokes nothing), then confirm: a melee Strike against it, treated as flanked.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "traits": "Attack, Movement"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosGranted": "Carnivaleur"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!SW1MHCEpHmkpSsAQ"
+}

@@ -1,0 +1,130 @@
+{
+  "_id": "2X4EEoVZAuRk7mOl",
+  "name": "Longarm Disciple",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Archetype",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "BAB +2, Str +2 or Dex +2",
+    "active": true,
+    "description": "<p><strong>FIGHTER</strong></p>\n<p><em>You are trained in the art of controlling the battlefield with reach, turning space itself into a weapon. Whether with glaive, chain, whip, or spear, your technique makes closing the distance a dangerous mistake.</em></p>\n<p><strong>Prerequisites</strong> BAB +2, Str or Dex 2+</p>\n<p>While wielding a weapon with the Reach trait, you gain the following benefits:</p>\n<p>-   You gain a +1-class bonus to attacks of opportunity made with Reach weapons.</p>\n<p>-   You may make Reactions using Reach weapons against enemies who enter your reach, even if the triggering action would not normally provoke.</p>\n<p>-   If an enemy within your reach provokes with a Stride action, you may use your Reaction to make a Shove or Trip attempt instead of a normal attack.</p>\n<p>-   Finally, when making a Flow Strike (if you have it), the penalty for the follow-up attack is reduced by 1 if the weapon has the Reach trait.</p>\n<p><strong>Progression Requirements</strong> BAB +10</p>\n<p><em>Prerequisites read as \"BAB +2, Str +2 or Dex +2\". Strength or Dexterity, checked by the module.</em></p>\n<p><em>Offered on screen: with a Reach weapon ready: an attack of opportunity when an enemy enters your reach, whether or not its move provokes; when an enemy's Stride provokes, \"Shove instead\" and \"Trip instead\" beside the Strike (TRG Prime 3.721.20).</em></p>\n<p><em>Offered on screen: two tick boxes on a melee attack: +1 class on an attack of opportunity with a Reach weapon; Flow Strike's follow-up penalty 1 less with one.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Fighter",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": "",
+    "progressionRequirements": "BAB +10"
+  },
+  "effects": [
+    {
+      "_id": "HYTGmZkt1TpibYQ0",
+      "name": "Longarm Disciple: reach",
+      "img": "icons/svg/upgrade.svg",
+      "transfer": true,
+      "disabled": false,
+      "changes": [],
+      "flags": {
+        "trg-prime": {
+          "featPassive": true,
+          "opportunityOnEnteringReach": {
+            "label": "Longarm Disciple",
+            "weaponTrait": "reach"
+          },
+          "opportunityAnswers": {
+            "actions": [
+              "shoveAttack",
+              "tripAttack"
+            ],
+            "strideOnly": true,
+            "weaponTrait": "reach",
+            "label": "Longarm Disciple"
+          }
+        }
+      },
+      "type": "base",
+      "system": {},
+      "origin": null,
+      "duration": {},
+      "statuses": [],
+      "description": "Reactions with Reach weapons against enemies entering your reach; a Shove or Trip in answer to a provoking Stride.",
+      "tint": "#ffffff",
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "trg-prime",
+        "systemVersion": "3.721.2",
+        "createdTime": 1789000000000,
+        "modifiedTime": 1789000000000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!items.effects!2X4EEoVZAuRk7mOl.HYTGmZkt1TpibYQ0"
+    }
+  ],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosArchetype": true,
+      "conditionals": [
+        {
+          "kind": "modifier",
+          "label": "Longarm Disciple",
+          "scope": "An attack of opportunity (with a Reach weapon)",
+          "auto": false,
+          "when": {
+            "checkTypes": [
+              "attack"
+            ],
+            "attackModes": [
+              "melee"
+            ],
+            "reaction": true
+          },
+          "value": 1,
+          "type": "class"
+        },
+        {
+          "kind": "modifier",
+          "label": "Longarm Disciple",
+          "scope": "Flow Strike's follow-up with a Reach weapon: its penalty 1 less",
+          "auto": false,
+          "when": {
+            "checkTypes": [
+              "attack"
+            ],
+            "attackModes": [
+              "melee"
+            ]
+          },
+          "value": 1,
+          "type": "untyped"
+        }
+      ]
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!2X4EEoVZAuRk7mOl"
+}

@@ -1,0 +1,99 @@
+{
+  "_id": "ICHsPuepGgwC08JE",
+  "name": "Luminous Aegis",
+  "img": "systems/trg-prime/assets/armour/plate.png",
+  "type": "armour",
+  "system": {
+    "quantity": 1,
+    "price": 325000,
+    "equipped": false,
+    "invested": false,
+    "traits": "Metal, Rigid, Master, Lightweight, Potency II, Light (constant), Spell Turning (Special), Sunburst (special)",
+    "description": "<p><strong>Invested, Invocation, Warding</strong></p>\n<p>Usage worn armour; Weight 23 lbs</p>\n<p><em>This radiant armour shines with a brilliant light, capable of blinding foes and reflecting spells back at casters.</em></p>\n<p>This breastplate (platemail) armour has the following statistics:</p>\n<p>ACP -3; MAX DEX 6; DR 6; DB +2; HP 92; Traits Metal, Rigid, Master, Lightweight, Potency II, Light (constant), Spell Turning (Special), Sunburst (special).</p>\n<p>Activate Reaction; Trigger The wearer is the target of an unwelcome spell; Frequency 1/minute.</p>\n<p>The armour grants the wearer the effects of a Spell Turning spell.</p>\n<p>Activate Cast a Spell (2 AP); Frequency 1/day.</p>\n<p>The armour grants the wearer ability to cast Sunburst as an innate spell.</p>\n<p>Worn: Light is constant and Sunburst is among your innate spells (2 AP, 1/day). The armour wards you as a Spell Turning spell of PP 14 (the spell's own cost): when a spell targets you, you are asked whether to spend your reaction on the counteract check. Once you have, the ward rests for 1 minute.</p>",
+    "proficiency": "",
+    "itemLevel": 19,
+    "superiorTraits": "",
+    "runes": "Potency II, Spell Effect (Light, Constant), Spell Effect (Sunburst, 1/day)",
+    "weight": 23,
+    "hp": {
+      "value": 92,
+      "max": 92
+    },
+    "hardness": 0,
+    "dr": 6,
+    "penalty": -3,
+    "maxDexBonus": 6,
+    "speedPenalty": 0,
+    "category": "Heavy",
+    "material": "metal",
+    "isHelmet": false,
+    "quality": "master",
+    "coversTorso": true,
+    "coversArms": false,
+    "coversLegs": false
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "specificItem": {
+        "runes": [
+          {
+            "key": "potency",
+            "label": "Potency",
+            "tier": 2,
+            "printed": "Potency II"
+          },
+          {
+            "key": "spellEffect",
+            "label": "Spell Effect",
+            "tier": 1,
+            "printed": "Spell Effect (Light, Constant)"
+          },
+          {
+            "key": "spellEffect",
+            "label": "Spell Effect",
+            "tier": 1,
+            "printed": "Spell Effect (Sunburst, 1/day)"
+          }
+        ],
+        "runeText": "Potency II, Spell Effect (Light, Constant), Spell Effect (Sunburst, 1/day)",
+        "traits": [
+          "Metal",
+          "Rigid",
+          "Master",
+          "Lightweight",
+          "Potency II",
+          "Light (constant)",
+          "Spell Turning (Special)",
+          "Sunburst (special)"
+        ],
+        "quality": "master",
+        "material": "metal",
+        "printedItemBonus": 2,
+        "activationAP": 2
+      }
+    },
+    "trg-echoes-of-steel": {
+      "b11b": {
+        "kind": "luminousAegis"
+      },
+      "magicTraits": "Invested, Invocation, Warding"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.32",
+    "createdTime": 1796688000000,
+    "modifiedTime": 1796688000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!ICHsPuepGgwC08JE"
+}

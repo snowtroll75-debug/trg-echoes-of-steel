@@ -1,0 +1,64 @@
+{
+  "_id": "qwhxYXVew2FzQMh2",
+  "name": "Punitive Precision",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Racial",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Level 10",
+    "active": true,
+    "description": "<p><strong>DRAZHKARIN</strong></p>\n<p><em>You were taught to exploit weakness without hesitation. A stumble, a fear, a misstep—all punished.</em></p>\n<p><strong>Prerequisites</strong> Level 10</p>\n<p>When attacking a creature suffering from any condition (fear, prone, restrained, etc.), you gain +1 bonus to base damage.</p>\n<p><em>Offered as a tick box on your damage rolls: +1 base damage when the target is suffering a condition.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "Drazhkarin",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosRacialFeat": true,
+      "conditionals": [
+        {
+          "kind": "modifier",
+          "label": "Punitive Precision",
+          "scope": "The target is suffering a condition (fear, prone, restrained …)",
+          "auto": false,
+          "when": {
+            "checkTypes": [
+              "damage"
+            ]
+          },
+          "value": 1,
+          "type": "untyped"
+        }
+      ]
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!qwhxYXVew2FzQMh2"
+}

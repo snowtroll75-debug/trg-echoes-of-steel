@@ -1,0 +1,51 @@
+{
+  "_id": "MzUkVXNuzyRNOHvS",
+  "name": "Gunslinger",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Archetype",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Level 2, Dex +2, Firearm Training, Mental Focus 2 ranks",
+    "active": true,
+    "description": "<p><strong>MARTIAL</strong></p>\n<p><em>To most, alchemical firearms are strange and temperamental machines — all hissing vapours, glass cartridges, and carefully measured pressure. To a Gunslinger, they are poetry in motion: a symphony of steel, precision, and nerve. Every pull of the trigger is an act of intent; each shot a balance of craft and instinct. Whether duelling in the rain, striding through the smoke of battle, or cycling a cylinder with clockwork grace, a true Gunslinger doesn't simply fire — they orchestrate. Each echo that follows their shot is not just sound, but statement: a declaration of mastery over metal, motion, and fear itself.</em></p>\n<p><strong>Prerequisites</strong> Level 2, Dex 2+, Firearm Training, Mental Focus 2 ranks</p>\n<p>You have mastered the thunderous craft of alchemical ordnance, welding grit, precision and bravado into every smoking discharge. Each shot is measured, brutal, and deliberate — the work of steady hands and an unflinching heart.</p>\n<p>All Firearm weapons are treated as having the Agile and Finesse weapon traits for the purpose of class features, feats and effects. Furthermore, you gain the Quick Draw feat (only useable with Firearm weapons). Finally, you gain the trick shot ability.</p>\n<p><strong>Progression Requirements</strong> Level 10</p>\n<p><em>Agile and Finesse: for qualifying for class features, feats and effects only (Graham, 7 December 2026). Your firearms do not gain the traits' own benefits.</em></p>\n<p><em>Applied automatically: Quick Draw is granted. By hand: it is for firearms only.</em></p>\n<p><em>Offered on screen: Trick Shot, on its own entry.</em></p>\n<p><strong>Trick Shot</strong> (Flourish, Focus)</p>\n<p>When you make a firearm attack, you may apply one of the following effects to the attack (choose before rolling damage):</p>\n<p><strong>Pin Shot</strong> The target must succeed a Reflex save or become Slowed 1 until the end of their next turn.</p>\n<p><strong>Ricochet</strong> You may make a second attack roll at –4 against another creature within 10 feet of the original target. This second attack deals half damage if it hits.</p>\n<p><strong>Disarming Crack</strong> If the target is wielding a weapon, they must succeed a Fortitude save or become Flat-Footed until the end of their next turn due to the disorienting blast.</p>\n<p>All saving throws are made against your Attack DC.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Martial",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "Trick Shot",
+    "grantedFeats": "Quick Draw",
+    "progressionRequirements": "Level 10"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosArchetype": true,
+      "eosBlock10b": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!MzUkVXNuzyRNOHvS"
+}

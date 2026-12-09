@@ -1,0 +1,50 @@
+{
+  "_id": "wmERVYp8FEPYSsxL",
+  "name": "Arcane Impact",
+  "img": "icons/svg/book.svg",
+  "type": "ability",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Class",
+    "tier": "",
+    "level": 1,
+    "prerequisites": "Warmage 1st level",
+    "active": true,
+    "description": "<p><strong>FLOURISH FORCE</strong></p>\n<p>Action Free (0 AP); Trigger You successfully inflict HP damage with a weapon Strike.</p>\n<p>You force raw arcane energy through your weapon at the moment of impact. After the attack has successfully inflicted HP damage, you may expend an amount of PP up to your class bonus -1 to inflict additional secondary force damage. For every 1 PP expended, the attack inflicts an additional 1d6 force damage.</p>\n<p>The additional damage is treated as secondary damage and otherwise follows the normal rules for secondary damage.</p>\n<p>Be aware that using Arcane Impact does not count as casting a spell for the purpose of Arcane Momentum.</p>\n<p><em>In Foundry:</em> offered on screen after your weapon Strike inflicts HP damage, once a turn (Flourish): choose up to your class bonus − 1 PP, each 1d6 force damage. The dice join the Strike's own secondary damage and meet the target's defences as a rune's do (ruled 4 December 2026).</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "Warmage",
+    "traits": "Flourish, Force",
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "classAbility": {
+        "class": "Warmage",
+        "level": 1
+      },
+      "eosAutomation": "arcaneImpact"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!wmERVYp8FEPYSsxL"
+}

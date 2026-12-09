@@ -1,0 +1,64 @@
+{
+  "_id": "bvCxsNGLV9yQ12t4",
+  "name": "Master's Measure",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Racial",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "",
+    "active": true,
+    "description": "<p><strong>DWARF</strong></p>\n<p><em>A misplaced rivet or uneven edge reveals an object's history to an experienced dwarven eye.</em></p>\n<p>You gain a +2 racial bonus to checks made to Appraise or examine manufactured objects, including weapons, armour, tools and mechanisms. When you successfully examine such an object, you may identify one significant structural weakness, evidence of repair or unusual construction technique, if present. This does not automatically reveal magical properties.</p>\n<p><em>Offered as a tick box: +2 racial on checks to appraise or examine manufactured objects.</em></p>\n<p><em>By hand: the weakness, repair or technique you find.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "Dwarf",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosRacialFeat": true,
+      "conditionals": [
+        {
+          "kind": "modifier",
+          "label": "Master's Measure",
+          "scope": "Appraising or examining manufactured objects",
+          "auto": false,
+          "when": {
+            "checkTypes": [
+              "skill"
+            ]
+          },
+          "value": 2,
+          "type": "race"
+        }
+      ]
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!bvCxsNGLV9yQ12t4"
+}

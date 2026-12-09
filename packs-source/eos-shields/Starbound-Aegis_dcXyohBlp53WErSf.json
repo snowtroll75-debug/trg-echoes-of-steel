@@ -1,0 +1,86 @@
+{
+  "_id": "dcXyohBlp53WErSf",
+  "name": "Starbound Aegis",
+  "img": "systems/trg-prime/assets/shields/tower-shield.png",
+  "type": "shield",
+  "system": {
+    "quantity": 1,
+    "weight": 30,
+    "price": 300,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 30,
+      "max": 30
+    },
+    "traits": "",
+    "description": "The Starbound Aegis is a massive shield, adorned with celestial symbols that mark its wielder as a guardian of Numari nobility. Its surface is polished to a gleaming finish, reflecting both light and the proud legacy of its bearer. When raised, it offers not only physical protection but also an imposing presence, symbolizing authority and strength on the battlefield or in court. The shield imposes a -10 penalty to initiative but grants a +2-item bonus to all social checks (diplomacy, intimidate, leadership) made on the battlefield.\n\nThe −10 to initiative applies while the shield is slung as well as held (Graham, 7 December 2026); it is applied while the shield is equipped.",
+    "dr": 2,
+    "hardness": 0,
+    "brokenThreshold": 0,
+    "proficiency": "",
+    "penalty": -6,
+    "defenceBonus": 4,
+    "category": "tower",
+    "metal": true,
+    "itemLevel": 2,
+    "shieldBashDamage": "1d8",
+    "shieldBashFumbleDC": 10,
+    "shieldBashDamageType": "bludgeoning"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "conditionals": [
+        {
+          "kind": "modifier",
+          "label": "Starbound Aegis",
+          "scope": "Initiative",
+          "auto": true,
+          "when": {
+            "checkTypes": [
+              "initiative"
+            ]
+          },
+          "value": -10,
+          "type": "untyped"
+        },
+        {
+          "kind": "modifier",
+          "label": "Starbound Aegis",
+          "scope": "Diplomacy, Intimidate and Leadership during an encounter — tick if you are in one",
+          "auto": false,
+          "when": {
+            "checkTypes": [
+              "skill",
+              "specialist"
+            ],
+            "subjects": [
+              "diplomacy",
+              "intimidate",
+              "leadership"
+            ]
+          },
+          "value": 2,
+          "type": "item"
+        }
+      ]
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.26",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!dcXyohBlp53WErSf"
+}

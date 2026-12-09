@@ -1,0 +1,116 @@
+{
+  "_id": "8byojhquMOE2Y3C6",
+  "name": "Rending Shockwave",
+  "img": "icons/svg/holy-symbol.svg",
+  "type": "spell",
+  "system": {
+    "tradition": "arcane",
+    "category": "save",
+    "level": 0,
+    "ppCost": 7,
+    "castAP": 2,
+    "range": "",
+    "area": "15-foot emanation",
+    "targets": "all other creatures in the area",
+    "duration": "",
+    "defence": "Basic Reflex",
+    "baseDamage": "1d6",
+    "damage": {
+      "formula": "6d6",
+      "type": "force",
+      "persistent": ""
+    },
+    "casterLevelMods": [],
+    "effects": [
+      {
+        "kind": "forcedMove",
+        "target": "targets",
+        "label": "Rending Shockwave",
+        "feet": 5,
+        "direction": "away",
+        "onSave": [
+          "failure"
+        ]
+      },
+      {
+        "kind": "forcedMove",
+        "target": "targets",
+        "label": "Rending Shockwave",
+        "feet": 10,
+        "direction": "away",
+        "onSave": [
+          "fumble"
+        ]
+      },
+      {
+        "kind": "condition",
+        "target": "targets",
+        "condition": "prone",
+        "onSave": [
+          "fumble"
+        ]
+      },
+      {
+        "kind": "note",
+        "text": "This movement does not provoke reactions."
+      }
+    ],
+    "warps": [
+      {
+        "ppCost": 1,
+        "text": "increase the damage by 1d6",
+        "mods": {
+          "damageDice": "1d6"
+        }
+      },
+      {
+        "ppCost": 2,
+        "text": "increase the radius by 5 feet",
+        "mods": {
+          "areaGrowth": 5
+        }
+      }
+    ],
+    "apOptions": [],
+    "prepared": false,
+    "sustained": false,
+    "sustainType": "",
+    "areaTargeting": "all",
+    "specialist": true,
+    "specialistClass": "Warmage",
+    "innate": false,
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "components": {
+      "somatic": true,
+      "verbal": true,
+      "material": false,
+      "focus": false
+    },
+    "traits": "Force, Invocation, Save, Warmage",
+    "description": "<p><strong>RENDING SHOCKWAVE</strong> PP 7</p>\n<p><strong>FORCE INVOCATION SAVE WARMAGE</strong></p>\n<p><strong>Cast</strong> 2 AP (somatic, verbal)</p>\n<p><strong>Area</strong> 15-foot emanation; <strong>Targets</strong> all other creatures in the area</p>\n<p><strong>Saving Throw</strong> Basic Reflex</p>\n<p><strong>Base Damage</strong> 1d6</p>\n<p>A pulse of arcane force erupts from you, inflicting 6d6 force damage to each target. On a failed save, the target is also pushed 5 feet directly away from you. On a fumble, it is pushed 10 feet and knocked prone. This movement does not provoke reactions.</p>\n<p><strong>WARPING OPTIONS</strong></p>\n<p><strong>+1 PP:</strong> increase the damage by 1d6.</p>\n<p><strong>+2 PP:</strong> increase the radius by 5 feet.</p>\n<p><em>In Foundry:</em> the system rolls each target's basic Reflex save against the force damage, and pushes 5 feet away from you on a failure, 10 feet and prone on a fumble. You are not a target.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosSpell": "rendingShockwave"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!8byojhquMOE2Y3C6"
+}

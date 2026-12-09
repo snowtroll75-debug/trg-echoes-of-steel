@@ -1,0 +1,81 @@
+{
+  "_id": "XOmx4LGfTXjSiTqz",
+  "name": "Master of the Unexpected",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Racial",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Level 15, Makeshift Genius, Experimental Recovery",
+    "active": true,
+    "description": "<p><strong>GNOME</strong></p>\n<p><em>After a lifetime of experiments, even unfamiliar mechanisms reveal their possibilities to you.</em></p>\n<p><strong>Prerequisites</strong> Level 15, Makeshift Genius, Experimental Recovery</p>\n<p>Whenever you achieve a critical success on a Crafting check to Repair or construct a mundane mechanical device, choose one benefit for that project: reduce the remaining work time by 25%; reduce the mundane material cost of the remaining work by 10%; or grant the completed or repaired object temporary HP equal to half your level (round down). These temporary HP last until depleted or until the next substantial repair. You may select only one benefit per project. This feat does not improve magical item creation or permanently change an item's statistics.</p>\n<p><em>By hand: on a critical success to Repair or build a mundane mechanical device, choose one benefit for that project.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "Gnome",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [
+    {
+      "_id": "tMaCYCis9Ix0dYBw",
+      "name": "Master of the Unexpected: projects",
+      "img": "icons/svg/book.svg",
+      "transfer": true,
+      "disabled": false,
+      "changes": [],
+      "flags": {
+        "trg-prime": {
+          "featNote": true
+        }
+      },
+      "type": "base",
+      "system": {},
+      "origin": null,
+      "duration": {},
+      "statuses": [],
+      "description": "On a critical Crafting success to Repair or build a mundane mechanical device: 25% less time, 10% less material cost, or temporary HP (half your level) for the object.",
+      "tint": "#ffffff",
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "trg-prime",
+        "systemVersion": "3.721.2",
+        "createdTime": 1789000000000,
+        "modifiedTime": 1789000000000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!items.effects!XOmx4LGfTXjSiTqz.tMaCYCis9Ix0dYBw"
+    }
+  ],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosRacialFeat": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!XOmx4LGfTXjSiTqz"
+}

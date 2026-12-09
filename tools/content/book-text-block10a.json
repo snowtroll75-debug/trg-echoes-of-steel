@@ -1,0 +1,1192 @@
+{
+ "source": "Echoes of Steel, Chapter 6 (Gear)",
+ "materials": {
+  "ARCANIUM": {
+   "rarity": "KYRAXI RARE",
+   "paragraphs": [
+    "The Kyraxi whisper that Arcanium Core is the last gift of their vanished creators, veins of alloyed crystal and metal that sing when struck. Forged at great expense, each piece of Arcanium hums faintly to the wielder's heartbeat, shifting shade or sheen as though it were alive. To the touch, it is warm, vibrating with barely contained resonance, and when worked into a blade or armour, it flexes unnaturally, adapting as if guided by unseen memory.",
+    "Kyraxi weapons of Arcanium are infamous for changing edge or angle mid-swing, aligning themselves to strike true. Armour made of it moulds itself subtly to protect vital areas, the plates adjusting almost imperceptibly in battle. Those who wield Arcanium often describe dreams of great machines and endless cities, though whether this is memory or madness none can say."
+   ],
+   "bullets": [
+    "An arcanium item has its level increased by +3.",
+    "Weapons crafted from Arcanium gain the Adaptive trait.",
+    "Armour grants a +1-item bonus to saves against spells and reduces damage from essence-based attacks by 1.",
+    "Arcanium items weigh 25% less than normal."
+   ]
+  },
+  "BLACKIRON": {
+   "rarity": "DRAZHKARIN UNCOMMON",
+   "paragraphs": [
+    "The forges of the Drazhkarin belch smoke day and night, smelting Blackiron Steel from veins rich with volcanic ash. Its surface is utterly matte, swallowing light as though it hungers for it, and when struck, it gives a low, ringing note like a funeral bell. Where Astoriath metal shines with majesty, Blackiron exudes grim inevitability---made not to inspire, but to dominate.",
+    "Weapons of Blackiron bite deep and leave wounds that feel heavier than they should, as if carrying the weight of oppression. Armour forged of it is suffocating in its density, yet perfectly balanced for those trained in discipline, a second skin of unyielding authority."
+   ],
+   "bullets": [
+    "A blackiron item has its level increased by +2.",
+    "Weapons crafted from Blackiron gain the Brutal trait.",
+    "Armour reduces ACP penalties by 1 when used by a character with proficiency.",
+    "Shields grant a +1-item bonus to DR when wielded."
+   ]
+  },
+  "BLOODIRON": {
+   "rarity": "UNCOMMON",
+   "paragraphs": [
+    "Quenched in rituals of blood, this dark red metal seems to drink light as greedily as it once drank life. The surface is veined with faint, pulsing lines, and warriors claim that weapons forged of Bloodiron feel warmer in the hand the longer they are used. In battle, the metal bites viciously, leaving wounds that bleed freely.",
+    "Armour made of Bloodiron exudes a faint, unsettling aura, its sheen reminiscent of clotted gore. Some soldiers whisper that Bloodiron shields beat faintly, as though echoing a second, hidden heart within the metal itself."
+   ],
+   "bullets": [
+    "A bloodiron item has its level increased by +2.",
+    "Weapons crafted from Bloodiron gain the Serrated trait.",
+    "Armour grants a +1-item bonus to Intimidation checks.",
+    "Shields grant the wielder +2-item bonus to saves against fear effects."
+   ]
+  },
+  "GIANTBONE": {
+   "rarity": "MITHGARIM UNCOMMON",
+   "paragraphs": [
+    "Beneath the mountains of the Mithgarim lie seams of ore interlaced with fossilized bones of giants, petrified over ages until bone and metal became one. When smelted, the iron retains the pale streaks of marrow, and tools forged from it resonate with a deep, booming timbre when struck.",
+    "Weapons forged of Giantbone Iron feel heavy in the hand, eager to cleave multiple foes, while armour forged of it bears scars of impossible age, resisting not just battle but the fury of the elements. To the Mithgarim, wielding Giantbone Iron is to walk with the strength of their ancient forebears, carrying echoes of titans in every strike."
+   ],
+   "bullets": [
+    "A giantbone item has its level increased by +2.",
+    "Weapons crafted from Giantbone gain the Cleaving trait.",
+    "Armour grants +1 natural DR and resists environmental damage (heat, cold, storms).",
+    "Shields double their HP."
+   ]
+  },
+  "GRAVELOOM": {
+   "rarity": "RARE",
+   "paragraphs": [
+    "Neither cloth nor hide, Graveloom is woven from sinew, hair, and resin, cured until it hardens into a fibrous material that flexes under stress but endures blows like aged stone. It was first crafted by mercenaries marching long campaigns across unforgiving terrain, who needed gear that could endure punishment without failing. Its surface resembles weathered bone, pale grey with subtle ridges that feel almost alive beneath the hand.",
+    "Weapons bound in Graveloom wrappings never slip, gripping tighter the harder they're swung. Armour of Graveloom is surprisingly light but distributes weight so evenly it feels like a second skin. Shields reinforced with it are nearly impossible to shatter, flexing rather than splintering."
+   ],
+   "bullets": [
+    "A Graveloom item has its level increased by +4.",
+    "Armour made from Graveloom reduces all Fatigue Conditions by 1 and grants a +2 bonus on saves against exhaustion or forced marches.",
+    "Shields made from Graveloom cannot be splintered by critical hits (half damage after DR).",
+    "Weapons bound in Graveloom wrappings (hafts, grips, or reinforcing bands) grant advantage on attempts to resist disarming."
+   ]
+  },
+  "HORNSTONE": {
+   "rarity": "MINOTH UNCOMMON",
+   "paragraphs": [
+    "The cliffs of the Minoth are carved with the bones of their ancestors, fossilized into the rock itself. From these sacred quarries is drawn Hornstone, a dense fusion of calcified remains and mineral veins, veined with cream and ochre. To the Minoth, forging Hornstone into a weapon or armour is both an act of reverence and defiance---drawing strength from their dead to empower their living.",
+    "Blades with Hornstone edges are thick and heavy, designed not for elegance but to batter down defences with staggering force. Armour is cumbersome but nearly impenetrable, every plate etched with tribal markings to honour the warriors whose remains give it strength. A shield of Hornstone thunders when struck, as though echoing the war-cries of fallen kin."
+   ],
+   "bullets": [
+    "A hornstone item has its level increased by +2.",
+    "Weapons crafted from Hornstone gain the Staggering trait.",
+    "Armour grants a +1-item DR bonus against bludgeoning damage.",
+    "All hornstone items weigh 25% more than normal."
+   ]
+  },
+  "STARFORGED BRONZE": {
+   "rarity": "ASTORIATH UNCOMMON",
+   "paragraphs": [
+    "The Astoriath prize beauty and symbolism in war and nowhere is that clearer than in Starforged Bronze. Mined only from veins said to have been touched by falling stars, its surface shimmers with a faint golden light that never dulls, as though polished by celestial fire itself. Legends claim it was first discovered when an Astoriath noble pulled a spearhead from a meteor's heart, its edge keening with the voice of the heavens.",
+    "Warriors who wield Starforged arms are often mistaken for carrying relics, for the metal glows softly in the dark and chimes faintly when struck. Armour forged of it inspires awe in allies and fear in foes, for to face one clad in Starforged Bronze is to face the radiance of their lineage."
+   ],
+   "bullets": [
+    "A starforged item has its level increased by +2.",
+    "Weapons crafted from Starforged Bronze gain the Radiant trait, shedding dim light in a 10 ft. radius.",
+    "Armour grants a +1-item bonus to saves against fear and emotion effects.",
+    "Shields grant a +1-item bonus to DB when wielded."
+   ]
+  },
+  "STORMHEART STEEL": {
+   "rarity": "UNCOMMON",
+   "paragraphs": [
+    "Stormheart Steel is born in the high places of the world, where mountains claw at the sky and storms never truly fade. The ore lies dormant deep within veins scarred by centuries of lightning strikes, its veins shot through with pale blue threads like frozen bolts of lightning. When smelted and hammered under open skies, the metal hums faintly, carrying a static charge that prickles across the skin of those who touch it.",
+    "Warriors who wield Stormheart blades speak of a subtle pull in the air before the strike lands, as if the weapon is forever seeking the thunder it was forged beneath. Armour forged of this steel resonates with low, distant rumbles in the presence of storms, while shields sometimes spark when struck, leaving the air sharp with ozone."
+   ],
+   "bullets": [
+    "A stormheart item has its level increased by +4.",
+    "Weapons crafted from Stormheart gain the Stormlash trait.",
+    "Armour grants resistance to electricity damage.",
+    "If struck by a spell or effect with the electricity trait, a Stormheart weapon glows with crackling arcs for 1 minute, granting advantage on its next attack."
+   ]
+  }
+ },
+ "armour": [
+  {
+   "section": "LIGHT ARMOUR",
+   "cells": [
+    "Astrilion Veil",
+    "1",
+    "120",
+    "0",
+    "8",
+    "1",
+    "10",
+    "0",
+    "2",
+    "Numari, +1 reflex"
+   ]
+  },
+  {
+   "section": "LIGHT ARMOUR",
+   "cells": [
+    "Lunaris",
+    "1",
+    "220",
+    "0",
+    "7",
+    "2",
+    "20",
+    "0",
+    "8",
+    "Astoriath, Insulated, +1 Stealth in dim light"
+   ]
+  },
+  {
+   "section": "LIGHT ARMOUR",
+   "cells": [
+    "Marea",
+    "1",
+    "130",
+    "0",
+    "8",
+    "1",
+    "15",
+    "0",
+    "5",
+    "Waterproof, +2 Swim"
+   ]
+  },
+  {
+   "section": "LIGHT ARMOUR",
+   "cells": [
+    "Siroc",
+    "1",
+    "110",
+    "0",
+    "8",
+    "1",
+    "10",
+    "0",
+    "4",
+    "Bodachi, Flame Resistant, +1 hide in desert"
+   ]
+  },
+  {
+   "section": "LIGHT ARMOUR",
+   "cells": [
+    "Verdanith",
+    "2",
+    "250",
+    "0",
+    "6",
+    "2",
+    "30",
+    "0",
+    "12",
+    "Jungaliath, +1 stealth in jungle"
+   ]
+  },
+  {
+   "section": "MEDIUM ARMOUR",
+   "cells": [
+    "Aurathal",
+    "3",
+    "680",
+    "-3",
+    "4",
+    "5",
+    "40",
+    "-5",
+    "22",
+    "Astoriath, Metal, Radiant, +1 Will vs fear"
+   ]
+  },
+  {
+   "section": "MEDIUM ARMOUR",
+   "cells": [
+    "Karnath",
+    "3",
+    "550",
+    "-2",
+    "3",
+    "5",
+    "45",
+    "-5",
+    "28",
+    "Mithgarim, Wooden, Rigid, +1 vs poison"
+   ]
+  },
+  {
+   "section": "MEDIUM ARMOUR",
+   "cells": [
+    "Ignarok",
+    "2",
+    "300",
+    "-2",
+    "3",
+    "4",
+    "40",
+    "0",
+    "20",
+    "Sundrathar, Flame Resistant, Rigid"
+   ]
+  },
+  {
+   "section": "MEDIUM ARMOUR",
+   "cells": [
+    "Skyrun Hauberk",
+    "2",
+    "350",
+    "-2",
+    "4",
+    "4",
+    "40",
+    "0",
+    "25",
+    "Akindri, Metal, Insulated"
+   ]
+  },
+  {
+   "section": "MEDIUM ARMOUR",
+   "cells": [
+    "Wyrmscale",
+    "2",
+    "300",
+    "-2",
+    "4",
+    "4",
+    "50",
+    "0",
+    "16",
+    "Sundrathar, Metal, Rigid, Flame Resistant"
+   ]
+  },
+  {
+   "section": "HEAVY ARMOUR",
+   "cells": [
+    "Drakthar",
+    "4",
+    "780",
+    "-6",
+    "2",
+    "7",
+    "100",
+    "-10",
+    "55",
+    "Drazhkarin, Full, Metal, Rigid, Insulated"
+   ]
+  },
+  {
+   "section": "HEAVY ARMOUR",
+   "cells": [
+    "Forgeplate",
+    "3",
+    "650",
+    "-4",
+    "2",
+    "5",
+    "80",
+    "0",
+    "40",
+    "Undgar, Bludgeoning DR +2, Metal, Legs"
+   ]
+  },
+  {
+   "section": "HEAVY ARMOUR",
+   "cells": [
+    "Glacierguard",
+    "4",
+    "750",
+    "-4",
+    "3",
+    "6",
+    "70",
+    "-5",
+    "35",
+    "Tundaroth, Insulated, Metal, Rigid"
+   ]
+  },
+  {
+   "section": "HEAVY ARMOUR",
+   "cells": [
+    "Valis",
+    "5",
+    "1,250",
+    "-7",
+    "1",
+    "7",
+    "120",
+    "-5",
+    "50",
+    "Numari, Full, Metal, Rigid, +1 fortitude"
+   ]
+  },
+  {
+   "section": "HEAVY ARMOUR",
+   "cells": [
+    "Xerathim",
+    "5",
+    "1,300",
+    "-7",
+    "1",
+    "8",
+    "120",
+    "-10",
+    "52",
+    "Kyraxi, Metal, +2 vs essence"
+   ]
+  }
+ ],
+ "armourDescriptions": {
+  "ASTRILION VEIL": [
+   "The Astrilion Veil is a masterpiece of Numari craftsmanship, a cloak woven from the finest shimmering fabrics that catch the light in subtle, mesmerizing patterns. Designed for both ceremonial occasions and practical use in the field, this veil blends beauty and functionality, allowing the wearer to move with grace while remaining highly perceptive of their surroundings. The intricate designs woven into the fabric are symbols of status and nobility, marking the bearer as someone of high standing in Numari society."
+  ],
+  "AURATHAL": [
+   "Aurathal is a radiant mail of golden-hued steel, polished until it gleams like the rising sun. Forged in open-air forges at dawn, it is as much a ritual as a craft, a blending of light and steel to inspire those who march beneath the Astoriath banner. Its brilliance dazzles foes and emboldens allies, while its craftsmanship provides balanced defence without sacrificing movement. Aurathal is not merely armour---it is a proclamation of noble strength, the shining promise of order and victory."
+  ],
+  "DRAKTHAR": [
+   "Drakthar is a suit of plate born of fire and storm, hammered in ash-choked forges and etched with grooves that channel both strike and surge. The blackened iron absorbs light and hums with a faint resonance when struck, as if the armour itself remembers the thunder that birthed it. Worn by the iron legions of the Drazhkarin elite, Drakthar is less a defence than a declaration---a walking bastion of dominance and inevitability, a fortress built to stride through fire and lightning alike."
+  ],
+  "FORGEPLATE": [
+   "The Undgar Forgeplate is a half plate armour that strikes a balance between mobility and protection. Forged in the harsh, mountainous regions of the Undgar, this armour is as sturdy as the stone fortresses that dot their homeland. Its overlapping plates are reinforced with metal rivets, offering formidable defence without encumbering its wearer too much. The Forgeplate bears the unique stamp of Undgar craftsmanship---rugged yet precise---perfect for warriors who must be ready for combat in both the wilds and the halls of power."
+  ],
+  "GLACIERGUARD": [
+   "Glacierguard armour is an embodiment of resilience and survival, meticulously crafted to serve the Tundaroth warriors who brave the unforgiving frozen wastes. This plate armour is constructed from a unique alloy that reflects the icy hues of its environment, blending seamlessly with the snowy landscapes. The metal is treated with frost-resistant oils and lined with insulating furs, ensuring that it not only provides formidable protection against weapons but also acts as a barrier against the bitter cold. The design features overlapping plates that mimic the layered look of ice formations, offering enhanced flexibility without compromising on defence."
+  ],
+  "IGNAROK": [
+   "Forged from the thick hides of desert drakes, the Ignarok Brigandine is a testament to the resilience and power of the Sundrathar people. Its overlapping layers of scales and hardened leather provide excellent protection against both physical blows and the harsh desert heat. The brigandine is adorned with the bold, fiery colours of the Sundrathar tribes, signifying the wearer's connection to their homeland and their readiness to face the brutal challenges of the desert."
+  ],
+  "KARNATH": [
+   "Forged not from steel but from the mountain's living heart, Karnath is a brigandine of hardened ironwood bound with iron rivets. Worn by the frontier clans of the Mithgarim, it is a testament to their resourcefulness and resilience, strong as stone yet lighter than full plate. The armour is carved and etched with knotwork that binds clan and mountain together, passed from generation to generation as both protection and heirloom. To wear Karnath is to carry the weight of ancestral halls and the endurance of the mountains themselves."
+  ],
+  "LUNARIS": [
+   "Lunaris is the favoured armour of Astoriath nobles who move between courtly intrigue and the battlefield under cover of night. Crafted from supple hides dyed in deep twilight hues and stitched with silver thread, its surface glimmers faintly as though brushed by moonlight. Designed for agility and grace, it allows its wearer to pass through the shadows with ease while retaining the noble elegance expected of Astoriath lineage. To don Lunaris is to walk as both a blade in the dark and a symbol of refinement."
+  ],
+  "MAREA": [
+   "The Marea is born of the waves themselves, a vestment woven from treated kelp fibres and bound with the hides of sea beasts. Favoured by the coastal warriors of Valaria, it resists the sea's chill and never grows heavy when soaked, making it ideal for those who fight upon ships or along the shore. Dyed in hues of blue green, it blends with the surf and tide, granting warriors the freedom to strike from the sea with uncanny swiftness. In Marea, a warrior carries both the salt of the ocean and the strength of the coast."
+  ],
+  "SIROC": [
+   "The Siroc Vestments are lightweight armour designed for survival in the unforgiving heat of the desert. Made from layers of supple, breathable fabric interwoven with hardened leather plates, this armour allows the wearer to move swiftly and stealthily across the sands. The vestments are designed to blend with the desert landscape, and their heat-resistant properties make them indispensable for Bodachi nomads. These vestments provide minimal interference to movement, keeping the wearer cool and protected as they navigate their arid homeland."
+  ],
+  "SKYRUN HAUBERK": [
+   "Forged from the thick hides of desert drakes, the Ignarok Brigandine is a testament to the resilience and power of the Sundrathar people. Its overlapping layers of scales and hardened leather provide excellent protection against both physical blows and the harsh desert heat. The brigandine is adorned with the bold, fiery colours of the Sundrathar tribes, signifying the wearer's connection to their homeland and their readiness to face the brutal challenges of the desert."
+  ],
+  "VALIS": [
+   "Valis is a majestic full plate armour crafted by the master smiths of the Numari, embodying the ideals of strength and elegance. Its polished surface gleams in the sunlight, reflecting the status and honour of its wearer. Intricate designs etched into the plates tell the stories of past battles and noble houses. Though heavy, it moves with surprising grace, a symbol of Numari excellence in both diplomacy and warfare. Worn by elite knights, this armour is as much a shield of authority as it is of defence."
+  ],
+  "VERDANITH": [
+   "The Verdanith Cuirass is a masterwork of jungle-born craftsmanship, fashioned from the resilient leather of jungle beasts and interwoven with tough vines that grow only in the deepest parts of the rainforest. Its natural materials allow the armour to blend seamlessly with the vibrant and lush environment, offering exceptional camouflage. The cuirass is lightweight yet durable, providing flexibility for swift movement through dense foliage while protecting vital areas. Each Verdanith Cuirass is custom fitted for its wearer and is often adorned with markings that signify both the warrior's rank and connection to the wild, making it a perfect combination of form and function for the stealthy hunters of the Jungaliath."
+  ],
+  "XERATHIM": [
+   "Xerathim is an enigmatic harness forged from steel inlaid with shards of Arcanium crystal, a relic of the Kyraxi's forgotten forges. The plates shift subtly in response to movement and strike, as though learning and adapting with each battle. Its dark, silvered form gleams faintly with inner resonance, and those who wear it sometimes speak of hearing distant echoes---mechanical rhythms, or voices long since silenced. To don Xerathim is to bear not only armour, but the weight of ancient design, where war and memory intertwine."
+  ],
+  "WYRMSCALE": [
+   "Wyrmscale is a formidable piece of armour, crafted from the hardened scales of desert drakes that roam the harsh, arid lands of Sundrathar. These scales are painstakingly layered to form a protective shell that mirrors the drake's natural defences, offering exceptional resistance to both heat and physical damage. The armour is lightweight despite its durability, allowing Sundrathar warriors to endure the intense heat of the desert sun while remaining agile in combat. The Wyrmscale is often dyed in the deep reds and ochres of the desert sands, giving it a striking appearance that blends with the dunes during battle. Each suit of Wyrmscale is a prized possession, symbolizing a warrior's connection to the fierce creatures of the desert and the harsh environment they call home."
+  ]
+ },
+ "shields": [
+  {
+   "section": "SHIELD TABLE",
+   "cells": [
+    "Pavise",
+    "200",
+    "2",
+    "2",
+    "-2",
+    "15",
+    "1",
+    "20"
+   ]
+  },
+  {
+   "section": "SHIELD TABLE",
+   "cells": [
+    "Sentinnus",
+    "90",
+    "1",
+    "2",
+    "-1",
+    "4",
+    "0",
+    "10"
+   ]
+  },
+  {
+   "section": "SHIELD TABLE",
+   "cells": [
+    "Starbound Aegis",
+    "300",
+    "2",
+    "4",
+    "-6",
+    "30",
+    "2",
+    "30"
+   ]
+  },
+  {
+   "section": "SHIELD TABLE",
+   "cells": [
+    "Stonewark",
+    "100",
+    "1",
+    "3",
+    "-3",
+    "20",
+    "1",
+    "25"
+   ]
+  },
+  {
+   "section": "SHIELD TABLE",
+   "cells": [
+    "Targe",
+    "80",
+    "1",
+    "1",
+    "-1",
+    "5 lbs",
+    "1",
+    "10"
+   ]
+  }
+ ],
+ "shieldDescriptions": {
+  "PAVISE": [
+   "The Pavise is a large, rectangular shield designed to withstand the intense heat of the desert. Its surface is coated in a reflective metal that deflects both physical attacks and the relentless rays of the sun. Warriors of Sundrathar carry this shield not only for its protective properties but also for its ability to serve as temporary cover during sieges and ambushes. The pavise is often painted with desert patterns that help its wielder blend into the surrounding dunes. The shield grants a +2-item bonus to saving throws and DB against effects with the fire trait."
+  ],
+  "SENTINNUS": [
+   "Woven from sturdy vines and wood harvested deep in the jungle, the Sentinnus is designed for speed and stealth. Its light frame allows the wielder to remain nimble, while its natural materials make it blend seamlessly into the forest. Jungaliath warriors favour this shield for its adaptability, using it both to block blows and to aid in their navigation of the treacherous jungle terrain."
+  ],
+  "STARBOUND AEGIS": [
+   "The Starbound Aegis is a massive shield, adorned with celestial symbols that mark its wielder as a guardian of Numari nobility. Its surface is polished to a gleaming finish, reflecting both light and the proud legacy of its bearer. When raised, it offers not only physical protection but also an imposing presence, symbolizing authority and strength on the battlefield or in court. The shield imposes a -10 penalty to initiative but grants a +2-item bonus to all social checks (diplomacy, intimidate, leadership) made on the battlefield."
+  ],
+  "STONEWARK": [
+   "The Stonewark is a massive shield crafted from the finest Undgar metal, designed to resemble the towering mountain fortresses of their homeland. Its sheer size and weight make it an excellent defensive tool, capable of withstanding the heaviest blows. The intricate carvings along its edges depict the stronghold cities of the Undgar, reminding its bearer of their unyielding connection to the rugged, mountainous landscapes they call home."
+  ],
+  "TARGE": [
+   "Forged for survival in the frozen north, the Targe is made from layered steel and reinforced with thick animal hide. The Akindri warriors who carry it prize its sturdy design, which allows them to press on through freezing winds and blizzards. Its rounded shape deflects blows with ease, while its reinforced edges can be used as a secondary weapon in close combat. When used to shield bash, it gains the versatile-s trait."
+  ]
+ },
+ "traits": {
+  "Adaptive": [
+   "Adaptive weapons are forged with shifting edges, alloyed cores, or crystalline structures that subtly alter their form in response to the wielder's intent. Their versatility makes them unpredictable and highly prized. A weapon with this trait can inflict either bludgeoning, piercing or slashing damage. To change the damage type, the wielder must take a 1 AP manipulate action."
+  ],
+  "Ballistic": [
+   "When resolving Armour Rending (AR) against a target wearing non-rigid armour, a Ballistic weapon (and any Ballistic ammunition used with it) applies extra penetration. Combine the weapon's AR and any AR provided by ammunition or effects as normal; if the target's worn armour is non-rigid, double the combined AR for the purpose of bypassing that armour's DR. Apply all normal rules for quality and stacking before the doubling.",
+   "Be aware that this trait cannot be applied to a non-firearm weapon."
+  ],
+  "Brace": [
+   "A weapon with the Brace trait is designed to counter charging or fast-approaching enemies. If a foe moves into your reach using a Stride, Charge, or similar movement ability, you may use a Reaction to make a melee Strike with this weapon against that creature.",
+   "Be aware that this trait originally appeared in Eldritch Arts but is included here for completeness."
+  ],
+  "Brutal": [
+   "Weapons with the Brutal trait strike with overwhelming force or crude efficiency. A weapon with this trait deals +2 base damage on a successful hit. This applies to normal and critical hits."
+  ],
+  "Frostforged": [
+   "Weapons forged with Frostforged essence are imbued with the relentless cold of the tundra. Their surfaces often glisten with rime, and the air around them chills noticeably in battle. When they strike, they sap heat from their foes, numbing muscle and slowing movement. A Frostforged weapon deals 1 base secondary cold damage."
+  ],
+  "Radiant": [
+   "Radiant weapons gleam with an inner brilliance, their edges or surfaces polished to near-mirror perfection. In combat, they flare with dazzling strikes that inspire allies and unnerve foes. A Radiant weapon sheds dim light in a 10 ft. radius while drawn."
+  ],
+  "Staggering": [
+   "Weapons with the Staggering trait are designed to deliver blows of considerable impact. When you inflict a critical injury of Serious severity or higher with such a weapon and deal HP damage, the target must make a Fortitude saving throw against your Attack DC. On a failure or worse, the target is Stunned 1. If the critical injury also inflicts the Stunned condition, apply only the higher value."
+  ],
+  "Stormlash": [
+   "Stormlash weapons build up a static charge which is discharged upon impact. A weapon with this trait deals 1 base secondary electricity damage on a successful hit. This damage is non-magical and follows the normal rules for secondary damage."
+  ]
+ },
+ "weapons": [
+  {
+   "section": "MELEE SIMPLE WEAPONS",
+   "cells": [
+    "Hooked Sickle",
+    "12 gp",
+    "0",
+    "1d4 S",
+    "S",
+    "16",
+    "3 lbs",
+    "Knife",
+    "Agile, Disarm, Finesse, Trip"
+   ]
+  },
+  {
+   "section": "MELEE SIMPLE WEAPONS",
+   "cells": [
+    "Stonefang",
+    "8 gp",
+    "0",
+    "1d6 B",
+    "M",
+    "16",
+    "5 lbs",
+    "Club",
+    "Brutal, Shove"
+   ]
+  },
+  {
+   "section": "MELEE SIMPLE WEAPONS",
+   "cells": [
+    "Windcutter",
+    "10 gp",
+    "0",
+    "1d6 S",
+    "S",
+    "8",
+    "1 lb",
+    "Knife",
+    "Finesse, Thrown 20"
+   ]
+  },
+  {
+   "section": "MELEE MARTIAL WEAPONS",
+   "cells": [
+    "Ashen Glaive",
+    "40 gp",
+    "0",
+    "1d10 S",
+    "L",
+    "20",
+    "9 lbs",
+    "Polearm",
+    "Reach, Brace, Sweep, Rigid"
+   ]
+  },
+  {
+   "section": "MELEE MARTIAL WEAPONS",
+   "cells": [
+    "Fellthorn",
+    "35 gp",
+    "0",
+    "1d8 P",
+    "L",
+    "18",
+    "8 lbs",
+    "Spear",
+    "Brace, Reach, Deadly, Versatile S"
+   ]
+  },
+  {
+   "section": "MELEE MARTIAL WEAPONS",
+   "cells": [
+    "Flanged Mace",
+    "25 gp",
+    "0",
+    "1d8 B",
+    "M",
+    "16",
+    "6 lbs",
+    "Club",
+    "AR 4"
+   ]
+  },
+  {
+   "section": "MELEE MARTIAL WEAPONS",
+   "cells": [
+    "Iron Fang",
+    "30 gp",
+    "0",
+    "1d10 P",
+    "L",
+    "20",
+    "9 lbs",
+    "Polearm/Spear",
+    "AR 4, Brace"
+   ]
+  },
+  {
+   "section": "MELEE MARTIAL WEAPONS",
+   "cells": [
+    "Ravager",
+    "25 gp",
+    "0",
+    "1d10 S",
+    "L",
+    "20",
+    "12 lbs",
+    "Polearm",
+    "Clumsy, Mighty +2, Reach, Sweep"
+   ]
+  },
+  {
+   "section": "MELEE MARTIAL WEAPONS",
+   "cells": [
+    "Reaver",
+    "90 gp",
+    "1",
+    "2d6 S",
+    "L",
+    "20",
+    "15 lbs",
+    "Sword",
+    "Deadly, Mighty +2, Serrated"
+   ]
+  },
+  {
+   "section": "MELEE MARTIAL WEAPONS",
+   "cells": [
+    "Sabre",
+    "50 gp",
+    "0",
+    "1d6 S",
+    "M",
+    "12",
+    "2 lbs",
+    "Sword",
+    "Finesse, Mighty +2, Parry"
+   ]
+  },
+  {
+   "section": "MELEE MARTIAL WEAPONS",
+   "cells": [
+    "Talion",
+    "60 gp",
+    "0",
+    "1d8 S",
+    "M",
+    "12",
+    "3 lbs",
+    "Sword",
+    "Agile, Finesse, Parry"
+   ]
+  },
+  {
+   "section": "MELEE MARTIAL WEAPONS",
+   "cells": [
+    "Thornlash",
+    "50 gp",
+    "0",
+    "1d8 B",
+    "M",
+    "20",
+    "6 lbs",
+    "Flail",
+    "Clumsy, Deadly, Disarm, Sweep, Trip, Versatile P"
+   ]
+  },
+  {
+   "section": "MELEE MARTIAL WEAPONS",
+   "cells": [
+    "War Spear",
+    "15 gp",
+    "0",
+    "1d8 P",
+    "M",
+    "18",
+    "5 lbs",
+    "Spear",
+    "Hand & a Half, Reach, Versatile S"
+   ]
+  },
+  {
+   "section": "MELEE EXOTIC WEAPONS",
+   "cells": [
+    "Bracchus",
+    "80 gp",
+    "1",
+    "1d12 B",
+    "L",
+    "20",
+    "20 lbs",
+    "Hammer",
+    "Akindri, AR 2, Mighty +1, Sweep"
+   ]
+  },
+  {
+   "section": "MELEE EXOTIC WEAPONS",
+   "cells": [
+    "Drakhal",
+    "85 gp",
+    "1",
+    "1d12 S",
+    "L",
+    "20",
+    "14 lbs",
+    "Sword",
+    "Drazhkarin, AR 2, Deadly, Mighty +2, Reach"
+   ]
+  },
+  {
+   "section": "MELEE EXOTIC WEAPONS",
+   "cells": [
+    "Frostcleaver",
+    "30 gp",
+    "0",
+    "1d10 B",
+    "M",
+    "16",
+    "8 lbs",
+    "Hammer",
+    "Tundaroth, AR 1, Frostforged*, Mighty +2, Shove"
+   ]
+  },
+  {
+   "section": "MELEE EXOTIC WEAPONS",
+   "cells": [
+    "Karnax",
+    "70 gp",
+    "1",
+    "1d12 B",
+    "L",
+    "20",
+    "22 lbs",
+    "Hammer",
+    "Mithgarim, AR 2, Mighty +2, Shove, Sweep"
+   ]
+  },
+  {
+   "section": "MELEE EXOTIC WEAPONS",
+   "cells": [
+    "Kragblade",
+    "90 gp",
+    "1",
+    "1d10 S",
+    "M",
+    "10",
+    "5 lbs",
+    "Sword",
+    "Sundrathar, AR 2, Mighty +2"
+   ]
+  },
+  {
+   "section": "MELEE EXOTIC WEAPONS",
+   "cells": [
+    "Scytharis",
+    "75 gp",
+    "1",
+    "1d8 S",
+    "M",
+    "20",
+    "8 lbs",
+    "Sword",
+    "Bodachi, Keen, Sweep"
+   ]
+  },
+  {
+   "section": "MELEE EXOTIC WEAPONS",
+   "cells": [
+    "Serexis",
+    "70 gp",
+    "1",
+    "1d8 S",
+    "M",
+    "10",
+    "5 lbs",
+    "Sword",
+    "Numari, Agile, Versatile P-"
+   ]
+  },
+  {
+   "section": "MELEE EXOTIC WEAPONS",
+   "cells": [
+    "Solbrand",
+    "100 gp",
+    "1",
+    "1d8 S",
+    "M",
+    "12",
+    "5 lbs",
+    "Sword",
+    "Astoriath, Radiant, Keen, Parry, Agile"
+   ]
+  },
+  {
+   "section": "MELEE EXOTIC WEAPONS",
+   "cells": [
+    "Valdyran",
+    "80 gp",
+    "1",
+    "1d10 S",
+    "M",
+    "18",
+    "5 lbs",
+    "Axe",
+    "Undgar, AR 2, Sweep, Versatile B"
+   ]
+  },
+  {
+   "section": "MELEE EXOTIC WEAPONS",
+   "cells": [
+    "Verdant Fang",
+    "50 gp",
+    "0",
+    "1d8 P",
+    "M",
+    "16",
+    "4 lbs",
+    "Spear",
+    "Jungaliath, Agile, Finesse, Hand & a Half, Thrown 20 ft"
+   ]
+  },
+  {
+   "section": "MELEE EXOTIC WEAPONS",
+   "cells": [
+    "Vorath",
+    "80 gp",
+    "1",
+    "1d10 S",
+    "M",
+    "14",
+    "10 lbs",
+    "Axe",
+    "Minoth, Mighty +2, Versatile B, Brutal"
+   ]
+  },
+  {
+   "section": "MELEE EXOTIC WEAPONS",
+   "cells": [
+    "Xeraph",
+    "95 gp",
+    "1",
+    "1d8 S",
+    "M",
+    "10",
+    "6 lbs",
+    "Sword",
+    "Kyraxi, Adaptive, Agile, Finesse"
+   ]
+  },
+  {
+   "section": "RANGED SIMPLE WEAPONS",
+   "cells": [
+    "Slingblade",
+    "6 gp",
+    "0",
+    "1d6 S",
+    "M",
+    "20",
+    "2 lbs",
+    "Sling",
+    "Concealable, Range 20', Versatile B"
+   ]
+  },
+  {
+   "section": "RANGED SIMPLE WEAPONS",
+   "cells": [
+    "Thurnock",
+    "10 gp",
+    "0",
+    "1d8 B",
+    "M",
+    "20",
+    "4 lbs",
+    "Sling",
+    "Load 1, Propulsive, Brutal, Range 40"
+   ]
+  },
+  {
+   "section": "RANGED MARTIAL WEAPONS",
+   "cells": [
+    "Hornbow",
+    "150 gp",
+    "1",
+    "1d8 P",
+    "M",
+    "14",
+    "3 lbs",
+    "Bow",
+    "AR 1, Deadly, Load 1, Propulsive, Range 80"
+   ]
+  },
+  {
+   "section": "RANGED MARTIAL WEAPONS",
+   "cells": [
+    "Skyrend",
+    "20 gp",
+    "0",
+    "1d6 P",
+    "M",
+    "10",
+    "2 lbs",
+    "Dart",
+    "Thrown 30, Agile, Finesse, Deadly"
+   ]
+  },
+  {
+   "section": "RANGED EXOTIC WEAPONS",
+   "cells": [
+    "Ashrake",
+    "90 gp",
+    "1",
+    "1d10 P",
+    "M",
+    "18",
+    "12 lbs",
+    "Crossbow",
+    "Drazhkarin, AR 2, Reload 2, Piercing, Powerful +3"
+   ]
+  },
+  {
+   "section": "RANGED EXOTIC WEAPONS",
+   "cells": [
+    "Dartcaster",
+    "100 gp",
+    "1",
+    "1d8 P",
+    "M",
+    "16",
+    "6 lbs",
+    "Dart",
+    "Kyraxi, Adaptive, Reload 1, Agile, Range 40"
+   ]
+  }
+ ],
+ "weaponDescriptions": {
+  "ASHEN GLAIVE": [
+   "The Ashen Glaive is forged in volcanic forges and etched with grooves to channel heat away from the blade. It is favoured in Drazhkarin formations, where long sweeping strokes and braced ranks form a wall of steel and discipline."
+  ],
+  "ASHRAKE": [
+   "A brutal crossbow reinforced with volcanic steel, the Ashrake Bolter fires thick, barbed quarrels designed to smash through shields and plate. Heavy and slow to reload, but devastating in disciplined formations, these weapons are feared in sieges and warfronts alike."
+  ],
+  "BRACCHUS": [
+   "The Bracchus is a massive hammer that embodies the brute strength and endurance of the Akindri warriors. Forged from steel and bound in sturdy leather, this weapon is designed to break bones and shatter shields. Akindri warriors favour the weapon in battle, especially in brutal, head-on assaults where the goal is to overwhelm opponents with sheer power. It's simple, rugged design reflects the resilience of its creators, who thrive in the harsh climates of the north."
+  ],
+  "DARTCASTER": [
+   "A complex launcher powered by internal springs and crystalline shards, the Dartcaster is a marvel of Kyraxi ingenuity. It fires razor-sharp darts tipped with crystal cores that resonate on impact, shifting damage type depending on how the wielder tunes the mechanism."
+  ],
+  "DRAKHAL": [
+   "Forged in the volcanic forges of the Drazhkarin, the Drakhal is a massive, curved great blade designed for brutal reach and discipline. Its broad blade carries etched channels that hiss with heat when drawn, and in battle it is less a weapon than a declaration of dominance. Used in their legions, the Drakhal is infamous for its capacity to break both ranks and morale."
+  ],
+  "FELLTHORN": [
+   "The Fellthorn Pike is made from jungle-grown timber, reinforced with iron tips and thornlike barbs. Favoured along the wild borderlands, it is a practical but vicious weapon---equally adept at forming hunting walls or piercing armoured foes."
+  ],
+  "FLANGED MACE": [
+   "The Flanged Mace is a heavy, spiked weapon designed to crush through armour. Its flanges allow it to focus force into a small area, making it particularly effective against heavily armoured foes."
+  ],
+  "FROSTCLEAVER": [
+   "This weapon is designed to crush through armour and bone alike, wielded by the hardy warriors who call the frozen tundra their home. Its weight makes it difficult to wield, but in the hands of a seasoned Tundaroth, the Frostcleaver becomes a weapon of devastating force. The cold bite of the hammer reflects the icy winds that sweep across the tundra, and those struck by it often feel as though they've been hit by the very heart of winter itself. It is both a tool of war and a symbol of the unbreakable spirit of the Tundaroth people."
+  ],
+  "HOOKED SICKLE": [
+   "The Hooked Sickle is a curved, hand-held blade designed for both harvesting and combat. Its hooked design allows the wielder to catch an opponent's weapon and disarm them with a quick pull. In battle, it is especially effective in close-quarters engagements, making it a versatile tool for both farmers and fighters."
+  ],
+  "HORNBOW": [
+   "Crafted from layers of horn, bone, and sinew, the Hornbow channels the ancestral strength of the Minoth. It is shorter than a longbow but immensely powerful, requiring great strength to draw. Warriors favour it for its penetrating force at close to mid ranges."
+  ],
+  "IRON FANG": [
+   "The Iron Fang is a long, iron-tipped spear designed for defensive formations. Its heavy, reinforced shaft makes it ideal for bracing against incoming cavalry or charging enemies, while its sharpened tip can pierce even the toughest armour. Used both offensively and defensively, it is a versatile weapon for disciplined warriors."
+  ],
+  "KARNAX": [
+   "This heavy war maul is forged from mountain ironwood bound with bands of steel, capped with a head that fuses metal and stone. It embodies the blunt, unyielding strength of the Mithgarim. In their halls, the Karnax Maul is both a weapon of war and a tool of construction---used to break stone, drive supports or defend against invaders with unstoppable force."
+  ],
+  "KRAGBLADE": [
+   "Forged from the stones and sands of the Sundrathar deserts, the Kragblade is a symbol of endurance and strength. Its broad, heavy blade is designed to cleave through multiple opponents, making it a formidable weapon in the open desert where warriors face overwhelming odds. The Kragblade is known for its durability, able to withstand the harshest conditions without losing its edge. Warriors who wield this blade are seen as the ultimate survivors, capable of thriving in the most inhospitable environments. The blade's rough, stone-like texture is a reminder of the desert itself---unyielding, dangerous, and eternal."
+  ],
+  "RAVAGER": [
+   "The Ravager is a fearsome polearm designed for sweeping, powerful attacks. Its long reach allows warriors to strike from a distance, and its broad blade excels at cutting through groups of foes. Often used in formations, it provides both offensive power and defensive spacing on the battlefield."
+  ],
+  "REAVER": [
+   "The Reaver is a massive two-handed sword, known for its brutal effectiveness in cutting through enemies. Its sheer size and weight make it difficult to wield, but its power is unmatched when it lands a blow. The deep crimson edge is rumoured to cause enemies to bleed profusely, making it a weapon of terror on the battlefield."
+  ],
+  "SABRE": [
+   "The sabre is a lightweight, curved sword designed for swift, slashing attacks. Its single-edged blade is ideal for both mounted combat and close duels. A favourite weapon among cavalry units and duellists, it strikes a balance between speed and precision. The sabre's finesse makes it effective for dexterous fighters, while its parrying edge provides some defensive utility in the heat of battle."
+  ],
+  "SEREXIS": [
+   "The Serexis Blade is a finely balanced longsword, crafted by the renowned smiths of Numari and designed for both precision and elegance. It is a symbol of status and nobility, often passed down through generations as a family heirloom. Its polished surface gleams in the sunlight, and its sharp edge is perfect for both cutting and thrusting, making it as effective in battle as it is in ceremonial duels. The intricate detailing along the hilt and blade tells of its craftsmanship, marking its bearer as a person of high standing and refined skill."
+  ],
+  "SKYREND": [
+   "These finely balanced javelins are designed for pinpoint accuracy, often carried in ornate cases by Astoriath outriders. Their slim steel shafts pierce armour with elegance and speed, embodying the discipline and grace of their makers."
+  ],
+  "SLINGBLADE": [
+   "The Sling Blade is a small, sharpened metal wedge or blade fitted to a sling strap, designed to be hurled in tight arcs. Unlike ordinary slings, it strikes with cutting force rather than blunt impact. Favoured by brigands and scouts for its concealable nature and simple construction, it is easy to craft yet dangerous at close range."
+  ],
+  "SOLBRAND": [
+   "The Solbrand is a ceremonial duelling sword, forged with unparalleled precision and polished until it gleams like dawnlight. Favoured by Astoriath nobles, it embodies both elegance and deadly efficiency. In battle, it strikes with dazzling precision, every stroke as much a performance of heritage as an act of war."
+  ],
+  "STONEFANG": [
+   "Carved from a single slab of heavy stone or horn and bound to a wooden haft, the Stonefang Club is as basic as it is effective. Used by both Mithgarim miners and Minoth hunters, its crude force makes it a favoured weapon for those with raw strength."
+  ],
+  "TALION": [
+   "The Talion is a finely crafted, slightly curved sword, favoured by duellists for its balance and quickness. Its lightweight design allows for fast strikes and precision parrying, making it a popular choice for warriors who rely on agility and technique over brute strength."
+  ],
+  "THORNLASH": [
+   "The Thornlash features a spiked head connected to a chain, giving it flexibility and unpredictability in combat. This weapon is designed to catch and rip away shields or weapons while dealing punishing blows. Its vicious spikes can leave lasting wounds, making it a weapon feared by many."
+  ],
+  "THURNOCK": [
+   "The Thurnock is a heavy sling bound to a stout wooden haft, designed to hurl dense stones or lead-shot with crushing force. Forged in the high passes of the Mithgarim, it favours raw power over elegance, each strike echoing like thunder against the mountain walls. Though less accurate than lighter slings, its shots can shatter bone and dent armour, making it a fearsome choice in the hands of clan warriors. Its name, Thurnock, is drawn from the old tongue of the north, meaning \"stone-thunder.\""
+  ],
+  "VALDYRAN": [
+   "The Valdyran is a powerful weapon forged in the rugged forges of the Undgar. Combining the artistry of Numari craftsmanship with the raw strength of the Akindri, this axe is as versatile as it is deadly. The blade is designed for cleaving through both wood and flesh, while its heavy head allows it to deliver powerful blows. In the hands of an Undgar warrior, the Valdyran Axe is more than just a weapon; it is a symbol of the harsh mountain life, where survival depends on strength, skill, and resilience. The intricate carvings along the handle reflect the warrior's connection to their homeland and its unforgiving nature."
+  ],
+  "VERDANT FANG": [
+   "The Verdant Fang is a lightweight spear crafted from the dense flora of the jungle, favoured by the silent hunters of the Jungaliath. Its long, slender design allows for quick strikes and precision when thrown, and its natural materials blend with the forest, giving its wielder a distinct advantage in stealth. Whether used in ambushes or thrown from treetops, the Verdant Fang strikes with deadly accuracy. The spear's design reflects the deep connection the Jungaliath have with their environment, allowing them to move as one with the jungle while hunting or defending their homes."
+  ],
+  "VORATH": [
+   "Carved from the horn and fossilised bone of their sacred cliff-faces, reinforced with iron rivets, the Vorath is both tool and weapon. Its heavy, crescent head is capable of splitting shields or skulls in equal measure, and each axe is etched with ancestral markings. To the Minoth, wielding a Vorath Horn-Axe is both a rite of honour and a tie to the battles of their forebears."
+  ],
+  "WAR SPEAR": [
+   "The War Spear is a versatile weapon used in both phalanx formations and skirmishes. Its long reach makes it ideal for keeping enemies at bay, while its strong shaft and sharpened tip allow for powerful thrusts or sweeping attacks."
+  ],
+  "WINDCUTTER": [
+   "The Windcutter is a sharp-edged throwing disc that slices through the air with deadly precision. Its aerodynamic design allows it to fly at great distances, and its light weight makes it easy to carry multiple chakrams at once."
+  ],
+  "XERAPH": [
+   "Forged with alloyed crystal cores, the Xeraph Blade hums faintly in the wielder's hand, shifting edge and angle mid-strike. Its form seems almost alive, adapting to both foe and wielder. Among the Kyraxi, it is seen not just as a weapon but as a remnant of their ancient heritage---a tool that remembers."
+  ]
+ },
+ "goods": [
+  {
+   "section": "GOODS & TOOLS",
+   "cells": [
+    "Aquasteel Canteen",
+    "30 gp",
+    "T",
+    "0",
+    "1 lb",
+    "Reduces dehydration effects and grants advantage on Survival checks related to desert travel."
+   ]
+  },
+  {
+   "section": "GOODS & TOOLS",
+   "cells": [
+    "Boneweave Bandages (10)",
+    "50 gp",
+    "T",
+    "1",
+    "1 lb",
+    "+10 bonus to Medicine checks when used to stabilize or stop bleeding."
+   ]
+  },
+  {
+   "section": "GOODS & TOOLS",
+   "cells": [
+    "Duskveil Mask",
+    "35 gp",
+    "T",
+    "0",
+    "1 lb",
+    "+5 bonus to Stealth checks in dim or dark environments. +5 to fortitude against airborne toxins."
+   ]
+  },
+  {
+   "section": "GOODS & TOOLS",
+   "cells": [
+    "Lantern, Firestone",
+    "50 gp",
+    "T",
+    "1",
+    "3 lbs",
+    "+2 illumination levels (75-ft. cone); uses firestones"
+   ]
+  },
+  {
+   "section": "GOODS & TOOLS",
+   "cells": [
+    "Firestones (10)",
+    "20 gp",
+    "T",
+    "0",
+    "1 lb",
+    "Ten firestones for use with the above lantern"
+   ]
+  },
+  {
+   "section": "GOODS & TOOLS",
+   "cells": [
+    "Ironspike Pitons (5)",
+    "5 gp",
+    "T",
+    "0",
+    "1 lb",
+    "+10 to climbing checks when used to secure a rope"
+   ]
+  },
+  {
+   "section": "GOODS & TOOLS",
+   "cells": [
+    "Iron Wind Compass",
+    "60 gp",
+    "T",
+    "1",
+    "1 lbs",
+    "Sense Direction +15"
+   ]
+  },
+  {
+   "section": "GOODS & TOOLS",
+   "cells": [
+    "Seeker Goggles",
+    "50 gp",
+    "T",
+    "1",
+    "1 lb",
+    "Increase light level by one and ignore dusty conditions."
+   ]
+  },
+  {
+   "section": "GOODS & TOOLS",
+   "cells": [
+    "Silentstep Boots",
+    "25 gp",
+    "S",
+    "0",
+    "1 lb",
+    "+5 bonus to Stealth checks when moving on natural surfaces like forest floors or grasslands."
+   ]
+  },
+  {
+   "section": "GOODS & TOOLS",
+   "cells": [
+    "Stormweave Cloak",
+    "40 gp",
+    "M",
+    "0",
+    "2 lbs",
+    "Provides advantage on Survival checks related to enduring harsh weather conditions."
+   ]
+  },
+  {
+   "section": "GOODS & TOOLS",
+   "cells": [
+    "Soundless Snare",
+    "30 gp",
+    "M",
+    "0",
+    "1 lb",
+    "Silent trap activation."
+   ]
+  },
+  {
+   "section": "GOODS & TOOLS",
+   "cells": [
+    "Sunshard Mirror",
+    "30 gp",
+    "S",
+    "0",
+    "1 lb",
+    "Allows visual signalling up to 10 miles in clear conditions."
+   ]
+  }
+ ],
+ "goodsDescriptions": {
+  "AQUASTEEL CANTEEN": [
+   "Made from a rare alloy that keeps water cool for extended periods, the Aquasteel Canteen is highly prized by desert travellers and adventurers crossing harsh environments. Its durable, insulated design can hold a gallon of water, keeping the liquid fresh for days."
+  ],
+  "BONEWEAVE BANDAGES": [
+   "Made from a durable, flexible fabric infused with ground bone, the Boneweave Bandage Roll is highly effective for quickly stabilizing wounds and fractures. Used by field medics and healers alike, it accelerates the healing process when applied correctly."
+  ],
+  "DUSKVEIL MASK": [
+   "The Duskveil Mask is a lightweight cloth mask worn over the face to conceal the wearer's identity and reduce visibility in low-light conditions. Its dark fabric blends with shadows, making it easier to remain unnoticed. Popular among spies and rogues, it offers an additional layer of protection in stealth-based missions."
+  ],
+  "IRONSPIKE PITONS": [
+   "Forged from tempered iron, these pitons are designed to anchor ropes and climbing gear securely to rocky surfaces or walls. Ironspike Pitons are an essential tool for mountaineers and explorers who often need to climb treacherous cliffs or scale fortress walls."
+  ],
+  "IRON WIND COMPASS": [
+   "This sturdy compass is made from iron and set with a crystal dial that always points true north, unaffected by magnetic interference. The Iron wind Compass is essential for explorers, navigators, and travellers who venture into the wilderness or unfamiliar territory."
+  ],
+  "LANTERN, FIRESTONE": [
+   "Powered by small firestones, this lantern emits a bright, steady light without the need for oil or fuel. The Firestone Lantern is designed to withstand harsh weather conditions and can burn for up to 24 hours on a single firestone. It is often used by adventurers exploring dark caves or traveling through stormy environments. This lantern increases the illumination level by two steps to a maximum of Step 7 (Flickering Light)."
+  ],
+  "SEEKER GOGGLES": [
+   "These specially crafted goggles allow the wearer to see in low-light conditions and help to filter out dust, snow, and debris. Seeker's Goggles are popular among desert and mountain explorers, providing enhanced vision in harsh environments."
+  ],
+  "SILENTSTEP BOOTS": [
+   "These soft-soled boots are crafted from leather and specially designed to reduce noise while moving. The Silentstep Boots are popular among thieves, scouts, and rangers who need to move quietly across various terrains without alerting enemies or prey."
+  ],
+  "STORMWEAVE CLOAK": [
+   "Woven from a rare, waterproof fabric, the Stormweave Cloak provides excellent protection from the elements. Its reinforced seams and hooded design keep wearers dry even in torrential rain or snow, making it a favourite among travellers and outdoor adventurers."
+  ],
+  "SOUNDLESS SNARE": [
+   "This small, compact trap is designed to silently capture small animals or intruders. When triggered, the Soundless Snare snaps shut without making a sound, allowing hunters or scouts to trap targets without alerting others."
+  ],
+  "SUNSHARD MIRROR": [
+   "This polished mirror, inlaid with reflective crystals, can catch and direct sunlight over long distances. The Sunshard Mirror is commonly used by adventurers, sailors, and scouts to send signals or communicate visually in difficult terrain."
+  ]
+ }
+}

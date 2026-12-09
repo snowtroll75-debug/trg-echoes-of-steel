@@ -1,0 +1,77 @@
+{
+  "_id": "0xflWrUPS0kJOLCz",
+  "name": "Naval Combatant",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "General",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Acrobatics 2 ranks, Sailing based specialist skill",
+    "active": true,
+    "description": "<p><em>You are adept at fighting aboard ships and other seafaring vessels, adapting to the unique challenges of naval combat.</em></p>\n<p><strong>Prerequisites</strong> Acrobatics 2 ranks, Sailing based specialist skill.</p>\n<p>You suffer no penalties to movement on slick or unstable surfaces caused by rough waters or ship movement. Furthermore, you gain a +1-circumstance bonus to DB when fighting in such environments.</p>\n<p><em>By hand: no movement penalties on slick or unstable surfaces at sea, and +1 circumstance to DB while fighting there. The system cannot tell a deck from dry land.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [
+    {
+      "_id": "QGKgsyvQt0FCAg8m",
+      "name": "Naval Combatant: at sea",
+      "img": "icons/svg/book.svg",
+      "transfer": true,
+      "disabled": false,
+      "changes": [],
+      "flags": {
+        "trg-prime": {
+          "featNote": true
+        }
+      },
+      "type": "base",
+      "system": {},
+      "origin": null,
+      "duration": {},
+      "statuses": [],
+      "description": "No movement penalties from rough water or a moving ship; +1 circumstance to DB when fighting in such places.",
+      "tint": "#ffffff",
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "trg-prime",
+        "systemVersion": "3.721.2",
+        "createdTime": 1789000000000,
+        "modifiedTime": 1789000000000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!items.effects!0xflWrUPS0kJOLCz.QGKgsyvQt0FCAg8m"
+    }
+  ],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!0xflWrUPS0kJOLCz"
+}

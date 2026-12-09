@@ -1,0 +1,64 @@
+{
+  "_id": "RlUMezgBmByIoxXi",
+  "name": "Ironhowl Repeater",
+  "img": "systems/trg-prime/assets/weapons/heavy-crossbow.png",
+  "type": "weapon",
+  "system": {
+    "quantity": 1,
+    "weight": 11,
+    "price": 750,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "traits": "Exotic, AR 2, Ballistic, Powerful +2, Range 60, Load 6, Magazine 6",
+    "description": "<p>Built as a workhorse for sustained, aggressive fire, the Ironhowl Repeater uses a six-chamber rotating mechanism driven by ratcheted indexing and a robust gas management system that vents excess pressure away from delicate parts. Its cylinder chambers are reinforced with buffer spacers and cooling ribs, enabling higher rates of fire than most contemporaries while keeping the mechanism serviceable. The Ironhowl is loud and temperamental when abused — its vents will accumulate soot, and its indexing gears need regular lubrication with specific oils to avoid binding. Tactical users prize it for suppression and clearing actions: a short burst from an Ironhowl can break an enemy formation or pin down foes while infantry manoeuvre. Its simplicity of field strip and modular spare parts make it the repeater of choice for professional units that can afford the training and logistics to keep them running.</p>\n<p><em>Load 6, Capacity 6: it fires 6 times before it must be reloaded, for 6 AP (or half, for half the rounds).</em></p>\n<p><em>Loaded with one kind of round and one propellant, chosen as the reload completes; each shot spends one of each.</em></p>\n<p><em>A fumble is rolled on the Firearm Fumble/Misfire table.</em></p>",
+    "attackBonus": 0,
+    "damage": "1d12",
+    "damageType": "piercing",
+    "baseDamage": 0,
+    "hands": 1,
+    "range": "60 ft",
+    "armourRending": 2,
+    "proficiency": "",
+    "fumbleDC": 16,
+    "attackMode": "missile",
+    "rangeIncrement": 60,
+    "group": "Support",
+    "category": "Exotic",
+    "size": "huge",
+    "itemLevel": 4,
+    "ammunitionFamily": "Rifle",
+    "loaded": false,
+    "magazine": 0,
+    "reloadProgress": 0
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosFirearm": true,
+      "eosCapacity": 6,
+      "eosLoad": 6,
+      "partialReload": true
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.28",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "exportSource": null
+  },
+  "_key": "!items!RlUMezgBmByIoxXi"
+}

@@ -1,0 +1,117 @@
+{
+  "_id": "QopS6pF6hHNtAcYv",
+  "name": "Inspiring Stance",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Diplomacy 4 ranks",
+    "active": true,
+    "description": "<p><strong>AUDITORY OPEN STANCE WARLORD</strong></p>\n<p><strong>Prerequisites</strong> Diplomacy 4 ranks</p>\n<p>You become a brilliant example of dedication and poise in battle, encouraging all allies within the range of your Commanding Presence to follow suit. When you enter this stance, attempt a level based Encourage (Diplomacy) check. The effect depends on the result of your check:</p>\n<p><strong>Critical</strong> You grant yourself and your allies a +2-status bonus to attack rolls and saves against mental effects.</p>\n<p><strong>Success</strong> You grant yourself and your allies a +1-status bonus to attack rolls and saves against mental effects.</p>\n<p><strong>Failure</strong> You fail to enter the stance.</p>\n<p><strong>Fumble</strong> You fail to enter the stance and can't take this action again for 1 minute.</p>\n<p><em>Use: enter the stance with a level-based Encourage. Critical: +2 status, Success: +1 status to attack rolls and to saves against mental effects for you and your allies within Commanding Presence's range (30 feet; the allies' as an aura while the stance holds); Failure: no stance; Fumble: and not again for a minute.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "Warlord",
+    "sourceArchetype": "",
+    "traits": "Auditory, Open, Stance, Warlord",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosClassFeat": true,
+      "auras": [
+        {
+          "kind": "ally",
+          "name": "Inspiring Stance",
+          "radius": 30,
+          "emitterState": "eos-inspiring-1",
+          "grants": {
+            "kind": "modifier",
+            "value": 1,
+            "type": "status",
+            "scope": "Attack rolls (Inspiring Stance)",
+            "checkTypes": [
+              "attack"
+            ]
+          }
+        },
+        {
+          "kind": "ally",
+          "name": "Inspiring Stance",
+          "radius": 30,
+          "emitterState": "eos-inspiring-1",
+          "grants": {
+            "kind": "modifier",
+            "value": 1,
+            "type": "status",
+            "scope": "Saves against mental effects (Inspiring Stance)",
+            "checkTypes": [
+              "save"
+            ],
+            "traits": [
+              "mental"
+            ]
+          }
+        },
+        {
+          "kind": "ally",
+          "name": "Inspiring Stance",
+          "radius": 30,
+          "emitterState": "eos-inspiring-2",
+          "grants": {
+            "kind": "modifier",
+            "value": 2,
+            "type": "status",
+            "scope": "Attack rolls (Inspiring Stance)",
+            "checkTypes": [
+              "attack"
+            ]
+          }
+        },
+        {
+          "kind": "ally",
+          "name": "Inspiring Stance",
+          "radius": 30,
+          "emitterState": "eos-inspiring-2",
+          "grants": {
+            "kind": "modifier",
+            "value": 2,
+            "type": "status",
+            "scope": "Saves against mental effects (Inspiring Stance)",
+            "checkTypes": [
+              "save"
+            ],
+            "traits": [
+              "mental"
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!QopS6pF6hHNtAcYv"
+}

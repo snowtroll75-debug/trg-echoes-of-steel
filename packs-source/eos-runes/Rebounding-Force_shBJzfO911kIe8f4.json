@@ -1,0 +1,59 @@
+{
+  "_id": "shBJzfO911kIe8f4",
+  "name": "Rebounding Force",
+  "img": "icons/svg/book.svg",
+  "type": "gear",
+  "system": {
+    "quantity": 1,
+    "weight": 0,
+    "price": 2000,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "traits": "Invested, Invocation",
+    "description": "Usage inscribed onto armour or shield\n\nActivate Free; Trigger the wearer is struck with a melee attack\n\nThe rune vibrates slightly upon impact, eager to unleash the pent-up kinetic energy back upon its aggressor.\n\nWhen struck for physical damage, 50% of this damage is reflected back upon the attacker as force damage. Once activated, the rune cannot be used again for one minute.\n\nApplied for you on the first melee hit each minute that deals physical damage: the wearer takes the damage in full, and the attacker takes half of what the wearer took as force (ruled 8 December 2026).",
+    "slot": "",
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "itemSize": "medium",
+    "itemLevel": 6,
+    "heldHands": 0,
+    "formulae": "",
+    "gearCategory": "Rune",
+    "gearCategoryInferred": false
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "rune": {
+        "key": "eosReboundingForce",
+        "tier": 1,
+        "on": [
+          "armour",
+          "shield"
+        ]
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!shBJzfO911kIe8f4"
+}

@@ -1,0 +1,49 @@
+{
+  "_id": "tzeNPNpkp3WinU4f",
+  "name": "Godly Bloodline",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Racial",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Lightwoven or Seraphel, Celestial Bloodline, Level 15",
+    "active": true,
+    "description": "<p><strong>ASTORIATH</strong></p>\n<p><em>Your ability to tap into your celestial heritage has reached epic proportions.</em></p>\n<p><strong>Prerequisites</strong> Lightwoven or Seraphel, Celestial Bloodline, Level 15</p>\n<p>You gain an additional daily use of your Ancient Bloodline ability. Furthermore, you may utilise one of your uses of this ability to gain advantage on critical injury roll.</p>\n<p><em>Applied automatically: one more daily use of Ancient Bloodline, and its Use offers a critical injury roll: the next critical you score is rolled with advantage (Graham: \"When you inflict a critical not receive\").</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "Astoriath",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosRacialFeat": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!tzeNPNpkp3WinU4f"
+}

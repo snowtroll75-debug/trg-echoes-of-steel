@@ -1,0 +1,90 @@
+{
+  "_id": "5n9xHadEDnViKAcQ",
+  "name": "Rooted Stance",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Racial",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Montarim or Tundaroth heritage",
+    "active": true,
+    "description": "<p><strong>MITHGARIM</strong></p>\n<p><em>You are very hard to move or restrain against your will.</em></p>\n<p><strong>Prerequisites</strong> Montarim or Tundaroth heritage.</p>\n<p>The DC to grapple, shove or trip you is increased by +2. Furthermore, you gain a +2 racial bonus on all saving throws made against effects that attempt to hamper your movement in any way.</p>\n<p><em>Applied automatically: the DC to Grapple, Shove or Trip you is 2 higher.</em></p>\n<p><em>Offered as a tick box: +2 racial on saving throws against effects that hamper your movement.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "Mithgarim",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosRacialFeat": true,
+      "defenceDC": [
+        {
+          "dc": "fortitudeDC",
+          "value": 2,
+          "type": "race",
+          "label": "Rooted Stance",
+          "when": {
+            "actions": [
+              "grappleAttack",
+              "shoveAttack",
+              "tripAttack"
+            ]
+          }
+        },
+        {
+          "dc": "skillDC:acrobatics",
+          "value": 2,
+          "type": "race",
+          "label": "Rooted Stance",
+          "when": {
+            "actions": [
+              "tripAttack"
+            ]
+          }
+        }
+      ],
+      "conditionals": [
+        {
+          "kind": "modifier",
+          "label": "Rooted Stance",
+          "scope": "Saving throws against effects that hamper your movement",
+          "auto": false,
+          "when": {
+            "checkTypes": [
+              "save"
+            ]
+          },
+          "value": 2,
+          "type": "race"
+        }
+      ]
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!5n9xHadEDnViKAcQ"
+}

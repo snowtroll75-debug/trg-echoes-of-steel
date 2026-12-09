@@ -1,0 +1,68 @@
+{
+  "_id": "DzwH0zC0Cx0xhWAm",
+  "name": "Goblet of Health",
+  "img": "icons/svg/book.svg",
+  "type": "gear",
+  "system": {
+    "quantity": 1,
+    "weight": 1,
+    "price": 12000,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "traits": "Alteration, Invested, Healing",
+    "description": "Usage held; Weight 1 lb\n\nThis ornate goblet is engraved with runes of health and purity. When any liquid is poured into it, the goblet transmutes the fluid into a curative elixir capable of curing ailments and poisons.\n\nAny liquid placed in the goblet becomes a potent antidote to poisons and diseases.\n\nActivate Engage (1 AP); Frequency at will\n\nEffect When you fill the goblet with a non-magical liquid, it transforms into either a level 9 Anti-Plague or Antitoxin.\n\nBe aware that if the transformed liquid is not consumed within 1 minute, it evaporates.\n\nA Use button: choose Anti-Plague or Antitoxin, and a level 9 one is put on your sheet. Deleting it if it is not drunk within a minute is by hand.",
+    "slot": "",
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "itemSize": "medium",
+    "itemLevel": 11,
+    "heldHands": 1,
+    "formulae": "",
+    "gearCategory": "Wondrous Item",
+    "gearCategoryInferred": false
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "wondrous": {
+        "base": "",
+        "tier": "",
+        "slotInferred": false,
+        "activate": "Engage (1 AP)",
+        "frequency": "at will",
+        "abilities": [
+          {
+            "kind": "use",
+            "value": 0,
+            "label": "Fill the goblet",
+            "automation": "eos-goblet-of-health",
+            "activation": "Engage (1 AP)",
+            "frequency": "atWill"
+          }
+        ]
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!DzwH0zC0Cx0xhWAm"
+}

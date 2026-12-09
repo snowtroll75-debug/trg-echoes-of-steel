@@ -1,0 +1,98 @@
+{
+  "_id": "X5XE9jdpGsaZ8oKT",
+  "name": "Rapid Regrowth",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Racial",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "",
+    "active": true,
+    "description": "<p><strong>MITHGARIM</strong></p>\n<p><em>You can draw upon the natural world around you to assist with healing.</em></p>\n<p>When resting in a natural, outdoor environment (GM discretion), your HP recovery is 50% higher. You also gain a +2 racial bonus to any Fatigue Recovery checks, or any other checks made to recover from injury.</p>\n<p>Be aware that this feat does not lower the flat check required to stop bleeding.</p>\n<p><em>Offered as a tick box: +2 racial on Fatigue Recovery checks and checks to recover from injury.</em></p>\n<p><em>By hand: 50% more HP from rest in a natural, outdoor place.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "Mithgarim",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [
+    {
+      "_id": "zSAlCObUZYGvWUpD",
+      "name": "Rapid Regrowth: rest outdoors",
+      "img": "icons/svg/book.svg",
+      "transfer": true,
+      "disabled": false,
+      "changes": [],
+      "flags": {
+        "trg-prime": {
+          "featNote": true
+        }
+      },
+      "type": "base",
+      "system": {},
+      "origin": null,
+      "duration": {},
+      "statuses": [],
+      "description": "HP recovery from resting in a natural, outdoor environment is 50% higher. This does not lower the flat check to stop bleeding.",
+      "tint": "#ffffff",
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "trg-prime",
+        "systemVersion": "3.721.2",
+        "createdTime": 1789000000000,
+        "modifiedTime": 1789000000000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!items.effects!X5XE9jdpGsaZ8oKT.zSAlCObUZYGvWUpD"
+    }
+  ],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosRacialFeat": true,
+      "conditionals": [
+        {
+          "kind": "modifier",
+          "label": "Rapid Regrowth",
+          "scope": "Fatigue Recovery checks, or checks to recover from injury",
+          "auto": false,
+          "when": {
+            "checkTypes": [
+              "skill",
+              "flat",
+              "save"
+            ]
+          },
+          "value": 2,
+          "type": "race"
+        }
+      ]
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!X5XE9jdpGsaZ8oKT"
+}

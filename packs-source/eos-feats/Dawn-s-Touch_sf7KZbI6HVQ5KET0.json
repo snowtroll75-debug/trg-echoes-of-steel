@@ -1,0 +1,50 @@
+{
+  "_id": "sf7KZbI6HVQ5KET0",
+  "name": "Dawn's Touch",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Racial",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Lightwoven",
+    "active": true,
+    "description": "<p><em>Compassion moves through your hands in the form of subtle, golden light.</em></p>\n<p><strong>Prerequisites</strong> Lightwoven</p>\n<p>Wounds knit beneath your touch, and those on the brink of death cling to life as though the dawn itself wills them to rise again.</p>\n<p>You may cast Stabilise as an innate spell with the focus trait.</p>\n<p><em>Granted: Stabilise as an innate spell with the Focus trait.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "Lightwoven",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "Stabilise",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosRacialFeat": true,
+      "grantInnate": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!sf7KZbI6HVQ5KET0"
+}

@@ -1,0 +1,248 @@
+{
+ "Cure": {
+  "name": "Cure",
+  "img": "systems/trg-prime/assets/spells/soul.svg",
+  "system": {
+   "tradition": "divinity, verdant",
+   "category": "utility",
+   "level": 0,
+   "ppCost": 2,
+   "castAP": "1-3 AP",
+   "range": "varies",
+   "area": "",
+   "targets": "1 willing creature",
+   "duration": "",
+   "defence": "",
+   "baseDamage": "1d8",
+   "damage": {
+    "formula": "",
+    "type": "",
+    "persistent": ""
+   },
+   "casterLevelMods": [],
+   "effects": [
+    {
+     "kind": "heal",
+     "target": "targets",
+     "formula": "1d8",
+     "bleedAlternative": 1
+    }
+   ],
+   "warps": [
+    {
+     "ppCost": 2,
+     "text": "stop an additional point of bleeding",
+     "mods": {
+      "bleedPoints": 1
+     }
+    },
+    {
+     "ppCost": 2,
+     "text": "the spell heals both HP and bleed",
+     "mods": {
+      "bleedAndHeal": true
+     }
+    },
+    {
+     "ppCost": 2,
+     "text": "the amount of healing increases by 1d8 and the extra healing for the 2-action version increases by 8",
+     "mods": {
+      "damageDice": "1d8",
+      "rowExtra": 1
+     }
+    }
+   ],
+   "apOptions": [
+    {
+     "ap": 1,
+     "label": "1 AP — Touch, heal 1d8 (or stop 1 bleed)",
+     "range": "Touch",
+     "area": "",
+     "effects": [
+      {
+       "kind": "heal",
+       "target": "targets",
+       "formula": "1d8",
+       "bleedAlternative": 1
+      }
+     ]
+    },
+    {
+     "ap": 2,
+     "label": "2 AP — 30 ft, heal 1d8 + 8",
+     "range": "30 feet",
+     "area": "",
+     "effects": [
+      {
+       "kind": "heal",
+       "target": "targets",
+       "formula": "1d8 + 8",
+       "bleedAlternative": 1
+      }
+     ]
+    },
+    {
+     "ap": 3,
+     "label": "3 AP — 30-ft radius, heal all within 1d8",
+     "range": "",
+     "area": "30-foot radius",
+     "effects": [
+      {
+       "kind": "heal",
+       "target": "targets",
+       "formula": "1d8",
+       "bleedAlternative": 1
+      }
+     ]
+    }
+   ],
+   "prepared": false,
+   "sustained": false,
+   "sustainType": "",
+   "areaTargeting": "all",
+   "specialist": false,
+   "specialistClass": "",
+   "innate": false,
+   "usesPerDay": "",
+   "bonusUses": 0,
+   "usesValue": 0,
+   "components": {
+    "somatic": false,
+    "verbal": false,
+    "material": false,
+    "focus": false
+   },
+   "traits": "Healing, Essence, Soul",
+   "description": "At its simplest, Cure allows you to channel healing energy directly into a single individual, restoring their vitality.\nCure heals 1d8 HP or stops 1 point of ongoing bleed damage. The spell’s application depends upon how many AP you expend when casting.\n1 AP (somatic) The spell has a range of touch.\n2 AP (somatic, verbal) The spell has a range of 30 feet and restores an additional 8 HP (if using the HP healing option).\n3 AP (material, somatic, verbal) A surge of restorative energy spreads outward in a 30-foot radius, healing all creatures within its range.\n\nWarping Options:\n+2 PP: stop an additional point of bleeding.\n+2 PP: the spell heals both HP and bleed.\n+2 PP: the amount of healing increases by 1d8 and the extra healing for the 2-action version increases by 8."
+  }
+ },
+ "Entangle": {
+  "name": "Entangle",
+  "img": "systems/trg-prime/assets/spells/alteration.svg",
+  "system": {
+   "tradition": "verdant",
+   "category": "utility",
+   "level": 0,
+   "ppCost": 4,
+   "castAP": 2,
+   "range": "120 feet",
+   "area": "all squares in a 20-foot-radius burst that contain plants",
+   "targets": "",
+   "duration": "1 minute",
+   "defence": "",
+   "baseDamage": "",
+   "damage": {
+    "formula": "",
+    "type": "",
+    "persistent": ""
+   },
+   "casterLevelMods": [],
+   "effects": [
+    {
+     "kind": "difficultTerrain",
+     "label": "Entangle",
+     "target": "area"
+    },
+    {
+     "kind": "note",
+     "text": "Each round a creature STARTS its turn in the area it attempts an Escape check at the spell's DC: on a failure a -10-foot circumstance penalty to its Speeds until it leaves, and on a critical failure it is also immobilised for 1 round. Creatures may Escape at the same DC to remove these. Rolled by hand — the per-turn clock takes a Fortitude, Reflex or Will save, and this is a skill check."
+    }
+   ],
+   "warps": [],
+   "apOptions": [],
+   "prepared": false,
+   "sustained": false,
+   "sustainType": "",
+   "areaTargeting": "all",
+   "specialist": false,
+   "specialistClass": "",
+   "innate": false,
+   "usesPerDay": "",
+   "bonusUses": 0,
+   "usesValue": 0,
+   "components": {
+    "somatic": true,
+    "verbal": true,
+    "material": false,
+    "focus": false
+   },
+   "traits": "Alteration, Earth",
+   "description": "Plants in the area entangle creatures. The area counts as difficult terrain. Each round that a creature starts its turn in the area; it must attempt an Escape Check at the spells DC. On a failure, it takes a –10-foot circumstance penalty to its Speeds until it leaves the area, and on a critical failure, it is also immobilized for 1 round. Creatures can attempt to Escape at entangles DC to remove these effects."
+  }
+ },
+ "Concealing Terrain": {
+  "name": "Concealing Terrain",
+  "img": "systems/trg-prime/assets/spells/shadow.svg",
+  "system": {
+   "tradition": "verdant",
+   "category": "utility",
+   "level": 0,
+   "ppCost": 2,
+   "castAP": 2,
+   "range": "",
+   "area": "",
+   "targets": "",
+   "duration": "10 minutes",
+   "defence": "",
+   "baseDamage": "",
+   "damage": {
+    "formula": "",
+    "type": "",
+    "persistent": ""
+   },
+   "casterLevelMods": [],
+   "effects": [
+    {
+     "kind": "conditional",
+     "label": "Concealing Terrain",
+     "target": "self",
+     "grants": [
+      {
+       "kind": "modifier",
+       "value": 4,
+       "label": "Concealing Terrain",
+       "scope": "Hide and Sneak checks",
+       "when": {
+        "actions": [
+         "hide",
+         "sneak"
+        ]
+       },
+       "auto": true,
+       "bonusType": "circumstance"
+      }
+     ]
+    }
+   ],
+   "warps": [
+    {
+     "ppCost": 3,
+     "text": "the spell gains a 15-foot radius area of effect centred on you",
+     "mods": {
+      "areaOverride": "15-foot radius",
+      "shareSelfRows": true
+     }
+    }
+   ],
+   "apOptions": [],
+   "prepared": false,
+   "sustained": false,
+   "sustainType": "",
+   "areaTargeting": "all",
+   "specialist": false,
+   "specialistClass": "",
+   "innate": false,
+   "usesPerDay": "",
+   "bonusUses": 0,
+   "usesValue": 0,
+   "components": {
+    "somatic": true,
+    "verbal": true,
+    "material": false,
+    "focus": false
+   },
+   "traits": "Shadow, Visual",
+   "description": "Your surroundings bend and weave, conspiring to mask your presence from others and granting you a +4 circumstance bonus with Hide & Sneak checks. This spell may only be cast in areas with significant plant life.\n\nWarping Options:\n+3 PP: the spell gains a 15-foot radius area of effect centred on you."
+  }
+ }
+}

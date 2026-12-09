@@ -1,0 +1,51 @@
+{
+  "_id": "td6a5MPG1mXE5woP",
+  "name": "Mobile Thrower",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "BAB +8",
+    "active": true,
+    "description": "<p><strong>HURLING MASTER STANCE</strong></p>\n<p><em>Your opponent just cannot react quickly enough when your throw a weapon.</em></p>\n<p><strong>Prerequisites</strong> BAB +8</p>\n<p><strong>Requirements</strong> You are wielding a thrown weapon.</p>\n<p>Whilst in this stance, your thrown Strikes no longer provoke Attacks of Opportunity or trigger any other reactions triggered with ranged attacks. Furthermore, you have the ability to make an Attack of Opportunity while holding a thrown weapon as long as your target is within a 5-foot.</p>\n<p><em>A stance of its own: Graham added the Stance trait on 6 December 2026.</em></p>\n<p><em>Use: 1 AP, wielding a thrown weapon, enter the stance (the core's stance rules): your thrown Strikes provoke no attacks of opportunity (TRG Prime 3.721.22). A held thrown weapon may make your attack of opportunity against a creature within 5 feet, as the core already allows.</em></p>\n<p><em>By hand: \"any other reactions triggered with ranged attacks\": the GM does not offer them.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Hurling Master, Stance",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosClassFeat": true,
+      "eosArchetypeFeat": true,
+      "eosBlock8b": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!td6a5MPG1mXE5woP"
+}

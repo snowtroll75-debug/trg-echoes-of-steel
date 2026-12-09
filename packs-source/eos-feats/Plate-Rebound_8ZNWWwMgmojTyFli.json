@@ -1,0 +1,50 @@
+{
+  "_id": "8ZNWWwMgmojTyFli",
+  "name": "Plate Rebound",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "BAB +4",
+    "active": true,
+    "description": "<p><strong>ARMOUR MASTER</strong></p>\n<p><em>Your armour doesn't just absorb hits—it redirects force back at your attacker.</em></p>\n<p><strong>Prerequisites</strong> BAB +4</p>\n<p><strong>Requirements</strong> wearing medium or heavy rigid armour</p>\n<p><strong>Action</strong> R; <strong>Trigger</strong> A creature misses you with a melee attack.</p>\n<p>The attacker takes base damage equal to your Strength (min 1), as their weapon or body rebounds awkwardly off your plate.</p>\n<p>On a fumble, they are also Flat-Footed until the end of their next turn.</p>\n<p><em>Offered on screen: when a creature misses you with a melee attack while you wear medium or heavy Rigid armour: your reaction deals it bludgeoning damage equal to your Strength (min 1), DR not applied (Graham, 4 December 2026); Flat-Footed until the end of its next turn on a fumble.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Armour Master",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosClassFeat": true,
+      "eosArchetypeFeat": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!8ZNWWwMgmojTyFli"
+}

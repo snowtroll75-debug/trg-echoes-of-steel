@@ -1,0 +1,49 @@
+{
+  "_id": "HnLnYsvalYeJFaoy",
+  "name": "Be Still",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "General",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Mental Focus 1 rank",
+    "active": true,
+    "description": "<p><em>In stillness, the mind sharpens and the spirit steadies. You face the storm not with motion, but with unshakable calm.</em></p>\n<p><strong>Prerequisites</strong> Mental Focus 1 rank.</p>\n<p>If you do not move during your turn, you gain a +1-circumstance bonus to Will saves until the beginning of your next turn.</p>\n<p><em>In Foundry: at the end of your turn in an encounter, if you did not move (being pushed does not count, R5), +1 circumstance to Will saves until the start of your next turn, applied for you.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosBlock": "13"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!HnLnYsvalYeJFaoy"
+}

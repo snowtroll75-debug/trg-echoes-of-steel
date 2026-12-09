@@ -1,0 +1,63 @@
+{
+  "_id": "Nzv4RFlqRdKLNe2r",
+  "name": "Horns (Minoth)",
+  "img": "systems/trg-prime/assets/weapons/claw.png",
+  "type": "weapon",
+  "system": {
+    "quantity": 1,
+    "weight": 0,
+    "price": 0,
+    "equipped": true,
+    "invested": false,
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "traits": "Agile, Finesse",
+    "description": "<p>Horns (Minoth) – Dam 1d8 B; FDC 5; Traits Agile, Finesse</p>\n<p>A Minoth's horns: \"a natural medium slam attack\" (Echoes of Steel, Chapter 2), with the core Slam's statistics. As part of a Charge they deal one additional die of base damage.</p>",
+    "attackBonus": 0,
+    "damage": "1d8",
+    "damageType": "bludgeoning",
+    "baseDamage": 0,
+    "hands": 0,
+    "range": "",
+    "armourRending": 0,
+    "proficiency": "",
+    "fumbleDC": 5,
+    "attackMode": "melee",
+    "rangeIncrement": 0,
+    "group": "Brawling",
+    "category": "Unarmed",
+    "size": "medium",
+    "itemLevel": 0,
+    "quality": "standard",
+    "material": "",
+    "superiorTraits": "",
+    "loaded": true,
+    "reloadProgress": 0,
+    "usedQuickLoadThisRound": false,
+    "spinBonus": 0,
+    "attackedThisTurn": false,
+    "natural": true
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {}
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!Nzv4RFlqRdKLNe2r"
+}

@@ -1,0 +1,50 @@
+{
+  "_id": "gsGr836KiT3L4PZF",
+  "name": "Resolute Ward",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "BAB +10, Bulwark Stance",
+    "active": true,
+    "description": "<p><strong>AEGIS CLASS</strong></p>\n<p><em>Your unshakable presence radiates calm amidst chaos, fortifying allies when they most need it.</em></p>\n<p><strong>Prerequisites</strong> BAB +10, Bulwark Stance</p>\n<p>While using Bulwark Stance, you and adjacent allies gain the following additional benefits:</p>\n<p>-   Advantage to all saving throws against effects with the fear trait</p>\n<p>-   CR 1</p>\n<p>-   Allies need to be within 10 feet instead of adjacent to gain the Stances benefits</p>\n<p>The stance no longer ends if you are knocked prone as long as you regain your feet before the end of your next turn.</p>\n<p><em>Applied automatically: while you are in Bulwark Stance: advantage on saves against Fear and CR 1 for you and your allies within 10 feet, who also gain the stance's DB; falling Prone ends the stance only if you are still Prone at the end of your next turn.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Aegis",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosClassFeat": true,
+      "eosArchetypeFeat": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!gsGr836KiT3L4PZF"
+}

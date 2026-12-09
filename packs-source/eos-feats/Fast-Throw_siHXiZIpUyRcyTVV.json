@@ -1,0 +1,51 @@
+{
+  "_id": "siHXiZIpUyRcyTVV",
+  "name": "Fast Throw",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Dex +4, BAB +6, Twin Throw",
+    "active": true,
+    "description": "<p><strong>HURLING MASTER</strong></p>\n<p><em>Thrown blades leave your hand in the blink of an eye.</em></p>\n<p><strong>Prerequisites</strong> Dex +4, BAB +6, Twin Throw</p>\n<p>Using the Double Slice action with Twin Throw now only costs you 2 AP.</p>\n<p><em>Applied automatically: Twin Throw costs 2 AP.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Hurling Master",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosClassFeat": true,
+      "eosArchetypeFeat": true,
+      "eosBlock8b": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!siHXiZIpUyRcyTVV"
+}

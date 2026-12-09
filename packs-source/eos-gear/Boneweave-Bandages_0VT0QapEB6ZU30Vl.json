@@ -1,0 +1,69 @@
+{
+  "_id": "0VT0QapEB6ZU30Vl",
+  "name": "Boneweave Bandages",
+  "img": "icons/containers/bags/pack-leather-brown.webp",
+  "type": "gear",
+  "system": {
+    "quantity": 10,
+    "weight": 0.1,
+    "price": 5,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "traits": "",
+    "description": "Made from a durable, flexible fabric infused with ground bone, the Boneweave Bandage Roll is highly effective for quickly stabilizing wounds and fractures. Used by field medics and healers alike, it accelerates the healing process when applied correctly.\n\n+10 bonus to Medicine checks when used to stabilize or stop bleeding.",
+    "slot": "",
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "itemSize": "T",
+    "itemLevel": 1,
+    "heldHands": 0,
+    "formulae": "",
+    "gearCategory": "Goods",
+    "gearCategoryInferred": false
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "conditionals": [
+        {
+          "kind": "modifier",
+          "label": "Boneweave Bandages",
+          "scope": "Medicine checks to stabilise or stop bleeding — tick if you use one",
+          "auto": false,
+          "when": {
+            "checkTypes": [
+              "skill"
+            ],
+            "subjects": [
+              "medicine"
+            ]
+          },
+          "value": 10,
+          "type": "item"
+        }
+      ]
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!0VT0QapEB6ZU30Vl"
+}

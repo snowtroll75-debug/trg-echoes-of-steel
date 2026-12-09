@@ -1,0 +1,49 @@
+{
+  "_id": "2uyjtj3J90lV0dWZ",
+  "name": "Frenzied Attack",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "BAB +5",
+    "active": true,
+    "description": "<p><strong>BERSERKER FOCUS</strong></p>\n<p><em>You throw caution to the wind, delivering a series of wild strikes.</em></p>\n<p><strong>Prerequisites</strong> BAB +5</p>\n<p>When you make a Strike action (melee), you can choose to make an additional attack as part of the same action. Both attacks suffer a -2 penalty to hit, but if both hit, you deal an additional die of base damage with each attack. After using Frenzied Attack, you cannot take any reactions until the start of your next turn.</p>\n<p><em>Granted by the Norsca background whatever its prerequisites.</em></p>\n<p><em>Use: two melee attacks as one Strike, each at −2 (the second also takes the next multiple attack penalty step, as any second attack does); if both hit, each deals one more die of base damage (the first's added once the second hits, Graham, 4 December 2026); no reactions until your next turn begins.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "Berserker",
+    "sourceArchetype": "",
+    "traits": "Berserker, Focus",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosClassFeat": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!2uyjtj3J90lV0dWZ"
+}

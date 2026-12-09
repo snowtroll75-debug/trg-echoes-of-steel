@@ -1,0 +1,51 @@
+{
+  "_id": "T7BytIsTdEX2dsLM",
+  "name": "En Garde",
+  "img": "icons/svg/book.svg",
+  "type": "ability",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Class",
+    "tier": "",
+    "level": 1,
+    "prerequisites": "Bravo 1st level",
+    "active": true,
+    "description": "<p><strong>DEFENCE</strong></p>\n<p><em>You meet your foes with steel, poise, and the promise of pain.</em></p>\n<p><strong>Action</strong> 1 AP</p>\n<p>You shift into a perfectly poised duelling stance. Until the start of your next turn, you gain a +2-circumstance bonus to DB and Reflex saves. Additionally, if a creature moves into a square adjacent to you during this time, you may make an attack of opportunity against them (which uses a reaction normally).</p>\n<p><em>In Foundry:</em> press Use (1 AP, and your Signature Act's use). +2 circumstance to DB and to Reflex saves until your next turn begins. A creature whose move brings it into a square adjacent to you is offered to you as an attack of opportunity, for your reaction as normal (a Step, which provokes nothing, draws none).</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "Bravo",
+    "traits": "Defence",
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "classAbility": {
+        "class": "Bravo",
+        "level": 1
+      },
+      "eosSignatureActOf": "En Garde",
+      "eosAutomation": "signatureActUse"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!T7BytIsTdEX2dsLM"
+}

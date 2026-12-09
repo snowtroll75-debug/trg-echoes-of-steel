@@ -1,0 +1,64 @@
+{
+  "_id": "pXOJFANJcROi3r1t",
+  "name": "Ram",
+  "img": "icons/svg/target.svg",
+  "type": "gear",
+  "system": {
+    "quantity": 1,
+    "weight": 1000,
+    "price": 500,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "traits": "",
+    "description": "<p><strong>Ram</strong> — 500 gp; level 3; damage 3d10; Large; 1,000 lbs; crew 4; setup 15 min; range —.</p>\n<p>The Ram is a classic battering ram, crafted from sturdy oak with iron reinforcements. It features a heavy, rounded head often capped with iron to improve its impact. Suspended by chains from a wooden frame, the ram can be swung back and forth by its crew to smash against gates and doors. Its design allows for effective momentum transfer, maximizing the force of each hit to break through wooden defences efficiently.</p>\n<p><em>On the unit sheet: strikes a unit or fortification it is adjacent to.</em></p>\n<p><em>Carried by its crew unit in mass combat (Echoes of Steel's unit sheet): the crew leader's ranged attack, Warfare, Siegecraft Lore or Crafting against the target's DB (a fortification: DB 10 + its bonus, and its Hardness off the damage once). Under-crewed −2; an untrained Exotic crew −4 and no Volley / Focus Fire. Fired once a battle turn, then reloaded in the Recovery Phase.</em></p>",
+    "slot": "",
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "itemSize": "L",
+    "itemLevel": 3,
+    "heldHands": 0,
+    "formulae": "",
+    "gearCategory": "Siege engine",
+    "gearCategoryInferred": false
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-echoes-of-steel": {
+      "siege": {
+        "damage": "3d10",
+        "damageType": "bludgeoning",
+        "rangeFeet": 0,
+        "crew": 4,
+        "setup": "15 min",
+        "setupMinutes": 15,
+        "exotic": false,
+        "magical": false,
+        "traits": "",
+        "size": "L",
+        "level": 3
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!pXOJFANJcROi3r1t"
+}

@@ -1,0 +1,49 @@
+{
+  "_id": "ruHssWRiEm7SbdmJ",
+  "name": "Stone's Embrace",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Racial",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Level 5",
+    "active": true,
+    "description": "<p><strong>MITHGARIM</strong></p>\n<p><em>Born from the heart of the mountains, you can draw upon the enduring strength of stone, fortifying their resolve and their flesh in the heat of battle.</em></p>\n<p><strong>Prerequisites</strong> Level 5</p>\n<p>You gain temporary hit points equal to twice your level when you drop below half your total hit points. This ability can be used once per day.</p>\n<p><em>Applied by the module, once a day: the first time you drop below half your HP, you gain temporary HP equal to twice your level.</em></p>",
+    "usesPerDay": "1",
+    "bonusUses": 0,
+    "usesValue": 1,
+    "sourceRace": "Mithgarim",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosRacialFeat": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!ruHssWRiEm7SbdmJ"
+}

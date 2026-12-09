@@ -1,0 +1,85 @@
+{
+  "_id": "8u8Ihy3S0Jg7FPGF",
+  "name": "Raging Recovery",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Frenzy",
+    "active": true,
+    "description": "<p><strong>MARTIAL</strong></p>\n<p><strong>Prerequisites</strong> Frenzy</p>\n<p>You are only fatigued for 10 minutes after the rage action ends. If you are a Berserker, then you are only fatigued for 1 minute when your rage ends.</p>\n<p><em>Applied automatically: rage's fatigue lasts 10 minutes, or 1 minute for a Berserker (TRG Prime 3.721.14).</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Martial",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [
+    {
+      "_id": "aftLZTgxYpRr423O",
+      "name": "Raging Recovery: rage",
+      "img": "icons/svg/upgrade.svg",
+      "transfer": true,
+      "disabled": false,
+      "changes": [],
+      "flags": {
+        "trg-prime": {
+          "featPassive": true,
+          "rageRules": {
+            "fatigueSeconds": 600,
+            "label": "Raging Recovery"
+          }
+        }
+      },
+      "type": "base",
+      "system": {},
+      "origin": null,
+      "duration": {},
+      "statuses": [],
+      "description": "Rage's fatigue lasts 10 minutes (1 minute for a Berserker).",
+      "tint": "#ffffff",
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "trg-prime",
+        "systemVersion": "3.721.2",
+        "createdTime": 1789000000000,
+        "modifiedTime": 1789000000000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!items.effects!8u8Ihy3S0Jg7FPGF.aftLZTgxYpRr423O"
+    }
+  ],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosClassFeat": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!8u8Ihy3S0Jg7FPGF"
+}

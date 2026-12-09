@@ -1,0 +1,50 @@
+{
+  "_id": "uhdWrZrJRXz3Boys",
+  "name": "Adaptive Great Weapon",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "BAB +4",
+    "active": true,
+    "description": "<p><strong>VANGUARD</strong></p>\n<p><strong>Prerequisites</strong> BAB +4</p>\n<p>In your hands, a great weapon is not a single tool but an entire armoury of techniques. During your daily preparation, you may select two weapon traits from those granted by the Vanguard archetype instead of one:</p>\n<p><em>Backswing, Disarm, Reach, Shove, Thrown (10'), Versatile.</em></p>\n<p>If you wield a different two-handed weapon, your selected Vanguard traits apply to that weapon normally.</p>\n<p><em>Use: daily preparation: a second Vanguard trait for your two-handed weapons (recorded as Vanguard records its first; applied at the table).</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Vanguard",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosClassFeat": true,
+      "eosArchetypeFeat": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!uhdWrZrJRXz3Boys"
+}

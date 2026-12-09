@@ -1,0 +1,50 @@
+{
+  "_id": "J7Bp0S156W3UvJyK",
+  "name": "Radiant Aegis",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Racial",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Lightwoven or Seraphel",
+    "active": true,
+    "description": "<p><em>A shield of luminous force unfurls around you, a reflection of the eternal guardianship of the Agothians.</em></p>\n<p><strong>Prerequisites</strong> Lightwoven or Seraphel</p>\n<p>The wicked recoil as the light pushes against them, and your allies stand safer within its embrace.</p>\n<p>You may cast Protection as an innate spell with the focus trait. If you cast the spell on yourself, you may also target an adjacent ally.</p>\n<p><em>Granted: Protection as an innate spell with the Focus trait.</em></p>\n<p><em>Cast on yourself, the module offers one adjacent ally to share it.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "Lightwoven, Seraphel",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "Protection",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosRacialFeat": true,
+      "grantInnate": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!J7Bp0S156W3UvJyK"
+}

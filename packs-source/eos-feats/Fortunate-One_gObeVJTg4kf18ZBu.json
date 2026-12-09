@@ -1,0 +1,49 @@
+{
+  "_id": "gObeVJTg4kf18ZBu",
+  "name": "Fortunate One",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "BAB +10",
+    "active": true,
+    "description": "<p><strong>CONVICTION BRAVO</strong></p>\n<p><strong>Prerequisites</strong> BAB +10</p>\n<p><strong>Requirements</strong> You have at least 1 conviction</p>\n<p>You can use a point of conviction to reroll any d20 check that is not an unmodified 1, 20 or chaos result (if that option is being used).</p>\n<p><em>The rule text above is Graham's of 4 December 2026; the printed sentence was left from an earlier d100 version (\"an UM 01, 66 or 100\").</em></p>\n<p><em>Offered on screen: after any d20 check of yours that is not an unmodified 1 or 20 or a chaos result, a Conviction point to reroll it.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "Bravo",
+    "sourceArchetype": "",
+    "traits": "Conviction, Bravo",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosClassFeat": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!gObeVJTg4kf18ZBu"
+}

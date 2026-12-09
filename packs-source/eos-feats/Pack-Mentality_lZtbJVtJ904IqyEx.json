@@ -1,0 +1,83 @@
+{
+  "_id": "lZtbJVtJ904IqyEx",
+  "name": "Pack Mentality",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Echoing Howl",
+    "active": true,
+    "description": "<p><strong>BEASTWALKER</strong></p>\n<p><strong>Prerequisites</strong> Echoing Howl</p>\n<p>When an ally flanks the same enemy as you, both of you gain +1 AB and deal +2 damage on melee attacks against that enemy. This effect only applies if you are in Animal Shift or using Natural Aspect.</p>\n<p><em>Printed as \"Pack Instinct\"; renamed by Graham on 4 December 2026 (the core has a racial feat of that name).</em></p>\n<p><em>Offered on screen: tick boxes on your melee attack and damage rolls, +1 and +2, when an ally flanks the target with you while you are in Animal Shift or Natural Aspect.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "Beastwalker",
+    "sourceArchetype": "",
+    "traits": "Beastwalker",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosClassFeat": true,
+      "conditionals": [
+        {
+          "kind": "modifier",
+          "label": "Pack Mentality",
+          "scope": "An ally flanks this enemy with you; you are in Animal Shift or Natural Aspect",
+          "auto": false,
+          "when": {
+            "checkTypes": [
+              "attack"
+            ],
+            "attackModes": [
+              "melee"
+            ]
+          },
+          "value": 1,
+          "type": "untyped"
+        },
+        {
+          "kind": "modifier",
+          "label": "Pack Mentality",
+          "scope": "An ally flanks this enemy with you; you are in Animal Shift or Natural Aspect",
+          "auto": false,
+          "when": {
+            "checkTypes": [
+              "damage"
+            ],
+            "attackModes": [
+              "melee"
+            ]
+          },
+          "value": 2,
+          "type": "untyped"
+        }
+      ]
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!lZtbJVtJ904IqyEx"
+}

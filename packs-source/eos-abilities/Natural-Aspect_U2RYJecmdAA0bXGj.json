@@ -1,0 +1,50 @@
+{
+  "_id": "U2RYJecmdAA0bXGj",
+  "name": "Natural Aspect",
+  "img": "icons/svg/book.svg",
+  "type": "ability",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Class",
+    "tier": "",
+    "level": 1,
+    "prerequisites": "Beastwalker 1st level",
+    "active": true,
+    "description": "<p><strong>CONCENTRATE FOCUS</strong></p>\n<p>Action 1 AP; Requirement You are in human form.</p>\n<p>You call upon your primal bond to manifest a singular trait of your chosen animal form while remaining otherwise humanoid. To use this ability, you must make a Shifting (Meditation) check.</p>\n<p>If successful, you gain one of the following benefits for 10 minutes:</p>\n<p>Natural Attack gain either a bite or claw attack appropriate to your size.</p>\n<p>Heightened Senses gain either scent or nightvision.</p>\n<p>Enhanced Mobility gain a climb 20 ft., burrow 15 ft., or swim 30 ft speed.</p>\n<p><em>In Foundry:</em> press Use in your own form. A Shifting (Meditation) check sets the cost (1 AP, or 2 AP) and how soon you may use it again; on a Critical, Success or Partial you choose one benefit, which lasts 10 minutes. It spends this ability's Focus use.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "Beastwalker",
+    "traits": "Concentrate, Focus",
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "classAbility": {
+        "class": "Beastwalker",
+        "level": 1
+      },
+      "eosAutomation": "naturalAspect"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!U2RYJecmdAA0bXGj"
+}

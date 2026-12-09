@@ -1,0 +1,53 @@
+{
+  "_id": "2wfie7wTXbBjBPA3",
+  "name": "Rockbinder",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Racial",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Level 5",
+    "active": true,
+    "description": "<p><strong>MITHGARIM</strong></p>\n<p><em>With a touch, you can cause the stone itself to rise and encase your enemies, binding them as securely as any shackles.</em></p>\n<p><strong>Prerequisites</strong> Level 5.</p>\n<p>Once per day, you can cast the entangle spell as an innate spell, but it only affects creatures that are touching the ground, and the effect resembles grasping stones and earth.</p>\n<p><em>Granted: Entangle (Rockbinder), an innate spell once a day: grasping stones and earth, catching only creatures touching the ground.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "Mithgarim",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "Entangle (Rockbinder)",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosRacialFeat": true,
+      "grantInnate": true,
+      "grantedSpellUses": {
+        "Entangle (Rockbinder)": "1"
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!2wfie7wTXbBjBPA3"
+}

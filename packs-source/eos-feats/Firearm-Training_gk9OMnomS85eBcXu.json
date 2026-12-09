@@ -1,0 +1,96 @@
+{
+  "_id": "gk9OMnomS85eBcXu",
+  "name": "Firearm Training",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "General",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "",
+    "active": true,
+    "description": "<p><strong>RARE</strong></p>\n<p><em>The mystery of firearms has been revealed to you.</em></p>\n<p>You treat all Firearm weapons as martial instead of exotic.</p>\n<p><em>Applied automatically: the ten firearms of this book are martial weapons for you. A firearm renamed on the sheet is not recognised: keep the printed name.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Rare",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [
+    {
+      "_id": "8F9GMCBwRHIsgrbz",
+      "name": "Firearm Training: firearms",
+      "img": "icons/svg/upgrade.svg",
+      "transfer": true,
+      "disabled": false,
+      "changes": [],
+      "flags": {
+        "trg-prime": {
+          "featPassive": true,
+          "weaponCategoryAs": {
+            "category": "Martial",
+            "names": [
+              "Draeth Pistol",
+              "Kyraxi Revolver",
+              "Scatterlock Blunderbuss",
+              "Thurnock Rifle",
+              "Dragoon Rifle",
+              "Longshot Musket",
+              "Windspire Rifle",
+              "Ironclad Arquebus",
+              "Gallows Pike",
+              "Ironhowl Repeater"
+            ]
+          }
+        }
+      },
+      "type": "base",
+      "system": {},
+      "origin": null,
+      "duration": {},
+      "statuses": [],
+      "description": "Firearms are martial weapons for you, not exotic.",
+      "tint": "#ffffff",
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "trg-prime",
+        "systemVersion": "3.721.2",
+        "createdTime": 1789000000000,
+        "modifiedTime": 1789000000000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!items.effects!gk9OMnomS85eBcXu.8F9GMCBwRHIsgrbz"
+    }
+  ],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosBlock10b": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!gk9OMnomS85eBcXu"
+}

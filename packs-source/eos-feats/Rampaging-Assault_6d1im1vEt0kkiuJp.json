@@ -1,0 +1,49 @@
+{
+  "_id": "6d1im1vEt0kkiuJp",
+  "name": "Rampaging Assault",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "BAB +12",
+    "active": true,
+    "description": "<p><strong>BERSERKER RAGE</strong></p>\n<p><strong>Prerequisites</strong> BAB +12</p>\n<p>Your brutal attacks in a rage become even more devastating. When you use the Careless Strike ability, you can make one additional melee weapon per turn ay your maximum attack bonus (not affected by multiple attack penalty).</p>\n<p><em>Use: once a turn, with Careless Strike in force: one more melee weapon Strike at your full attack bonus, with no multiple attack penalty.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "Berserker",
+    "sourceArchetype": "",
+    "traits": "Berserker, Rage",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosClassFeat": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!6d1im1vEt0kkiuJp"
+}

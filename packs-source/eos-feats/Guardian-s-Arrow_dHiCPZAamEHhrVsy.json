@@ -1,0 +1,49 @@
+{
+  "_id": "dHiCPZAamEHhrVsy",
+  "name": "Guardian's Arrow",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Racial",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Level 10, proficiency with bows",
+    "active": true,
+    "description": "<p><strong>ELF ATTACK</strong></p>\n<p><em>An arrow is not merely a weapon of destruction; it is a way of protecting those who cannot protect themselves.</em></p>\n<p><strong>Prerequisites</strong> Level 10, proficiency with bows</p>\n<p><strong>Action</strong> r; <strong>Trigger</strong> A creature within your bow's first range increment hits an ally you can see with a melee Strike.</p>\n<p>After the triggering Strike and its damage have been resolved, you may make one ranged Strike against the attacker with a ready bow and available ammunition. The Strike takes a −2 circumstance penalty. Guardian's Arrow does not interrupt or prevent the triggering attack, and it cannot be used if you are unable to make a ranged attack.</p>\n<p><em>Offered on screen: when a creature within your bow's first range increment hits an ally you can see with a melee Strike, after its damage you may Strike it with a ready bow at -2, with your reaction.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "Elf",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Attack",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosRacialFeat": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!dHiCPZAamEHhrVsy"
+}

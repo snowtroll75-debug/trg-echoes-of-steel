@@ -1,0 +1,50 @@
+{
+  "_id": "9wd9ErqdY5bdcQpI",
+  "name": "Siege Engineer",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "General",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Siegecraft Lore",
+    "active": true,
+    "description": "<p><em>Your expertise with siege engines and demolitions makes you a critical asset in laying siege to enemy strongholds.</em></p>\n<p><strong>Prerequisites</strong> Siegecraft Lore.</p>\n<p>You halve the setup time for all siege engines under your command, or for which you are part of a crew. Furthermore, you may use a point of conviction during the attack phase of mass combat to allow an additional attack from any one siege engine that you either part of the crew of, or in command of.</p>\n<p><em>On the unit sheet, as the commander of a unit crewing a siege engine: the engine's setup time is shown halved, and \"Extra attack (Siege Engineer)\" spends one of your conviction points (the core's one a round) to let it make an additional attack this turn, loaded or not.</em></p>\n<p><em>\"Siegecraft Lore\" is the specialist skill of that name (Graham's R15).</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosMassCombat": true,
+      "eosBlock": "12b"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!9wd9ErqdY5bdcQpI"
+}

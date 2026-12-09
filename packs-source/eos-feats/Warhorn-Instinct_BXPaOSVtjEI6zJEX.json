@@ -1,0 +1,49 @@
+{
+  "_id": "BXPaOSVtjEI6zJEX",
+  "name": "Warhorn Instinct",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Racial",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Level 10, Intimidate 8 ranks",
+    "active": true,
+    "description": "<p><strong>ORC AUDITORY EMOTION</strong></p>\n<p><em>You recognise the instant an enemy falters and call your companions to exploit the opening.</em></p>\n<p><strong>Prerequisites</strong> Level 10, Intimidate 8 ranks</p>\n<p><strong>Action</strong> R; <strong>Trigger</strong> You critically hit an enemy with a melee Strike.</p>\n<p>Choose one ally within 30 feet who can hear you. Before the end of that ally's next turn, they gain a +2-circumstance bonus to their next Demoralise (Intimidate) check against the creature you critically hit. If the ally instead makes a melee Strike against that creature before the bonus is used, they gain a +1-circumstance bonus to that attack roll. Only one of these benefits may be used, and a creature may have only one active Warhorn Instinct bonus at a time.</p>\n<p><em>Offered on screen when you critically hit with a melee Strike: choose an ally within 30 feet who can hear you. Before the end of its next turn: +2 circumstance on its next Demoralise against that creature, or +1 circumstance on its next melee attack against it. One is used, and both go.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "Orc",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Auditory, Emotion",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosRacialFeat": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!BXPaOSVtjEI6zJEX"
+}

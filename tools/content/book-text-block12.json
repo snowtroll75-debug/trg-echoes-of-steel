@@ -1,0 +1,619 @@
+{
+ "source": "eos_v15_clean.md, Chapters 5 and 7",
+ "feats": {
+  "ACROBATIC HERO": {
+   "printedName": "ACROBATIC HERO",
+   "traitsLine": "CONVICTION",
+   "flavour": "Even in moments of failure, your training and spirit shine through, allowing you to bounce back with undiminished resolve.",
+   "prerequisites": "Acrobatics 5 ranks, Acrobatics is a class skill.",
+   "text": [
+    "When you use a conviction point to reroll an Acrobatics check and the reroll still results in a failure, the conviction point is not expended."
+   ]
+  },
+  "ARTISTIC HERO": {
+   "printedName": "ARTISTIC HERO",
+   "traitsLine": "CONVICTION",
+   "flavour": "Your creative spirit refuses to be dampened by failure, fuelling your drive to succeed and perfect your craft against all odds.",
+   "prerequisites": "Artistry 5 ranks, Artistry is a class skill.",
+   "text": [
+    "When you use a conviction point to reroll an Artistry check and the reroll still results in a failure, the conviction point is not expended."
+   ]
+  },
+  "ATHLETIC HERO": {
+   "printedName": "ATHLETIC HERO",
+   "traitsLine": "CONVICTION",
+   "flavour": "Your determination and physical prowess enable you to overcome setbacks, ensuring that every effort counts, even those that fall short.",
+   "prerequisites": "Athletics 5 ranks, Athletics is a class skill.",
+   "text": [
+    "When you use a conviction point to reroll an Athletics check and the reroll still results in a failure, the conviction point is not expended."
+   ]
+  },
+  "BATTLEFIELD INTUITION": {
+   "printedName": "BATTLEFIELD INTUITION",
+   "traitsLine": "",
+   "flavour": "Your instincts are sharp enough to glean vital information at a glance.",
+   "prerequisites": "Perception 3 ranks.",
+   "text": [
+    "Your instincts are sharp enough to glean vital information at a glance. You reduce the AP cost of Tactical Awareness (Perception) checks by 1 (min 1 AP). If get a critical result, you may share the key insight with one adjacent ally, granting them a +1-circumstance bonus to their next attack action or saving throw."
+   ]
+  },
+  "BE STILL": {
+   "printedName": "BE STILL",
+   "traitsLine": "",
+   "flavour": "In stillness, the mind sharpens and the spirit steadies. You face the storm not with motion, but with unshakable calm.",
+   "prerequisites": "Mental Focus 1 rank.",
+   "text": [
+    "If you do not move during your turn, you gain a +1-circumstance bonus to Will saves until the beginning of your next turn."
+   ]
+  },
+  "BRACE AGAINST": {
+   "printedName": "BRACE AGAINST",
+   "traitsLine": "",
+   "flavour": "Your mastery of athletic prowess grants you the ability to become a stalwart bastion, unyielding against physical forces and formidable in resisting attempts to move or reposition you.",
+   "prerequisites": "Athletics 2 ranks, Athletics is a class skill.",
+   "text": [
+    "**Action** Reaction; **Trigger** An opponent attempts to Shove you, or you are targeted by a similar effect that would move you against your will.",
+    "You can make a Weightlifting (Athletics) check. If your result exceeds the attacker's check result, you negate the attempt to move you."
+   ]
+  },
+  "CLIMBING HERO": {
+   "printedName": "CLIMBING HERO",
+   "traitsLine": "CONVICTION",
+   "flavour": "Your resolve strengthens with each attempt to conquer peaks and walls, allowing you to persist where others might falter.",
+   "prerequisites": "Climbing 5 ranks, Climbing is a class skill.",
+   "text": [
+    "When you use a conviction point to reroll a Climbing check and the reroll still results in a failure, the conviction point is not expended."
+   ]
+  },
+  "COALITION MASTER": {
+   "printedName": "COALITION MASTER",
+   "traitsLine": "",
+   "flavour": "With a smile and a handshake, you weave networks of allies, turning fleeting encounters into lasting bonds.",
+   "prerequisites": "Diplomacy 5 ranks.",
+   "text": [
+    "When you successfully use Diplomacy to improve the attitude of a non-hostile NPC, you may add your class bonus to any further Diplomacy checks made with that NPC. Additionally, you gain advantage on all Coalition Builder (Diplomacy) checks."
+   ]
+  },
+  "COMBAT ACROBAT": {
+   "printedName": "COMBAT ACROBAT",
+   "traitsLine": "",
+   "flavour": "You can tumble and dive with battlefield precision.",
+   "prerequisites": "Acrobatics 5 ranks.",
+   "text": [
+    "You gain a +2-circumstance bonus to Acrobatics checks when using the Diving, Quick Feet, or Rolling Out (Acrobatics) actions. Additionally, standing from prone only costs you 0 AP if it follows a successful Acrobatics-based movement action."
+   ]
+  },
+  "CUNNING OBSERVER": {
+   "printedName": "CUNNING OBSERVER",
+   "traitsLine": "",
+   "flavour": "You're trained in watching from the wings.",
+   "prerequisites": "Culture 4 ranks",
+   "text": [
+    "You gain a +2-circumstance bonus on Social Leverage checks. Additionally, after making such a check and gaining a success result or higher, you may ask the GM one question about the NPC dynamics in the room (such as \"Who seems most in control?\"), which is answered honestly."
+   ]
+  },
+  "CULTURAL ADAPTATION": {
+   "printedName": "CULTURAL ADAPTATION",
+   "traitsLine": "",
+   "flavour": "You have a keen eye for social cues, customs, and traditions, enabling you to adapt swiftly to diverse cultures and societies.",
+   "prerequisites": "Culture 1 rank.",
+   "text": [
+    "You gain a +2-circumstance bonus to all Culture checks made to recall knowledge or understand customs, traditions, or social norms of a culture or society with which you are not familiar. Furthermore, you may spend 10 minutes observing the behaviour and interactions within a new culture or society. After this observation period, you gain a +2-circumstance bonus to all social skill checks (Deception, Diplomacy, Intimidate, or Perform) made when interacting with members of that culture or society"
+   ]
+  },
+  "CULTURAL HERO": {
+   "printedName": "CULTURAL HERO",
+   "traitsLine": "CONVICTION",
+   "flavour": "Your deep respect for and understanding of diverse cultures enable you to navigate complex social landscapes with grace, even when initial attempts falter.",
+   "prerequisites": "Culture 5 ranks, Culture is a class skill.",
+   "text": [
+    "When you use a conviction point to reroll a Culture check and the reroll still results in a failure, the conviction point is not expended."
+   ]
+  },
+  "DECEPTIVE HERO": {
+   "printedName": "DECEPTIVE HERO",
+   "traitsLine": "CONVICTION",
+   "flavour": "In the intricate dance of lies and half-truths, your cunning ensures that even missteps are woven into the greater tapestry of your schemes.",
+   "prerequisites": "Deception 5 ranks, Deception is a class skill.",
+   "text": [
+    "When you use a conviction point to reroll a Deception check and the reroll still results in a failure, the conviction point is not expended."
+   ]
+  },
+  "DIPLOMATIC HERO": {
+   "printedName": "DIPLOMATIC HERO",
+   "traitsLine": "CONVICTION",
+   "flavour": "Your unyielding commitment to dialogue and negotiation ensures that even faltering words can lead to eventual understanding and agreement.",
+   "prerequisites": "Diplomacy 5 ranks, Diplomacy is a class skill.",
+   "text": [
+    "When you use a conviction point to reroll a Diplomacy check and the reroll still results in a failure, the conviction point is not expended."
+   ]
+  },
+  "EDUCATED EAR": {
+   "printedName": "EDUCATED EAR",
+   "traitsLine": "",
+   "flavour": "You pick up new tongues with uncanny ease.",
+   "prerequisites": "Linguistics 3 ranks",
+   "text": [
+    "When using Immersive Adaptation or Guided Instruction, treat your Linguistics ranks as 2 higher for purposes of learning time and DC thresholds. Additionally, you gain a +1-circumstance bonus to Lip Reading checks."
+   ]
+  },
+  "FALSE CENTRE": {
+   "printedName": "FALSE CENTRE",
+   "traitsLine": "",
+   "flavour": "Every warrior has a rhythm. You? You have a lie. With your breath steady and presence unreadable, you bait your foes into striking where your centre never was.",
+   "prerequisites": "Deception & Stealth 4 ranks",
+   "text": [
+    "When you roll Initiative, choose one creature that can see you and attempt a Deception or Stealth check vs. their Will DC with the following results:",
+    "**Critical** The target is Flat-Footed to you until the end of your first turn and cannot use reactions triggered by your movement.",
+    "**Success** The target is Flat-Footed to you until the end of your first turn.",
+    "**Fumble** You take --1 DB against the target until the end of their next turn."
+   ]
+  },
+  "FOCUSED HERO": {
+   "printedName": "FOCUSED HERO",
+   "traitsLine": "CONVICTION",
+   "flavour": "In the realm of mental contests and battles of will, your concentrated effort ensures that even a momentary lapse does not deter your ultimate success.",
+   "prerequisites": "Mental Focus 5 ranks, Mental Focus is a class skill.",
+   "text": [
+    "When you use a conviction point to reroll a Mental Focus check and the reroll still results in a failure, the conviction point is not expended."
+   ]
+  },
+  "GRACEFUL": {
+   "printedName": "GRACEFUL",
+   "traitsLine": "CHANCE",
+   "flavour": "Your movements are a blur, a fluid dance that dazzles and confounds your foes, turning the battlefield into your stage.",
+   "prerequisites": "Acrobatics 15 ranks",
+   "text": [
+    "When performing an Acrobatics check, once per turn, you can reroll any dice roll of 10 or less as long as the check is not a fumble or blunder."
+   ]
+  },
+  "GUERRILLA WARFARE": {
+   "printedName": "GUERRILLA WARFARE",
+   "traitsLine": "",
+   "flavour": "You train your units in the art of unseen movement and ambush, making them ghosts on the battlefield.",
+   "prerequisites": "Warfare Lore, Stealth 5 ranks.",
+   "text": [
+    "Units under your command can use their movement to hide or blend into the terrain, gaining a +2-circumstance bonus to their DB when attacked at a distance greater than 30 feet. Furthermore, when using the Flanking Manoeuvre, your units inflict 1d6 precision damage per soldier."
+   ]
+  },
+  "INDOMITABLE LEADER": {
+   "printedName": "INDOMITABLE LEADER",
+   "traitsLine": "CONVICTION",
+   "flavour": "Your presence on the battlefield is a bulwark against fear, your sheer willpower steadying the hearts of those who fight beside you.",
+   "prerequisites": "Diplomacy 10 ranks, Leadership.",
+   "text": [
+    "After your unit has made a morale check, you may expend a conviction point to increase the level of success by one step."
+   ]
+  },
+  "INTIMIDATING HERO": {
+   "printedName": "INTIMIDATING HERO",
+   "traitsLine": "CONVICTION",
+   "flavour": "Your menacing presence and unwavering resolve ensure that even when your threats do not initially take hold, your formidable aura cannot be easily dismissed.",
+   "prerequisites": "Intimidate 5 ranks, Intimidate is a class skill.",
+   "text": [
+    "When you use a conviction point to reroll a Intimidate check and the reroll still results in a failure, the conviction point is not expended."
+   ]
+  },
+  "MORALE BOOSTER": {
+   "printedName": "MORALE BOOSTER",
+   "traitsLine": "",
+   "flavour": "Your inspiring presence and timely words can shore up the resolve of your troops, even in the direst circumstances.",
+   "prerequisites": "Leadership",
+   "text": [
+    "All Rallying checks that you make receive a +2-circumstance bonus."
+   ]
+  },
+  "PERFORMING HERO": {
+   "printedName": "PERFORMING HERO",
+   "traitsLine": "CONVICTION",
+   "flavour": "Your art transcends mere performance, ensuring that even when your act falters, your presence remains captivating and your audience enchanted.",
+   "prerequisites": "Perform 5 ranks, Perform is a class skill.",
+   "text": [
+    "When you use a conviction point to reroll a Perform check and the reroll still results in a failure, the conviction point is not expended."
+   ]
+  },
+  "POWERFUL": {
+   "printedName": "POWERFUL",
+   "traitsLine": "CHANCE",
+   "flavour": "Your movements harness raw power and control, making each step and leap an imposing display of physical prowess that dominates the battlefield.",
+   "prerequisites": "Athletics 15 ranks",
+   "text": [
+    "When performing an Athletics check, once per turn, you can reroll any dice roll of 10 or less as long as the check is not a fumble or blunder."
+   ]
+  },
+  "QUICK SHEATH": {
+   "printedName": "QUICK SHEATH",
+   "traitsLine": "",
+   "flavour": "With a flick of the wrist, your blade vanishes into its sheath, ready for its next call to action.",
+   "prerequisites": "",
+   "text": [
+    "Quickly sheath a weapon as a free action once per round."
+   ]
+  },
+  "ROLL WITH IT": {
+   "printedName": "ROLL WITH IT",
+   "traitsLine": "",
+   "flavour": "You know how to turn a fall into momentum.",
+   "prerequisites": "Acrobatics 4 ranks",
+   "text": [
+    "When you use the Rolling Out (Acrobatics) action, if you succeed, you may immediately move 10 feet without provoking reaction attacks. On a critical success, you may instead use a Jump (Athletics) or Tumble (Acrobatics) as a free action."
+   ]
+  },
+  "ROPE MASTERY": {
+   "printedName": "ROPE MASTERY",
+   "traitsLine": "",
+   "flavour": "You've mastered the use of ropes and grapples in combat.",
+   "prerequisites": "Climbing 3 ranks",
+   "text": [
+    "You gain a +2-circumstance bonus to Anchor Toss (Climbing) checks. If you critically succeed on an Anchor Toss used to create a barrier, the tripwire inflicts 1d4 base damage (type appropriate to the environment) in addition to its normal effects."
+   ]
+  },
+  "SIEGE ENGINEER": {
+   "printedName": "SIEGE ENGINEER",
+   "traitsLine": "",
+   "flavour": "Your expertise with siege engines and demolitions makes you a critical asset in laying siege to enemy strongholds.",
+   "prerequisites": "Siegecraft Lore.",
+   "text": [
+    "You halve the setup time for all siege engines under your command, or for which you are part of a crew. Furthermore, you may use a point of conviction during the attack phase of mass combat to allow an additional attack from any one siege engine that you either part of the crew of, or in command of."
+   ]
+  },
+  "STAGE PRESENCE": {
+   "printedName": "STAGE PRESENCE",
+   "traitsLine": "",
+   "flavour": "Whether court or tavern, you know how to command attention.",
+   "prerequisites": "Perform 3 ranks",
+   "text": [
+    "When using Social Leverage, you may use Perform in place of one of the required Knowledge skills (GM discretion). In addition, if successful, one creature who observed your performance is Fascinated for 1 round."
+   ]
+  },
+  "STILL AS STONE": {
+   "printedName": "STILL AS STONE",
+   "traitsLine": "",
+   "flavour": "Stillness becomes a shield when your discipline is absolute.",
+   "prerequisites": "Mental Focus 10 ranks.",
+   "text": [
+    "When you benefit from Be Still, you also gain resistance to mental effects until the start of your next turn."
+   ]
+  },
+  "SUBTLE BODY LANGUAGE": {
+   "printedName": "SUBTLE BODY LANGUAGE",
+   "traitsLine": "",
+   "flavour": "You master the art of silent communication.",
+   "prerequisites": "Linguistics 2 ranks.",
+   "text": [
+    "You may use the Signalling (Linguistics) action as a 1 AP once per round if the message is 3 words or fewer. When signalling an ally, if they are flat-footed or surprised, they may immediately attempt a new Perception (GM determines DC) check to act."
+   ]
+  },
+  "TACTICAL RETREAT": {
+   "printedName": "TACTICAL RETREAT",
+   "traitsLine": "",
+   "flavour": "You move with such precision and awareness that enemies find no opening to exploit.",
+   "prerequisites": "Culture 5 ranks, Warfare Lore",
+   "text": [
+    "You can move away from an enemy as if using the Tumble (Acrobatics) action, using your Culture skill modified by Warfare Lore.",
+    "Be aware that this use of the Tumble action only allows you to move out of a threatened area and not through their space or into a threatened area."
+   ]
+  }
+ },
+ "chapter7": [
+  "# CHAPTER 7 -- MASS COMBAT",
+  "*As the sun rises over the ancient city of Valoria, a city known for its towering walls and the legendary Library of Eldritch Secrets, Commander Elara Dawnshield surveys her assembled forces. Arrayed before her are the stalwart legions of Valoria's infantry, ranks of hardened warriors in gleaming armour, alongside mounted knights whose lances promise swift retribution to any who dare challenge them. Flanking them are the archer contingents from the Whispering Wood, their silent bows ready to unleash death from afar.*",
+  "*The air is thick with anticipation and the muted sounds of soldiers making ready---the clinking of armour, the murmur of voices, and the occasional snort of restless warhorses. Behind the lines, the mage cadre prepares their incantations, their chants melding with the growing clamour into a symphony of impending war.*",
+  "*Across the field, under a dark banner, stands the amassed horde of the Grimwar Clan, a coalition of tribes known for their ferocity and disdain for the civilized folk of Valoria. Their units are a motley assembly of ragtag infantry, fierce cavalry on dire wolves, and shamans who wield the wild magic of the untamed lands. Their leader, Warlord Grukk Face-Smasher, a towering figure clad in battle-worn leathers, raises his massive axe in defiance, his guttural roar promising destruction.*",
+  "*As the commanders issue their orders, the air tightens with the strategy of battle. Elara spends her Command Points wisely, bolstering the defence of her front lines and preparing a contingent of cavalry to flank. Grukk, ever the brute force strategist, commands a head-on charge, aiming to overwhelm with sheer force and terror.*",
+  "*The clash is monumental, a cacophony of steel and sorcery as both sides engage. The ground trembles underfoot as units collide, the outcome hinging not just on might and magic, but on the cunning strategies and quick decisions of their commanders. The field is a chessboard, each unit a piece moved in deadly earnest, where the stakes are not just checkmate, but survival and dominion.*",
+  "*As the day wears on, the toll of the battle grows; the field becomes a testament to the sacrifices of war. The fallen lie as grim reminders of the cost of ambition and duty, while the air carries the cries of the victorious and the vanquished alike. In the aftermath, the survivors tally the cost, and the commanders reflect on the lessons of leadership and the price of power.*",
+  "*In Traris, the battles may end at sundown, but the war for the heart and soul of the realm is eternal, fought not just in the clash of armies, but in the hearts of those who lead them. For in this land of myth and magic, the true power lies not in the number of soldiers or the strength of the spells, but in the courage, strategy, and will of those who command.*",
+  "When kingdoms march, the battlefield becomes too vast for the fate of every soldier to be resolved by ordinary combat rounds. Shield walls grind together, cavalry wheels around the flank, war engines crack stone, and commanders decide whether courage becomes victory or panic becomes slaughter.",
+  "These rules provide a streamlined mass combat system for TRG Prime. They use the same d20 resolution logic as the core game but treat groups of soldiers as units. The aim is not to simulate every sword stroke. The aim is to let commanders make meaningful tactical choices while allowing heroes, monsters, spells, fortifications, and siege weapons to matter at the scale of war.",
+  "## **USING THESE RULES**",
+  "Mass combat is used whenever a battle is too large to resolve comfortably with ordinary encounter rules. A unit may represent a squad of scouts, a company of infantry, a cavalry troop, a crewed siege engine, a monstrous warband, or a formation of battlemages. Player characters may command units, act as attached heroes, lead special missions, or move between the battlefield and normal encounter scenes as the GM requires.",
+  "**Battle Turn:** A mass combat turn is approximately 1 minute. This represents a sequence of orders, movement, missile fire, spellcasting, melee engagement, morale pressure, and regrouping.",
+  "**Battlefield Scale:** The default battlefield uses a hex grid. One mass combat hex represents 50 feet. This scale allows a creature with Speed 25 feet to move 5 hexes during a 1-minute battle turn on open ground.",
+  "**Resolution:** All checks are made with a d20. Use the normal TRG Prime outcome structure where appropriate: Heroic, Critical, Success, Partial, Failure, Fumble, Blunder, and Chaos when the rules call for it.",
+  "**Zooming In:** If a player character duels an enemy champion, breaches a gate personally, assassinates a commander, or fights through a key location, the GM may temporarily shift to normal encounter rules. The result of that encounter then affects the mass combat battle.",
+  "### UNIT COMPOSITION",
+  "*In the swirling chaos of a battlefield, individual valour merges into the collective power of the unit. Whether a disciplined rank of infantry or a loose band of archers, it is not the strength of a single soldier that wins a battle, but the coordination and resolve of the group as a whole.*",
+  "A unit is a body of combatants acting together. Its members should usually share the same level, training, weapons, armour, movement type, and role. Mixed units can exist, but if the members differ sharply, divide them into separate units. A unit of 30 spearmen and 10 archers is easier to run as one spear unit and one archer unit.",
+  "UNIT PROFILE",
+  "  ---------------------------------------------------------------------------------------------------------------------------------------------",
+  "  **Entry**           **Meaning**",
+  "  ------------------- -------------------------------------------------------------------------------------------------------------------------",
+  "  Name and Type       The unit's battlefield identity, such as Numari Spearmen, Drazhkarin Wolf-Riders, Kyraxi Gunners, or Minoth Horn Guard.",
+  "  Original Soldiers   The number of soldiers or creatures in the unit is at full strength.",
+  "  Active Soldiers     The number of soldiers currently able to fight. This falls as the unit takes casualties.",
+  "  Soldier HP          The HP of an ordinary member of the unit. Use the normal stat block or average member.",
+  "  Unit HP             Soldier HP multiplied by the number of soldiers in the unit.",
+  "  Unit Level          The average level of the unit's members, rounded down.",
+  "  AB and DB           The attack and Defense Bonus used by the unit. Use the average member's values, then apply battlefield modifiers.",
+  "  Saving Throws       The unit's Fortitude, Reflex, and Will values. Use the average member's values.",
+  "  Morale Bonus        The unit's courage, discipline, and willingness to continue fighting.",
+  "  Movement Points     The number of hexes the unit can cross on open ground during a battle turn.",
+  "  Damage              The unit's normal weapon, natural attack, spell, or siege damage, multiplied as described below.",
+  "  Commander           The officer, hero, champion, or leader currently attached to the unit.",
+  "  ---------------------------------------------------------------------------------------------------------------------------------------------",
+  "Each unit needs the following profile.",
+  "UNIT HP & ACTIVE SOLDIERS",
+  "A unit's HP is the total HP of all soldiers currently in formation. When the unit takes damage, reduce its Unit HP. The number of active soldiers is then recalculated from the remaining HP.",
+  "Active Soldiers = remaining Unit HP divided by Soldier HP, rounded up. Active Soldiers cannot exceed the unit's original number of soldiers.",
+  "A unit with 50 soldiers and 20 HP per soldier has 1,000 Unit HP. If it is reduced to 800 HP, it has 40 active soldiers. If it is reduced to 815 HP, it has 41 active soldiers because one wounded soldier is still fighting.",
+  "CASUALTY THRESHOLDS",
+  "Casualties reduce both damage output and battlefield cohesion. Apply the following penalties once the unit falls below the listed proportion of its original soldiers.",
+  "  ----------------------------------------------------------------------------------------------------------------------------------",
+  "  Remaining Active Soldiers   Penalty",
+  "  --------------------------- ------------------------------------------------------------------------------------------------------",
+  "  75% or more                 No penalty.",
+  "  Less than 75%               -1 AB, DB, and Morale.",
+  "  Less than 50%               -2 AB, DB, and Morale. The unit must make a Morale check.",
+  "  Less than 25%               -4 AB, DB, and Morale. The unit must make a Morale check at the end of each turn it remains engaged.",
+  "  ----------------------------------------------------------------------------------------------------------------------------------",
+  "These penalties represent shrinking frontage, wounded soldiers, disrupted orders, gaps in the line, and fear spreading through the formation. They are cumulative with Shaken, Broken, terrain, order, and commander effects.",
+  "DAMAGE OUTPUT",
+  "When a unit attacks, roll the damage of one soldier, weapon, spell, or creature, then multiply the final individual damage by the number of active soldiers contributing to the attack. This keeps the roll fast while preserving the impact of casualties.",
+  "Against ordinary units, apply DR, resistance, weakness, immunity, and similar defences to the individual damage before multiplying it by active attackers. This prevents armour and resistance from becoming irrelevant at mass scale.",
+  "A unit of 40 archers deals 1d8 piercing damage. The commander rolls one d8 and gets 6. The target's armour reduces the individual damage by 2, leaving 4 damage. The unit deals 160 damage to the enemy unit: 4 damage x 40 active archers.",
+  "FRONTAGE AND COMMON SENSE",
+  "By default, every active soldier in a unit is assumed to contribute to its attack. This is an abstraction: some strike directly, some support the rank in front, some fire over the line, and some press the enemy into exposed positions. If terrain, a doorway, a bridge, a wall breach, or a narrow pass obviously prevents the full unit from fighting, the GM may cap the number of active soldiers able to contribute.",
+  "### ATTACK & DEFENCE",
+  "*As the two armies crash together, the clash of steel echoes across the battlefield. Whether in the disciplined ranks of foot soldiers or the chaotic flurry of cavalry charges, the ability to strike decisively and defend resolutely often determines the tide of battle.*",
+  "Mass combat attacks use the ordinary TRG Prime attack structure, but one attack roll represents the whole unit acting together.",
+  "UNIT ATTACKS",
+  "To attack, roll d20 + the unit's AB against the target unit's DB. A success deals unit damage. A failed attack deals no damage unless a special ability says otherwise.",
+  "Critical thresholds use the normal TRG Prime attack value method. Compare the attack total to the target DB. If the attack exceeds the DB by enough to score a Minor, Serious or Deadly critical, apply the weapon's normal critical damage rules. Do not roll individual critical injury tables for ordinary soldiers unless the GM wants a named hero or commander to be personally at risk",
+  "MULTIPLE ATTACKS",
+  "A unit normally makes one attack during the Attack Phase. If a special order, creature ability, spell, feat, or scenario rule grants a second attack, apply the normal multiple attack penalty unless the rule states otherwise. For most units this means -5 to the second attack and -10 to the third, or -4 and -8 with Agile attacks.",
+  "RANGED ATTACKS",
+  "A ranged unit may attack any visible enemy within the weapon's battlefield range. If a hostile unit is adjacent to it, the ranged unit cannot make ranged attacks unless it has a specific skirmish, point-blank, mounted, or protected-formation rule that allows it to do so.",
+  "SAVING THROWS",
+  "When a unit is affected by a spell, hazard, breath weapon, terror effect, collapsing structure, poison cloud, or similar danger, it rolls one saving throw for the unit. Roll d20 + the unit's Fortitude, Reflex, or Will against the effect DC.",
+  "Use normal Basic save logic for damage effects unless the effect states otherwise. If the result applies a condition, the condition affects the unit as a whole. If only part of the unit is exposed, the GM may reduce the damage multiplier or limit the condition to a proportion of the unit.",
+  "### MORALE",
+  "*In the thick of battle, the courage of soldiers is often tested. A well-timed charge by the enemy or the loss of a beloved commander can send even the most disciplined troops into disarray. Keeping the heart of the army steady is the key to victory.*",
+  "Morale measures whether a unit keeps fighting under pressure. Soldiers do not only lose battles when they die; they lose when they panic, hesitate, scatter, or refuse to advance.",
+  "MORALE BONUS",
+  "A unit's Morale Bonus is usually equal to its average Will save, modified by training and leadership. Use the table below as a guideline.",
+  "  -----------------------------------------------------------------------------------------------",
+  "  Source                                                                    Morale Modifier",
+  "  ------------------------------------------------------------------------- ---------------------",
+  "  Green, unwilling, starving, badly supplied, or pressed troops             -2",
+  "  Ordinary trained troops                                                   +0",
+  "  Veteran troops                                                            +1",
+  "  Elite troops, fanatics, sworn guards, or magically conditioned soldiers   +2",
+  "  Commander attached to the unit                                            +1",
+  "  Commander has the Leadership feat                                         +2 instead of +1",
+  "  Unit is below 50% active soldiers                                         Additional -2",
+  "  Unit is below 25% active soldiers                                         Additional -4",
+  "  -----------------------------------------------------------------------------------------------",
+  "The GM may adjust morale further for supply, weather, terrain, supernatural fear, previous victories, religious zeal, betrayal, or hated enemies.",
+  "**WHEN TO CHECK MORALE**",
+  "A unit makes a Morale check when its nerve is tested. The standard Morale DC is 10, adjusted by circumstance. A unit usually checks morale when one of the following happens.",
+  "-   It falls below 50% of its original active soldiers.",
+  "-   It falls below 25% of its original active soldiers.",
+  "-   Its commander is slain, captured, routed, or visibly defeated.",
+  "-   It is charged by a terrifying enemy, monster, cavalry force, or war engine.",
+  "-   An adjacent allied unit routs or is destroyed.",
+  "-   It is attacked from the flank or rear.",
+  "-   It suffers a devastating spell, breath weapon, or siege strike.",
+  "-   The GM determines that the battle situation would test ordinary discipline.",
+  "**Heroic** The unit holds firm and gains +1 AB and +1 Morale until the end of its next turn. If shaken, it removes Shaken.",
+  "**Critical** The unit holds firm. If shaken, it removes Shaken.",
+  "**Success** The unit holds firm with no additional effect.",
+  "**Partial** The unit wavers. It suffers -1 AB until the end of its next turn.",
+  "**Failure** The unit becomes Shaken.",
+  "**Fumble** The unit becomes Broken. If already Broken, it begins Routing.",
+  "**Blunder** The unit immediately begins Routing.",
+  "**SHAKEN, BROKEN & ROUTING**",
+  "**Shaken:** The unit suffers -2 AB, DB, and Morale. It cannot Charge. A Shaken unit that becomes Shaken again becomes Broken.",
+  "**Broken:** The unit suffers -4 AB, DB, and Morale. It cannot Charge, Flank, or Advance toward an enemy. During its Movement Phase it must Disengage or move toward safety if possible. A Broken unit that becomes Broken again begins Routing.",
+  "**Routing:** The unit flees. It cannot attack, cast, or hold ground. It uses its Movement Phase to move away from visible enemies by the safest available route. If trapped, it may surrender, scatter, or be destroyed at the GM's discretion.",
+  "RALLYING",
+  "Only a character with the Leadership feat can rally a Shaken, Broken, or Routing unit. Rallying is attempted during the Command Phase. The character rolls Diplomacy, Intimidate, Performance, Warfare, or another appropriate skill against DC 15. Increase the DC by +2 if the unit is Broken and by +4 if it is Routing. The results of the check are as follows:",
+  "**Heroic** Improve the unit's morale state by two steps and grant +1 Morale until the end of its next turn.",
+  "**Critical** Improve the unit's morale state by two steps.",
+  "**Success** Improve the unit's morale state by one step.",
+  "**Failure** No improvement.",
+  "**Fumble** The unit worsens by one step.",
+  "**Blunder** The unit immediately routes or disperses if already routing.",
+  "A Routing unit that is successfully rallied becomes Broken. A Broken unit becomes Shaken. A Shaken unit returns to normal discipline.",
+  "### MOVEMENT & TERRAIN",
+  "*Victory in battle is not just about brute strength---it is about positioning, terrain, and manoeuvrability. A unit of cavalry can outflank a slower force, while archers on high ground rain arrows upon the enemy. The battlefield is a living, shifting thing, and only those who master its flow will triumph.*",
+  "Mass combat movement is measured in Movement Points (MP). One MP normally moves a unit across one open-ground hex.",
+  "MOVEMENT POINTS (MP)",
+  "A unit's MP equals the slowest member's Speed divided by 5, rounded down. A unit with Speed 25 has 5 MP. A cavalry unit with Speed 40 has 8 MP. A flying unit with Fly Speed 60 has 12 MP while airborne.",
+  "A unit can only move as fast as its slowest relevant member. If a unit includes slower baggage, wounded soldiers, prisoners, or siege equipment, use that lower Speed unless those elements are detached.",
+  "**ADJACENT UNITS**",
+  "When a unit enters a hex adjacent to a hostile unit, it must stop moving. Once adjacent to a hostile unit, the only movement that can move it away safely is the Disengage order or another rule that explicitly allows withdrawal. Ranged attacks and spellcasting cannot normally be used while adjacent to a hostile unit.",
+  "TERRAIN",
+  "Different terrains impose movement penalties or bonuses.",
+  "  --------------------------------------------------------------------------------------------------------",
+  "  Terrain                                                            MP Cost per Hex",
+  "  ------------------------------------------------------------------ -------------------------------------",
+  "  Open ground, clear road, prepared battlefield                      1 MP",
+  "  Broken ground, light forest, rubble, shallow mud                   2 MP",
+  "  Dense forest, steep hills, deep mud, snow, heavy rubble            3 MP",
+  "  Road or maintained military route                                  Reduce cost by 1 MP, minimum 1 MP",
+  "  Uphill cavalry movement through hills or broken terrain            +1 MP",
+  "  Crossing field fortifications, siege lines, trenches, barricades   3 MP and may require a check",
+  "  Impassable cliff, deep water, magical barrier, sealed gate         Cannot enter without a special rule",
+  "  --------------------------------------------------------------------------------------------------------",
+  "FLANKS AND REAR",
+  "A unit has a front, flanks, and rear. If using facing, mark the unit's front edge. Attacks against a flank gain +1 AB. Attacks against the rear gain +2 AB and force an immediate Morale check if the target was not already engaged with that attacker.",
+  "Groups that prefer a simpler game can ignore facing and use only adjacency, terrain, and orders.",
+  "### FORTIFICATIONS",
+  "*In the realm of Valingarde, the art of fortification has been refined through centuries of warfare and strife. From the rolling plains where quick, earthen berms rise overnight to shield encamped armies, to the mighty stone bastions that crown the kingdom's critical passes, each structure tells a tale of sieges weathered and enemies repelled.*",
+  "Fortifications give units a defensive position, break movement, block lines of attack, and create objectives beyond destroying enemy soldiers. A wall, palisade, trench, gate, tower, shielded camp, or siege line may be treated as a fortification.",
+  "FORTIFICATION TYPES",
+  "There are a vast amount of differing types of fortification, For the purposes of this supplement, please use the following table to categorize them:",
+  "  -------------------------------------------------------------------------------------------------------------------------------------------------",
+  "  **Fortification**            **DB Bon**     **Typical HP**                   **Notes**",
+  "  ---------------------------- -------------- -------------------------------- --------------------------------------------------------------------",
+  "  Light field fortification    +2 DB          50 HP per 10-foot section        Stakes, light barricades, wagons, shallow trenches.",
+  "  Strong field fortification   +4 DB          100 HP per 10-foot section       Earthworks, timber palisades, deep trenches, shielded siege lines.",
+  "  Permanent wall or tower      +6 DB          200 HP per 10-foot section       Stone walls, reinforced gates, towers, military keeps.",
+  "  Major fortress structure     +8 to +10 DB   300-500 HP per 10-foot section   Citadel walls, magically reinforced gates, ancient bastions.",
+  "  -------------------------------------------------------------------------------------------------------------------------------------------------",
+  "The DB bonus applies to units defending behind or within the fortification. A unit outside the fortification does not gain the bonus merely by standing near it.",
+  "DAMAGING FORTIFICATIONS",
+  "Siege weapons are the best way to destroy fortifications. Ordinary units can also attack fortifications during the Attack Phase if they can reach the structure and have weapons capable of harming it.",
+  "When a unit attacks a fortification, roll individual damage once. Subtract the fortification's Hardness from the individual damage, then multiply the remaining damage by the number of active attackers able to strike the structure. If the attack cannot reasonably harm stone, iron, enchanted crystal, or the material in question, it deals no damage unless a special rule says otherwise.",
+  "A unit of 50 soldiers strikes a gate with Hardness 5. Their individual damage roll is 8. Each soldier deals 3 damage after Hardness, so the unit deals 150 damage to the gate.",
+  "The hardness of a fortification is based upon the material it is made of (see Core Rulebook).",
+  "### THE FLOW OF BATTLE",
+  "*The rhythm of war is a carefully measured sequence of action and reaction. In each moment, soldiers advance, commanders issue orders, and units engage in deadly combat. Time flows differently in the chaos of battle, but every decision counts.*",
+  "Mass combat proceeds in battle turns. At the beginning of the battle, determine the order in which units act. The simplest method is to act from highest Morale Bonus to lowest. If two units have the same Morale Bonus, the unit with the better commander acts first. If still tied, the GM decides or calls for a d20 + Morale roll.",
+  "Each unit completes the five phases below before the next unit acts.",
+  "**1. COMMAND PHASE**",
+  "The commander issues one order and may attempt a command action such as Rally or Aid.",
+  "**2. MOVEMENT PHASE**",
+  "The unit moves according to its order and available MP.",
+  "**3. ATTACK PHASE**",
+  "The unit attacks, casts, operates a siege weapon, or performs another battlefield action.",
+  "**4. MORALE PHASE**",
+  "The unit checks morale if required and applies Shaken, Broken, or Routing effects.",
+  "**5. RECOVERY PHASE**",
+  "The unit resolves ongoing effects, reforms, reloads siege weapons, and prepares for the next turn.",
+  "ORDERS",
+  "A unit can receive one order during its Command Phase. If a unit has no commander, is too far from command, or cannot understand orders, it may only Advance, Hold Ground, or continue its previous Routing movement.",
+  "  -----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------",
+  "  Order                 Effect",
+  "  --------------------- -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------",
+  "  Advance               The unit moves up to its MP and may attack normally.",
+  "  Charge                The unit moves up to double MP toward an enemy and attacks with +2 AB. It suffers -2 DB until the beginning of its next Command Phase. The movement must be reasonably direct.",
+  "  Hold Ground           The unit does not move. It gains +4 DB and +2 Morale against fear, forced movement, and rout checks until its next Command Phase.",
+  "  Flanking Manoeuvre    The unit attempts to strike from an exposed side. If it can reach a flank or rear position, it gains +2 AB for its attack this turn. If both opposing units use this order against each other, neither gains the bonus.",
+  "  Disengage             The unit withdraws from adjacency without provoking opportunity attacks or immediate free attacks. It suffers -2 DB until its next Command Phase.",
+  "  Reposition            The unit moves up to its MP, changes facing, passes through friendly lines where space allows, or takes a better battlefield position. It cannot attack unless a feat, commander ability, or scenario rule allows it.",
+  "  Brace                 The unit holds weapons ready against an incoming charge. Until its next Command Phase, it gains +2 DB against Charge attacks and +2 AB on its first attack against a Charging unit.",
+  "  Volley / Focus Fire   A ranged unit that does not move gains +2 AB with ranged attacks this turn. It loses this benefit if a hostile unit becomes adjacent before it attacks.",
+  "  Rally                 A commander with the Leadership feat attempts to improve the unit's morale state. See Rallying.",
+  "  -----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------",
+  "### COMMANDERS",
+  "*While the soldiers fight in the trenches, it is the commanders who shape the outcome of the battle. A commander's presence can inspire bravery, tighten discipline, and guide troops with tactical brilliance. The orders they give and their ability to rally the troops can turn the tide of even the most desperate conflicts. However, not all commanders are equal---those with the Leadership Feat hold the unique ability to bring order to chaos, ensuring their forces stay in the fight when others would break.*",
+  "A commander is any character, creature, officer, champion, or PC directing the unit. Commanders matter because they issue orders, improve morale, coordinate attacks, and restore discipline when the line begins to fail.",
+  "COMMAND CAPACITY",
+  "A commander can effectively command up to 50 soldiers. Larger forces require sub-commanders. For every full or partial 50 soldiers beyond the first, the unit must have one sub-commander or suffer -2 Morale and lose access to all orders except Advance, Hold Ground, Disengage, and Rally.",
+  "A commander with the Leadership feat may command 100 soldiers before requiring sub-commanders. This does not remove the need for a chain of command in larger armies; it simply reflects superior discipline, signals, delegation, and battlefield presence.",
+  "COMMAND AID",
+  "During the Command Phase, a commander may aid the unit instead of issuing a special order, or as part of a class feature that allows both. The commander chooses one of the following: Aid Offensive, Aid Defensive, Aid Morale, or Aid Saves. Roll an appropriate skill against DC 15. Warfare, Diplomacy, Intimidate, Performance, Religion, Survival, or another suitable skill may apply depending on the situation.",
+  "  -----------------------------------------------------------------------------------------------------------",
+  "  Aid Result          Bonus Granted",
+  "  ------------------- ---------------------------------------------------------------------------------------",
+  "  Heroic              +3 to the chosen value until the unit's next Command Phase.",
+  "  Critical            +2 to the chosen value until the unit's next Command Phase.",
+  "  Success             +1 to the chosen value until the unit's next Command Phase.",
+  "  Partial             No bonus, but no penalty.",
+  "  Failure             No bonus.",
+  "  Fumble or Blunder   -1 to the chosen value until the unit's next Command Phase as orders become confused.",
+  "  -----------------------------------------------------------------------------------------------------------",
+  "A commander with the Leadership feat gains advantage on Command Aid checks. Only commanders with the Leadership feat can Aid Saves or Rally units.",
+  "### MAGIC UNITS",
+  "*The roar of magic fills the battlefield as fireballs streak across the sky, summoned creatures rise from arcane portals, and shields of divine light protect the faithful. Magic in mass combat is as dangerous as a sword but far more unpredictable. Spellcasters wield immense power, but must be used wisely, as their abilities can turn the tide of battle or backfire disastrously.*",
+  "A magic unit is a formation of spellcasters trained to cast together. A handful of casters can shatter a shield wall, conceal an advance, repair a gate, or terrify an army. They are powerful, but fragile: a magic unit that becomes adjacent to a hostile unit cannot normally cast until it Disengages or is protected.",
+  "CASTING AS A UNIT",
+  "A magic unit casts one spell during its Attack Phase or uses another magical battlefield action allowed by the GM. Every participating caster must know or have prepared the spell and must pay any PP, focus, component, or daily-use cost required. If only some members can cast the spell, only those members contribute to the spell's mass combat effect.",
+  "The spell attack bonus, casting check, and save DC use the average relevant values of the participating casters. If individual caster variation matters, divide the magic unit into separate units.",
+  "  ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------",
+  "  Spell Category                       Mass Combat Use",
+  "  ------------------------------------ --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------",
+  "  Attack and Area Damage               Resolve the spell attack or saving throw normally. Roll the spell's damage once, apply target defenses as appropriate, then multiply by the number of participating casters or by the affected-soldier limit chosen by the GM.",
+  "  Healing and Restoration              Roll the healing once and multiply by participating casters. Healing restores Unit HP. It cannot restore dead soldiers during battle unless the spell can normally restore the dead.",
+  "  Protection and Enhancement           Apply the spell's bonus to the unit as a whole. Bonuses of the same type do not stack; use the strongest applicable bonus. If converting an old d100 bonus, divide by 5.",
+  "  Control and Terrain                  Spells that create walls, mud, fog, thorns, darkness, wind, or similar effects change movement costs, block lines of attack, impose DB modifiers, or force saving throws as the GM determines.",
+  "  Fear, Illusion, and Mental Effects   Resolve a Will save or appropriate check against the unit. These spells usually impose Morale checks, Shaken, Broken, false movement, or temporary loss of orders rather than tracking individual victims.",
+  "  Summoning                            Summoned creatures usually appear as a temporary unit or attached monster. If too few creatures are summoned to form a unit, they act as a battlefield hazard, attached hero, or encounter-scale threat.",
+  "  ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------",
+  "**SPELL AREA & AFFECTED SOLDIERS**",
+  "If a spell's area is small compared with a mass combat hex, the GM may limit how many soldiers it can affect. As a quick guide, a small burst or line affects up to 5 soldiers, a moderate area affects up to 10, a large area affects up to 20, and a battlefield-scale ritual or enormous creature ability may affect the whole unit. When a full magic unit casts the same area spell in formation, multiply that limit by the number of participating casters, up to the number of active soldiers in the target unit.",
+  "**CONCENTRATION & DISRUPTION**",
+  "A magic unit that takes damage before it casts may be required to make a Concentration check using the average caster's modifier. If the unit is Shaken, Broken, adjacent to a hostile unit, or under siege fire, the GM should call for the check. Failure wastes the action, but PP is only spent if the core casting rules would spend it.",
+  "### RECOVERY PHASE",
+  "The Recovery Phase closes the unit's turn. It is used to clean up ongoing battlefield effects rather than to grant free healing.",
+  "-   Resolve persistent damage, burning siege equipment, poison clouds, bleeding, magical hazards, and similar effects.",
+  "-   Reload siege weapons if their reload time is measured in battle turns.",
+  "-   Remove temporary order modifiers that expire at the end of the turn.",
+  "-   If the unit is not adjacent to a hostile unit and did not attack this turn, it may Regroup and Reform.",
+  "REGROUP AND REFORM",
+  "A unit that Regroups and Reforms tightens ranks, restores signals, gathers stragglers, and prepares for fresh orders. The unit makes a Morale check against DC 10. On a Success, remove the Partial morale penalty or one temporary -1 penalty caused by disorder. On a Critical or Heroic result, the unit may also remove Shaken. Regroup and Reform cannot remove Broken or Routing; those require Rallying.",
+  "AFTER-BATTLE CASUALTIES",
+  "Mass combat damage represents killed, wounded, scattered, exhausted, and captured soldiers. After the battle, the GM may determine how many lost soldiers can be recovered. As a default, half of the soldiers lost during battle are dead, captured, or missing, while the other half are wounded or scattered and may return after rest, Medicine, magic, or successful recovery efforts.",
+  "### ATTACHED HEROES & PCs",
+  "A PC or named NPC can attach to a unit as its commander, champion, standard-bearer, scout, spellcaster, healer, or siege officer. Attached heroes should matter without requiring every battle to become an individual encounter.",
+  "  --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------",
+  "  Hero Action         Mass Combat Effect",
+  "  ------------------- ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------",
+  "  Command             The hero acts as commander and may issue orders, Aid, or Rally if qualified.",
+  "  Champion's Strike   The hero personally attacks a key enemy. Resolve as a normal encounter-scale attack or as +1-to-+3-unit damage/AB for the turn, depending on the deed.",
+  "  Inspire             The hero attempts Diplomacy, Performance, Religion, Intimidate, or another suitable skill to grant a Morale bonus or remove Shaken.",
+  "  Sabotage            The hero targets a gate, siege engine, bridge, supply cart, signal tower, or officer. Resolve as a normal scene or an appropriate skill check.",
+  "  Spell Support       The hero casts a spell that affects the attached unit, an enemy unit, or the terrain. Convert the result into unit damage, a modifier, a Morale check, or a battlefield condition.",
+  "  --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------",
+  "When a hero's action would decide the outcome of an important objective, switch to normal encounter rules. Mass combat should frame heroic decisions, not replace them.",
+  "### OTHER CONSIDERATIONS",
+  "While the guidelines outlined above provide specific parameters for mass combat, it is important to understand that any rules not explicitly mentioned here should be referenced according to the standards set in the TRG Core Rulebook. This includes, but is not limited to, aspects such as natural HP and PP recovery, the quality and effects of weapons, DR, and various types of resistance. These elements are essential for a comprehensive understanding of the game mechanics and ensure consistency and fairness in gameplay across different scenarios. Relying on the Core Rulebook for these aspects ensures that all players are on the same page and that the game maintains its intended balance and depth.",
+  "### QUICK REFERENCE",
+  "While the guidelines outlined above provide specific parameters for mass combat, it is important to understand that any rules not explicitly mentioned here should be referenced according to the standards set in the TRG Core Rulebook. This includes, but is not limited to, aspects such as natural HP and PP recovery, the quality and effects of weapons, DR, and various types of resistance. These elements are essential for a comprehensive understanding of the game mechanics and ensure consistency and fairness in gameplay across different scenarios. Relying on the Core Rulebook for these aspects ensures that all players are on the same page and that the game maintains its intended balance and depth.",
+  "  --------------------------------------------------------------------------------",
+  "  Situation                 Rule",
+  "  ------------------------- ------------------------------------------------------",
+  "  Battle turn               Approximately 1 minute.",
+  "  Battlefield scale         1 hex = 50 feet.",
+  "  Movement Points           Slowest Speed is divided by 5.",
+  "  Unit attack               d20 + unit AB vs target DB.",
+  "  Unit damage               Individual final damage x active attackers.",
+  "  Morale DC                 Usually 10; Rally is usually DC 15.",
+  "  Charge                    +2 AB, -2 DB, double MP toward enemy.",
+  "  Hold Ground               +4 DB, no movement.",
+  "  Flanking Manoeuvre        +2 AB if the unit reaches a flank or rear.",
+  "  Disengage                 Withdraw safely, but -2 DB until next Command Phase.",
+  "  Field fortification       +2 to +4 DB.",
+  "  Permanent fortification   +6 to +10 DB.",
+  "  Leadership feat           Required to Rally; grants advantage on Command Aid.",
+  "  --------------------------------------------------------------------------------",
+  "##"
+ ],
+ "siege": [
+  "## SIEGE WEAPONS",
+  "In the war-torn landscapes of Valingarde, the rumble of siege engines is a harbinger of doom for any fortified stronghold. Towering over the armies that wield them, these monumental constructs of wood and iron are the great equalizers on the battlefield, capable of bringing even the mightiest walls to their knees. Crafted by the skilled hands of siege engineers, each piece, from the formidable catapults to the relentless battering rams, carries with it a legacy of battles that have shaped the kingdom's history.",
+  "**SIEGE WEAPON DESCRIPTIONS**",
+  "Descriptions for the siege weapons on the table above can be found below.",
+  "Siege weapons are crewed engines designed to kill soldiers, break formations, and destroy fortifications. Unless stated otherwise, a siege weapon can be fired once per battle turn if fully crewed, loaded, and aimed. If it is under-crewed, it suffers -2 AB and may require an additional battle turn to reload or reposition.",
+  "If a siege weapon is Exotic, every crew member who directly operates the weapon must be trained or supervised by a trained siege engineer. An untrained exotic crew suffers -4 AB and cannot benefit from Volley / Focus Fire.",
+  "  ----------------------------------------------------------------------------------------------------------------------------------------",
+  "  **SIEGE WEAPONS**",
+  "  ------------------- ----------- ----------- ------------ ---------- ------------ ---------- ----------- ----------- ----------------- --",
+  "  **Name**            **Price**   **Level**   **Damage**   **Size**   **Weight**   **Crew**   **Setup**   **Range**   **Traits**",
+  "  Ballista            600 gp      4           3d10         L          800 lbs      3          30 min      100         \\-",
+  "  Catapult            750 gp      4           5d10         L          2,000 lbs    8          1 hour      150         \\-",
+  "  Dragon Trebuchet    2,000 gp    6           8d10         G          6,000 lbs    10         4 hours     400         Exotic",
+  "  Giant's Onager      1,000 gp    5           5d10         H          3,000 lbs    6          2 hours     200         Exotic",
+  "  Golem's Fist        12,000 gp   12          \\-           C          10,000 lbs   15         6 hours     \\-          Exotic, Magical",
+  "  Ironclad Ram        800 gp      4           4d10         L          1,500 lbs    5          15 min      \\-          \\-",
+  "  Ram                 500 gp      3           3d10         L          1,000 lbs    4          15 min      \\-          \\-",
+  "  Siege Tower         2,500 gp    7           \\-           C          12,000 lbs   20         5 hours     \\-          \\-",
+  "  Wallsplitter        1,400 gp    6           7d10         H          3,500 lbs    6          2 hours     150         Exotic",
+  "  ----------------------------------------------------------------------------------------------------------------------------------------",
+  "SIEGE ATTACKS",
+  "A siege weapon attack rolls d20 + the crew's siege AB against the target DB. Use the crew leader's relevant attack bonus, Warfare, Crafting, or siege proficiency as the GM considers appropriate. Against fortifications, the target DB is usually 10 + the fortification's DB bonus + any circumstance modifiers for range, cover, concealment, weather, or movement.",
+  "Siege weapons apply their damage directly to units or structures. Against fortifications, subtract Hardness once from the siege weapon's damage unless the weapon description says otherwise.",
+  "BALLISTA",
+  "The Ballista operates much like a giant crossbow, mounted on a sturdy frame with wheels for mobility. It fires large bolts, capable of piercing armour and wooden structures with ease. The ballista is particularly favoured for its accuracy and ease of operation, making it ideal for defending fortifications or providing support to troops engaged in battle. Its mechanical simplicity allows for quick reloading and firing, which is crucial during intense combat situations.",
+  "This weapon can be used outside of mass combat and gains the following traits when used as such:\\",
+  "AR 4, Load 10, Mechanical, Powerful +8",
+  "CATAPULT",
+  "The Catapult is a tension-powered siege engine designed to hurl stones and other projectiles over medium distances. It consists of a sturdy wooden base and a long arm, with a sling at the end for holding the projectile. The tension is generated using twisted ropes or sinew. This catapult is valued for its ability to deliver projectiles with significant force, making it effective against fortifications and enemy troop formations alike. Its range and power can vary based on the tension and the angle of release.",
+  "DRAGON TREBUCHET",
+  "This massive trebuchet is a siege master's dream, capable of launching large, fiery projectiles that explode on impact. The mechanism includes a complex counterweight system that allows for adjusting the range and trajectory, making it versatile for both demolishing walls and raining fire upon enemy forces from afar.",
+  "GIANT'S ONAGER",
+  "Smaller and more mobile than a trebuchet, the Giant's Onager excels in hurling projectiles at a high arc into enemy lines. Its design is optimized for quick assembly and disassembly, which is crucial for armies on the move or those needing to quickly adapt their battlefield tactics.",
+  "GOLEM'S FIST",
+  "The Golem's Fist is an innovative siege weapon that operates through a unique blend of mechanical engineering and elemental magic, designed to physically manipulate and dismantle fortifications. Its primary mechanism resembles a giant articulated mechanical hand, powered by a combination of clockwork gears and controlled magical energies, typically earth and force magic. When deployed, the Golem's Fist can extend towards a wall or gate, grasp onto the structure, and either pull away individual stones or apply a crushing force to create a breach. This operation involves a game mechanic where the operator rolls a d20 with a DC equal to the fortification's hardness. A successful roll means the Golem's Fist successfully alters the fortification, potentially removing a section of the wall or creating a large enough gap for troops to pass through. Each use of the Golem's Fist requires its crew to expend 30 Power Points (PP), which are pooled from the collective magical energy resources of the crew members, reflecting their concerted effort to activate its powerful, magic-infused mechanical systems.",
+  "IRONCLAD RAM",
+  "This formidable siege engine is encased in thick iron plates, featuring a heavy ram's head that delivers devastating blows to fortification gates. The detailed carvings on its surface depict scenes of ancient sieges, inspiring those who push it into battle.",
+  "RAM",
+  "The Ram is a classic battering ram, crafted from sturdy oak with iron reinforcements. It features a heavy, rounded head often capped with iron to improve its impact. Suspended by chains from a wooden frame, the ram can be swung back and forth by its crew to smash against gates and doors. Its design allows for effective momentum transfer, maximizing the force of each hit to break through wooden defences efficiently.",
+  "SIEGE TOWER",
+  "A towering, mobile fortress which is designed to intimidate as it approaches enemy walls. Constructed from reinforced wood and covered in fire-resistant hides, it houses multiple levels for troops to attack from height. A drawbridge mechanism allows for quick deployment of forces onto enemy ramparts, making it a critical asset in storming fortified positions.",
+  "WALLSPLITTER",
+  "This robust mangonel is specially designed for smashing through stone walls and fortifications. Its stout frame and powerful throwing arm deliver a punishing blow that can send shockwaves through stone, often causing cracks and breaches that can be exploited by assaulting troops."
+ ]
+}

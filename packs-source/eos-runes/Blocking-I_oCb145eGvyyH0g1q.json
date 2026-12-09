@@ -1,0 +1,58 @@
+{
+  "_id": "oCb145eGvyyH0g1q",
+  "name": "Blocking I",
+  "img": "icons/svg/book.svg",
+  "type": "gear",
+  "system": {
+    "quantity": 1,
+    "weight": 0,
+    "price": 1250,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "traits": "Invested, Warding",
+    "description": "Usage inscribed onto any shield\n\nThe shield glows with an ethereal energy.\n\nThis rune increases the CR of the shield based upon its level.\n\nBlocking I. The rune provides CR +1.\n\nApplied for you: the shield's DR is raised (a shield's CR is its DR; ruled 4 December 2026), a shield that prints no DR included.",
+    "slot": "",
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "itemSize": "medium",
+    "itemLevel": 5,
+    "heldHands": 0,
+    "formulae": "",
+    "gearCategory": "Rune",
+    "gearCategoryInferred": false
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "rune": {
+        "key": "eosBlocking",
+        "tier": 1,
+        "on": [
+          "shield"
+        ]
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!oCb145eGvyyH0g1q"
+}

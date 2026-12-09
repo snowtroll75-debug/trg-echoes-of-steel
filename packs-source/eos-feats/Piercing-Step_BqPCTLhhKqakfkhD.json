@@ -1,0 +1,51 @@
+{
+  "_id": "BqPCTLhhKqakfkhD",
+  "name": "Piercing Step",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "BAB +10, Warding Tip",
+    "active": true,
+    "description": "<p><strong>LONGARM DISCIPLE ATTACK FLOURISH</strong></p>\n<p><strong>Prerequisites</strong> BAB +10, Warding Tip</p>\n<p><strong>Action</strong> 0 AP; <strong>Trigger</strong> You make a melee strike with a reach weapon.</p>\n<p>You may take a Step action either before or after the attack has been resolved.</p>\n<p><em>Use: 0 AP, once a turn (Flourish), a Reach weapon ready: a 5-foot Step, pressed before or after your melee Strike.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Longarm Disciple, Attack, Flourish",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosClassFeat": true,
+      "eosArchetypeFeat": true,
+      "eosBlock8b": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!BqPCTLhhKqakfkhD"
+}

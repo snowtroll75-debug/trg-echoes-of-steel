@@ -1,0 +1,83 @@
+{
+  "_id": "q1UJebd4ivPrHcNn",
+  "name": "Silent Pursuit",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Survival 4 ranks",
+    "active": true,
+    "description": "<p><strong>GHOSTWOOD STALKER</strong></p>\n<p><strong>Prerequisites</strong> Survival 4 ranks</p>\n<p>When tracking your hunted prey, you move at full speed without penalty. Furthermore, you may attempt a Hide (Stealth) check while tracking in natural terrain, even during movement.</p>\n<p><em>By hand: full Speed while tracking your hunted prey, and Hide while tracking in natural terrain, even while moving. The system does not track pursuit speed.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Ghostwood Stalker",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [
+    {
+      "_id": "t4D5jT1Gl4JcYl1u",
+      "name": "Silent Pursuit: tracking",
+      "img": "icons/svg/book.svg",
+      "transfer": true,
+      "disabled": false,
+      "changes": [],
+      "flags": {
+        "trg-prime": {
+          "featNote": true
+        }
+      },
+      "type": "base",
+      "system": {},
+      "origin": null,
+      "duration": {},
+      "statuses": [],
+      "description": "Tracking your hunted prey: full Speed without penalty. You may Hide (Stealth) while tracking in natural terrain, even during movement.",
+      "tint": "#ffffff",
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "trg-prime",
+        "systemVersion": "3.721.2",
+        "createdTime": 1789000000000,
+        "modifiedTime": 1789000000000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!items.effects!q1UJebd4ivPrHcNn.t4D5jT1Gl4JcYl1u"
+    }
+  ],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosClassFeat": true,
+      "eosArchetypeFeat": true,
+      "eosBlock8b": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!q1UJebd4ivPrHcNn"
+}

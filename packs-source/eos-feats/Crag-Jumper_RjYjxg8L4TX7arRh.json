@@ -1,0 +1,68 @@
+{
+  "_id": "RjYjxg8L4TX7arRh",
+  "name": "Crag Jumper",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Racial",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Montarim heritage, Level 5",
+    "active": true,
+    "description": "<p><strong>MITHGARIM</strong></p>\n<p><em>Leaping across chasms is child's play for you, with your powerful legs propelling you effortlessly.</em></p>\n<p><strong>Prerequisites</strong> Montarim heritage, Level 5</p>\n<p>When determining the DC for a High Jump or Long Jump (Athletics) check, you lower the DC by your Strength ability score.</p>\n<p><em>Applied automatically: + your Strength on High Jump and Long Jump checks (lowering the DC by your Strength is the same arithmetic).</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "Mithgarim",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosRacialFeat": true,
+      "conditionals": [
+        {
+          "kind": "modifier",
+          "label": "Crag Jumper",
+          "scope": "High Jump and Long Jump (Athletics)",
+          "auto": true,
+          "when": {
+            "checkTypes": [
+              "skill"
+            ],
+            "actions": [
+              "highJump",
+              "longJump"
+            ]
+          },
+          "valueFrom": "strength",
+          "type": "untyped"
+        }
+      ]
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!RjYjxg8L4TX7arRh"
+}

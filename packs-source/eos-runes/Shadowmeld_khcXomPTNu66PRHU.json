@@ -1,0 +1,58 @@
+{
+  "_id": "khcXomPTNu66PRHU",
+  "name": "Shadowmeld",
+  "img": "icons/svg/book.svg",
+  "type": "gear",
+  "system": {
+    "quantity": 1,
+    "weight": 0,
+    "price": 10200,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "traits": "Invested, Shadow",
+    "description": "Usage inscribed onto armour\n\nShadows cling to the wearer, obscuring their form and blending them into the darkness as if part of the night itself.\n\nGrants the wearer a +2-status bonus to Stealth checks and allows them to become invisible.\n\nActivate Command (1 AP); Frequency 3/day.\n\nThe armour allows the wearer to become invisible as the invisibility spell. Once activated, the effect lasts for 1 minute.\n\nApplied for you: +2 status to Stealth while worn, and a Command button (1 AP, 3/day) that makes the wearer Invisible for 1 minute. Ending it on a hostile action is by hand, as the spell's is.\n\nAs printed, with two Activate lines: Command (1 AP), 3/day, for the invisibility.",
+    "slot": "",
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "itemSize": "medium",
+    "itemLevel": 10,
+    "heldHands": 0,
+    "formulae": "",
+    "gearCategory": "Rune",
+    "gearCategoryInferred": false
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "rune": {
+        "key": "eosShadowmeld",
+        "tier": 1,
+        "on": [
+          "armour"
+        ]
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!khcXomPTNu66PRHU"
+}

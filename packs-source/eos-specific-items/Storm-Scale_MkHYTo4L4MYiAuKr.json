@@ -1,0 +1,92 @@
+{
+  "_id": "MkHYTo4L4MYiAuKr",
+  "name": "Storm Scale",
+  "img": "systems/trg-prime/assets/armour/scale.png",
+  "type": "armour",
+  "system": {
+    "quantity": 1,
+    "price": 11700,
+    "equipped": false,
+    "invested": false,
+    "traits": "Expert, Lightweight, Full Dragonhide, Electricity Resistance, Potency I, Line of Lightning (special)",
+    "description": "<p><strong>Invested, Invocation, Warding</strong></p>\n<p>Usage worn armour; Weight 30 lbs</p>\n<p><em>Said to be crafted from the scales of a light dragon defeated by the sea god, this armour carries the tempest's fury.</em></p>\n<p>Covered in shimmering blue scales, this armour crackles with stored electrical energy that can be released defensively or offensively.</p>\n<p>ACP -3; MAX DEX 3; DR 4; DB +1; HP 175; Traits Expert, Lightweight, Full Dragonhide, Electricity Resistance, Potency I, Line of Lightning (special).</p>\n<p>Activate Cast a Spell (2 AP); Frequency 3/day.</p>\n<p>The armour grants the wearer ability to cast Line of Lightning as an innate spell.</p>\n<p>\"Full Dragonhide\" is read as dragonhide scale that covers the arms and legs. Its electricity resistance is the hide's own: a light dragon's.</p>",
+    "proficiency": "",
+    "itemLevel": 11,
+    "superiorTraits": "",
+    "runes": "Potency I, Spell Effect (Line of Lightning, 3/day)",
+    "weight": 30,
+    "hp": {
+      "value": 175,
+      "max": 175
+    },
+    "hardness": 0,
+    "dr": 4,
+    "penalty": -3,
+    "maxDexBonus": 3,
+    "speedPenalty": 0,
+    "category": "Medium",
+    "material": "dragonhide",
+    "dragonType": "light",
+    "isHelmet": false,
+    "quality": "expert",
+    "coversTorso": true,
+    "coversArms": true,
+    "coversLegs": true
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "specificItem": {
+        "runes": [
+          {
+            "key": "potency",
+            "label": "Potency",
+            "tier": 1,
+            "printed": "Potency I"
+          },
+          {
+            "key": "spellEffect",
+            "label": "Spell Effect",
+            "tier": 1,
+            "printed": "Spell Effect (Line of Lightning, 3/day)"
+          }
+        ],
+        "runeText": "Potency I, Spell Effect (Line of Lightning, 3/day)",
+        "traits": [
+          "Expert",
+          "Lightweight",
+          "Full Dragonhide",
+          "Electricity Resistance",
+          "Potency I",
+          "Line of Lightning (special)"
+        ],
+        "quality": "expert",
+        "material": "dragonhide",
+        "printedItemBonus": 1,
+        "activationAP": 2
+      }
+    },
+    "trg-echoes-of-steel": {
+      "b11b": {
+        "kind": "stormScale"
+      },
+      "magicTraits": "Invested, Invocation, Warding"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.32",
+    "createdTime": 1796688000000,
+    "modifiedTime": 1796688000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!MkHYTo4L4MYiAuKr"
+}

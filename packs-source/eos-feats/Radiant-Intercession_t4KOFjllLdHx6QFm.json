@@ -1,0 +1,50 @@
+{
+  "_id": "t4KOFjllLdHx6QFm",
+  "name": "Radiant Intercession",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Racial",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Seraphel, Warded Flesh, Level 5",
+    "active": true,
+    "description": "<p><strong>CONVICTION</strong></p>\n<p><em>Your angelic heritage drives you to step between allies and harm with a speed that defies thought.</em></p>\n<p><strong>Prerequisites</strong> Seraphel, Warded Flesh, Level 5</p>\n<p>You interpose not only your body, but also a veil of protective radiance.</p>\n<p>You may cast Shield Other as an innate spell with the focus trait. In addition, when an adjacent ally is targeted by a melee attack, you may use conviction point to force the attacker to reroll the attack roll.</p>\n<p><em>Granted: Shield Other as an innate spell with the Focus trait (rulebook V1.5).</em></p>\n<p><em>Offered on screen: when a melee attack against an adjacent ally is rolled, spend a Conviction point to make the attacker reroll (the second roll stands). No reaction is spent; none is printed.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "Seraphel",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Conviction",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "Shield Other",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosRacialFeat": true,
+      "grantInnate": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!t4KOFjllLdHx6QFm"
+}

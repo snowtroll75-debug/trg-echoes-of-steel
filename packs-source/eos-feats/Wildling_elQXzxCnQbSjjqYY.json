@@ -1,0 +1,50 @@
+{
+  "_id": "elQXzxCnQbSjjqYY",
+  "name": "Wildling",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Archetype",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Handle Animal 2 ranks, Meditation 2 ranks",
+    "active": true,
+    "description": "<p><strong>BEASTWALKER</strong></p>\n<p><em>Your bond with the wild isn't just teeth and sinew, it's cunning, cadence, and command. When you call the beast within, its instincts spill into your stance, your voice, and your step.</em></p>\n<p><strong>Prerequisites</strong> Handle Animal 2 ranks, Meditation 2 ranks</p>\n<p>When you activate Natural Aspect, you may choose from its normal options or select one of the following additional manifestations granted by this feat:</p>\n<p><strong>Beast's Instinct</strong> select either Acrobatics, Athletics, Stealth or Survival. When making checks with the selected skill, you roll an additional 1d6 and add the result to your check.</p>\n<p>This is a Top Ended D6 roll, so if a 6 is rolled, you continue to roll until a result other than a 6 is rolled and all of the additional rolls together.</p>\n<p><strong>Primal Command</strong> You may attempt a Command an Animal (Handle Animal), check as a 0 AP once per turn.</p>\n<p><strong>Predator's Step</strong> once per turn, after you Stride at least 10 feet, you gain a +1-circumstance bonus to your next melee Strike. If that Strike inflicts a critical, you gain a +5-circumstance bonus to the critical roll.</p>\n<p>Furthermore, each time you inflict a critical hit of serious severity or higher to a creature of at least your level, your Natural Aspect automatically refocuses.</p>\n<p><strong>Progression Requirements</strong> Meditation +10 ranks</p>\n<p><em>Applied automatically: Natural Aspect's chooser offers Beast's Instinct, Primal Command and Predator's Step; a critical of serious severity or worse against a creature of your level or higher refocuses Natural Aspect.</em></p>\n<p><em>Use: Primal Command (while that manifestation holds): Command an Animal at 0 AP, once a turn.</em></p>\n<p><em>Offered on screen: Predator's Step: a tick box on a melee Strike after a Stride of 10 feet (+1 circumstance; +5 to its critical's injury roll by hand).</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Beastwalker",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": "",
+    "progressionRequirements": "Meditation +10 ranks"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosArchetype": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!elQXzxCnQbSjjqYY"
+}

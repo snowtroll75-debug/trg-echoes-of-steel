@@ -1,0 +1,53 @@
+{
+  "_id": "JDUU1fM7Df76dApu",
+  "name": "Jungles Path",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Racial",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Jungaliath heritage",
+    "active": true,
+    "description": "<p><strong>MITHGARIM</strong></p>\n<p><em>You leave no trace of your passing.</em></p>\n<p><strong>Prerequisites</strong> Jungaliath heritage</p>\n<p>You may cast Pass without Trace as an innate spell once per day.</p>\n<p><em>Granted: Pass Without Trace, an innate spell, once a day.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "Mithgarim",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "Pass Without Trace",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosRacialFeat": true,
+      "grantInnate": true,
+      "grantedSpellUses": {
+        "Pass Without Trace": "1"
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!JDUU1fM7Df76dApu"
+}

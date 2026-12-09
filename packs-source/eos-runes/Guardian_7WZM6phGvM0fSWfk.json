@@ -1,0 +1,58 @@
+{
+  "_id": "7WZM6phGvM0fSWfk",
+  "name": "Guardian",
+  "img": "icons/svg/book.svg",
+  "type": "gear",
+  "system": {
+    "quantity": 1,
+    "weight": 0,
+    "price": 11000,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "traits": "Invested, Warding",
+    "description": "Usage any melee weapon\n\nEngraved with the sigil of an ancient protector deity, this rune shields those who fight alongside the bearer.\n\nActivate Command (1 AP)\n\nWhen active, the weapons magical item bonus (from its potency rune) becomes a circumstance bonus to DB for all allies that are within the weapons reach. The weapon cannot add is bonus to attack rolls whilst it is being used in this manner.\n\nA Command button (1 AP; press again to end it, free). While on, the weapon's potency is taken off its attack rolls, and allies within its reach when it is switched on, and again at the start of each of your turns, carry the bonus to DB. Allies who move in or out between those moments are the table's to adjust.",
+    "slot": "",
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "itemSize": "medium",
+    "itemLevel": 12,
+    "heldHands": 0,
+    "formulae": "",
+    "gearCategory": "Rune",
+    "gearCategoryInferred": false
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "rune": {
+        "key": "eosGuardian",
+        "tier": 1,
+        "on": [
+          "weapon"
+        ]
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!7WZM6phGvM0fSWfk"
+}

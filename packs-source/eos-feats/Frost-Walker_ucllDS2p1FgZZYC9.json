@@ -1,0 +1,89 @@
+{
+  "_id": "ucllDS2p1FgZZYC9",
+  "name": "Frost Walker",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Racial",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Akindri and Tundaroth heritage",
+    "active": true,
+    "description": "<p><strong>ASTORIATH MITHGARIM</strong></p>\n<p><em>You can move across the harsh terrain of the arctic tundra unhindered, always knowing where to step next.</em></p>\n<p><strong>Prerequisites</strong> Akindri and Tundaroth heritage</p>\n<p>You ignore natural difficult terrain when moving through areas of tundra and snow. Furthermore, when moving in a tundra, your land speed is increased by 5 feet.</p>\n<p><em>Toggle: switch on \"In tundra or snow\" on your Effects: +5 feet land speed.</em></p>\n<p><em>By hand: you ignore natural difficult terrain in tundra and snow.</em></p>\n<p><em>Prerequisite: Akindri or Tundaroth heritage (\"either or\").</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "Astoriath, Mithgarim",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [
+    {
+      "_id": "4lO1FLuuoBeCmr2O",
+      "name": "Frost Walker: In tundra or snow",
+      "img": "icons/svg/upgrade.svg",
+      "transfer": true,
+      "disabled": true,
+      "changes": [],
+      "flags": {
+        "trg-prime": {
+          "featPassive": true,
+          "statBonuses": [
+            {
+              "target": "speed",
+              "type": "race",
+              "value": 5,
+              "label": "Frost Walker"
+            }
+          ]
+        }
+      },
+      "type": "base",
+      "system": {},
+      "origin": null,
+      "duration": {},
+      "statuses": [],
+      "description": "+5 feet land speed while moving in tundra or snow.",
+      "tint": "#ffffff",
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "trg-prime",
+        "systemVersion": "3.721.2",
+        "createdTime": 1789000000000,
+        "modifiedTime": 1789000000000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!items.effects!ucllDS2p1FgZZYC9.4lO1FLuuoBeCmr2O"
+    }
+  ],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosRacialFeat": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!ucllDS2p1FgZZYC9"
+}

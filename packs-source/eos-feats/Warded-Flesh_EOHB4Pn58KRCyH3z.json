@@ -1,0 +1,50 @@
+{
+  "_id": "EOHB4Pn58KRCyH3z",
+  "name": "Warded Flesh",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Racial",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Seraphel",
+    "active": true,
+    "description": "<p><strong>SERAPHEL</strong></p>\n<p><em>The eternal guardianship of the angels is etched into your very skin.</em></p>\n<p><strong>Prerequisites</strong> Seraphel</p>\n<p>Your flesh resists harm instinctively, and when you shield another, your body accepts the burden without hesitation.</p>\n<p>You gain Resistance as an innate spell with the focus trait. When you cast this spell on an ally, you may choose to absorb half of the damage they take from the first attack they take whilst the spell is running.</p>\n<p><em>Granted: Resistance as an innate spell with the Focus trait.</em></p>\n<p><em>Cast on an ally: you are asked whether to absorb half of the damage of the first attack it takes while the spell runs.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "Seraphel",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "Resistance",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosRacialFeat": true,
+      "grantInnate": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!EOHB4Pn58KRCyH3z"
+}

@@ -1,0 +1,49 @@
+{
+  "_id": "H2jwFWEzemofQ6Ab",
+  "name": "Battle Rhythm",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "BAB +6",
+    "active": true,
+    "description": "<p><strong>WARMAGE</strong></p>\n<p><strong>Prerequisites</strong> BAB +6</p>\n<p>Your Arcane Momentum becomes considerably more potent when your attacks are particularly effective. When the weapon Strike that triggers Arcane Momentum inflicts a critical hit, the circumstance bonus to your next Cast a Spell check increases from +1 to +2. Likewise, if your Warmage spell achieves a Critical or Heroic casting result, the circumstance bonus granted to your next weapon attack increases from +1 to +2.</p>\n<p>These bonuses otherwise follow the normal rules for Arcane Momentum.</p>\n<p><em>Applied automatically: Arcane Momentum's bonuses are +2 after a critical Strike, or after a Critical or Heroic Warmage cast.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "Warmage",
+    "sourceArchetype": "",
+    "traits": "Warmage",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosClassFeat": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!H2jwFWEzemofQ6Ab"
+}

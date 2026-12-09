@@ -1,0 +1,104 @@
+{
+  "_id": "CAk2UtE1lemECo3j",
+  "name": "Echo Edge",
+  "img": "systems/trg-prime/assets/weapons/broadsword.png",
+  "type": "weapon",
+  "system": {
+    "quantity": 1,
+    "price": 37000,
+    "equipped": false,
+    "invested": false,
+    "traits": "Mithril, Keen, Deadly, Master, Potency IV, Echoing, Spell Adder +1 (special)",
+    "description": "<p><strong>Invested, Invocation</strong></p>\n<p>Usage held weapon; Weight 2 lbs</p>\n<p><em>Forged on a battlefield, this broadsword carries the echoes of a thousand fallen warriors, each strike carrying the weight of history.</em></p>\n<p>The weapon has the following statistics:</p>\n<p>AB +4; Damage 1d8+2 S; Size M; FDC 10</p>\n<p>Traits Mithril, Keen, Deadly, Master, Potency IV, Echoing, Spell Adder +1 (special)</p>\n<p>\"Echoing\" is the Echoing Strikes rune. While you hold the sword it is a +1 Spell Adder.</p>",
+    "proficiency": "",
+    "itemLevel": 14,
+    "superiorTraits": "",
+    "runes": "Potency IV, Echoing Strikes",
+    "weight": 2,
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "attackBonus": 0,
+    "baseDamage": "1d8",
+    "damageTypeOverride": "",
+    "hands": 1,
+    "twoHandedGrip": false,
+    "range": "",
+    "attackMode": "melee",
+    "rangeIncrement": 0,
+    "loaded": false,
+    "magazine": 0,
+    "reloadProgress": 0,
+    "usedQuickLoadThisRound": false,
+    "spinBonus": 0,
+    "attackedThisTurn": false,
+    "natural": false,
+    "damage": "1d8",
+    "damageType": "slashing",
+    "size": "medium",
+    "fumbleDC": 10,
+    "group": "Sword",
+    "category": "Martial",
+    "armourRending": 0,
+    "quality": "master",
+    "material": "mithril"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "specificItem": {
+        "runes": [
+          {
+            "key": "potency",
+            "label": "Potency",
+            "tier": 4,
+            "printed": "Potency IV"
+          },
+          {
+            "key": "eosEchoingStrikes",
+            "label": "Echoing Strikes",
+            "tier": 1,
+            "printed": "Echoing Strikes"
+          }
+        ],
+        "runeText": "Potency IV, Echoing Strikes",
+        "traits": [
+          "Mithril",
+          "Keen",
+          "Deadly",
+          "Master",
+          "Potency IV",
+          "Echoing",
+          "Spell Adder +1 (special)"
+        ],
+        "quality": "master",
+        "material": "mithril",
+        "printedItemBonus": 4
+      }
+    },
+    "trg-echoes-of-steel": {
+      "b11b": {
+        "kind": "echoEdge",
+        "spellAdder": 1
+      },
+      "magicTraits": "Invested, Invocation"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.32",
+    "createdTime": 1796688000000,
+    "modifiedTime": 1796688000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!CAk2UtE1lemECo3j"
+}

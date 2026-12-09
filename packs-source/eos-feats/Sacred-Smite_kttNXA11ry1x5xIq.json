@@ -1,0 +1,49 @@
+{
+  "_id": "kttNXA11ry1x5xIq",
+  "name": "Sacred Smite",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Religion 5 ranks, ability to cast PP 2 divinity spells",
+    "active": true,
+    "description": "<p><strong>FOCUS MARTIAL POSITIVE</strong></p>\n<p><strong>Prerequisites</strong> Religion 5 ranks, ability to cast PP 2 divinity spells.</p>\n<p><strong>Action</strong> 0 AP; <strong>Trigger</strong> You declare a melee or ranged attack.</p>\n<p>Your weapon glows with sacred energy. If your attack is successful it inflicts 1d10 base secondary good aligned essence damage to your target. Any critical inflicted (and critical damage) by this attack is resolved on the essence critical table.</p>\n<p><em>Use: 0 AP (Focus): your next attack, if it hits, deals 1d10 good essence secondary damage.</em></p>\n<p><em>By hand: a critical from it read on the essence table.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Focus, Martial, Positive",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosClassFeat": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!kttNXA11ry1x5xIq"
+}

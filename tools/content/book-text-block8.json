@@ -1,0 +1,443 @@
+{
+ "source": "TRG_Prime_Echoes_of_Steel_V1_5.docx",
+ "intro": "Archetype feats are a special type of feat which allow you to expand your characters class. Once you have selected an archetype feat, you must complete its progression requirements before you can select another. It is also important to be aware that some class feats might have an archetype as a trait, in which case you can select this feat if you already have the archetype feat. An archetype feat may only be selected using a class feat pick.",
+ "order": [
+  "ADAGIO",
+  "ARCANE JUGGERNAUT",
+  "BASHKAR",
+  "BRAVURA",
+  "BRUISER",
+  "CARNIVALEUR",
+  "CONSTABLE",
+  "DEMAGOGUE",
+  "DERVISH",
+  "FERAL REPRISAL",
+  "FURIOUS RAGER",
+  "GHOSTWOOD STALKER",
+  "GUNSLINGER",
+  "HURLING MASTER",
+  "IRON VEIL DISCIPLE",
+  "KNIGHT OF THE SACRED ORDER",
+  "LONGARM DISCIPLE",
+  "MARSHAL",
+  "MINDLESS RAGER",
+  "PRIMAL RAGER",
+  "TACTICAL COMMANDER",
+  "WARSTORM",
+  "WILDHEART",
+  "WILDLING"
+ ],
+ "feats": {
+  "ADAGIO": {
+   "printedName": "ADAGIO",
+   "traitsLine": "EXPERT MARTIAL",
+   "prerequisites": "Dex 2+, Acrobatics 2 ranks, Perform 2 ranks",
+   "flavour": "Not content with crude strikes or rigid formations, you've studied the art of combat as theatre. You've watched Bravos leap, flourish, and strike with uncanny grace and now you mimic their daring style. While you're no duelling master yet, you've begun to turn battle into performance.",
+   "text": [
+    "You may select any one Bravo Signature Act and gain it as an ability with the focus trait. You may refocus this act using any of the methods available to the Bravo class (including using perform instead of mental focus). Furthermore, you may select either Acrobatics, Artistry, Diplomacy or Perform as a class skill.",
+    "Finally, you may also learn feats which have the Bravo (Martial) trait.",
+    "**Progression Requirements** Perform +10 ranks"
+   ],
+   "progression": "Perform +10 ranks"
+  },
+  "ARCANE JUGGERNAUT": {
+   "printedName": "ARCANE JUGGERNAUT",
+   "traitsLine": "WARMAGE",
+   "prerequisites": "BAB +2, Mental Focus 2 ranks",
+   "flavour": "Steel protects your flesh; magic protects the steel. You have learned to bind the two together until armour and ward become almost indistinguishable.",
+   "text": [
+    "You gain proficiency with heavy armour. Furthermore, your Battle Casting class ability now applies while wearing heavy armour. Heavy armour is not considered prohibited armour when casting spells gained through your Warmage class.",
+    "Finally, whenever you successfully cast a Warding spell that targets yourself, you gain a +1-circumstance bonus to DB until the beginning of your next turn.",
+    "**Progression Requirements** BAB +10"
+   ],
+   "progression": "BAB +10"
+  },
+  "BASHKAR": {
+   "printedName": "BASHKAR",
+   "traitsLine": "BARD MARTIAL",
+   "prerequisites": "BAB +4, Mental Focus 4 ranks",
+   "flavour": "Rage consumes you in battle. You delight in wreaking havoc and using powerful weapons to carve through your enemies, relying on astonishing durability without needing complicated techniques or rigid training.",
+   "text": [
+    "You may select either Athletics, Intimidate, Meditation or Mental Focus as a class skill. Additionally, you gain the Frenzy feat.",
+    "Finally, you may also learn feats which have the Berserker (Martial) trait.",
+    "**Progression Requirements** Mental Focus +10 ranks"
+   ],
+   "progression": "Mental Focus +10 ranks"
+  },
+  "BRAVURA": {
+   "printedName": "BRAVURA",
+   "traitsLine": "BRAVO",
+   "prerequisites": "Level 2",
+   "flavour": "Your performance on the battlefield becomes more than combat, it's a statement. With every daring move, you command attention, inspire fear, and fuel your next feat of flair. Your bravado doesn't just recover your style; it sets the tempo of the fight.",
+   "text": [
+    "You increase your conviction pool by 1 point and may also use conviction to enhance your signature acts as follows:",
+    "**Daring Dash** − You ignore reactions caused by movement.",
+    "**Dramatic Flare** − You roll and additional d6 (both are considered to be open ended).",
+    "**En Garde** - +4 to DB and Reflex instead of +2.",
+    "**Riposte Flourish** - +2d6 precision damage instead of +1d6.",
+    "**Showstopper** - Increase the result tier by one step.",
+    "Furthermore, you may regain conviction by using the methods of Critical Hit, Killing Blow or Bravado that you can normally use to refocus your signature acts. If you regain conviction in this way, you cannot also refocus your signature act at the same time.",
+    "**Progression Requirements** Level 10"
+   ],
+   "progression": "Level 10"
+  },
+  "BRUISER": {
+   "printedName": "BRUISER",
+   "traitsLine": "MARTIAL",
+   "prerequisites": "Str 2+, Athletics 2 ranks",
+   "flavour": "Some fighters train with swords. You train with chairs, fists, tankards, and whatever else is within reach. As a Bruiser, you treat anything as a weapon, and your body as the blueprint for brutality.",
+   "text": [
+    "All attacks made with weapons (including unarmed) from the Brawling group gain the Keen and Brutal traits. Furthermore, you add all improvised weapons to this weapon group (losing the -4 penalty to attack). Finally, you gain a +1-class bonus to DB when fighting with a weapon from the Brawling weapon group.",
+    "**Progression Requirements** Athletics +8 ranks"
+   ],
+   "progression": "Athletics +8 ranks"
+  },
+  "CARNIVALEUR": {
+   "printedName": "CARNIVALEUR",
+   "traitsLine": "BARD BRAVO",
+   "prerequisites": "Artistry 2 ranks, Perform 2 ranks",
+   "flavour": "In the ever-changing arenas of the Minstrel's Court, where the clash of steel rings as melodically as the strum of a lute, you emerge with a flourish as a Battledancer. Your movements, a blend of lethal precision and captivating grace, transform the chaos of combat into a choreographed spectacle. Each step and strike tells a story—a dance of life and death—watched in awe by all who witness your artistry.",
+   "text": [
+    "You are a master of movement in combat, using your rhythm to confuse your enemies.",
+    "As long as you move at least 10 feet during your turn, you gain a +1-circumstance bonus to your Defensive Bonus (DB) until the start of your next turn.",
+    "Finally, you also gain the Mobile Strike ability.",
+    "**Progression Requirements** Perform +10 ranks"
+   ],
+   "progression": "Perform +10 ranks"
+  },
+  "CONSTABLE": {
+   "printedName": "CONSTABLE",
+   "traitsLine": "EXPERT MARTIAL",
+   "prerequisites": "Culture 2 ranks must have worked as a law enforcer officer, similar role within a city or town.",
+   "flavour": "Amid the tangled alleyways and bustling market squares you stand as a beacon of order. You know every shadow and corner, using your deep knowledge of the urban landscape to outmanoeuvre thieves and safeguard citizens.",
+   "text": [
+    "You gain a +10-class bonus to all initiative checks and always gain 1 AP in a surprise round. Furthermore, you gain advantage on all Gather Information (Diplomacy) checks and can move through an urban crowd without classing it as difficult terrain. Finally, you add your class bonus to all Grapple checks.",
+    "**Progression Requirements** Culture +10 ranks."
+   ],
+   "progression": "Culture +10 ranks."
+  },
+  "DEMAGOGUE": {
+   "printedName": "DEMAGOGUE",
+   "traitsLine": "BRAVO",
+   "prerequisites": "Perform 2 ranks",
+   "flavour": "At every tavern and marketplace, tales of you, the Master Braggart, echo through the crowds. As an adventurer, your deeds—whether truth or embellished—inspire awe and fear. With each boast, you weave a layer of legend around yourself, turning your very presence into a formidable weapon.",
+   "text": [
+    "You turn the art of boasting into a tactical advantage, using your words to manipulate, intimidate, and control the flow of battle. You gain the Boastful Declaration and Inspiring Tale abilities (see below). Furthermore, if a target suffers a fumble against your Boastful Declaration and is 2 levels or less lower than you, you refocus your signature act.",
+    "**Progression Requirements** Perform +10 ranks each."
+   ],
+   "progression": "Perform +10 ranks each."
+  },
+  "DERVISH": {
+   "printedName": "DERVISH",
+   "traitsLine": "BARD",
+   "prerequisites": "Level 1 only",
+   "flavour": "You feel the power of the gods in your soul and in your heart. When the calling comes, you must release yourself in the fervour of this greatness.",
+   "text": [
+    "Not all bards inspire others with their performances. Dervish dancers enter a near-mystical trance that allows them to push their bodies beyond normal limits. A dervish may use their Perform skill (dance) instead of Mental Focus to Invoke Rage and Revoke Rage. This works exactly as described in the Core Rulebook except that you may cast bardic Specialist Spells whilst in rage.",
+    "You become a divinity caster instead of ethereal but still use charisma as your casting ability score.",
+    "**Progression Requirements** Perform & Religion +10 ranks each."
+   ],
+   "progression": "Perform & Religion +10 ranks each."
+  },
+  "FERAL REPRISAL": {
+   "printedName": "FERAL REPRISAL",
+   "traitsLine": "BEASTWALKER",
+   "prerequisites": "Level 2",
+   "flavour": "You have learned to let the beast strike through you, especially when you're under threat. In your animal form, rage simmers beneath the surface, and when harm comes your way, the creature within lashes out with primal force.",
+   "text": [
+    "While under the effect of Animal Shift, you gain the following Reaction:",
+    "If you critically hit with this reaction, you may Refocus your Natural Aspect without making a Meditation check.",
+    "**Progression Requirements** Perform & Religion +10 ranks each."
+   ],
+   "progression": "Perform & Religion +10 ranks each."
+  },
+  "FURIOUS RAGER": {
+   "printedName": "FURIOUS RAGER",
+   "traitsLine": "BERSERKER",
+   "prerequisites": "BAB +10",
+   "flavour": "Deep in the heart of the wilds, where the primal spirits roam, you harness your raw emotions and the fury of the untamed land to unleash devastating assaults. As a Furious Rager, you embody the tempest, turning your rage into a powerful force that neither friend nor foe can ignore.",
+   "text": [
+    "You do not enter a Rage in the same way as other Berserkers. Instead of the Invoke Rage (Mental Focus) action, you use the Reactive Rage action (see below) to gain your berserk state. You end your Rage in the same way as other Berserkers but gain double the usual amount of fatigue upon exiting.",
+    "**Progression Requirements** Mental Focus +10 ranks."
+   ],
+   "progression": "Mental Focus +10 ranks."
+  },
+  "GHOSTWOOD STALKER": {
+   "printedName": "GHOSTWOOD STALKER",
+   "traitsLine": "RANGER",
+   "prerequisites": "Stealth 2 ranks, Hunt Prey",
+   "flavour": "You are the shadow between the trees, the breath of wind before the arrow strikes. You've trained to become an unseen predator, using the wilds not just for survival—but for ambush, pursuit, and execution. Whether hunting beasts or men, you leave little trace and offer even less mercy.",
+   "text": [
+    "When you use the Hunt Prey action, you may draw a weapon as part of that action. Furthermore, if you begin your turn undetected by your hunted prey and Strike them that turn, your weapon gains the Keen trait for that Strike. Finally, while in natural terrain, you reduce the penalty for Sneak and Hide actions by 2 and ignore the penalty for moving at full speed while doing so.",
+    "**Progression Requirements** Stealth +8 ranks"
+   ],
+   "progression": "Stealth +8 ranks"
+  },
+  "GUNSLINGER": {
+   "printedName": "GUNSLINGER",
+   "traitsLine": "MARTIAL",
+   "prerequisites": "Level 2, Dex 2+, Firearm Training, Mental Focus 2 ranks",
+   "flavour": "To most, alchemical firearms are strange and temperamental machines — all hissing vapours, glass cartridges, and carefully measured pressure. To a Gunslinger, they are poetry in motion: a symphony of steel, precision, and nerve. Every pull of the trigger is an act of intent; each shot a balance of craft and instinct. Whether duelling in the rain, striding through the smoke of battle, or cycling a cylinder with clockwork grace, a true Gunslinger doesn't simply fire — they orchestrate. Each echo that follows their shot is not just sound, but statement: a declaration of mastery over metal, motion, and fear itself.",
+   "text": [
+    "You have mastered the thunderous craft of alchemical ordnance, welding grit, precision and bravado into every smoking discharge. Each shot is measured, brutal, and deliberate — the work of steady hands and an unflinching heart.",
+    "All Firearm weapons are treated as having the Agile and Finesse weapon traits for the purpose of class features, feats and effects. Furthermore, you gain the Quick Draw feat (only useable with Firearm weapons). Finally, you gain the trick shot ability.",
+    "**Progression Requirements** Level 10"
+   ],
+   "progression": "Level 10"
+  },
+  "HURLING MASTER": {
+   "printedName": "HURLING MASTER",
+   "traitsLine": "EXPERT MARTIAL",
+   "prerequisites": "BAB +2, Weapon Focus (thrown weapon)",
+   "flavour": "In the realm of warriors, there exists a select few whose expertise in the art of throwing weapons transcends mere skill, it becomes an awe-inspiring display of mastery. You are such an individual.",
+   "text": [
+    "You gain a +1-class bonus to all attack rolls made with any kind of thrown weapon. Furthermore, when throwing a weapon into melee, you ignore the +4 standard cover bonus that each target gains. Finally, all thrown weapons in your hands inflict an additional 1 base damage.",
+    "**Progression Requirements** BAB +8"
+   ],
+   "progression": "BAB +8"
+  },
+  "IRON VEIL DISCIPLE": {
+   "printedName": "IRON VEIL DISCIPLE",
+   "traitsLine": "EXPERT MARTIAL",
+   "prerequisites": "BAB +2",
+   "flavour": "You have begun walking the path of the Iron Veil, a school of martial thought that values poised readiness, honed instinct, and clean efficiency over brute force. Whether taught by a formal master or shaped by battlefield necessity, you've learned to let your body act before your mind catches up.",
+   "text": [
+    "You gain a +10-class bonus to all initiative checks. Furthermore, you gain the Iron Veil and Silent Flow abilities.",
+    "**Progression Requirements** BAB +10"
+   ],
+   "progression": "BAB +10"
+  },
+  "KNIGHT OF THE SACRED ORDER": {
+   "printedName": "KNIGHT OF THE SACRED ORDER",
+   "traitsLine": "CRUSADER WARLORD",
+   "prerequisites": "BAB +4, Sworn allegiance to a Sacred Order.",
+   "flavour": "In the shimmering halls of the Sanctum of Light, you have pledged your fealty to the Sacred Order. You not only defend the realms of the innocent but uphold the ideals of justice and purity across the land. Your oath binds you to a higher cause, and your sword strikes with the weight of your unwavering conviction.",
+   "text": [
+    "Knights of the Sacred Order are paragons of chivalry and devotion, dedicated to a cause greater than themselves. As a result of this you emanate an aura that extends 10 feet around you. Allies within the aura gain a +1-status bonus to DB and saving throws. This bonus increases to +2 when you reach BAB +12. Furthermore, you gain the Sacred Smite class feat (see below). Finally, you may add a specialist skill which applies to your sacred order.",
+    "**Progression Requirements** BAB +12"
+   ],
+   "progression": "BAB +12"
+  },
+  "LONGARM DISCIPLE": {
+   "printedName": "LONGARM DISCIPLE",
+   "traitsLine": "FIGHTER",
+   "prerequisites": "BAB +2, Str or Dex 2+",
+   "flavour": "You are trained in the art of controlling the battlefield with reach, turning space itself into a weapon. Whether with glaive, chain, whip, or spear, your technique makes closing the distance a dangerous mistake.",
+   "text": [
+    "While wielding a weapon with the Reach trait, you gain the following benefits:",
+    "-   You gain a +1-class bonus to attacks of opportunity made with Reach weapons.",
+    "-   You may make Reactions using Reach weapons against enemies who enter your reach, even if the triggering action would not normally provoke.",
+    "-   If an enemy within your reach provokes with a Stride action, you may use your Reaction to make a Shove or Trip attempt instead of a normal attack.",
+    "-   Finally, when making a Flow Strike (if you have it), the penalty for the follow-up attack is reduced by 1 if the weapon has the Reach trait.",
+    "**Progression Requirements** BAB +10"
+   ],
+   "progression": "BAB +10"
+  },
+  "MARSHAL": {
+   "printedName": "MARSHAL",
+   "traitsLine": "",
+   "prerequisites": "non-warlord, Diplomacy 2 ranks, Charisma 15",
+   "flavour": "",
+   "text": [
+    "Though not a warlord, you have developed the ability inspire and command your allies. You gain the Commanding Presence class ability.",
+    "Furthermore, you may select either Culture, Deception, Diplomacy or Linguistics as a Class skill.",
+    "Finally, you may also learn feats which have the Warlord (Martial) trait.",
+    "**Progression Requirements** Selected Class skill +10 ranks"
+   ],
+   "progression": "Selected Class skill +10 ranks"
+  },
+  "MINDLESS RAGER": {
+   "printedName": "MINDLESS RAGER",
+   "traitsLine": "BERSERKER",
+   "prerequisites": "",
+   "flavour": "Some Berserkers learn to harness their fury. You have chosen the opposite path. When the blood begins to pound in your ears, reason, restraint, and even recognition of friend and foe disappear beneath an overwhelming need to destroy.",
+   "text": [
+    "When you select this feat, your Invoke Rage action is permanently replaced by Invoke Mindless Rage (see Chapter 4). You cannot choose to invoke a normal, controlled Rage.",
+    "**Progression Requirements** BAB +10.",
+    "Mindless Rager fundamentally changes the Berserker's relationship with Rage. Once this feat is selected, Invoke Mindless Rage replaces Invoke Rage permanently.",
+    "Abilities that modify Invoke Rage, Rage duration, or effects whilst raging continue to function unless they specifically require the Berserker to voluntarily end their Rage or exercise deliberate control over it.",
+    "A Berserker in a Mindless Rage is still capable of using Rage actions and making tactical choices concerning how they attack, but they have no control over whom they attack.",
+    "The GM should randomly determine eligible targets whenever more than one creature could be attacked. The Berserker's player then decides how their character attempts to destroy that target."
+   ],
+   "progression": "BAB +10."
+  },
+  "PRIMAL RAGER": {
+   "printedName": "PRIMAL RAGER",
+   "traitsLine": "BERSERKER",
+   "prerequisites": "BAB +2, Verdant Tradition",
+   "flavour": "Deep in the untamed wilderness, where the laws of civilization hold no sway, you embody the raw essence of nature's wrath. As a Primal Rager, you tap into the primal forces of the earth itself, allowing the ferocity of the wild to surge through your veins and unleash devastation upon your foes.",
+   "text": [
+    "As a Primal Rager you harness the elemental and untamed aspects of nature, integrating these forces into your rage and combat style. This archetype feat enriches your connection to the wild, giving you powerful, nature-themed abilities:",
+    "-   **Elemental Fury:** When you enter a rage, choose an element (acid, cold, electricity or fire). While raging, your melee attacks deal 1d6 secondary damage of the chosen type. This damage increases in line with your BAB (2d6 at BAB +6, 3d6 at BAB +12 etc).",
+    "-   **Nature's Resilience:** You gain Resistance to your chosen element type whilst raging.",
+    "**Progression Requirements** BAB +10."
+   ],
+   "progression": "BAB +10."
+  },
+  "TACTICAL COMMANDER": {
+   "printedName": "TACTICAL COMMANDER",
+   "traitsLine": "WARLORD",
+   "prerequisites": "BAB +10",
+   "flavour": "On the battlefields of the vast Valorian Plains, where the clash of empires is as constant as the blowing winds, a rare breed of leaders emerges. You not only direct your troops but also weave strategies that turn the tide of battles. You are not just a commander; you are a maestro of warfare, conducting symphonies of destruction and defence.",
+   "text": [
+    "Each time you enter a tactical situation (usually denoted by rolling initiative) you gain a bonus Conviction point which may only be used with your Commanding Presence abilities. Furthermore, you also add the following new action to your Commanding Presence ability:",
+    "-   **Strategic Command**: You may use a conviction point to grant an ally that can hear you within 30 feet a bonus AP which they must use before the end of their next turn.",
+    "Finally, you gain a +2-class bonus to all Tactical Awareness (Perception) checks.",
+    "**Progression Requirements** BAB +10."
+   ],
+   "progression": "BAB +10."
+  },
+  "WARSTORM": {
+   "printedName": "WARSTORM",
+   "traitsLine": "WARMAGE",
+   "prerequisites": "BAB +2, Mental Focus 2 ranks",
+   "flavour": "You do not cast Invocation magic from the safety of the rear ranks. You march into the fighting and unleash it where the enemy can feel the heat.",
+   "text": [
+    "You specialise in combining destructive magic with relentless battlefield movement. Whenever you use the bonus to a Cast a Spell check granted by Arcane Momentum to cast an Invocation spell, the circumstance bonus increases from +1 to +2.",
+    "Furthermore, once per turn, when one of your Invocation spells inflicts HP damage upon an enemy, you may immediately Step 5 feet as a 0 AP action. This movement may be taken before or after resolving any critical caused by the spell.",
+    "**Progression Requirements** BAB +10"
+   ],
+   "progression": "BAB +10"
+  },
+  "WILDHEART": {
+   "printedName": "WILDHEART",
+   "traitsLine": "",
+   "prerequisites": "Level 2",
+   "flavour": "You've taken your first step along the untamed path of the Beastwalker. While your spirit has not fully merged with the wild, you've learned to channel primal essence in small but potent ways—awakening the instincts of predator and prey within.",
+   "text": [
+    "You gain access to the Natural Aspect class ability (see Beastwalker class). Furthermore, you may select either Acrobatics, Athletics, Climbing or Handle Animal as a class skill.",
+    "Finally, you may also learn feats which have the Beastwalker (Expert/Martial) trait.",
+    "**Progression Requirements** Level 10."
+   ],
+   "progression": "Level 10."
+  },
+  "WILDLING": {
+   "printedName": "WILDLING",
+   "traitsLine": "BEASTWALKER",
+   "prerequisites": "Handle Animal 2 ranks, Meditation 2 ranks",
+   "flavour": "Your bond with the wild isn't just teeth and sinew, it's cunning, cadence, and command. When you call the beast within, its instincts spill into your stance, your voice, and your step.",
+   "text": [
+    "When you activate Natural Aspect, you may choose from its normal options or select one of the following additional manifestations granted by this feat:",
+    "**Beast's Instinct** select either Acrobatics, Athletics, Stealth or Survival. When making checks with the selected skill, you roll an additional 1d6 and add the result to your check.",
+    "This is a Top Ended D6 roll, so if a 6 is rolled, you continue to roll until a result other than a 6 is rolled and all of the additional rolls together.",
+    "**Primal Command** You may attempt a Command an Animal (Handle Animal), check as a 0 AP once per turn.",
+    "**Predator's Step** once per turn, after you Stride at least 10 feet, you gain a +1-circumstance bonus to your next melee Strike. If that Strike inflicts a critical, you gain a +5-circumstance bonus to the critical roll.",
+    "Furthermore, each time you inflict a critical hit of serious severity or higher to a creature of at least your level, your Natural Aspect automatically refocuses.",
+    "**Progression Requirements** Meditation +10 ranks"
+   ],
+   "progression": "Meditation +10 ranks"
+  }
+ },
+ "existing": {
+  "Beastwalker": [],
+  "Berserker": [
+   "Vanguard"
+  ],
+  "Bravo": [
+   "Assassin"
+  ],
+  "Warlord": [
+   "Mastermind"
+  ]
+ },
+ "boxes": {
+  "MOBILE STRIKE": {
+   "printedName": "MOBILE STRIKE",
+   "traitsLine": "ATTACK MOVEMENT",
+   "text": [
+    "Action 2 AP",
+    "Your constant movement throws your target off balance. You take a movement action immediately followed by a melee strike. This movement does not provoke reactions, and your target is considered to be flanked."
+   ]
+  },
+  "BOASTFUL DECLARATION": {
+   "printedName": "BOASTFUL DECLARATION",
+   "traitsLine": "CONCENTRATE EMOTION LINGUITIC MENTAL",
+   "text": [
+    "Action 1 AP; Trigger You are struck for HP damage.",
+    "Choose a target that is within 30 feet of you that can hear your words. The target must make a Will Saving throw against your Perform DC:",
+    "Critical The target is so angered by your words that they gain advantage on their next attack check.",
+    "Success The target realises that you are simply full of hot air and ignores you.",
+    "Failure The target is suitably unsettled by your antics and suffers disadvantage on their next attack check.",
+    "Fumble As failure, but the target has disadvantage on all attack checks until the end of their next turn.",
+    "You may increase the DC of the check in increments of +4, each time affecting an additional target."
+   ]
+  },
+  "INSPIRING TALE": {
+   "printedName": "INSPIRING TALE",
+   "traitsLine": "",
+   "text": [
+    "You may inspire your allies with tales of wonder and bravado whilst fighting. You may cast the Specialist Bard spell Inspire Courage as an Innate spell. This spell is added to your Signature Acts and is refocused accordingly.",
+    "Be aware that this ability is not classed as magical and is purely based upon your characters innate inspiration."
+   ]
+  },
+  "FERAL REPRISAL": {
+   "printedName": "FERAL REPRISAL",
+   "traitsLine": "ATTACK FOCUS",
+   "text": [
+    "Action Reaction; Trigger You are struck for HP damage.",
+    "Requirements You are in animal form.",
+    "You respond to pain with primal fury. Make a melee attack with your Natural Weapon (claw or bite) against the triggering creature.",
+    "If the attack hits, it deals +1d6 base damage.",
+    "If the triggering creature is Flat-Footed, you may also attempt a Trip or Shove as a free action after the attack resolves."
+   ]
+  },
+  "REACTIVE RAGE": {
+   "printedName": "REACTIVE RAGE",
+   "traitsLine": "CONCENTRATE EMOTION MENTAL RAGE",
+   "text": [
+    "Action Reaction; Trigger You are struck for HP damage.",
+    "Requirements You aren't fatigued or raging.",
+    "Your anger flares as you are struck for damage. Make a level based Mental Focus check:",
+    "Critical You rage as described in the CRB (page 87) but your circumstance bonus is +3 instead of +2 (Strength checks, Constitution checks and Will Saving Throws).",
+    "Success You rage as described in the CRB (page 87).",
+    "Partial You rage as described in the CRB (page 87).",
+    "Failure You fail to rage",
+    "Fumble As the fumble result in the CRB (page 87), except that your rage is immediate.",
+    "Be aware that you must have reactions to be able to use this action."
+   ]
+  },
+  "IRON VEIL": {
+   "printedName": "IRON VEIL",
+   "traitsLine": "OPEN STANCE",
+   "text": [
+    "While in this stance, you gain a +1-class bonus to Reflex saves, and a +1-class bonus to DB.",
+    "Unlike other stances, you may enter this stance as a 0 AP action."
+   ]
+  },
+  "SILENT FLOW": {
+   "printedName": "SILENT FLOW",
+   "traitsLine": "FLOURISH",
+   "text": [
+    "Requirements You are in Iron Veil stance",
+    "When you get a critical result on an Athletics, Acrobatics, or Perception check during combat, you may immediately Step 5 ft. as a 0 AP action."
+   ]
+  }
+ },
+ "actions": {
+  "INVOKE MINDLESS RAGE": {
+   "printedName": "INVOKE MINDLESS RAGE",
+   "traitsLine": "CONCENTRATE EMOTION MENTAL RAGE",
+   "text": [
+    "**Action** varies",
+    "**Requirements** You have the Frenzy feat; you aren't fatigued or raging and you have the Mindless Rager archetype feat.",
+    "You abandon yourself completely to your fury. You scream, laugh uncontrollably, bite your shield, gnash your teeth, or roar incoherently as conscious thought is overwhelmed by violence. Make a level-based check:",
+    "**Heroic** It takes you 1 action to rage.",
+    "**Critical** It takes you 2 actions to rage.",
+    "**Success** It takes you 3 actions to rage.",
+    "**Failure** You fail to rage after using 3 actions but may roll again next round.",
+    "**Fumble** You spend 3 actions frothing, roaring, and convulsing with fury before the rage overwhelms you. You immediately enter your Mindless Rage, but your loss of control is particularly severe. You take an additional −1 circumstance penalty to DB for the first round of the Rage.",
+    "Whilst mindless raging you apply the following:",
+    "-   You cannot use any action which has the Defence trait.",
+    "-   You gain a +3-circumstance bonus to all Strength and Constitution based checks.",
+    "-   You gain temporary HP equal to your class bonus x 25.",
+    "-   You take a -3-circumstance penalty to DB.",
+    "-   You cannot use actions with the concentrate trait unless they also have the rage trait.",
+    "-   You cannot cast spells.",
+    "-   You are immune to stun.",
+    "-   You gain a +3-circumstance bonus to all Will saving throws.",
+    "-   You gain the Confused condition.",
+    "Your rage lasts for 1 minute and you cannot use the Revoke Rage action while under the effects of Mindless Rage."
+   ]
+  }
+ }
+}

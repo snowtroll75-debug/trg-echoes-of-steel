@@ -1,0 +1,50 @@
+{
+  "_id": "DTIL74Jv40G0AEeX",
+  "name": "Arcane Momentum",
+  "img": "icons/svg/book.svg",
+  "type": "ability",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Class",
+    "tier": "",
+    "level": 1,
+    "prerequisites": "Warmage 1st level",
+    "active": true,
+    "description": "<p>When you successfully inflict HP damage with a weapon Strike, you gain a +1-circumstance bonus to your next Cast a Spell check made before the end of your next turn. When you successfully cast a Warmage spell with a PP cost of at least 1, you gain a +1-circumstance bonus to your next weapon attack roll made before the end of your next turn.</p>\n<p>You may benefit from both parts of Arcane Momentum during the same turn, but each bonus can only be held once and does not stack with itself.</p>\n<p><em>In Foundry:</em> applied by the module. A weapon Strike (not unarmed or a natural attack) that inflicts HP damage gives +1 circumstance to your next Cast a Spell check; a Warmage spell of PP 1 or more cast with a Success or better gives +1 circumstance to your next weapon attack roll. Each lasts until the end of your next turn and is used up by that roll; gaining one you already hold renews it.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "Warmage",
+    "traits": "",
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "classAbility": {
+        "class": "Warmage",
+        "level": 1
+      },
+      "eosArcaneMomentum": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!DTIL74Jv40G0AEeX"
+}

@@ -1,0 +1,50 @@
+{
+  "_id": "20UYKa26voMCFYKf",
+  "name": "Warstorm",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Archetype",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "BAB +2, Mental Focus 2 ranks",
+    "active": true,
+    "description": "<p><strong>WARMAGE</strong></p>\n<p><em>You do not cast Invocation magic from the safety of the rear ranks. You march into the fighting and unleash it where the enemy can feel the heat.</em></p>\n<p><strong>Prerequisites</strong> BAB +2, Mental Focus 2 ranks</p>\n<p>You specialise in combining destructive magic with relentless battlefield movement. Whenever you use the bonus to a Cast a Spell check granted by Arcane Momentum to cast an Invocation spell, the circumstance bonus increases from +1 to +2.</p>\n<p>Furthermore, once per turn, when one of your Invocation spells inflicts HP damage upon an enemy, you may immediately Step 5 feet as a 0 AP action. This movement may be taken before or after resolving any critical caused by the spell.</p>\n<p><strong>Progression Requirements</strong> BAB +10</p>\n<p><em>Applied automatically: Arcane Momentum's bonus to your next Cast a Spell check is +2 when the spell is an Invocation.</em></p>\n<p><em>Offered on screen: once a turn, when an Invocation spell of yours is cast at enemies: a 5-foot Step at 0 AP if it dealt one of them HP damage.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Warmage",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": "",
+    "progressionRequirements": "BAB +10"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosArchetype": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!20UYKa26voMCFYKf"
+}

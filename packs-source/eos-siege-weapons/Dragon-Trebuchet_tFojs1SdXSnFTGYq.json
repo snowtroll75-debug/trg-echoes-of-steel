@@ -1,0 +1,64 @@
+{
+  "_id": "tFojs1SdXSnFTGYq",
+  "name": "Dragon Trebuchet",
+  "img": "icons/svg/target.svg",
+  "type": "gear",
+  "system": {
+    "quantity": 1,
+    "weight": 6000,
+    "price": 2000,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "traits": "Exotic",
+    "description": "<p><strong>Dragon Trebuchet</strong> — 2,000 gp; level 6; damage 8d10; Gargantuan; 6,000 lbs; crew 10; setup 4 hours; range 400 feet; Exotic.</p>\n<p>This massive trebuchet is a siege master's dream, capable of launching large, fiery projectiles that explode on impact. The mechanism includes a complex counterweight system that allows for adjusting the range and trajectory, making it versatile for both demolishing walls and raining fire upon enemy forces from afar.</p>\n<p><em>Carried by its crew unit in mass combat (Echoes of Steel's unit sheet): the crew leader's ranged attack, Warfare, Siegecraft Lore or Crafting against the target's DB (a fortification: DB 10 + its bonus, and its Hardness off the damage once). Under-crewed −2; an untrained Exotic crew −4 and no Volley / Focus Fire. Fired once a battle turn, then reloaded in the Recovery Phase.</em></p>",
+    "slot": "",
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "itemSize": "G",
+    "itemLevel": 6,
+    "heldHands": 0,
+    "formulae": "",
+    "gearCategory": "Siege engine",
+    "gearCategoryInferred": false
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-echoes-of-steel": {
+      "siege": {
+        "damage": "8d10",
+        "damageType": "bludgeoning",
+        "rangeFeet": 400,
+        "crew": 10,
+        "setup": "4 hours",
+        "setupMinutes": 240,
+        "exotic": true,
+        "magical": false,
+        "traits": "Exotic",
+        "size": "G",
+        "level": 6
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!tFojs1SdXSnFTGYq"
+}

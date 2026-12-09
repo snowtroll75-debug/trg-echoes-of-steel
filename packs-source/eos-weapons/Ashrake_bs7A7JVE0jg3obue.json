@@ -1,0 +1,52 @@
+{
+  "_id": "bs7A7JVE0jg3obue",
+  "name": "Ashrake",
+  "img": "systems/trg-prime/assets/weapons/heavy-crossbow.png",
+  "type": "weapon",
+  "system": {
+    "quantity": 1,
+    "weight": 12,
+    "price": 90,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "traits": "Exotic, Drazhkarin, AR 2, Load 2, Penetrating, Powerful +3, Range 80",
+    "description": "A brutal crossbow reinforced with volcanic steel, the Ashrake Bolter fires thick, barbed quarrels designed to smash through shields and plate. Heavy and slow to reload, but devastating in disciplined formations, these weapons are feared in sieges and warfronts alike.",
+    "attackBonus": 0,
+    "damage": "1d10",
+    "damageType": "piercing",
+    "baseDamage": 0,
+    "hands": 1,
+    "range": "80 ft",
+    "armourRending": 2,
+    "proficiency": "",
+    "fumbleDC": 18,
+    "attackMode": "missile",
+    "rangeIncrement": 80,
+    "group": "Crossbow",
+    "category": "Exotic",
+    "size": "medium",
+    "itemLevel": 1
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!bs7A7JVE0jg3obue"
+}

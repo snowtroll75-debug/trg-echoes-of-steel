@@ -1,0 +1,51 @@
+{
+  "_id": "YPCzvnkGf0e7fn4N",
+  "name": "Ambush Predator",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Stealth 10 ranks, Survival 10 ranks, Silent Pursuit",
+    "active": true,
+    "description": "<p><strong>GHOSTWOOD STALKER</strong></p>\n<p><strong>Prerequisites</strong> Stealth 10 ranks, Survival 10 ranks, Silent Pursuit</p>\n<p>When you Strike a hunted prey you were undetected by at the start of your turn, increase the critical severity of your first successful weapon critical Strike by one step (to a maximum of Deadly). Additionally, if your attack inflicts a Deadly critical (before modification), the target becomes Flat-Footed until the end of your next turn.</p>\n<p><em>Applied automatically: Declare \"undetected by your prey\" with Ghostwood Stalker's button as your turn starts (the GM allows it); the mark lasts the turn. Your first weapon critical on your hunted prey that turn is one severity higher; one that was already Deadly leaves the target Flat-Footed until the end of your next turn (TRG Prime 3.721.22).</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Ghostwood Stalker",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosClassFeat": true,
+      "eosArchetypeFeat": true,
+      "eosBlock8b": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!YPCzvnkGf0e7fn4N"
+}

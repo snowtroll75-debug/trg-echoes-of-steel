@@ -1,0 +1,102 @@
+{
+  "_id": "4iPGioUnUZtpIAbP",
+  "name": "Earthgrasp",
+  "img": "systems/trg-prime/assets/weapons/warhammer.png",
+  "type": "weapon",
+  "system": {
+    "quantity": 1,
+    "price": 6300,
+    "equipped": false,
+    "invested": false,
+    "traits": "AR 2, Shove, Expert, Mighty +1, Potency II, Binding",
+    "description": "<p><strong>Invested, Warding</strong></p>\n<p>Usage held weapon; Weight 6 lbs</p>\n<p><em>This hefty warhammer feels unyielding and immovable, almost as if it anchors itself to the ground with each swing.</em></p>\n<p>The weapon has the following statistics:</p>\n<p>AB +2; Damage 1d8+1 B; Size M; FDC 12</p>\n<p>Traits AR 2, Shove, Expert, Mighty +1, Potency II, Binding</p>\n<p>AR 2 is as printed (a warhammer has AR 1).</p>",
+    "proficiency": "",
+    "itemLevel": 10,
+    "superiorTraits": "",
+    "runes": "Potency II, Binding",
+    "weight": 6,
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "attackBonus": 0,
+    "baseDamage": "1d8",
+    "damageTypeOverride": "",
+    "hands": 1,
+    "twoHandedGrip": false,
+    "range": "",
+    "attackMode": "melee",
+    "rangeIncrement": 0,
+    "loaded": false,
+    "magazine": 0,
+    "reloadProgress": 0,
+    "usedQuickLoadThisRound": false,
+    "spinBonus": 0,
+    "attackedThisTurn": false,
+    "natural": false,
+    "damage": "1d8",
+    "damageType": "bludgeoning",
+    "size": "medium",
+    "fumbleDC": 12,
+    "group": "Hammer",
+    "category": "Martial",
+    "armourRending": 2,
+    "quality": "expert",
+    "material": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "specificItem": {
+        "runes": [
+          {
+            "key": "potency",
+            "label": "Potency",
+            "tier": 2,
+            "printed": "Potency II"
+          },
+          {
+            "key": "eosBinding",
+            "label": "Binding",
+            "tier": 1,
+            "printed": "Binding"
+          }
+        ],
+        "runeText": "Potency II, Binding",
+        "traits": [
+          "AR 2",
+          "Shove",
+          "Expert",
+          "Mighty +1",
+          "Potency II",
+          "Binding"
+        ],
+        "quality": "expert",
+        "material": "",
+        "printedItemBonus": 2
+      }
+    },
+    "trg-echoes-of-steel": {
+      "b11b": {
+        "kind": "earthgrasp"
+      },
+      "magicTraits": "Invested, Warding"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.32",
+    "createdTime": 1796688000000,
+    "modifiedTime": 1796688000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!4iPGioUnUZtpIAbP"
+}

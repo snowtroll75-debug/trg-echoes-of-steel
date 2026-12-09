@@ -1,0 +1,50 @@
+{
+  "_id": "qcYhagctHKgKVT8I",
+  "name": "Shielded Interpose",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "BAB +4",
+    "active": true,
+    "description": "<p><strong>AEGIS CLASS</strong></p>\n<p><em>You are the wall that stands between your allies and danger. Your shield moves with practiced fluidity to deflect attacks meant for others.</em></p>\n<p><strong>Prerequisites</strong> BAB +4</p>\n<p><strong>Action</strong> R; <strong>Trigger</strong> An adjacent ally is targeted by a melee or ranged attack.</p>\n<p>You may interpose your shield to protect your ally. The ally gains your shield's DB bonus against that attack. If the attack hits regardless, you may use your Shield Block as part of this reaction.</p>\n<p><em>Offered on screen: when an ally beside you is attacked (a melee or ranged attack) and your shield's bonus to DB is in force: your reaction gives the ally your shield's DB against that attack. If it hits regardless, Shield Block from your sheet blocks for the ally, as part of the same reaction (TRG Prime 3.721.16).</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Aegis",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosClassFeat": true,
+      "eosArchetypeFeat": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!qcYhagctHKgKVT8I"
+}

@@ -1,0 +1,241 @@
+#!/usr/bin/env node
+/**
+ * mutate-block12a — breaks Block 12a one way at a time (a rule, a table, a
+ * feat, a line of the Foundry side, the wiring) and requires verify-block12a
+ * to notice each. A mutation that survives means a check is not looking at
+ * what it claims to.
+ */
+import { loadData, runChecks } from "./verify-block12a.mjs";
+
+const base = await loadData();
+const clean = await runChecks(base);
+if (clean.failures.length) { console.log(`mutate-block12a: the unmutated data already fails ${clean.failures.length} check(s); run verify-block12a first.\n  ${clean.failures.join("\n  ")}`); process.exit(1); }
+
+const F = (d, n) => d.feats.find((f) => f.name === n);
+const fn = (d, name, wrap) => { const orig = d.R[name]; d.R[name] = wrap(orig); };
+const val = (d, name, v) => { d.R[name] = v; };
+const wire = (d, part, from, to) => { if (!d.wiring[part].includes(from)) throw new Error(`anchor missing: ${from}`); d.wiring[part] = d.wiring[part].replace(from, to); };
+const U = (d, from, to) => wire(d, "units", from, to);
+const PLAIN = ["advance", "holdGround"];
+const S = (d, from, to) => wire(d, "script", from, to);
+const desc = (doc, from, to) => { if (!doc.system.description.includes(from)) throw new Error(`anchor missing: ${from}`); doc.system.description = doc.system.description.replace(from, to); };
+const line = (d, from, to) => { const i = d.book.chapter7.findIndex((l) => l.includes(from)); if (i < 0) throw new Error(`anchor missing: ${from}`); d.book.chapter7[i] = d.book.chapter7[i].replace(from, to); };
+
+const MUTATIONS = {
+  /* 1. the rules against the book */
+  "a hex is 30 feet": (d) => line(d, "One mass combat hex represents 50 feet", "One mass combat hex represents 30 feet"),
+  "MP rounds up": (d) => fn(d, "movementPoints", () => (s) => Math.ceil(Math.max(0, s) / 5)),
+  "MP is Speed ÷ 10": (d) => fn(d, "movementPoints", () => (s) => Math.floor(Math.max(0, s) / 10)),
+  "the casualty table's −2 is −3": (d) => { val(d, "CASUALTY", d.R.CASUALTY.map((c, i) => (i === 2 ? { ...c, penalty: -3 } : c))); },
+  "the casualty table's page row changes": (d) => line(d, "-1 AB, DB, and Morale.", "-1 AB and DB."),
+  "veterans have +2 Morale": (d) => { val(d, "TRAINING", { ...d.R.TRAINING, veteran: { ...d.R.TRAINING.veteran, morale: 2 } }); },
+  "the extra −4 below 25% is −2": (d) => { val(d, "CASUALTY", d.R.CASUALTY.map((c, i) => (i === 3 ? { ...c, moraleExtra: -2 } : c))); },
+  "the Morale DC is 12": (d) => val(d, "MORALE_DC", 12),
+  "a Morale outcome's text is lost": (d) => line(d, "**Fumble** The unit becomes Broken. If already Broken, it begins Routing.", "**Fumble** The unit becomes Broken."),
+  "Shaken is −1": (d) => { val(d, "MORALE_STATE", { ...d.R.MORALE_STATE, shaken: { ...d.R.MORALE_STATE.shaken, ab: -1 } }); },
+  "Broken's DB is −2": (d) => { val(d, "MORALE_STATE", { ...d.R.MORALE_STATE, broken: { ...d.R.MORALE_STATE.broken, db: -2 } }); },
+  "the Rally DC ignores Routing": (d) => fn(d, "rallyDC", (o) => (s) => (s === "routing" ? 15 : o(s))),
+  "the Rally DC is 13": (d) => fn(d, "rallyDC", (o) => (s) => o(s) - 2),
+  "Command Aid's Heroic is +2": (d) => val(d, "AID_TABLE", { ...d.R.AID_TABLE, heroic: 2 }),
+  "Command Aid's DC is 10": (d) => val(d, "AID_DC", 10),
+  "an order's text is reworded": (d) => { const o = d.R.ORDERS; val(d, "ORDERS", { ...o, charge: { ...o.charge, text: o.charge.text.replace("+2 AB", "+3 AB") } }); },
+  "an order is lost": (d) => { const { brace, ...rest } = d.R.ORDERS; val(d, "ORDERS", rest); },
+  "a commander leads 60": (d) => fn(d, "commandCapacity", () => (l) => (l ? 100 : 60)),
+  "short command keeps Charge": (d) => val(d, "SHORT_COMMAND_ORDERS", ["advance", "holdGround", "disengage", "rally", "charge"]),
+  "an uncommanded unit may Disengage": (d) => val(d, "UNCOMMANDED_ORDERS", ["advance", "holdGround", "disengage"]),
+  "a flank is +2": (d) => fn(d, "attackRows", (o) => (x) => o(x).map((r) => (r.label === "Against a flank" ? { ...r, value: 2 } : r))),
+  "the rear is +1": (d) => fn(d, "attackRows", (o) => (x) => o(x).map((r) => (r.label === "Against the rear" ? { ...r, value: 1 } : r))),
+  "after the battle all the lost are dead": (d) => fn(d, "afterBattle", (o) => (a, b) => ({ ...o(a, b), dead: o(a, b).lost, recoverable: 0 })),
+  "after the battle the odd one returns": (d) => fn(d, "afterBattle", (o) => (a, b) => { const r = o(a, b); return { ...r, dead: Math.floor(r.lost / 2), recoverable: Math.ceil(r.lost / 2) }; }),
+  "the third attack is −5": (d) => fn(d, "multipleAttackPenalty", (o) => (n, ag) => (n >= 3 && !ag ? -5 : o(n, ag))),
+  "Agile is ignored": (d) => fn(d, "multipleAttackPenalty", (o) => (n) => o(n, false)),
+  "the phases are reordered": (d) => val(d, "PHASES", ["command", "attack", "movement", "morale", "recovery"]),
+  "the commander does not break ties": (d) => fn(d, "initiativeValue", () => (m) => m),
+
+  /* 2. behaviour */
+  "soldiers round down": (d) => fn(d, "activeSoldiers", () => (hp, s, o) => Math.max(0, Math.min(o, Math.floor(hp / s)))),
+  "soldiers are not capped at the original": (d) => fn(d, "activeSoldiers", () => (hp, s) => Math.max(0, Math.ceil(hp / s))),
+  "armour is taken after multiplying": (d) => fn(d, "unitDamage", () => ({ individual, attackers }) => ({ each: individual, attackers, total: Math.max(0, individual * attackers) })),
+  "frontage is ignored": (d) => fn(d, "unitDamage", (o) => (x) => o({ ...x, frontage: 0 })),
+  "negative damage heals": (d) => fn(d, "unitDamage", () => ({ individual, attackers }) => ({ each: individual, attackers, total: individual * attackers })),
+  "75% exactly is a loss": (d) => fn(d, "casualtyTier", (o) => (a, n) => (a === 38 ? 1 : o(a, n))),
+  "the tiers do not replace each other (AB stacks)": (d) => fn(d, "battlefieldMods", (o) => (x) => { const r = o(x); return x.tier === 3 ? { ...r, ab: [...r.ab, { label: "below 50%", value: -2 }] } : r; }),
+  "Q3: the extra Morale does not stack": (d) => fn(d, "moraleBonus", (o) => (x) => { const r = o(x); return x.tier === 3 ? { ...r, total: r.total + 4 } : r; }),
+  "Leadership adds to the commander's +1": (d) => fn(d, "moraleBonus", (o) => (x) => { const r = o(x); return x.hasCommander && x.leadership ? { ...r, total: r.total + 1 } : r; }),
+  "Leadership counts with no commander": (d) => fn(d, "moraleBonus", (o) => (x) => o({ ...x, hasCommander: x.hasCommander || x.leadership })),
+  "green troops are +0": (d) => fn(d, "moraleBonus", (o) => (x) => (x.training === "green" ? o({ ...x, training: "ordinary" }) : o(x))),
+  "Hold Ground braces against every test": (d) => fn(d, "moraleBonus", (o) => (x) => o({ ...x, vsFear: x.order === "holdGround" ? true : x.vsFear })),
+  "a fallen commander counts as fear": (d) => { const t = d.R.MORALE_TRIGGERS; val(d, "MORALE_TRIGGERS", { ...t, commander: { ...t.commander, fear: true } }); },
+  "a rear attack is not fear": (d) => { const t = d.R.MORALE_TRIGGERS; val(d, "MORALE_TRIGGERS", { ...t, flankRear: { ...t.flankRear, fear: false } }); },
+  "losses test again while below": (d) => fn(d, "lossTriggers", (o) => (a, b) => (a === b && b >= 2 ? ["below50"] : o(a, b))),
+  "crossing both thresholds tests once": (d) => fn(d, "lossTriggers", (o) => (a, b) => o(a, b).slice(-1)),
+  "a destroyed unit still tests": (d) => fn(d, "damageUnit", (o) => (u, a) => { const r = o(u, a); return r.destroyed ? { ...r, triggers: ["below25"] } : r; }),
+  "HP goes below 0": (d) => fn(d, "damageUnit", (o) => (u, a) => { const r = o(u, a); return r.destroyed ? { ...r, hp: -100 } : r; }),
+  "healing overflows": (d) => fn(d, "healUnit", () => (u, a) => ({ hp: u.hp + a, active: 50 })),
+  "a second Failure leaves the unit Shaken": (d) => fn(d, "moraleResult", (o) => (s, g) => (s === "shaken" && g === "failure" ? { ...o(s, g), state: "shaken" } : o(s, g))),
+  "a Fumble on the Broken leaves them Broken": (d) => fn(d, "moraleResult", (o) => (s, g) => (s === "broken" && g === "fumble" ? { ...o(s, g), state: "broken" } : o(s, g))),
+  "Heroic lasts only this turn": (d) => fn(d, "moraleResult", (o) => (s, g) => { const r = o(s, g); return g === "heroic" ? { ...r, mods: r.mods.map((m) => ({ ...m, until: "endOfTurn" })) } : r; }),
+  "Critical removes Broken": (d) => fn(d, "moraleResult", (o) => (s, g) => (s === "broken" && g === "critical" ? { ...o(s, g), state: "shaken" } : o(s, g))),
+  "Partial has no penalty": (d) => fn(d, "moraleResult", (o) => (s, g) => (g === "partial" ? { ...o(s, g), mods: [] } : o(s, g))),
+  "Rally's Partial is a Success": (d) => fn(d, "rallyResult", (o) => (s, g) => o(s, g === "partial" ? "success" : g)),
+  "a Blunder on the Routing does not disperse": (d) => fn(d, "rallyResult", (o) => (s, g) => { const r = o(s, g); return { ...r, dispersed: false }; }),
+  "Rally's Heroic gives no Morale": (d) => fn(d, "rallyResult", (o) => (s, g) => ({ ...o(s, g), mods: [] })),
+  "Aid's Fumble is 0": (d) => fn(d, "aidResult", (o) => (k, g) => (g === "fumble" ? { ...o(k, g), value: 0 } : o(k, g))),
+  "Aid lasts to the end of the turn": (d) => fn(d, "aidResult", (o) => (k, g) => { const r = o(k, g); return { ...r, mods: r.mods.map((m) => ({ ...m, until: "endOfTurn" })) }; }),
+  "Aid Saves needs no Leadership": (d) => { const k = d.R.AID_KINDS; val(d, "AID_KINDS", { ...k, saves: { ...k.saves, leadership: false } }); },
+  "Regroup's Success keeps the penalty": (d) => fn(d, "regroupResult", (o) => (s, m, g) => (g === "success" ? { ...o(s, m, g), mods: m } : o(s, m, g))),
+  "Regroup's Success removes Shaken": (d) => fn(d, "regroupResult", (o) => (s, m, g) => (g === "success" ? { ...o(s, m, g), state: "steady" } : o(s, m, g))),
+  "a Broken unit may Regroup": (d) => fn(d, "regroupRefusal", (o) => (x) => (x.morale === "broken" ? "" : o(x))),
+  "Aid is allowed after a Charge": (d) => fn(d, "aidRefusal", () => () => ""),
+  "Aid is refused after Advance": (d) => fn(d, "aidRefusal", (o) => (x) => (x.order === "advance" && x.now && x.orderTurn === x.now ? "Advance was given" : o(x))),
+  "Aid is refused after last turn's order": (d) => fn(d, "aidRefusal", (o) => (x) => o({ ...x, orderTurn: x.now })),
+  "Aid is refused out of combat": (d) => fn(d, "aidRefusal", (o) => (x) => (x.order && !PLAIN.includes(x.order) ? "refused" : o(x))),
+  "Aid is never counted as given": (d) => fn(d, "aidGivenNow", () => () => false),
+  "Aid given counts out of combat": (d) => fn(d, "aidGivenNow", () => (x) => (x.aidTurn ?? 0) === (x.now ?? 0)),
+  "Charge is open after Aid": (d) => fn(d, "ordersOpen", (o) => (x) => o({ ...x, aidGiven: false })),
+  "Hold Ground is refused after Aid": (d) => fn(d, "ordersOpen", (o) => (x) => { const r = o(x); return x.aidGiven ? { ...r, allowed: r.allowed.filter((k) => k !== "holdGround") } : r; }),
+  "the aid turn is not kept": (d) => fn(d, "normaliseUnit", (o) => (x) => ({ ...o(x), aidTurn: 0 })),
+  "commandAid does not check the order": (d) => U(d, "  if (instead) return warn(`${k.label}: ${instead}.`);\n", ""),
+  "commandAid does not stamp its turn": (d) => U(d, "await writeUnit(actor, { aidTurn: now, mods:", "await writeUnit(actor, { mods:"),
+  "the sheet does not know Aid was given": (d) => U(d, "aidGiven: aidGivenNow({ aidTurn: u.aidTurn, now: nowStamp() })", "aidGiven: false"),
+  "nowStamp counts an unstarted combat": (d) => U(d, "return c?.started ? whole(c.round)", "return c ? whole(c.round)"),
+  "a Shaken unit may Charge": (d) => fn(d, "ordersOpen", (o) => (x) => { const r = o(x); return x.morale === "shaken" && !r.allowed.includes("charge") ? { ...r, allowed: [...r.allowed, "charge"] } : r; }),
+  "a Routing unit may Advance": (d) => fn(d, "ordersOpen", (o) => (x) => { const r = o(x); return x.morale === "routing" ? { ...r, allowed: [...r.allowed, "advance"] } : r; }),
+  "Rally needs no Leadership": (d) => fn(d, "ordersOpen", (o) => (x) => o({ ...x, leadership: true })),
+  "a melee unit may Volley": (d) => fn(d, "ordersOpen", (o) => (x) => o({ ...x, ranged: true })),
+  "sub-commanders round down": (d) => fn(d, "subCommandersNeeded", () => (n, l) => Math.max(0, Math.floor((n - (l ? 100 : 50)) / 50))),
+  "a unit without a commander is short": (d) => fn(d, "commandShort", (o) => (x) => (x.hasCommander === false ? true : o(x))),
+  "Charge costs no DB": (d) => fn(d, "orderMods", (o) => (k, x) => (k === "charge" ? [] : o(k, x))),
+  "the shield wall's +2 is lost": (d) => fn(d, "orderMods", (o) => (k, x) => o(k, { ...x, shieldWall: false })),
+  "Brace guards against everything": (d) => fn(d, "battlefieldMods", (o) => (x) => o({ ...x, vs: "charge" })),
+  "Flanking's +2 needs no reach": (d) => fn(d, "attackRows", (o) => (x) => o({ ...x, flankReached: true })),
+  "Flanking against flanking still +2": (d) => fn(d, "attackRows", (o) => (x) => o({ ...x, bothFlanking: false })),
+  "Brace's +2 against anyone": (d) => fn(d, "attackRows", (o) => (x) => o({ ...x, targetCharging: true })),
+  "Volley after moving": (d) => fn(d, "attackRows", (o) => (x) => o({ ...x, moved: false })),
+  "the multiple attack penalty is dropped": (d) => fn(d, "attackRows", (o) => (x) => o({ ...x, attackNumber: 1 })),
+  "the range penalty is dropped": (d) => fn(d, "attackRows", (o) => (x) => o({ ...x, rangePenaltyValue: 0 })),
+  "a Routing unit may attack": (d) => fn(d, "attackRefusal", (o) => (x) => (x.morale === "routing" ? "" : o(x))),
+  "Reposition may attack": (d) => fn(d, "attackRefusal", (o) => (x) => (x.order === "reposition" ? "" : o(x))),
+  "Disengage may not attack": (d) => fn(d, "attackRefusal", (o) => (x) => (x.order === "disengage" ? "It cannot attack." : o(x))),
+  "Rally may not attack": (d) => fn(d, "attackRefusal", (o) => (x) => (x.order === "rally" ? "It cannot attack." : o(x))),
+  "archers shoot with an enemy adjacent": (d) => fn(d, "attackRefusal", (o) => (x) => o({ ...x, adjacentHostile: false })),
+  "a unit attacks twice": (d) => fn(d, "attackRefusal", (o) => (x) => o({ ...x, attacked: false })),
+  "R3: the battlefield increment is the feet ÷ 5": (d) => fn(d, "battlefieldRange", () => (f) => (f > 0 ? { increment: Math.max(1, Math.floor(f / 5)), max: Math.max(1, Math.floor(f / 5)) * 6 } : null)),
+  "R3: the range penalty is −2": (d) => fn(d, "rangePenalty", (o) => (h, f) => { const r = o(h, f); return { ...r, penalty: r.penalty / 2 }; }),
+  "R3: beyond six increments is allowed": (d) => fn(d, "rangePenalty", (o) => (h, f) => ({ ...o(h, f), allowed: true })),
+  "R4: the critical's dice are added once more": (d) => fn(d, "withCriticalDice", (o) => (f, n) => o(f, n ? n + 1 : 0)),
+  "R7: next-Command modifiers end at the turn's end": (d) => fn(d, "expireMods", (o) => (m, w) => o(m, w).filter((x) => !(w === "turnEnd" && x.until === "nextCommand"))),
+  "R7: end-of-next-turn modifiers end at once": (d) => fn(d, "expireMods", (o) => (m, w) => o(m, w).filter((x) => x.until !== "endOfNextTurn")),
+  "R7: a wavering on another's turn lasts a turn too long": (d) => fn(d, "stampMods", () => (m) => m),
+  "R7: every wavering ends at once": (d) => fn(d, "stampMods", () => (m) => m.map((x) => ({ ...x, turnsSeen: 1 }))),
+  "a Morale result is not stamped": (d) => U(d, "...stampMods(r.mods, ownTurn(actor))];\n", "...r.mods.map(normaliseMod)];\n"),
+  "the unit's own turn is always assumed": (d) => U(d, "return !c?.started || c.combatant?.actorId === actor?.id;", "return true;"),
+  "R2: the standing rule's Partial is a Success": (d) => val(d, "STANDING", { ...d.R.STANDING, partial: "success" }),
+  "R2: named ignores the standing rule": (d) => fn(d, "named", () => (g) => g),
+  "the ladder lacks Partial": (d) => val(d, "DEGREES", d.R.DEGREES.filter((g) => g !== "partial")),
+  "Indomitable steps two rungs": (d) => fn(d, "stepUp", (o) => (g) => o(o(g))),
+  "the unit block keeps an unknown state": (d) => fn(d, "normaliseUnit", (o) => (x) => ({ ...o(x), morale: x?.morale ?? "steady" })),
+  "a unit's HP may exceed its soldiers": (d) => fn(d, "normaliseUnit", (o) => (x) => ({ ...o(x), hp: x?.hp ?? o(x).hp })),
+
+  /* 3. the feats */
+  "a feat is lost": (d) => { d.feats = d.feats.filter((f) => f.name !== "Morale Booster"); },
+  "a feat is not compiled": (d) => { d.compiled = d.compiled.filter((n) => n !== "Guerrilla Warfare"); },
+  "a feat's category is wrong": (d) => { F(d, "Shield Wall Doctrine").system.category = "General"; },
+  "Indomitable Leader loses Conviction": (d) => { F(d, "Indomitable Leader").system.traits = ""; },
+  "a feat's book text is lost": (d) => desc(F(d, "Advanced Manoeuvres"), "to change your issued orders", "to alter your orders"),
+  "Leadership's prerequisite keeps the printed form": (d) => { F(d, "Leadership").system.prerequisites = "Diplomacy or Intimidate, 5 ranks, Charisma 3+"; },
+  "Shield Wall's prerequisite says Warfare": (d) => { F(d, "Shield Wall Doctrine").system.prerequisites = "Warfare, Diplomacy 3 ranks"; },
+  "the printed form is not said": (d) => desc(F(d, "Leadership"), "Printed \"Diplomacy or Intimidate, 5 ranks, Charisma 3+\"", "Printed differently"),
+  "a feat does not say what the sheet does": (d) => { const f = F(d, "Morale Booster"); f.system.description = f.system.description.replace(/unit sheet|as a unit's commander/g, "table"); },
+
+  /* 4. the Foundry side */
+  "a unit is made a character": (d) => U(d, "data.type = \"npc\";", "data.type = \"character\";"),
+  "a unit opens on the NPC sheet": (d) => U(d, "sheetClass: `${MODULE_ID}.EoSUnitSheet`", "sheetClass: \"\""),
+  "a unit's token is not linked": (d) => U(d, "actorLink: true", "actorLink: false"),
+  "a soldier's HP is the current HP": (d) => U(d, "source.system?.resources?.hp?.max", "source.system?.resources?.hp?.value"),
+  "the weapon's item bonus is ignored": (d) => U(d, "+ Math.max(whole(weapon?.system?.attackBonus), whole(weapon?.system?.runeModifiers?.attack));", ";"),
+  "ranged units use the melee attack": (d) => U(d, "(ranged ? whole(sys.combat?.attack?.ranged ?? sys.combat?.attack?.total) : whole(sys.combat?.attack?.total))", "whole(sys.combat?.attack?.total)"),
+  "Strength is added at range": (d) => U(d, "strength: ranged ? 0 : whole(sys.attributes?.strength?.total)", "strength: whole(sys.attributes?.strength?.total)"),
+  "the damage override is ignored": (d) => U(d, "let formula = u.damageFormula;", "let formula = \"\";"),
+  "the target's defences are skipped": (d) => U(d, "const packet = resolveAgainstDefences(target.system, { amount: whole(amount), type, magical, material, targeted: true });", "const packet = { taken: whole(amount), steps: [] };"),
+  "every soldier strikes beyond the frontage": (d) => U(d, "attackers: Math.min(v.active, pick.frontage || v.active)", "attackers: v.active"),
+  "a Partial hits": (d) => U(d, "const hit = [\"heroic\", \"critical\", \"success\"].includes(degree);", "const hit = [\"heroic\", \"critical\", \"success\", \"partial\"].includes(degree);"),
+  "Deadly's gap is 10": (d) => U(d, "deadly ? 9 : 10", "10"),
+  "the critical adds no dice": (d) => U(d, "withCriticalDice(v.formula || \"1d6\", crit?.bonusDice ?? 0)", "withCriticalDice(v.formula || \"1d6\", 0)"),
+  "Brace guards against all on the sheet": (d) => U(d, "vs: v.unit.order === \"charge\" ? \"charge\" : \"\"", "vs: \"charge\""),
+  "Guerrilla Warfare's DB at 30 feet": (d) => U(d, "tv.feats.guerrilla && hexes > 1 ? 2 : 0", "tv.feats.guerrilla ? 2 : 0"),
+  "units may spend conviction on their own rolls": (d) => U(d, "return TRGCheck.roll({ type: \"generic\", allowConviction: false,", "return TRGCheck.roll({ type: \"generic\", allowConviction: true,"),
+  "Leadership gives no advantage on Aid": (d) => U(d, "dc: AID_DC, advantage: v.leadership", "dc: AID_DC, advantage: false"),
+  "Aid Saves is allowed without Leadership": (d) => U(d, "if (k.leadership && !v.leadership) return warn(", "if (false) return warn("),
+  "Rally is allowed without Leadership": (d) => U(d, "if (!v.leadership) return warn(\"Only a character with the Leadership feat can rally a unit.\");", ""),
+  "Morale Booster is +1": (d) => U(d, "[{ label: \"Morale Booster\", value: 2, type: \"circumstance\" }]", "[{ label: \"Morale Booster\", value: 1, type: \"circumstance\" }]"),
+  "the Rally DC ignores the state": (d) => U(d, "const dc = rallyDC(v.unit.morale);", "const dc = 15;"),
+  "Indomitable Leader is free": (d) => U(d, "if (yes && await helpers().spendConviction(v.commander)) {", "if (yes) {"),
+  "Indomitable Leader is not offered on Regroup": (d) => U(d, "  if (trigger === \"regroup\") return { degree, check: c, raised };\n", ""),
+  "the raise is not said": (d) => U(d, "raised ? esc(raised) : \"\", r.state", "r.state"),
+  "a second order needs no feat": (d) => U(d, "if (!v.feats.advanced) return warn(", "if (false) return warn("),
+  "a second order costs nothing": (d) => U(d, "if (!await helpers().spendConviction(v.commander)) return warn(", "if (false) return warn("),
+  "the first order's modifiers stay": (d) => U(d, "const kept = v.mods.filter((m) => !m.key.startsWith(\"order:\"));", "const kept = v.mods;"),
+  "a refused order is given": (d) => U(d, "if (!v.open.allowed.includes(key)) return warn(", "if (false) return warn("),
+  "Guerrilla's 1d6 on any attack": (d) => U(d, "v.feats.guerrilla && v.unit.order === \"flanking\" && pick.flankReached && !pick.bothFlanking", "v.feats.guerrilla"),
+  "damage is not written": (d) => U(d, "await writeUnit(actor, { hp: r.hp });", ""),
+  "a destroyed unit is not defeated": (d) => U(d, "if (combatant && !combatant.defeated) await combatant.update({ defeated: true });", ""),
+  "losses never test Morale": (d) => U(d, "for (const t of r.triggers) await rollMorale(actor, { trigger: t });", ""),
+  "a rear attack does not test Morale": (d) => U(d, "if (pick.side === \"rear\") await onUnit(target, \"morale\", { trigger: \"flankRear\" });", ""),
+  "an enemy unit is changed by the player": (d) => U(d, "if (actor?.isOwner) return queued(actor, () => UNIT_OPS[op](actor, payload));", "return queued(actor, () => UNIT_OPS[op](actor, payload));"),
+  "every GM answers the socket": (d) => U(d, "if (message?.type !== \"eosB12Unit\" || !isActingGM()) return;", "if (message?.type !== \"eosB12Unit\") return;"),
+  "a melee unit attacks from afar": (d) => U(d, "if (!v.ranged && hexes > 1) return warn(", "if (false) return warn("),
+  "an attack's refusal ignores the order": (d) => U(d, "attackRefusal({ morale: v.unit.morale, order: v.unit.order,", "attackRefusal({ morale: v.unit.morale, order: \"\","),
+  "range is not penalised": (d) => U(d, "const range = v.ranged ? rangePenalty(hexes, v.rangeFeet) : { allowed: true, penalty: 0 };", "const range = { allowed: true, penalty: 0 };"),
+  "the order is kept into the next turn": (d) => U(d, "phase: \"command\", order: \"\", mods:", "phase: \"command\", mods:"),
+  "the turn's end expires nothing": (d) => U(d, "mods: expireMods(u.mods, \"turnEnd\")", "mods: u.mods"),
+  "below 25% engaged never tests": (d) => U(d, "if (v.tier === 3 && u.hp > 0 && adjacentHostileUnit(tokenOf(actor))) await rollMorale(actor, { trigger: \"engaged25\" });", ""),
+  "the turn hook runs on every update": (d) => U(d, "if (!isActingGM() || !(\"turn\" in changed || \"round\" in changed)) return;", "if (!isActingGM()) return;"),
+  "a unit's rolled initiative stands": (d) => U(d, "changes.initiative = unitInitiative(actor);", ""),
+  "a unit joins without its initiative": (d) => U(d, "await combatant.update({ initiative: unitInitiative(combatant.actor) });", ""),
+  "every effect is removed from a unit": (d) => U(d, "if (effect.flags?.[SYSTEM_ID]?.initialFlatFooted === true) await", "await"),
+  "moving is never marked": (d) => U(d, "if (combat?.started && combat.combatant?.actorId === actor.id && !unitOf(actor).moved) await writeUnit(actor, { moved: true });", ""),
+  "adjacency counts allies": (d) => U(d, "isUnit(t.actor) && hostile(t, token)", "isUnit(t.actor)"),
+  "adjacency reaches two spaces": (d) => U(d, "spacesBetween(t, token) <= 1", "spacesBetween(t, token) <= 2"),
+  "Regroup ignores its refusal": (d) => U(d, "const refused = regroupRefusal({", "const refused = \"\" && regroupRefusal({"),
+  "saves are read where the core does not keep them": (d) => U(d, "whole(sys.combat?.saves?.[k]?.total)", "whole(sys.saves?.[k]?.total)"),
+  "a unit's save ignores Aid Saves": (d) => U(d, ", ...saveMods({ mods: v.mods })", ""),
+  "a sheet field writes elsewhere": (d) => U(d, "name=\"${F(\"subCommanders\")}\"", "name=\"subCommanders\""),
+  "a sheet action is lost": (d) => U(d, "eosRegroup: async function", "eosRegroupOff: async function"),
+  "the sheet does not save on change": (d) => U(d, "form: { submitOnChange: true, closeOnSubmit: false }", "form: { submitOnChange: false, closeOnSubmit: false }"),
+
+  "a moving unit is offered to the core's reactors": (d) => U(d, "if (isUnit(speaker)) return false;", ""),
+  "a card for units alone is posted": (d) => U(d, "if (aoo && reactors.length && reactors.every((a) => isUnit(a))) return false;", ""),
+  "the filter does not read the core's flag": (d) => U(d, "const aoo = flags.aooCard;", "const aoo = flags.aoo;"),
+  "the filter is not registered": (d) => S(d, "Hooks.on(\"preCreateChatMessage\", (message) => onPreCreateChatMessageB12(message));", ""),
+  "the filter's behaviour is lost": (d) => { d.aooFilter = [true, true, true, true, true, true]; },
+  "a write replaces the whole unit": (d) => U(d, "await actor.update(Object.fromEntries(Object.entries(patch).map(([k, value]) => [`flags.${MODULE_ID}.${UNIT_FLAG}.${k}`, value])));", "await actor.update({ [`flags.${MODULE_ID}.${UNIT_FLAG}`]: next });"),
+  "the queue does not wait": (d) => U(d, "const next = (UNIT_QUEUE.get(key) ?? Promise.resolve()).catch(() => null).then(fn);", "const next = Promise.resolve().then(fn);"),
+  "the GM's socket work is not queued": (d) => U(d, "if (actor && UNIT_OPS[op]) queued(actor, () => UNIT_OPS[op](actor, payload))", "if (actor && UNIT_OPS[op]) (UNIT_OPS[op](actor, payload))"),
+  "the owner's work is not queued": (d) => U(d, "if (actor?.isOwner) return queued(actor, () => UNIT_OPS[op](actor, payload));", "if (actor?.isOwner) return UNIT_OPS[op](actor, payload);"),
+  /* 5. wiring */
+  "the manifest is the last release's": (d) => { d.wiring.manifest.version = "0.17.0"; },
+  "the manifest asks for 3.721.31": (d) => { d.wiring.manifest.relationships.systems[0].compatibility.minimum = "3.721.31"; },
+  "the unit sheet becomes the NPC default": (d) => S(d, "makeDefault: false, label: \"Echoes of Steel: Mass Combat Unit\"", "makeDefault: true, label: \"Echoes of Steel: Mass Combat Unit\""),
+  "the turn hook is not registered": (d) => S(d, "Hooks.on(\"updateCombat\", (combat, changed) => { onCombatTurnB12(combat, changed)", "Hooks.on(\"updateCombatOff\", (combat, changed) => { onCombatTurnB12(combat, changed)"),
+  "the initiative hook is not registered": (d) => S(d, "Hooks.on(\"preUpdateCombatant\",", "Hooks.on(\"preUpdateCombatantOff\","),
+  "the flat-footed hook is not registered": (d) => S(d, "Hooks.on(\"createActiveEffect\", (effect) => { onCreateEffectB12(effect)", "Hooks.on(\"createActiveEffectOff\", (effect) => { onCreateEffectB12(effect)"),
+  "the flat-footed mark is not listened for": (d) => S(d, "Hooks.on(\"updateActiveEffect\", (effect) => { onCreateEffectB12(effect)", "Hooks.on(\"updateActiveEffectOff\", (effect) => { onCreateEffectB12(effect)"),
+  "the token hook is not registered": (d) => S(d, "Hooks.on(\"updateToken\", (doc, changed) => { onUpdateTokenB12(doc, changed)", "Hooks.on(\"updateTokenOff\", (doc, changed) => { onUpdateTokenB12(doc, changed)"),
+  "the socket is not listened to": (d) => S(d, "game.socket.on(\"module.trg-echoes-of-steel\", onSocketB12);", ""),
+  "the manifest has no socket": (d) => { d.wiring.manifest.socket = false; },
+  "the feats are not built": (d) => wire(d, "foundation", "...FEATS_10B, ...FEATS_B12A, ...FEATS_B12B, ...FEATS_B13] }", "...FEATS_10B, ...FEATS_B12B, ...FEATS_B13] }"),
+  "players may make units": (d) => U(d, "return Boolean(globalThis.game?.user?.isGM && a &&", "return Boolean(a &&")
+};
+
+let survived = 0, broken = 0, threw = 0;
+for (const [name, mutate] of Object.entries(MUTATIONS)) {
+  const d = { ...structuredClone({ book: base.book, b7: base.b7, feats: base.feats, compiled: base.compiled, wiring: base.wiring, aooFilter: base.aooFilter }), R: { ...base.R }, core: base.core };
+  try { mutate(d); } catch (err) { console.log(`  ANCHOR   ${name}: ${err.message.slice(0, 140)}`); broken += 1; continue; }
+  let failures = ["threw"];
+  try { ({ failures } = await runChecks(d)); } catch { threw += 1; }
+  if (!failures.length) { console.log(`  SURVIVED ${name}`); survived += 1; }
+}
+const total = Object.keys(MUTATIONS).length;
+if (survived || broken) { console.log(`mutate-block12a: FAILED — ${survived} survived, ${broken} could not be applied, of ${total}.`); process.exit(1); }
+console.log(`mutate-block12a: OK — all ${total} mutations caught${threw ? ` (${threw} by a check that could not be evaluated)` : ""}.`);

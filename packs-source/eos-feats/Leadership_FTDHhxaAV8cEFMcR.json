@@ -1,0 +1,49 @@
+{
+  "_id": "FTDHhxaAV8cEFMcR",
+  "name": "Leadership",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Diplomacy or Intimidate 5 ranks, Cha +3",
+    "active": true,
+    "description": "<p><strong>MARTIAL</strong></p>\n<p><strong>Prerequisites</strong> Diplomacy or Intimidate, 5 ranks, Charisma 3+</p>\n<p>A true leader on the battlefield, you inspire unwavering loyalty and discipline, guiding your troops with charisma, strategy, and determination, even in the face of overwhelming odds. You have the ability to command and inspire units in battle. Your strategic insight, charismatic presence, or intimidating demeanour boosts the morale and combat effectiveness of your troops. You can issue orders that rally faltering units and improve the performance of your soldiers, giving them the edge in mass combat.</p>\n<p>Leadership is applied and utilised during Mass Combat (see chapter 7).</p>\n<p><em>Printed \"Diplomacy or Intimidate, 5 ranks, Charisma 3+\"; written for the feat picker, which then checks the Charisma.</em></p>\n<p><em>In mass combat, as a unit's commander (Echoes of Steel's unit sheet): you can Rally a Shaken, Broken or Routing unit, and Aid its Saves; you roll Command Aid with advantage; you give the unit +2 Morale instead of +1; you command 100 soldiers before it needs sub-commanders.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Martial",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosMassCombat": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!FTDHhxaAV8cEFMcR"
+}

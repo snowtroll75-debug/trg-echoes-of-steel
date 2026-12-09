@@ -1,0 +1,73 @@
+{
+  "_id": "6tJr1EveLCa90oWv",
+  "name": "Rage Amulet III",
+  "img": "icons/svg/book.svg",
+  "type": "gear",
+  "system": {
+    "quantity": 1,
+    "weight": 1,
+    "price": 45000,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "traits": "Alteration, Invested",
+    "description": "Usage worn; Weight 1 lb\n\nSaid to be forged from the remains of a mythical beast that could fight for days without tiring, this amulet stokes the fires of fury within its wearer.\n\nThis amulet is crafted from the tooth of a great beast and bound in bands of iron. It channels the primal energy of the Berserker class, enhancing their rage and resilience.\n\nWhen the wearer enters a rage, the bonus to Strength and Constitution based checks is increased based upon the power level of the amulet (this is an item bonus).\n\nRage Amulet III. The bonus is +3.\n\nApplied for you while worn, invested and raging (any rage): the item bonus on the checks the rage itself raises.",
+    "slot": "neck",
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "itemSize": "medium",
+    "itemLevel": 14,
+    "heldHands": 0,
+    "formulae": "",
+    "gearCategory": "Wondrous Item",
+    "gearCategoryInferred": false
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "wondrous": {
+        "base": "Rage Amulet",
+        "tier": "III",
+        "slotInferred": true,
+        "activate": "",
+        "frequency": "",
+        "abilities": [
+          {
+            "kind": "note",
+            "value": 0,
+            "reported": true,
+            "label": "Rage Amulet",
+            "note": "While raging: a further +3 item bonus to Athletics, Fortitude and Will saves and melee attack rolls (the rage's own checks)."
+          }
+        ]
+      }
+    },
+    "trg-echoes-of-steel": {
+      "b11": {
+        "kind": "rageAmulet",
+        "value": 3
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!6tJr1EveLCa90oWv"
+}

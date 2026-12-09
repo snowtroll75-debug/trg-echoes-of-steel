@@ -1,0 +1,51 @@
+{
+  "_id": "o6uAn22FU2HW8cFj",
+  "name": "Riposte Flourish",
+  "img": "icons/svg/book.svg",
+  "type": "ability",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Class",
+    "tier": "",
+    "level": 1,
+    "prerequisites": "Bravo 1st level",
+    "active": true,
+    "description": "<p><em>You twist away from the blow, then strike with a grin and a flick of the wrist.</em></p>\n<p><strong>Action</strong> R; <strong>Trigger</strong> You are missed by a melee attack</p>\n<p>You may immediately make a melee attack in return as a Reaction. If your attack hits, it deals an additional +1d6 precision damage.</p>\n<p><em>In Foundry:</em> offered when a melee attack misses you, if you have a melee weapon in hand. It spends your reaction and your Signature Act's use; your melee Strike at that attacker is then rolled for you (you choose the weapon if more than one is ready), with +1d6 precision damage if it hits.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "Bravo",
+    "traits": "",
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "classAbility": {
+        "class": "Bravo",
+        "level": 1
+      },
+      "eosSignatureActOf": "Riposte Flourish",
+      "eosAutomation": "signatureActUse"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!o6uAn22FU2HW8cFj"
+}

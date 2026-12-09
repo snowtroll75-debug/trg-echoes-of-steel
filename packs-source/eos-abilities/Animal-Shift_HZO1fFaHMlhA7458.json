@@ -1,0 +1,50 @@
+{
+  "_id": "HZO1fFaHMlhA7458",
+  "name": "Animal Shift",
+  "img": "icons/svg/book.svg",
+  "type": "ability",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Class",
+    "tier": "",
+    "level": 1,
+    "prerequisites": "Beastwalker 1st level",
+    "active": true,
+    "description": "<p><strong>CONCENTRATE FOCUS</strong></p>\n<p>You can transform into an animal as if using the Shape of the Animal spell as an innate spell. You must select either the Agile or Brawn shape when you gain this ability. This transformation lasts for 1 hour or until you choose to revert back.</p>\n<p>To use this ability, you must make a Shifting (Meditation) check.</p>\n<p><em>In Foundry:</em> press Use. The first time, choose Agile or Brawn; the choice is kept. A Shifting (Meditation) check is rolled against your Level DC and sets the cost (1 AP, or 2 AP) and how soon you may shift again. On a Critical, Success or Partial, Shape Of The Animal is cast as an innate spell at a PP equal to your level, lasting 1 hour: its temporary HP equal your level, and from 5th level what your level leaves above the spell's own 4 PP is free warping. It spends this ability's Focus use; Refocus restores it.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "Beastwalker",
+    "traits": "Concentrate, Focus",
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "classAbility": {
+        "class": "Beastwalker",
+        "level": 1
+      },
+      "eosAutomation": "animalShift"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!HZO1fFaHMlhA7458"
+}

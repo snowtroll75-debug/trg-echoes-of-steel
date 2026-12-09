@@ -1,0 +1,51 @@
+{
+  "_id": "oG9J2uuX5xrNuONV",
+  "name": "Veil Counter",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "BAB +4",
+    "active": true,
+    "description": "<p><strong>IRON VEIL DISCIPLE ATTACK</strong></p>\n<p><strong>Prerequisites</strong> BAB +4</p>\n<p><strong>Action</strong> R; <strong>Trigger</strong> A creature within reach misses you with a melee Strike.</p>\n<p>You may make a single melee Strike in return as a Reaction. If your Strike hits, the target takes −10 feet to its movement speed until the start of your next turn, and cannot Step.</p>\n<p><em>Offered on screen: when a creature within your reach misses you with a melee Strike: your reaction for a melee Strike in return. On a hit it takes −10 feet Speed and the core refuses its Step, until your next turn starts. Iron Veil need not be up.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Iron Veil Disciple, Attack",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosClassFeat": true,
+      "eosArchetypeFeat": true,
+      "eosBlock8b": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!oG9J2uuX5xrNuONV"
+}

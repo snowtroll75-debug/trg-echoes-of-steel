@@ -1,0 +1,56 @@
+{
+  "_id": "TMJsi3gdxVEZRzVV",
+  "name": "Glacierguard",
+  "img": "systems/trg-prime/assets/armour/splint.png",
+  "type": "armour",
+  "system": {
+    "quantity": 1,
+    "weight": 35,
+    "price": 750,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 70,
+      "max": 70
+    },
+    "traits": "Tundaroth, Insulated, Metal, Rigid",
+    "description": "Glacierguard armour is an embodiment of resilience and survival, meticulously crafted to serve the Tundaroth warriors who brave the unforgiving frozen wastes. This plate armour is constructed from a unique alloy that reflects the icy hues of its environment, blending seamlessly with the snowy landscapes. The metal is treated with frost-resistant oils and lined with insulating furs, ensuring that it not only provides formidable protection against weapons but also acts as a barrier against the bitter cold. The design features overlapping plates that mimic the layered look of ice formations, offering enhanced flexibility without compromising on defence.\n\nInsulated: +1 DR against electricity damage.",
+    "category": "Heavy",
+    "material": "Metal",
+    "isHelmet": false,
+    "dr": 6,
+    "hardness": 0,
+    "penalty": -4,
+    "proficiency": "",
+    "maxDexBonus": 3,
+    "speedPenalty": -5,
+    "itemLevel": 4,
+    "coversTorso": true,
+    "coversArms": false,
+    "coversLegs": false
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "drByType": {
+        "electricity": 1
+      }
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.26",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!TMJsi3gdxVEZRzVV"
+}

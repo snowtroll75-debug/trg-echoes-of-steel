@@ -1,0 +1,395 @@
+{
+ "source": "Echoes of Steel v15, Chapter 6: Firearms",
+ "firearms": [
+  [
+   "Draeth Pistol",
+   "220 gp",
+   "2",
+   "1d8 P",
+   "T",
+   "10",
+   "3",
+   "3",
+   "3 lbs",
+   "Handgun",
+   "AR 1, Ballistic, Concealable, Powerful +1, Range 40"
+  ],
+  [
+   "Kyraxi Revolver",
+   "600 gp",
+   "4",
+   "1d10 P",
+   "S",
+   "16",
+   "6",
+   "6",
+   "4 lbs",
+   "Handgun",
+   "AR 1, Ballistic, Powerful +1, Range 50"
+  ],
+  [
+   "Scatterlock Blunderbuss",
+   "260 gp",
+   "2",
+   "1d10 P",
+   "M",
+   "18",
+   "3",
+   "3",
+   "7 lbs",
+   "Handgun",
+   "AR 1, Ballistic, Powerful +2, Spread, Range 20"
+  ],
+  [
+   "Thurnock Rifle",
+   "450 gp",
+   "3",
+   "1d12 P",
+   "L",
+   "18",
+   "3",
+   "1",
+   "10 lbs",
+   "Rifle",
+   "AR 1, Ballistic, Deadly, Penetrating, Range 150"
+  ],
+  [
+   "Dragoon Rifle",
+   "320 gp",
+   "2",
+   "1d12 P",
+   "L",
+   "16",
+   "4",
+   "4",
+   "8 lbs",
+   "Rifle",
+   "AR 2, Ballistic, Range 100"
+  ],
+  [
+   "Longshot Musket",
+   "250 gp",
+   "2",
+   "1d10 P",
+   "L",
+   "20",
+   "3",
+   "2",
+   "9 lbs",
+   "Rifle",
+   "AR 2, Ballistic, Range 120, Volley"
+  ],
+  [
+   "Windspire Rifle",
+   "550 gp",
+   "3",
+   "1d12 P",
+   "L",
+   "16",
+   "5",
+   "5",
+   "10 lbs",
+   "Rifle",
+   "AR 2, Ballistic, Penetrating, Range 160, Volley"
+  ],
+  [
+   "Ironclad Arquebus",
+   "850 gp",
+   "4",
+   "2d10 P",
+   "H",
+   "18",
+   "3",
+   "1",
+   "18 lbs",
+   "Support",
+   "AR 3, Ballistic, Clumsy, Range 120, Unsteady"
+  ],
+  [
+   "Gallows Pike",
+   "900 gp",
+   "5",
+   "2d10 P",
+   "H",
+   "16",
+   "3",
+   "1",
+   "16 lbs",
+   "Support",
+   "AR 2, Ballistic, Deadly, Range 180, Unsteady"
+  ],
+  [
+   "Ironhowl Repeater",
+   "750 gp",
+   "4",
+   "1d12 P",
+   "H",
+   "16",
+   "6",
+   "6",
+   "11 lbs",
+   "Support",
+   "AR 2, Ballistic, Powerful +2, Range 60"
+  ]
+ ],
+ "descriptions": {
+  "DRAETH PISTOL": "A compact, three-chamber sidearm born of disciplined workshop practice rather than improvisation, the Draeth Pistol is engineered for a single decisive exchange. Its frame is a study in restraint: finely machined lock work, a short, rifled barrel, and a rotating breech that seats three sealed cartridges in quick succession. Officers and covert operatives prize it because it combines concealability with predictable ballistics — the rifling softens the projectile's yaw and stabilises its flight, giving the small weapon an accuracy beyond its size.",
+  "DRAGOON RIFLE": "The Dragoon sits at the intersection of field efficiency and engineering reliability: a four-chamber repeating rifle designed to be serviceable in the field and forgiving enough for mounted use. Its rotating breech cycles sealed cartridges with a lever action that is smooth even in cold or wet conditions, and its stock is shaped to be shouldered quickly in the saddle. Regimental armourers prize the Dragoon because its chamber geometry tolerates marginally imperfect cartridges without catastrophic failure — a crucial feature for long campaigns where supply is uncertain. Its balance makes it adept at both aimed shots and rapid, controlled volleys; squads trained with Dragoons can maintain a steady rate of fire that overwhelms irregular foes.",
+  "GALLOWS PIKE": "The Gallows Pike is a hybrid of rifle and polearm: a long-barrelled hunting rifle mounted on a spiked rest that anchors against the ground or a vehicle. Designed to bring down heavy or mounted targets, its projectiles are dense, often hardened or barbed, and the rifle's ballistics favour kinetic penetration over spread. The long stock and bracing spike turn every shot into an anchored thrust of energy; hunters deploy the Pike to hold a line against charges or to take down creatures whose mass makes conventional rifles ineffective.",
+  "IRONCLAD ARQUEBUS": "The Ironclad is a purpose-built tool for anti-material tasks, engineered with a reinforced chamber, thick-walled barrel, and heavy driving bands to transfer massive energy to dense projectiles. It fires large-calibre slugs capable of shearing iron fixtures, cracking timbers, and blowing holes in makeshift fortifications. The weapon's construction is deliberately conservative: heavy metals, overbuilt locking lugs, and multiple breech seals to ensure containment of the extraordinary pressures involved. Firing the Ironclad is an event — the shooter must brace against a solid surface, and most users employ rests, scaffolding, or strapped harnesses to mitigate the recoil.",
+  "IRONHOWL REPEATER": "Built as a workhorse for sustained, aggressive fire, the Ironhowl Repeater uses a six-chamber rotating mechanism driven by ratcheted indexing and a robust gas management system that vents excess pressure away from delicate parts. Its cylinder chambers are reinforced with buffer spacers and cooling ribs, enabling higher rates of fire than most contemporaries while keeping the mechanism serviceable. The Ironhowl is loud and temperamental when abused — its vents will accumulate soot, and its indexing gears need regular lubrication with specific oils to avoid binding. Tactical users prize it for suppression and clearing actions: a short burst from an Ironhowl can break an enemy formation or pin down foes while infantry manoeuvre. Its simplicity of field strip and modular spare parts make it the repeater of choice for professional units that can afford the training and logistics to keep them running.",
+  "KYRAXI REVOLVER": "A marvel of precise machining and gas-sealed engineering, the Kyraxi Revolver embodies the peak of repeating-sidearm design available in the world. Rather than an anachronistic bolt-and-flint approach, its six chambers are loaded with sealed cartridges and indexed by a spring-driven cylinder that advances with a smooth, mechanical certainty; the firing action uses a crystalline striker system that ignites the propellant via a controlled spark rather than brute percussion. Gunsmiths who have studied surviving schematics call it \"balanced brutality\": its sights and trigger take a near-artisanal level of tuning, and in a duel the revolver rewards steady hands and calm breathing with follow-up shots that can end a fight before the opponent recovers.",
+  "LONGSHOT MUSKET": "The Longshot Musket is built to deliver coordinated punishment rather than individual excellence. It typically carries twin loading chambers that let a trained line deliver two measured shots before slowing to a deliberate replacement cycle, and its heavy barrel and long sight radius improve stability and range at the cost of mobility. The musket's large bore also tolerates a wide range of projectile types (ball, buckshot, or shaped slugs).",
+  "SCATTERLOCK BLUNDERBUSS": "The Scatterlock is less an instrument of marksmanship than a tool for area denial and frantic, brutal encounters. Its short, flared bore and stout breech are engineered to accept loose pellets, scrap metal, or purpose-forged shot, and its firing chamber is vented with stout baffles that direct the blast forward while relieving destructive backpressure. Ship captains and caravan guards favour it for boarding actions and gate-clearing duties: point-blank the Scatterlock can strip flesh and rigging alike, and the psychological effect of its report is as valuable as the wounds it inflicts.",
+  "THURNOCK RIFLE": "A heavy, single-chamber precision rifle, the Thurnock is the sort of weapon that demands planning and patience rather than speed. Its barrel is long and heavily bedded in a rigid stock, its chambered ammunition seated individually and hand-checked to ensure the perfect bore-to-projectile fit; every component is balanced to reduce harmonic vibration and improve repeatable accuracy. The Thurnock's recoil is considerable, tempered only by its mass and the way the stock locks to the shooter's shoulder; treating it as a single-shot tool, marksmen will take a measured breath, settle the limbs, and deliver slow, devastating fire that can breach light armour or collapse a creature's structural integrity.",
+  "WINDSPIRE RIFLE": "The Windspire is an exemplar of advanced barrel engineering and venting technology. Instead of relying purely on brute pressure, its barrel and muzzle are engineered with a series of micro-vents and counter-threads that channel combustion gases to reduce harmonic oscillation and recoil impulse. The result is a rifle that, when cared for and properly loaded, allows for repeatable, tight groups at extended ranges; the recoil is less jarring, and follow-up shots are more manageable."
+ },
+ "ammunition": [
+  [
+   "Bullet (10)",
+   "5 gp",
+   "2 lbs",
+   "Handgun"
+  ],
+  [
+   "Rifle Slug (10)",
+   "10 gp",
+   "2 lbs",
+   "Rifle/Support"
+  ],
+  [
+   "Scatter Loads (5)",
+   "12 gp",
+   "3 lbs",
+   "Blunderbuss"
+  ],
+  [
+   "Piercing Core Rounds (10)",
+   "25 gp",
+   "2 lbs",
+   "-"
+  ],
+  [
+   "Incendiary Rounds (5)",
+   "40 gp",
+   "2 lbs",
+   "-"
+  ],
+  [
+   "Crystalline Rounds (5)",
+   "100 gp",
+   "2 lbs",
+   "-"
+  ],
+  [
+   "Common Propellant (20)",
+   "2 gp",
+   "1 lb",
+   "-"
+  ],
+  [
+   "Refined Propellant (20)",
+   "6 gp",
+   "1 lb",
+   "-"
+  ],
+  [
+   "Synergised Propellant (20)",
+   "50 gp",
+   "2 lbs",
+   "-"
+  ]
+ ],
+ "misfire": [
+  {
+   "min": 1,
+   "max": 1,
+   "name": "Overextended",
+   "effect": "You overextend your reach whilst making the attack and fall Prone."
+  },
+  {
+   "min": 2,
+   "max": 3,
+   "name": "Caught Finger",
+   "effect": "Your finger gets caught in your weapon. You take 1 damage."
+  },
+  {
+   "min": 4,
+   "max": 8,
+   "name": "Grazed Arm",
+   "effect": "Your weapon catches your arm as you attack, drawing blood. You take 1 bleed damage."
+  },
+  {
+   "min": 9,
+   "max": 10,
+   "name": "Failed Discharge",
+   "effect": "The firearm fails to discharge. There are no additional effects."
+  },
+  {
+   "min": 11,
+   "max": 15,
+   "name": "Lost Grip",
+   "effect": "The weapon slips in your grasp, and you drop it at your feet."
+  },
+  {
+   "min": 16,
+   "max": 20,
+   "name": "Distracted",
+   "effect": "You spend too long watching your shot miss. You are Flat-Footed until the end of your next turn."
+  },
+  {
+   "min": 21,
+   "max": 25,
+   "name": "Interrupted Cycle",
+   "effect": "The firearm cannot be fired again until you expend 1 AP (Manipulate). Remaining ammunition is unaffected."
+  },
+  {
+   "min": 26,
+   "max": 30,
+   "name": "Shot in the Foot",
+   "effect": "You fire into your own foot. Piercing or Slashing: take 1d4 recurring bleed damage. Bludgeoning: take 1d10 damage, ignoring DR and Resistance."
+  },
+  {
+   "min": 31,
+   "max": 35,
+   "name": "Violent Recoil",
+   "effect": "You are Off-Target until the end of your next turn."
+  },
+  {
+   "min": 36,
+   "max": 40,
+   "name": "Tangled Weapon",
+   "effect": "You get tangled up in your weapon. You are Stunned 2."
+  },
+  {
+   "min": 41,
+   "max": 45,
+   "name": "Pulled Muscle",
+   "effect": "A nasty twinge in your shoulder leaves you Weakened 1 until healed."
+  },
+  {
+   "min": 46,
+   "max": 50,
+   "name": "Smoke & Flash",
+   "effect": "You are Blinded until the beginning of your next turn."
+  },
+  {
+   "min": 51,
+   "max": 55,
+   "name": "Snagged Weapon",
+   "effect": "Your weapon catches on your armour or clothing. You are Slowed 1 until you spend 2 Interact actions to free yourself."
+  },
+  {
+   "min": 56,
+   "max": 65,
+   "name": "Jam",
+   "effect": "The firearm becomes jammed. You must clear the jam before using the weapon again."
+  },
+  {
+   "min": 66,
+   "max": 66,
+   "name": "Friendly Fire",
+   "effect": "Reroll the attack against a randomly selected ally within range. If no allies are within range, you inflict a Critical Injury upon yourself."
+  },
+  {
+   "min": 67,
+   "max": 70,
+   "name": "Exhaustion",
+   "effect": "Combat is beginning to wear you out. You are Fatigued 2."
+  },
+  {
+   "min": 71,
+   "max": 75,
+   "name": "Jam",
+   "effect": "The firearm becomes jammed. You must clear the jam before using the weapon again."
+  },
+  {
+   "min": 76,
+   "max": 80,
+   "name": "Severe Jam",
+   "effect": "The firearm becomes jammed. Clearing this jam requires 3 AP instead of 2 AP."
+  },
+  {
+   "min": 81,
+   "max": 85,
+   "name": "Alchemical Backlash",
+   "effect": "You take 1d6 fire damage for each listed base weapon damage die. The firearm becomes jammed."
+  },
+  {
+   "min": 86,
+   "max": 90,
+   "name": "Seized Mechanism",
+   "effect": "The firearm is rendered unusable until successfully repaired."
+  },
+  {
+   "min": 91,
+   "max": 92,
+   "name": "Back Injury",
+   "effect": "Something gives in your upper back. You are Injured 1."
+  },
+  {
+   "min": 93,
+   "max": 93,
+   "name": "Headache",
+   "effect": "Pain shoots across your head and eyes. You are Dazed 2."
+  },
+  {
+   "min": 94,
+   "max": 95,
+   "name": "Ruptured Mechanism",
+   "effect": "The firearm requires repair. All remaining ammunition in it is lost. You take its listed base weapon damage dice as physical damage of its damage type."
+  },
+  {
+   "min": 96,
+   "max": 97,
+   "name": "Heavy Fall",
+   "effect": "You trip and strike your head. You are Unconscious until the end of your next turn and take 1d4 bleed damage."
+  },
+  {
+   "min": 98,
+   "max": 99,
+   "name": "Errant Shot",
+   "effect": "Reroll the attack against a random ally within range, ignoring MAP. If none are available, target a bystander or inflict a Critical Injury upon yourself."
+  },
+  {
+   "min": 100,
+   "max": 100,
+   "name": "Catastrophic Failure",
+   "effect": "The firearm is destroyed and all remaining ammunition in it is lost. You take twice its listed base weapon damage dice as physical damage of its damage type."
+  }
+ ],
+ "clearJam": [
+  "MANIPULATE",
+  "Action 2 AP; Requirements You are wielding a jammed firearm.",
+  "You clear the jam, restoring the firearm to working order without reloading or replenishing ammunition. A jammed firearm cannot be fired or reloaded. Clearing a jam requires neither a skill check nor a repair feat."
+ ],
+ "rules": {
+  "EXOTIC WEAPONS": [
+   "Firearms are classified as Exotic Weapons. Unlike swords or spears, they are not part of any common martial tradition. To wield one without penalty requires specialised training, usually gained through a feat, a unique background, or rare instruction from those who guard the secrets of Kyraxi technology.",
+   "Characters who lack this training suffer greatly when attempting to fire a gun. An untrained wielder takes a –4 penalty to Attack Bonus when using a firearm and must treat the weapon as Clumsy, dramatically increasing the risk of a catastrophic misfire. These weapons are not forgiving; they demand knowledge, precision, and respect.",
+   "Because they are exotic, firearms should be introduced sparingly. A single revolver in a noble's hand may signify wealth and danger. A squad drilled in their use can shift the tide of battle. In most campaigns, they should remain rare treasures or grim curiosities, never commonplace, always feared."
+  ],
+  "LOADING & FIRING": [
+   "Unlike bows or crossbows, firearms rely on precise mechanical operation and careful preparation. Each shot demands that propellant, round, and mechanism work in perfect harmony, a delicate balance that even the most skilled gunners respect. Every firearm entry lists a Load rating, representing the time and effort required to fully reload the weapon with a complete set of ammunition.",
+   "For single-shot firearms, the Load rating covers the full process of recharging the weapon with powder and seating a fresh round. A Load 1 firearm may be reloaded quickly, often with a single practiced motion, while a Load 3 musket might require a complex sequence of measured powder, tamped shot, and priming before it is ready to fire again.",
+   "For repeating firearms, such as revolvers or magazine-fed rifles, the Load rating reflects the time required to replenish all available chambers or the full magazine. Individual shots may be fired without penalty until the weapon is empty, at which point the wielder must spend the full Load value in Action Points (AP) to completely reload. GMs may allow partial reloads, for instance, spending half the Load value to restore half the ammunition, though doing so in the heat of battle can prove costly in time and risk.",
+   "Firing a loaded firearm follows the standard rules for making a ranged attack, consuming the appropriate AP as listed in the Core Rulebook. Firearms can be fired in melee at disadvantage, as their length, recoil, and muzzle flare make them unwieldy at close quarters. In most circumstances, the first shot from a well-prepared firearm is the most decisive, a thunderous strike that can change the course of a fight, but each subsequent reload demands calm under pressure and a steady hand.",
+   "The process of firing and reloading a firearm should feel deliberate and tense. A swordsman may swing thrice in the time it takes a gunner to reload, but the roar of a firearm's discharge is rarely forgotten. Each shot carries with it the weight of preparation, precision, and the constant awareness that a single mistake could mean the weapon, or its wielder is undone."
+  ],
+  "FUMBLES & MISFIRES": [
+   "Firearms are unlike any other weapon on the battlefield. Where a blade may dull or a bowstring snap, a firearm can fail in ways both spectacular and lethal. Its alchemical propellant, delicate springs, and sealed chambers make it a masterpiece of engineering and a constant risk to its wielder.",
+   "Firearms follow the standard rules for Fumble DC (FDC), but when a fumble occurs, this is instead rolled on the Firearm Fumble/Misfire table (see at the end of this chapter)."
+  ],
+  "REPAIR": [
+   "Repairing a firearm works in the same way as repairing any other object and requires a Repair (Crafting) check. Some results on the Firearm Fumble/Mishap table may have specific rules around repair of the weapon.",
+   "Be aware that repairing a firearm requires the Gunsmithing general feat."
+  ],
+  "AMMUNITION": [
+   "Ammunition is defined by calibre and construction, and it must match the weapon precisely. A round that fits poorly risks damaging the weapon or causing misfire. Using incorrect or improvised ammunition imposes a –2 penalty to Attack Bonus and also makes all rolls on the Firearm Mishap table have disadvantage.",
+   "Each shot consumes a round of ammunition and the propellant to fire it. Unlike other ammunition (arrows and such) it is impossible to recover working ammunition, but scrap material may be recovered equal to 50% of that used. Below are the standard types of ammunition and propellants currently available. Each carries its own risks, costs, and battlefield applications, from the reliable lead slug to experimental alchemical composites still being tested by daring gunsmiths."
+  ],
+  "DAMAGE & REPAIR": [
+   "Misfire damage uses the listed base weapon damage dice without modifiers, extra dice, ammunition effects or critical injuries. Apply DR and Resistance normally unless stated otherwise. A firearm requiring repair cannot be fired or reloaded until successfully repaired using the Repair (Crafting) rules in this chapter. A destroyed firearm cannot be repair"
+  ]
+ }
+}

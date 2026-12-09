@@ -1,0 +1,482 @@
+{
+ "Warmage": {
+  "sections": {
+   "CLASS TYPE": [
+    "Adept/Martial"
+   ],
+   "DESCRIPTION": [
+    "You were not taught magic through dusty tomes, carefully copied formulae, or years spent debating arcane theory. Magic came to you instinctively—a force that answered anger, danger, determination, and the brutal clarity of battle. Where a Wizard studies how fire is created, you point at the enemy and make them burn.",
+    "Warmages are warriors first and spellcasters second. You train with sword, axe, bow, armour, and shield, learning to survive in the heart of battle before turning your natural arcane talent into another weapon in your arsenal. Your magic is direct and practical: strengthen your body, destroy your enemies, or protect yourself long enough to destroy them.",
+    "You have little interest in the subtler applications of arcane magic. Illusions, divinations, enchantments, teleportation, and manipulation of the soul are concerns for other spellcasters. Your talents manifest through Alteration, Invocation, and Warding—the three schools most suited to surviving and winning a battle.",
+    "An Invocation spell is artillery. An Alteration spell turns you into a better weapon. A Warding spell keeps you standing while everyone else tries to kill you.",
+    "You may want to play a Warmage if you enjoy frontline combat, destructive magic, magical enhancement, and having the option to answer a tactical problem with either steel or raw arcane force.",
+    "A Warmage is not a Wizard who happens to carry a sword. A Warmage is a warrior who happens to be able to throw a fireball."
+   ],
+   "KEY ABILITY SCORES": [
+    "Charisma (min +2), Strength, Dexterity"
+   ],
+   "PROFICIENCIES": [
+    "You are proficient in the use of all light and medium armour and shields (except tower shields). You are proficient with all simple and martial weapons."
+   ],
+   "CLASS SKILLS": [
+    "Arcana, Athletics, Climbing, Crafting, Intimidate, Meditation, Mental Focus, Perception, Sense Motive, Survival"
+   ],
+   "SKILL POINTS": [
+    "4 + Int per level"
+   ],
+   "HIT POINTS": [
+    "10 + Con per level"
+   ],
+   "CLASS ABILITIES": [
+    "You gain the following abilities as a Warmage as you advance in levels."
+   ],
+   "BONUS FEATS": [
+    "At 1st level you gain one bonus class feat. You must meet its prerequisites or match the appropriate class traits (Warmage or Martial). You gain an additional bonus class feat at 3rd level and every 3 levels thereafter."
+   ],
+   "MAGICAL TRADITION": [
+    "You are an arcane, instinctive spell caster and draw your spells from the Arcane tradition.",
+    "Unlike other arcane casters, your magical talent is extremely narrow. You may only select Warmage spells belonging to one of the following schools:",
+    "*Alteration, Invocation, Warding*",
+    "At 1st level you may select any two PP 2 Arcane spells belonging to these schools and add them to your spell repertoire. At 3rd level and then every two levels thereafter (5th, 7th etc) you may select one additional Arcane spell from Alteration, Invocation, or Warding and add it to your repertoire.",
+    "You may cast these spells as long as you meet the casting requirements and do not need to memorise your spells.",
+    "At 5th level and then every two levels thereafter, you may swap any one spell from your repertoire for a new spell.",
+    "Spells gained independently from racial abilities, innate spells, another spellcasting class, magic items, or similar sources are unaffected."
+   ],
+   "MAGICAL ABILITY SCORE": [
+    "Your charisma is your magical ability score. You add your Cha to your Spellcraft bonus and as a static bonus to your PP."
+   ]
+  },
+  "abilities": {
+   "Arcane Resolve": {
+    "traitsLine": "",
+    "text": [
+     "Your natural magic has always given you the confidence to push yourself beyond reasonable limits.",
+     "You increase both your Conviction Pool and maximum Conviction Points by 1."
+    ]
+   },
+   "Arcane Armament": {
+    "traitsLine": "",
+    "text": [
+     "Your magic is instinctively channelled through the tools of battle rather than through a wand or staff. During your daily preparation, select one weapon with which you are proficient. This weapon becomes your Arcane Armament until your next daily preparation. Your Arcane Armament functions as your spellcasting focus. While wielding it:",
+     "You may use the weapon in place of a somatic component.",
+     "The weapon gains the Invested trait.",
+     "You gain the normal +1 item bonus to Cast a Spell checks granted by a casting focus.",
+     "If you are unable to use your Arcane Armament, you suffer the normal penalties associated with casting without your focus. You may select a different Arcane Armament during each daily preparation."
+    ]
+   },
+   "Battle Casting": {
+    "traitsLine": "",
+    "text": [
+     "You learned to cast magic in the same environment in which you learned to fight—in armour, under pressure, and with somebody trying to put a weapon through you. For the purposes of casting your Warmage spells, light and medium armour are not considered prohibited armour for arcane spellcasting.",
+     "Heavy armour remains prohibited and applies the normal penalties unless another ability or feat states otherwise.",
+     "Furthermore, while wielding your Arcane Armament, when you use Defensive Casting, the Spell Casting DC is increased by only +2 instead of becoming Very Hard (+5).",
+     "This ability only applies to spells cast through your Warmage class."
+    ]
+   },
+   "Arcane Impact": {
+    "traitsLine": "FLOURISH FORCE",
+    "text": [
+     "Action Free (0 AP); Trigger You successfully inflict HP damage with a weapon Strike.",
+     "You force raw arcane energy through your weapon at the moment of impact. After the attack has successfully inflicted HP damage, you may expend an amount of PP up to your class bonus -1 to inflict additional secondary force damage. For every 1 PP expended, the attack inflicts an additional 1d6 force damage.",
+     "The additional damage is treated as secondary damage and otherwise follows the normal rules for secondary damage.",
+     "Be aware that using Arcane Impact does not count as casting a spell for the purpose of Arcane Momentum."
+    ]
+   },
+   "Arcane Momentum": {
+    "traitsLine": "",
+    "text": [
+     "When you successfully inflict HP damage with a weapon Strike, you gain a +1-circumstance bonus to your next Cast a Spell check made before the end of your next turn. When you successfully cast a Warmage spell with a PP cost of at least 1, you gain a +1-circumstance bonus to your next weapon attack roll made before the end of your next turn.",
+     "You may benefit from both parts of Arcane Momentum during the same turn, but each bonus can only be held once and does not stack with itself."
+    ]
+   }
+  },
+  "abilityOrder": [
+   "Arcane Resolve",
+   "Arcane Armament",
+   "Battle Casting",
+   "Arcane Impact",
+   "Arcane Momentum"
+  ],
+  "table": [
+   [
+    1,
+    1,
+    6,
+    3,
+    0,
+    1,
+    1,
+    2,
+    0
+   ],
+   [
+    2,
+    2,
+    7,
+    4,
+    1,
+    1,
+    1,
+    4,
+    1
+   ],
+   [
+    3,
+    3,
+    8,
+    5,
+    2,
+    2,
+    2,
+    6,
+    2
+   ],
+   [
+    4,
+    4,
+    9,
+    6,
+    3,
+    2,
+    3,
+    8,
+    3
+   ],
+   [
+    5,
+    5,
+    10,
+    7,
+    4,
+    2,
+    3,
+    10,
+    3
+   ],
+   [
+    6,
+    6,
+    11,
+    8,
+    5,
+    3,
+    4,
+    12,
+    4
+   ],
+   [
+    7,
+    7,
+    12,
+    9,
+    6,
+    3,
+    5,
+    14,
+    5
+   ],
+   [
+    8,
+    8,
+    13,
+    10,
+    7,
+    3,
+    6,
+    16,
+    6
+   ],
+   [
+    9,
+    9,
+    14,
+    11,
+    8,
+    4,
+    6,
+    18,
+    6
+   ],
+   [
+    10,
+    10,
+    15,
+    12,
+    9,
+    4,
+    7,
+    20,
+    7
+   ],
+   [
+    11,
+    11,
+    16,
+    13,
+    10,
+    4,
+    8,
+    22,
+    8
+   ],
+   [
+    12,
+    12,
+    17,
+    14,
+    11,
+    5,
+    9,
+    24,
+    9
+   ],
+   [
+    13,
+    13,
+    18,
+    15,
+    12,
+    5,
+    9,
+    26,
+    9
+   ],
+   [
+    14,
+    14,
+    19,
+    16,
+    13,
+    5,
+    10,
+    28,
+    10
+   ],
+   [
+    15,
+    15,
+    20,
+    17,
+    14,
+    6,
+    11,
+    30,
+    11
+   ],
+   [
+    16,
+    16,
+    21,
+    18,
+    15,
+    6,
+    12,
+    32,
+    12
+   ],
+   [
+    17,
+    17,
+    22,
+    19,
+    16,
+    6,
+    12,
+    34,
+    12
+   ],
+   [
+    18,
+    18,
+    23,
+    20,
+    17,
+    7,
+    13,
+    36,
+    13
+   ],
+   [
+    19,
+    19,
+    24,
+    21,
+    18,
+    7,
+    14,
+    38,
+    14
+   ],
+   [
+    20,
+    20,
+    25,
+    22,
+    19,
+    7,
+    15,
+    40,
+    15
+   ]
+  ]
+ },
+ "wealth": {
+  "Beastwalker": -1,
+  "Warlord": 2,
+  "Berserker": 0,
+  "Warmage": 1,
+  "Bravo": 1
+ },
+ "specialist": {
+  "intro": [
+   "Warmages wield a narrow but potent form of magic. The following specialist spells belong to the Alteration, Invocation and Warding schools and are available through the Specialist Spell feat or an appropriate class feature. Specialist spells follow the rules in the Core Rulebook, including their Very Easy casting DC (−5) and character-level PP limit. A creature granted one as an innate spell instead follows the normal innate spell rules."
+  ],
+  "order": [
+   "Arcane Brace",
+   "Arcane Footwork",
+   "Bastion Pulse",
+   "Battle Calls",
+   "Rending Shockwave",
+   "Sundering Pulse"
+  ],
+  "spells": {
+   "Arcane Brace": {
+    "pp": 1,
+    "traitsLine": "UTILITY WARDING WARMAGE",
+    "meta": [
+     "Cast R (somatic); Trigger you are hit by a physical weapon attack"
+    ],
+    "text": [
+     "You draw raw arcane energy around your body, hardening your defences at the moment of impact. Reduce the HP damage from the triggering attack by 4, after all normal damage mitigation but before applying temporary HP. This does not prevent any critical injury or other effect of the attack."
+    ],
+    "outcomes": {},
+    "warps": [
+     {
+      "pp": 1,
+      "text": "increase the damage reduction by 2."
+     }
+    ]
+   },
+   "Arcane Footwork": {
+    "pp": 1,
+    "traitsLine": "ALTERATION MOVEMENT UTILITY WARMAGE",
+    "meta": [
+     "Cast 1 AP (somatic)"
+    ],
+    "text": [
+     "You channel a momentary surge of energy through your limbs. Move up to 10 feet, without provoking reactions triggered by movement. This is a movement action and does not allow you to move through occupied spaces or ignore difficult terrain. You cannot move further than your current Speed."
+    ],
+    "outcomes": {},
+    "warps": [
+     {
+      "pp": 2,
+      "text": "increase the maximum distance by 5 feet."
+     }
+    ]
+   },
+   "Bastion Pulse": {
+    "pp": 7,
+    "traitsLine": "UTILITY WARDING WARMAGE",
+    "meta": [
+     "Cast 2 AP (somatic, verbal)",
+     "Area 15-foot emanation; Targets you and willing allies within the area",
+     "Duration until the end of your next turn"
+    ],
+    "text": [
+     "You drive a wave of protective magic into the warriors around you. Each target gains 10 temporary HP and a +1-status bonus to DB. The temporary HP and DB bonus expire when the spell ends. A creature must be within the area when the spell is cast, but may subsequently leave it without losing the benefits."
+    ],
+    "outcomes": {},
+    "warps": [
+     {
+      "pp": 2,
+      "text": "increase the temporary HP by 5."
+     },
+     {
+      "pp": 4,
+      "text": "increase the DB bonus by +1 (max +3)."
+     },
+     {
+      "pp": 2,
+      "text": "increase the radius by 5 feet (max 30 feet)."
+     }
+    ]
+   },
+   "Battle Calls": {
+    "pp": 1,
+    "traitsLine": "ALTERATION AUDITORY UTILITY WARMAGE",
+    "meta": [
+     "Cast 1 AP (verbal)",
+     "Range 30 feet; Targets up to 2 willing allies who can hear you",
+     "Duration until the end of each target's next turn"
+    ],
+    "text": [
+     "You give a brief command charged with arcane power. Choose one of the following calls for each target:",
+     "Advance The target gains a +5-foot status bonus to Speed.",
+     "Guard The target gains a +1-status bonus to DB.",
+     "Strike The target gains a +1-status bonus to their next weapon attack roll; this benefit ends after that roll.",
+     "Each target may benefit from only one Battle Calls spell at a time."
+    ],
+    "outcomes": {},
+    "warps": [
+     {
+      "pp": 2,
+      "text": "affect one additional willing ally within range."
+     },
+     {
+      "pp": 4,
+      "text": "increase the DB and AB bonuses by +1 (max +3) and the Speed bonus by 5 feet (max +15 feet)."
+     }
+    ]
+   },
+   "Rending Shockwave": {
+    "pp": 7,
+    "traitsLine": "FORCE INVOCATION SAVE WARMAGE",
+    "meta": [
+     "Cast 2 AP (somatic, verbal)",
+     "Area 15-foot emanation; Targets all other creatures in the area",
+     "Saving Throw Basic Reflex",
+     "Base Damage 1d6"
+    ],
+    "text": [
+     "A pulse of arcane force erupts from you, inflicting 6d6 force damage to each target. On a failed save, the target is also pushed 5 feet directly away from you. On a fumble, it is pushed 10 feet and knocked prone. This movement does not provoke reactions."
+    ],
+    "outcomes": {},
+    "warps": [
+     {
+      "pp": 1,
+      "text": "increase the damage by 1d6."
+     },
+     {
+      "pp": 2,
+      "text": "increase the radius by 5 feet."
+     }
+    ]
+   },
+   "Sundering Pulse": {
+    "pp": 1,
+    "traitsLine": "FORCE INVOCATION SAVE WARMAGE",
+    "meta": [
+     "Cast 1 AP (somatic); Requirements you inflicted HP damage on the target with a weapon Strike this turn",
+     "Range 30 feet; Targets the creature struck",
+     "Saving Throw Fortitude",
+     "Duration until the end of the target's next turn"
+    ],
+    "text": [
+     "A pulse of force follows your blow, upsetting the target's balance."
+    ],
+    "outcomes": {
+     "critical": "The target is unaffected.",
+     "success": "The target is unaffected.",
+     "failure": "The target is Off-Target.",
+     "fumble": "The target is Off-Target and Stunned 1."
+    },
+    "warps": [
+     {
+      "pp": 4,
+      "text": "on a failed save, also apply Stunned 1; on a fumble, increase Stunned to 2 (select once)."
+     }
+    ]
+   }
+  }
+ }
+}

@@ -1,0 +1,53 @@
+{
+  "_id": "v6AQsV5qYIunsCTr",
+  "name": "Targe",
+  "img": "systems/trg-prime/assets/shields/light-steel-shield.png",
+  "type": "shield",
+  "system": {
+    "quantity": 1,
+    "weight": 5,
+    "price": 80,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 10,
+      "max": 10
+    },
+    "traits": "",
+    "description": "Forged for survival in the frozen north, the Targe is made from layered steel and reinforced with thick animal hide. The Akindri warriors who carry it prize its sturdy design, which allows them to press on through freezing winds and blizzards. Its rounded shape deflects blows with ease, while its reinforced edges can be used as a secondary weapon in close combat. When used to shield bash, it gains the versatile-s trait.",
+    "dr": 1,
+    "hardness": 0,
+    "brokenThreshold": 0,
+    "proficiency": "",
+    "penalty": -1,
+    "defenceBonus": 1,
+    "category": "light",
+    "metal": true,
+    "itemLevel": 1,
+    "shieldBashDamage": "1d4",
+    "shieldBashFumbleDC": 6,
+    "shieldBashDamageType": "bludgeoning"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "bashVersatile": "slashing"
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.26",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!v6AQsV5qYIunsCTr"
+}

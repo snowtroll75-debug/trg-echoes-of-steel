@@ -1,0 +1,68 @@
+{
+  "_id": "QDmgCsoJ2bgF9EK4",
+  "name": "Duellist's Swagger",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "",
+    "active": true,
+    "description": "<p><strong>BRAVO</strong></p>\n<p>You gain a +2-circumstance bonus to all Perform and Deception checks made during combat. Furthermore, if you succeed at a Perform check to Refocus via Battle Performer, you regain 1 lost Hit Point per level. You may use the latter part of this feat an amount of times per day equal to your Charisma ability score.</p>\n<p><em>Offered on screen: tick boxes: +2 circumstance to Perform and Deception checks in combat.</em></p>\n<p><em>Applied automatically: a successful Battle Performer Refocus restores 1 HP per level, Charisma times a day.</em></p>",
+    "usesPerDay": "Charisma",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "Bravo",
+    "sourceArchetype": "",
+    "traits": "Bravo",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosClassFeat": true,
+      "conditionals": [
+        {
+          "kind": "modifier",
+          "label": "Duellist's Swagger",
+          "scope": "During combat",
+          "auto": false,
+          "when": {
+            "checkTypes": [
+              "skill"
+            ],
+            "subjects": [
+              "perform",
+              "deception"
+            ]
+          },
+          "value": 2,
+          "type": "circumstance"
+        }
+      ]
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!QDmgCsoJ2bgF9EK4"
+}

@@ -1,0 +1,93 @@
+{
+  "_id": "kscrp3Yi89BUGkju",
+  "name": "Strongbow",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "General",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Str +3, Bow proficiency, Weapon Focus (Bow)",
+    "active": true,
+    "description": "<p><em>With each draw of the string, your raw power infuses the flight of your arrows, turning each shot into a thunderous bolt.</em></p>\n<p><strong>Prerequisites</strong> Str +3, Bow proficiency, Weapon Focus (Bow)</p>\n<p>You may use your Strength modifier instead of Dexterity for attack rolls when using longbows and shortbows (not crossbows).</p>\n<p><em>Prerequisite Strength 3, Graham's of 4 December 2026 (printed \"Strength 15\", left from an earlier d100 version).</em></p>\n<p><em>Applied automatically: a longbow or shortbow's attack rolls use your Strength when it is better than your Dexterity; not a crossbow (TRG Prime 3.721.16). Weapon Focus (Bow) checked by the module.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [
+    {
+      "_id": "xCNCmC93fTxJx8Zf",
+      "name": "Strongbow: bows",
+      "img": "icons/svg/upgrade.svg",
+      "transfer": true,
+      "disabled": false,
+      "changes": [],
+      "flags": {
+        "trg-prime": {
+          "featPassive": true,
+          "rangedAbility": {
+            "label": "Strongbow",
+            "attack": [
+              "strength"
+            ],
+            "groups": [
+              "bow"
+            ],
+            "notTraits": [
+              "mechanical"
+            ]
+          }
+        }
+      },
+      "type": "base",
+      "system": {},
+      "origin": null,
+      "duration": {},
+      "statuses": [],
+      "description": "Strength for longbow and shortbow attack rolls (not crossbows).",
+      "tint": "#ffffff",
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "trg-prime",
+        "systemVersion": "3.721.2",
+        "createdTime": 1789000000000,
+        "modifiedTime": 1789000000000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!items.effects!kscrp3Yi89BUGkju.xCNCmC93fTxJx8Zf"
+    }
+  ],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosGeneralFeat": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!kscrp3Yi89BUGkju"
+}

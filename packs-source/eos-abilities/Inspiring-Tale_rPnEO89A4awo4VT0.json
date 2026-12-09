@@ -1,0 +1,43 @@
+{
+  "_id": "rPnEO89A4awo4VT0",
+  "name": "Inspiring Tale",
+  "img": "icons/svg/aura.svg",
+  "type": "ability",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Racial",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "",
+    "active": true,
+    "description": "<p><strong>Inspiring Tale</strong></p>\n<p>You may inspire your allies with tales of wonder and bravado whilst fighting. You may cast the Specialist Bard spell Inspire Courage as an Innate spell. This spell is added to your Signature Acts and is refocused accordingly.</p>\n<p>Be aware that this ability is not classed as magical and is purely based upon your characters innate inspiration.</p>\n<p><em>Use: Inspire Courage as an innate spell, cast at your level's PP (Graham, 1 and 5 December 2026); it spends your Signature Act's use and is refocused with it. Not magical: damage asks no Spell Concentration check for it (Graham, 5 December 2026; TRG Prime 3.721.21).</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "traits": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosGranted": "Demagogue"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!rPnEO89A4awo4VT0"
+}

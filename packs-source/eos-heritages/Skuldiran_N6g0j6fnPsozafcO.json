@@ -1,0 +1,77 @@
+{
+  "_id": "N6g0j6fnPsozafcO",
+  "name": "Skuldiran",
+  "img": "icons/svg/mystery-man.svg",
+  "type": "heritage",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Heritage",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "",
+    "active": true,
+    "description": "<p>The Skuldiran are bred and trained for front-line combat. Heavily armoured and unflinching, they form the unbreakable shield of Drazhkarin legions.</p>\n<p>You lower the ACP and speed penalties associated with armour and shields by 1.</p>\n<p><em>By hand for now: lower the armour check penalty of your armour and shield by 1 and their Speed penalty by one step. The core has no place for a character-wide reduction; the seam is proposed as D8 in the core dependencies.</em></p>",
+    "sourceRace": "Drazhkarin",
+    "abilityModifiers": "",
+    "grantedFeats": "",
+    "grantedSpells": "",
+    "grantedWeapons": "",
+    "racialAbilities": "",
+    "removedAbilities": "",
+    "loyalties": "",
+    "specialistSkills": "",
+    "coreLanguages": "",
+    "additionalLanguages": "",
+    "languageChoices": ""
+  },
+  "effects": [
+    {
+      "_id": "D7HaqLr6m7SwsBIy",
+      "name": "Skuldiran: armour and shields",
+      "img": "icons/svg/book.svg",
+      "transfer": true,
+      "disabled": false,
+      "changes": [],
+      "flags": {
+        "trg-prime": {
+          "featNote": true
+        }
+      },
+      "type": "base",
+      "system": {},
+      "origin": null,
+      "duration": {},
+      "statuses": [],
+      "description": "The ACP and Speed penalties of your armour and shields are lowered by 1.",
+      "tint": "#ffffff",
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "trg-prime",
+        "systemVersion": "3.721.2",
+        "createdTime": 1789000000000,
+        "modifiedTime": 1789000000000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!items.effects!N6g0j6fnPsozafcO.D7HaqLr6m7SwsBIy"
+    }
+  ],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!N6g0j6fnPsozafcO"
+}

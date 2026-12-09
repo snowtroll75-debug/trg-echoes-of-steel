@@ -1,0 +1,49 @@
+{
+  "_id": "auEAku38Cv7BVf1T",
+  "name": "Arcane Bulwark",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "BAB +14, Warded Advance",
+    "active": true,
+    "description": "<p><strong>WARMAGE</strong></p>\n<p><strong>Prerequisites</strong> BAB +14, Warded Advance</p>\n<p>While you are under the effects of a Warding spell that you cast upon yourself, you gain:</p>\n<p>-   +1 Base DR</p>\n<p>-   CR 1</p>\n<p>-   Advantage on checks and saving throws made to resist being Shoved, Tripped, Grappled, or otherwise moved against your will</p>\n<p>These benefits end immediately if the Warding spell affecting you ends.</p>\n<p>Be aware that if you are affected by more than one Warding spell, the benefits of Arcane Bulwark do not stack.</p>\n<p><em>Applied automatically: while a Warding spell you cast on yourself holds: +1 base DR and critical resistance 1, and a tick box for advantage against being Shoved, Tripped, Grappled or moved. One set, however many wards.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "Warmage",
+    "sourceArchetype": "",
+    "traits": "Warmage",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosClassFeat": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!auEAku38Cv7BVf1T"
+}

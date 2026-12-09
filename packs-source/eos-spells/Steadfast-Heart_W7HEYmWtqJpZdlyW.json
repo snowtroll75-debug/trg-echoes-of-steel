@@ -1,0 +1,118 @@
+{
+  "_id": "W7HEYmWtqJpZdlyW",
+  "name": "Steadfast Heart",
+  "img": "icons/svg/holy-symbol.svg",
+  "type": "spell",
+  "system": {
+    "tradition": "divinity, verdant",
+    "category": "utility",
+    "level": 0,
+    "ppCost": 2,
+    "castAP": 2,
+    "range": "touch",
+    "area": "",
+    "targets": "1 willing creature",
+    "duration": "1 minute",
+    "defence": "",
+    "baseDamage": "",
+    "damage": {
+      "formula": "",
+      "type": "",
+      "persistent": ""
+    },
+    "casterLevelMods": [],
+    "effects": [
+      {
+        "kind": "conditional",
+        "label": "Steadfast Heart",
+        "target": "targets",
+        "grants": [
+          {
+            "kind": "modifier",
+            "value": 2,
+            "type": "status",
+            "label": "Steadfast Heart",
+            "scope": "saving throws against effects with the Fear trait",
+            "when": {
+              "checkTypes": [
+                "save"
+              ],
+              "traits": [
+                "fear"
+              ]
+            },
+            "auto": true
+          }
+        ]
+      },
+      {
+        "kind": "conditionRelief",
+        "target": "targets",
+        "label": "Steadfast Heart",
+        "condition": "frightened",
+        "amount": 1,
+        "oncePerMinute": "steadfastHeart"
+      }
+    ],
+    "warps": [
+      {
+        "ppCost": 2,
+        "text": "affect one additional willing creature within 30 feet (including the original target; the range becomes 30 feet)",
+        "mods": {
+          "extraTargets": 1,
+          "rangeOverride": "30 feet"
+        }
+      },
+      {
+        "ppCost": 4,
+        "text": "increase the saving throw bonus by +1 (max +4)",
+        "mods": {
+          "bonusValue": 1,
+          "bonusMax": 4
+        },
+        "maxTimes": 2
+      }
+    ],
+    "apOptions": [],
+    "prepared": false,
+    "sustained": false,
+    "sustainType": "",
+    "areaTargeting": "all",
+    "specialist": false,
+    "specialistClass": "",
+    "innate": false,
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "components": {
+      "somatic": true,
+      "verbal": true,
+      "material": false,
+      "focus": false
+    },
+    "traits": "Utility, Warding",
+    "description": "<p><strong>STEADFAST HEART</strong> PP 2</p>\n<p><strong>UTILITY WARDING</strong></p>\n<p><strong>Tradition</strong> divinity, verdant</p>\n<p><strong>Cast</strong> 2 AP (somatic, verbal)</p>\n<p><strong>Range</strong> touch; <strong>Targets</strong> 1 willing creature</p>\n<p><strong>Duration</strong> 1 minute</p>\n<p>You surround the target with a quiet mantle of courage. The target gains a +2-status bonus to saving throws against effects with the Fear trait. If the target already has the Frightened condition when you cast the spell, reduce that condition by 1 (minimum 0). A creature may benefit from this reduction only once per minute.</p>\n<p><strong>WARPING OPTIONS</strong></p>\n<p><strong>+2 PP:</strong> affect one additional willing creature within 30 feet (including the original target; the range becomes 30 feet).</p>\n<p><strong>+4 PP:</strong> increase the saving throw bonus by +1 (max +4).</p>\n<p><em>In Foundry:</em> the target's saving throws against effects with the Fear trait take the status bonus automatically. A target that is Frightened when the spell lands has it reduced by 1, and not again within a minute, whoever casts (Graham, 6 December 2026; core 3.721.24, G4). Both warps; each extra target has the bonus and the reduction.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosSpell": "steadfastHeart"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!W7HEYmWtqJpZdlyW"
+}

@@ -1,0 +1,50 @@
+{
+  "_id": "2gUCidWeKOaaQ6cR",
+  "name": "Carnivaleur",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Echoes of Steel",
+    "category": "Archetype",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Artistry 2 ranks, Perform 2 ranks",
+    "active": true,
+    "description": "<p><strong>BARD BRAVO</strong></p>\n<p><em>In the ever-changing arenas of the Minstrel's Court, where the clash of steel rings as melodically as the strum of a lute, you emerge with a flourish as a Battledancer. Your movements, a blend of lethal precision and captivating grace, transform the chaos of combat into a choreographed spectacle. Each step and strike tells a story—a dance of life and death—watched in awe by all who witness your artistry.</em></p>\n<p><strong>Prerequisites</strong> Artistry 2 ranks, Perform 2 ranks</p>\n<p>You are a master of movement in combat, using your rhythm to confuse your enemies.</p>\n<p>As long as you move at least 10 feet during your turn, you gain a +1-circumstance bonus to your Defensive Bonus (DB) until the start of your next turn.</p>\n<p>Finally, you also gain the Mobile Strike ability.</p>\n<p><strong>Progression Requirements</strong> Perform +10 ranks</p>\n<p><em>Applied automatically: at the end of a turn in which you moved 10 feet or more: +1 circumstance DB until your next turn begins.</em></p>\n<p><em>Use: Mobile Strike, on its own entry.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Bard, Bravo",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "Mobile Strike",
+    "grantedFeats": "",
+    "progressionRequirements": "Perform +10 ranks"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eosArchetype": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.721.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!2gUCidWeKOaaQ6cR"
+}
