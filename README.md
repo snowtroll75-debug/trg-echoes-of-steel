@@ -25,6 +25,10 @@ Each push to `main` runs `.github/workflows/release.yml`. When `module.json`'s v
 
 No other sourcebook module is needed.
 
+## What 0.20.1 changes
+
+**Brace Against's card** reads Success or Failure: the Weightlifting check is rolled against the attacker's total + 1. And the module now installs and updates from its manifest URL (above). See `docs/ECHOES_OF_STEEL_RELEASE_NOTES_0.20.1.md`.
+
 ## What 0.20.0 adds
 
 **Block 13, the remaining 28 general feats of Chapter 5. Needs TRG Prime 3.721.33.** The Hero feats, Graceful and Powerful, Brace Against, Be Still and Still As Stone, False Centre, Coalition Master, Tactical Retreat and the rest, built to Graham's rulings of 9 December 2026. See `docs/ECHOES_OF_STEEL_RELEASE_NOTES_0.20.0.md`.

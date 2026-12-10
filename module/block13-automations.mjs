@@ -13,7 +13,7 @@
 import { B6_SHARED } from "./block6-automations.mjs";
 import {
   HERO_FEATS, heroEligibility, rerollOffer, turnKey, roundKey, INSIGHT_ROW, INSIGHT_SECONDS, movedFeet, BE_STILL_ROW, STILL_AS_STONE_ROW,
-  braceHolds, ATTITUDES, coalitionEarned, coalitionRow, acrobaticMovement, falseCentreResult, falseCentreDB, quickSheathFree, signallingCheap,
+  braceHolds, braceDC, ATTITUDES, coalitionEarned, coalitionRow, acrobaticMovement, falseCentreResult, falseCentreDB, quickSheathFree, signallingCheap,
   ROLL_WITH_IT_CHOICES, ROPE_MASTERY_LINE, TACTICAL_RETREAT_LINE, retreatSkills, succeeded, critical
 } from "./block13-rules.mjs";
 import { UNTIL_TURN_OF_FLAG, UNTIL_TURN_END_OF_FLAG } from "./block2-automations.mjs";
@@ -116,7 +116,10 @@ export const B13_REACTION_STEPS = Object.freeze({
   async "eos-b13-brace"(actor, answer, data = {}) {
     if (answer !== "yes") return null;
     if (!(await h().spendReaction(actor, "Brace Against"))) return null;
-    const check = await h().rollCheck({ actor, label: `${actor.name} — Weightlifting (Athletics)`, subtitle: `Brace Against — beat ${data.total}`, type: "skill", subject: "athletics" });
+    // AGAINST A DC (0.20.1): the attacker's total + 1, so the card reads
+    // Success exactly when the result exceeds it. braceHolds still decides.
+    const dc = braceDC(data.total);
+    const check = await h().rollCheck({ actor, label: `${actor.name} — Weightlifting (Athletics)`, subtitle: `Brace Against — beat ${data.total}`, type: "skill", subject: "athletics", ...(dc !== null ? { dc } : {}) });
     return { total: Number(check?.outcome?.total) };
   },
   /** False Centre: a creature that can see you, and Deception or Stealth against its Will DC. */

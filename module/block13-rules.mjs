@@ -111,6 +111,12 @@ export const STILL_AS_STONE_ROW = Object.freeze({ kind: "advantage", label: "Sti
 
 /** "If your result exceeds the attacker's check result". */
 export const braceHolds = (yours, theirs) => Number.isFinite(Number(yours)) && Number.isFinite(Number(theirs)) && Number(yours) > Number(theirs);
+/**
+ * The DC the Weightlifting check is rolled against (0.20.1): one more than
+ * the attacker's total, so the card's Success is exactly "exceeds". It was
+ * rolled with no DC and the card read "Awaiting Difficulty".
+ */
+export const braceDC = (theirs) => Number.isFinite(Number(theirs)) && theirs !== null && theirs !== "" ? Math.trunc(Number(theirs)) + 1 : null;
 
 /* ---- Coalition Master (R7) ---- */
 

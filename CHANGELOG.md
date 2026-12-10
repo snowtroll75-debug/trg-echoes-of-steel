@@ -1,9 +1,11 @@
 # Changelog
 
-## Unreleased — 10 December 2026: install links
+## 0.20.1 — 10 December 2026: Brace Against's card; install links
 
-- `module.json` gains `url`, `manifest` (the raw `main/module.json`) and `download` (the v0.20.0 release's `trg-echoes-of-steel.zip`), so Foundry can install and update the module by its manifest URL.
-- `.github/workflows/release.yml` publishes release `v<version>` with `trg-echoes-of-steel.zip` on each push to `main` whose version has no release yet. The version stays 0.20.0.
+Needs TRG Prime 3.721.33. Full notes: `docs/ECHOES_OF_STEEL_RELEASE_NOTES_0.20.1.md`. Run in the Test world as GM on 10 December 2026: `docs/ECHOES_OF_STEEL_LIVE_TEST_0.20.1.md`.
+
+- Brace Against's Weightlifting check is rolled against the attacker's total + 1, so its card reads Success or Failure instead of "Awaiting Difficulty".
+- `module.json` gains `url`, `manifest` and `download`; `.github/workflows/release.yml` publishes release `v<version>` with `trg-echoes-of-steel.zip` on each push to `main` whose version has no release yet.
 
 ## 0.20.0 — 9 December 2026: Block 13, the remaining general feats
 
