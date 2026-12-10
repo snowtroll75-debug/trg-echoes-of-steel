@@ -3,6 +3,9 @@
   "title": "TRG Prime: Echoes of Steel",
   "description": "The Echoes of Steel sourcebook for TRG Prime. Block 1 (0.1.0): the five races (Astoriath, Drazhkarin, Kyraxi, Minoth, Mithgarim), their twenty-two heritages and racial abilities, the fourteen backgrounds and the feats they grant. Classes, the remaining feats, gear, firearms, the Grimoire, magic items and Mass Combat follow in later blocks.",
   "version": "0.20.0",
+  "url": "https://github.com/snowtroll75-debug/trg-echoes-of-steel",
+  "manifest": "https://raw.githubusercontent.com/snowtroll75-debug/trg-echoes-of-steel/main/module.json",
+  "download": "https://github.com/snowtroll75-debug/trg-echoes-of-steel/releases/download/v0.20.0/trg-echoes-of-steel.zip",
   "compatibility": {
     "minimum": "14",
     "verified": "14.367"

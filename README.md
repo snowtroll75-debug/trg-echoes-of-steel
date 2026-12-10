@@ -7,11 +7,21 @@ A companion module for the TRG Prime system on Foundry VTT V14. It adds the Echo
 ## Requirements
 
 - Foundry VTT 14
-- TRG Prime 3.721.32 or later (0.16.1 needs 3.721.30)
+- TRG Prime 3.721.33 or later
 
 ## Install
 
-Unzip into `Data/modules/`, so that the folder is `Data/modules/trg-echoes-of-steel/`. Enable **TRG Prime: Echoes of Steel** in the world's module settings.
+In Foundry's **Add-on Modules → Install Module**, paste this manifest URL and install:
+
+```
+https://raw.githubusercontent.com/snowtroll75-debug/trg-echoes-of-steel/main/module.json
+```
+
+Foundry then offers each new version as an update. Or download `trg-echoes-of-steel.zip` from the repository's Releases and unzip it into `Data/modules/`, so that the folder is `Data/modules/trg-echoes-of-steel/`. Enable **TRG Prime: Echoes of Steel** in the world's module settings.
+
+### Publishing a version
+
+Each push to `main` runs `.github/workflows/release.yml`. When `module.json`'s version has no release yet, it builds `trg-echoes-of-steel.zip` (module.json at the root, with `module`, `scripts`, `packs`, the README and the changelog) and publishes it as release `v<version>`. A version bump must also change the tag in `module.json`'s `download` link; the workflow refuses to publish if the link does not name the new tag.
 
 No other sourcebook module is needed.
 
