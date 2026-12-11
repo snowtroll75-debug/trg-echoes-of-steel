@@ -52,7 +52,7 @@ export const SHIFTING_ACTION = Object.freeze({
   checkType: "skill",
   against: "selfLevelDC",
   outcomesApplied: true,
-  requirements: "You are using Animal Shift or Natural Aspect (press Use on the ability).",
+  requirements: "You are using Animal Shift or Natural Aspect (press Use on the ability), or casting a Wild Shape form with the Shifting & Druids option on.",
   outcomes: {
     heroic: "",
     critical: BOOK_B3.shifting.outcomes.critical,
@@ -148,6 +148,97 @@ export function animalShiftSpell(spellData, shape, ap) {
 export function inAnimalForm(grantedTraits) {
   const traits = Array.from(grantedTraits ?? []).map((t) => String(t).trim().toLowerCase());
   return (traits.includes("animal") || traits.includes("beast")) && traits.includes("polymorph");
+}
+
+/* ------------------------------------------------------------------ */
+/* Shifting & Druids (0.21.0)                                            */
+/* ------------------------------------------------------------------ */
+
+/**
+ * SHIFTING & DRUIDS, an optional rule in a text box of Chapter 4: "You may
+ * wish to use the Shifting (Meditation) action for Druids when they use their
+ * Wildshape ability. If this is the case, then the Druid is no longer
+ * restricted to how many times per day that they can use the ability but
+ * instead adheres to the guidelines above."
+ *
+ * Graham, 11 December 2026: "I would like an option for this to be turned on
+ * or off however in settings (with the default being off)."
+ *
+ * With it on, casting a Wild Shape form (Shape Of The Animal, or the
+ * Humanoid, Plant, Elemental or Wyrm form a Wild Shape feat unlocks) rolls the
+ * Shifting check first, and the check decides, as for the Beastwalker:
+ * 1 or 2 AP, whether the form is taken, and how long after it ends Wild Shape
+ * may be used again (10 minutes on a Critical, 1 hour otherwise; a Fumble
+ * until the next daily preparation). No daily use is spent.
+ */
+export const SETTING_DRUID_SHIFTING = "shiftingAndDruids";
+
+/** The five spells Wild Shape takes a form through (the core's pool and its four members). */
+export const WILD_SHAPE_FORMS = Object.freeze([
+  "shape of the animal", "shape of the humanoid", "shape of the plant", "shape of the elemental", "shape of the wyrm"
+]);
+
+/** The core's ability, by name. */
+export const WILD_SHAPE_NAME = "wild shape";
+
+/** Wild Shape's one wait and lock: every form is the same ability. */
+export const WILD_SHAPE_KEY = "wildShape";
+
+const lower = (v) => String(v ?? "").trim().toLowerCase();
+
+/**
+ * Is this cast a Druid using Wild Shape, under the option? The form spell as an
+ * innate spell, on a creature that has the Wild Shape ability, and not the
+ * copy this module casts once the check is made.
+ */
+export function isWildShapeCast({ enabled = false, spell = null, itemNames = [] } = {}) {
+  if (enabled !== true || !spell || spell.type !== "spell") return false;
+  if (spell.system?.innate !== true) return false;
+  if (spell.flags?.[SYSTEM_ID]?.innateOnce) return false;
+  if (!WILD_SHAPE_FORMS.includes(lower(spell.name))) return false;
+  return Array.from(itemNames ?? []).some((n) => lower(n) === WILD_SHAPE_NAME);
+}
+
+/**
+ * The form spell to cast once the check is made: the Druid's own spell as it
+ * stands (its warps, its tradition, the duration Wild Shape gives it), at the
+ * AP the check gave.
+ *
+ * ITS NAME CARRIES "(Shifting)". The core finds Wild Shape's daily pool by
+ * the form spell's exact name, so a copy named "Shape Of The Plant" would
+ * still count, and spend, the Druid's daily uses. The name still begins
+ * "Shape Of The", which is how the core reads that a creature is in a form.
+ */
+export function wildShapeCopy(spellData, ap) {
+  const data = JSON.parse(JSON.stringify(spellData ?? {}));
+  delete data._id;
+  const system = data.system ?? (data.system = {});
+  const parse = (v) => { try { return Array.isArray(v) ? v : JSON.parse(v || "[]"); } catch { return []; } };
+  const shaped = (was, list) => (typeof was === "string" ? JSON.stringify(list) : list);
+  const options = parse(system.apOptions);
+  if (options.length) system.apOptions = shaped(system.apOptions, options.map((o) => ({ ...o, ap: Number(ap) })));
+  system.castAP = Number(ap);
+  // NOT FOCUS, as for Animal Shift: the core's Wild Shape button gives the
+  // form spell the Focus trait, and the core counts a Focus innate spell with
+  // no count of its own as one use, so the unsaved copy would read as spent
+  // and be refused (found in the live test, 11 December 2026).
+  system.traits = String(system.traits ?? "").split(",").map((t) => t.trim()).filter((t) => t && t.toLowerCase() !== "focus").join(", ");
+  data.name = `${String(data.name ?? "").replace(/\s*\(Shifting\)$/i, "")} (Shifting)`;
+  return data;
+}
+
+/** In any form: a granted Polymorph trait (every Shape spell lays one). */
+export function inPolymorphForm(grantedTraits) {
+  return Array.from(grantedTraits ?? []).some((t) => lower(t) === "polymorph");
+}
+
+/** The cast that put a creature in its present form. */
+export function polymorphCastId(effects) {
+  for (const e of Array.from(effects ?? [])) {
+    const f = e?.flags?.[SYSTEM_ID] ?? {};
+    if (e?.disabled !== true && inPolymorphForm(f.grantedTraits) && f.castId) return String(f.castId);
+  }
+  return null;
 }
 
 /** Beast Shift: the spell and its forms (Shape Of The Beast's own option labels). */
@@ -381,7 +472,7 @@ export const BLOCK3_AUTOMATIONS = Object.freeze({
 export function onActionAttemptB3({ actor, action } = {}) {
   if (String(action?.key ?? "") !== "shifting" || !actor) return true;
   if (PENDING.has(actor.uuid)) return true;
-  return warn("Shifting is rolled from Animal Shift or Natural Aspect: press Use on the ability.");
+  return warn("Shifting is rolled from Animal Shift or Natural Aspect (press Use on the ability), or by casting a Wild Shape form when the Shifting & Druids option is on.");
 }
 
 /**
@@ -473,6 +564,49 @@ async function castAnimalShift(actor, item, result, beast = "") {
   return taken([h.line(`<strong>${shape} form</strong> for 1 hour, cast at ${level} PP (your level). End the form from your Effects to revert.`)]);
 }
 
+/** Is the Shifting & Druids option on? (Off by default.) */
+export function druidShiftingOn() {
+  try { return globalThis.game?.settings?.get(MODULE_ID, SETTING_DRUID_SHIFTING) === true; } catch { return false; }
+}
+
+/**
+ * THE CAST'S PRELUDE (core registerCastPrelude): a Druid casting a Wild Shape
+ * form, with the option on, makes the Shifting check instead. The prelude
+ * always takes the cast over, so a refused or cancelled check casts nothing
+ * and spends no daily use; the form, if taken, is cast once the check has a
+ * degree (onActionResolvedB3).
+ */
+export async function druidShiftingPrelude({ actor, spell } = {}) {
+  const itemNames = Array.from(actor?.items ?? []).map((i) => i.name);
+  if (!isWildShapeCast({ enabled: druidShiftingOn(), spell, itemNames })) return null;
+  const label = "Wild Shape";
+  const refusal = shiftLockRefusal((actor.getFlag(MODULE_ID, SHIFT_LOCK_FLAG) ?? {})[WILD_SHAPE_KEY], worldTime());
+  if (refusal) { warn(`${label}: ${refusal}.`); return { handled: true, result: null }; }
+  if ((actor.getFlag(MODULE_ID, SHIFT_WAIT_FLAG) ?? {})[WILD_SHAPE_KEY]) { warn(`${label}: you are already in a form. End it from your Effects first.`); return { handled: true, result: null }; }
+  if (combatFor(actor) && Number(actor.system.resources?.ap?.value ?? 0) < 2) { warn(`${label}: keep 2 AP for it — the Shifting check decides whether it costs 1 or 2.`); return { handled: true, result: null }; }
+  PENDING.set(actor.uuid, { key: WILD_SHAPE_KEY, spellId: spell.id, label });
+  try {
+    await helpers().resolveAction(actor, SHIFTING_ACTION, { invokedSkillKey: "meditation" });
+  } finally {
+    setTimeout(() => { if (PENDING.get(actor.uuid)?.spellId === spell.id) PENDING.delete(actor.uuid); }, 15000);
+  }
+  return { handled: true, result: true };
+}
+
+/** The Druid's form, cast as the Shifting check allows: no daily use spent. */
+async function castWildShape(actor, spellId, result) {
+  const h = helpers();
+  const spell = actor.items.get(spellId);
+  if (!spell) return [h.line("The form spell is no longer on the sheet.")];
+  const data = wildShapeCopy(spell.toObject(), result.ap);
+  const cast = await h.castInnateOnce(actor, data, {});
+  if (cast === null || cast === undefined || cast === false) return [h.line("The form was not taken (the cast was cancelled or refused). Nothing is spent.")];
+  for (let n = 0; n < 10 && !inPolymorphForm(grantedTraits(actor)); n += 1) await new Promise((resolve) => setTimeout(resolve, 200));
+  if (!inPolymorphForm(grantedTraits(actor))) return [h.line("The form was not taken (the cast was cancelled or refused). Nothing is spent.")];
+  await setWait(actor, WILD_SHAPE_KEY, result.wait, polymorphCastId(actor.effects));
+  return taken([h.line(`<strong>${spell.name}</strong> taken. <em>Shifting & Druids: no daily use of Wild Shape is spent.</em>`)]);
+}
+
 /** trgPrimeActionResolved: the Shifting check has a degree. */
 export async function onActionResolvedB3({ actor, action, degree } = {}) {
   if (String(action?.key ?? "") !== "shifting" || !actor || !degree) return;
@@ -489,10 +623,20 @@ export async function onActionResolvedB3({ actor, action, degree } = {}) {
     if (result.prepLock) {
       await setLock(actor, pending.key, { prep: true });
       lines.push(h.line(`<em>${pending.label} cannot be attempted again until after your next daily preparation.</em>`));
-    } else lines.push(h.line("<em>You may try again on a later turn. The Focus use is not spent.</em>"));
+    } else lines.push(h.line(pending.key === WILD_SHAPE_KEY
+      ? "<em>You may try again on a later turn. No daily use is spent.</em>"
+      : "<em>You may try again on a later turn. The Focus use is not spent.</em>"));
   } else {
     const when = result.wait === 600 ? "10 minutes" : "1 hour";
     // The core charges the form's AP with the cast: the copy carries the cost the check gave.
+    // SHIFTING & DRUIDS: the Druid's own form, at the cost the check gave. No Focus use, no daily use.
+    if (pending.key === WILD_SHAPE_KEY) {
+      const done = await castWildShape(actor, pending.spellId, result);
+      lines.push(...done);
+      if (done.taken) lines.push(h.line(`<em>${result.ap} AP. You may use Wild Shape again ${when} after the form ends.</em>`));
+      await h.postCard(actor, pending.label, lines);
+      return;
+    }
     const done = pending.key === "animalShift" ? await castAnimalShift(actor, item, result, pending.beast ?? "") : await manifestAspect(actor, result.wait);
     lines.push(...done);
     if (done.taken) {
@@ -556,6 +700,8 @@ export async function reconcileB3(actor) {
   }
   // Animal Shift's wait begins when the form is gone.
   if ((actor.getFlag?.(MODULE_ID, SHIFT_WAIT_FLAG) ?? {}).animalShift && !inAnimalForm(grantedTraits(actor))) await shiftEnded(actor, "animalShift");
+  // Shifting & Druids: Wild Shape's wait begins when the form is gone.
+  if ((actor.getFlag?.(MODULE_ID, SHIFT_WAIT_FLAG) ?? {})[WILD_SHAPE_KEY] && !inPolymorphForm(grantedTraits(actor))) await shiftEnded(actor, WILD_SHAPE_KEY);
 }
 
 const mine = (userId) => userId === globalThis.game?.user?.id;
@@ -677,4 +823,13 @@ export async function reconcileAllB3() {
   for (const actor of globalThis.game?.actors ?? []) {
     try { await reconcileB3(actor); } catch (err) { console.warn("Echoes of Steel | keeping a class ability in step", err); }
   }
+}
+
+/** The Shifting & Druids switch (0.21.0): a world setting, off by default. */
+export function registerB3Settings() {
+  globalThis.game?.settings?.register(MODULE_ID, SETTING_DRUID_SHIFTING, {
+    name: "Shifting & Druids",
+    hint: "Echoes of Steel, Chapter 4 (optional rule). A Druid using Wild Shape makes the Shifting (Meditation) check instead of spending a daily use: 1 AP on a Critical or Success, 2 AP otherwise; no form on a Failure or Fumble; usable again 10 minutes (Critical) or 1 hour after the form ends, or after the next daily preparation on a Fumble.",
+    scope: "world", config: true, type: Boolean, default: false
+  });
 }

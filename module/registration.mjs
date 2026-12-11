@@ -25,7 +25,7 @@ export const SKILL_SUBSTITUTIONS = Object.freeze({
 
 import { SKILL_ACTIONS } from "./skill-actions.mjs";
 import { BASIC_ACTIONS } from "./basic-actions.mjs";
-import { SHIFTING_ACTION, BLOCK3_AUTOMATIONS } from "./block3-automations.mjs";
+import { SHIFTING_ACTION, BLOCK3_AUTOMATIONS, druidShiftingPrelude } from "./block3-automations.mjs";
 import { BLOCK4_ACTIONS, BLOCK4_AUTOMATIONS, B4_CHECK_REACTIONS, B4_REACTION_STEPS, weaponTrainingFor } from "./block4-automations.mjs";
 import { BLOCK5_AUTOMATIONS, B5_CHECK_REACTIONS, B5_REACTION_STEPS, arcaneImpactOffer, sunderingPulseRefusal, warmageSpecialistAccess } from "./block5-automations.mjs";
 import {
@@ -274,6 +274,8 @@ export function registerContent(api, moduleId) {
   // …and again once the targets are final, after the cast's own target picker (0.13.2; TRG Prime 3.721.25).
   api.registerCastTargetRefusal("eos-armour-lock", armourLockTargetRefusal, moduleId);
   api.registerCastPrelude("eos-siegehammer", siegehammerPrelude, moduleId);
+  // Shifting & Druids (0.21.0): with the option on, a Druid's Wild Shape form is cast through the Shifting check.
+  api.registerCastPrelude("eos-shifting-druids", druidShiftingPrelude, moduleId);
   for (const [key, spec] of Object.entries(B9_CHECK_REACTIONS)) api.registerCheckReaction(key, spec, moduleId);
   preloadBlock9();
   // BLOCK 10a (0.14.0, 0.14.1): Chapter 6's gear. The eight special materials are the core's own material properties

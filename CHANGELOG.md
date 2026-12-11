@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.21.0 — 11 December 2026: Shifting & Druids, as a setting
+
+Needs TRG Prime 3.721.33 or later. Full notes: `docs/ECHOES_OF_STEEL_RELEASE_NOTES_0.21.0.md`.
+
+- A world setting, **Shifting & Druids**, off by default. With it on, a Druid casting a Wild Shape form (Shape Of The Animal, or a form a Wild Shape feat unlocks) makes the Shifting (Meditation) check instead of spending a daily use. The check decides the AP (1 or 2), whether the form is taken, and how long after it ends Wild Shape may be used again (10 minutes, 1 hour, or after the next daily preparation on a Fumble).
+
 ## 0.20.1 — 10 December 2026: Brace Against's card; install links
 
 Needs TRG Prime 3.721.33. Full notes: `docs/ECHOES_OF_STEEL_RELEASE_NOTES_0.20.1.md`. Run in the Test world as GM on 10 December 2026: `docs/ECHOES_OF_STEEL_LIVE_TEST_0.20.1.md`.

@@ -191,7 +191,7 @@ const MUTATIONS = {
   "results are not applied": (d) => wire(d, "script", 'Hooks.on("trgPrimeActionResolved"', 'Hooks.on("trgPrimeActionResolvedOff"'),
   "turn-bounded effects are never swept": (d) => wire(d, "script", 'Hooks.on("trgPrimeTurnEnded"', 'Hooks.on("off"'),
   "a deleted combat leaves its effects": (d) => wire(d, "script", 'Hooks.on("deleteCombat"', 'Hooks.on("off"'),
-  "the settings are never registered": (d) => wire(d, "script", 'Hooks.once("init", () => { registerBlock2Settings(); });', ""),
+  "the settings are never registered": (d) => wire(d, "script", 'Hooks.once("init", () => { registerBlock2Settings(); registerB3Settings(); });', ""),
   "the socket is never opened": (d) => wire(d, "script", "  registerBlock2Socket();\n", ""),
   "the manifest has no socket": (d) => { delete d.wiring.manifest.socket; },
   "the version is not raised": (d) => { d.wiring.manifest.version = "0.2.0"; },

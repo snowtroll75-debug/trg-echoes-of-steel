@@ -638,7 +638,7 @@ From `supplied/book-text-boxes-v1.3.md`. Each is audited and built with its bloc
 |---|---|---|---|
 | Off-Target | Condition | 2 | Built 0.3.0, class A |
 | Distracted | Condition (-2 to Will saves) | 4 | Built 0.5.0, class A: an effect carrying −2 on Will saves, laid by Showstopper until the end of the target's next turn (ruled). Tested live 4 December (0.5.1), GM, outside an encounter; its end at a turn not exercised. |
-| Shifting & Druids | Rule note | 3 | Not started |
+| Shifting & Druids | Rule note | 3 | Built 0.21.0, class B: a world setting, off by default (Graham, 11 December 2026); with it on, a Druid's Wild Shape form is cast through the Shifting check instead of a daily use |
 | New Feats (backgrounds) | Note | 1 | Nothing to build |
 | Mobile Strike, Boastful Declaration, Inspiring Tale, Feral Reprisal, Reactive Rage, Trick Shot, Iron Veil, Silent Flow, Legendary Defender | Actions and abilities | Classes and archetypes (3 to 8) | Not started |
 

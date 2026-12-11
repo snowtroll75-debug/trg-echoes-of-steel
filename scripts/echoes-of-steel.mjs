@@ -24,7 +24,7 @@ Hooks.on("deleteItem", (item, options, userId) => { onItemChangedB1(item, userId
 Hooks.on("updateActor", (actor, changes, options, userId) => { onActorUpdatedB1(actor, changes, userId).catch((err) => console.warn("Echoes of Steel | keeping a character in step", err)); });
 
 import {
-  onActionAttemptB3, onActionResolvedB3, onItemChangedB3, onActorUpdatedB3, onEffectChangedB3,
+  onActionAttemptB3, onActionResolvedB3, registerB3Settings, onItemChangedB3, onActorUpdatedB3, onEffectChangedB3,
   onDailyPreparationB3, onTurnEndedB3, onCombatDeletedB3, reconcileAllB3, registerBlock3Socket
 } from "../module/block3-automations.mjs";
 
@@ -163,7 +163,7 @@ Hooks.on("deleteToken", () => reconcileKnightAurasSoon());
 Hooks.on("canvasReady", () => reconcileKnightAurasSoon());
 
 // Block 2: Chapter 4's skill actions.
-Hooks.once("init", () => { registerBlock2Settings(); });
+Hooks.once("init", () => { registerBlock2Settings(); registerB3Settings(); });
 
 // Block 12a: Chapter 7, Mass Combat. A unit is an NPC actor carrying the unit block, with its own sheet (chosen for it when
 // it is made from a stat block; the TRG Prime sheet stays the default). Units take their turns in the combat tracker at their
