@@ -2,6 +2,8 @@
 
 11 December 2026. Needs TRG Prime 3.721.33 or later (built and tested on 3.721.41). No core change.
 
+Merged to `main` and published as v0.21.0 on 11 December 2026 (Graham: "merge push and publish"). The five readings below had not been answered when it was published; they stand as built until Graham says otherwise.
+
 ## Asked
 
 Graham, 11 December 2026, on the last row of the implementation matrix still "Not started": "Yes please resolve the druid shifting. I would like an option for this to be turned on or off however in settings (with the default being off)."
