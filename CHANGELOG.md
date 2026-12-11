@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.21.1 — 11 December 2026: Speed on the pooled key
+
+Needs TRG Prime 3.721.33 or later. Full notes: `docs/ECHOES_OF_STEEL_RELEASE_NOTES_0.21.1.md`.
+
+- The five races and the Aelori heritage write Speed to `movement.land.base`, not the bare node that discarded status and item bonuses to Speed. Characters who already have them are corrected when the world loads.
+
 ## 0.21.0 — 11 December 2026: Shifting & Druids, as a setting
 
 Needs TRG Prime 3.721.33 or later. Full notes: `docs/ECHOES_OF_STEEL_RELEASE_NOTES_0.21.0.md`.

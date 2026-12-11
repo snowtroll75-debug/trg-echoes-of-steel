@@ -116,7 +116,7 @@ export function sizeSpeedEffect(ownerId, ownerName, size, speed) {
     description: `${size[0].toUpperCase()}${size.slice(1)} size and a base land speed of ${speed} feet.`,
     changes: [
       { key: "system.identity.size", mode: 5, value: size, priority: 10 },
-      { key: "system.combat.movement.land", mode: 5, value: String(speed), priority: 10 }
+      { key: "system.combat.movement.land.base", mode: 5, value: String(speed), priority: 10 }
     ]
   });
 }

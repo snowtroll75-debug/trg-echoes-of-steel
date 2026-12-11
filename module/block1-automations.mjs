@@ -98,8 +98,43 @@ export async function onActorUpdatedB1(actor, changes, userId) {
 }
 
 /** At ready, the active GM brings every character into step once. */
+/* ------------------------------------------------------------------ */
+/* The pooled Speed key (0.21.1; Graham, 11 December 2026)              */
+/* ------------------------------------------------------------------ */
+
+/**
+ * Until 0.21.1 the five races and the Aelori heritage wrote Speed to the
+ * bare `system.combat.movement.land`. Since TRG Prime 3.412.0 a Speed is a
+ * pool at `…land.base`, and an override of the bare node replaces the whole
+ * pool, discarding its status, item, circumstance and other bonuses. The
+ * core moves bare keys only when Migrate World runs, so a character given
+ * one of these items since keeps it. PURE: the corrected changes of one
+ * effect, or null when it has none to move.
+ */
+const BARE_SPEED = /^system\.combat\.movement\.(land|fly|swim|climb|burrow)$/;
+export function pooledSpeedChanges(changes = []) {
+  const list = Array.from(changes ?? []);
+  if (!list.some((c) => BARE_SPEED.test(String(c?.key ?? "")))) return null;
+  return list.map((c) => (BARE_SPEED.test(String(c?.key ?? "")) ? { ...c, key: `${c.key}.base` } : c));
+}
+
+/** This module's own items only: an item whose source is Echoes of Steel. */
+export async function repairSpeedKeys(actor) {
+  let moved = 0;
+  for (const item of actor?.items ?? []) {
+    if (String(item.system?.source ?? "") !== "Echoes of Steel") continue;
+    const updates = [];
+    for (const effect of item.effects ?? []) {
+      const next = pooledSpeedChanges(effect._source?.changes ?? effect.changes);
+      if (next) updates.push({ _id: effect.id, changes: next });
+    }
+    if (updates.length) { await item.updateEmbeddedDocuments("ActiveEffect", updates, { diff: false }); moved += updates.length; }
+  }
+  return moved;
+}
+
 export async function reconcileAllB1() {
-  const both = async (actor) => { await reconcileCombatHardened(actor); await reconcileRacialHitPoints(actor); };
+  const both = async (actor) => { await repairSpeedKeys(actor); await reconcileCombatHardened(actor); await reconcileRacialHitPoints(actor); };
   for (const actor of game.actors ?? []) await both(actor);
   for (const scene of game.scenes ?? []) for (const token of scene.tokens ?? []) if (!token.actorLink && token.actor) await both(token.actor);
 }

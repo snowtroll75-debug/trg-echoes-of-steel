@@ -27,6 +27,7 @@ import { ClassicLevel } from "classic-level";
 import { md } from "./content/markdown.mjs";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
+const { pooledSpeedChanges } = await import(pathToFileURL(path.join(path.resolve(path.dirname(fileURLToPath(import.meta.url)), ".."), "module/block1-automations.mjs")));
 const CORE = path.resolve(process.env.TRG_PRIME_ROOT ?? path.join(ROOT, "..", "work", "trpg-prime"));
 const SYS = "trg-prime";
 
@@ -236,9 +237,18 @@ export function runChecks(data) {
   eq(sum(one("eos-heritages", "Undgar"), "system.skills.crafting.racial"), 2, "Undgar: +2 racial Crafting");
   eq(sum(one("eos-heritages", "Blackiron"), "system.skills.intimidate.racial"), 1, "Blackiron: +1 racial Intimidate");
   eq(sum(one("eos-heritages", "Warborn"), "system.attributes.strength.racial") + sum(one("eos-heritages", "Warborn"), "system.attributes.constitution.racial"), 2, "Warborn: a further Str +1 and Con +1");
-  eq(sum(one("eos-heritages", "Aelori"), "system.combat.movement.land"), 5, "Aelori: +5 ft Speed");
+  eq(sum(one("eos-heritages", "Aelori"), "system.combat.movement.land.base"), 5, "Aelori: +5 ft Speed");
+  // THE POOLED KEY (0.21.1; Graham, 11 December 2026): since TRG Prime 3.412.0 a Speed is a pool at
+  // movement.<speed>.base. A bare movement.<speed> override replaces the whole pool, discarding its status,
+  // item, circumstance and other bonuses, and the core corrects it only when Migrate World runs.
+  for (const pack of ["eos-races", "eos-heritages"]) for (const d of source[pack]) for (const c of changesOf(d)) ok(!/^system\.combat\.movement\.(land|fly|swim|climb|burrow)$/.test(c.key), `${d.name}: Speed on the pooled key, not bare ${c.key}`);
   // One Speed key per race line: a heritage adds where its race sets (found live, 0.1.1).
   for (const h of source["eos-heritages"]) for (const c of changesOf(h)) if (/movement\.land/.test(c.key)) ok(changesOf(byName("eos-races", h.system.sourceRace)[0]).some((r) => r.key === c.key), `${h.name}: its Speed change is on the key its race sets (${c.key})`);
+  {
+    eq(JSON.stringify(pooledSpeedChanges([{ key: "system.combat.movement.land", mode: 5, value: "25" }, { key: "system.identity.size", mode: 5, value: "medium" }])),
+      JSON.stringify([{ key: "system.combat.movement.land.base", mode: 5, value: "25" }, { key: "system.identity.size", mode: 5, value: "medium" }]), "0.21.1: a character's bare Speed key is moved to .base, the rest left alone");
+    eq(pooledSpeedChanges([{ key: "system.combat.movement.land.base", mode: 2, value: "5" }]), null, "0.21.1: an effect already on the pooled key is left alone");
+  }
   eq(changesOf(one("eos-heritages", "Sileth")).find((c) => c.key === "system.combat.naturalArmourBase.natural")?.value, "1", "Sileth: Base DR 1");
   ok(changesOf(one("eos-heritages", "Montarim")).some((c) => c.key === "system.combat.immunities" && /poison/.test(c.value)), "Montarim: immune to poison");
   eq(one("eos-heritages", "Akindri")?.system.coreLanguages, "Akiriesh", "Akindri: Akiriesh"); eq(one("eos-heritages", "Bodachi")?.system.coreLanguages, "Arisian", "Bodachi: Arisian");

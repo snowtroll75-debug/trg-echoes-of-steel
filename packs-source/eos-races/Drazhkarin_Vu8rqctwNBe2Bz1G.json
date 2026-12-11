@@ -82,7 +82,7 @@
           "priority": 10
         },
         {
-          "key": "system.combat.movement.land",
+          "key": "system.combat.movement.land.base",
           "mode": 5,
           "value": "25",
           "priority": 10

@@ -293,7 +293,7 @@ export const HERITAGES = [
     // ON `land`, NOT `land.base` (found live, 0.1.1): the race sets its Speed
     // on `system.combat.movement.land`, as Inner Tempest's races do, and an
     // ADD to `.base` beside that override left the Speed unreadable.
-    effects: [change("Speed +5", [add("system.combat.movement.land", 5)], "Your land Speed increases by 5 feet.")]
+    effects: [change("Speed +5", [add("system.combat.movement.land.base", 5)], "Your land Speed increases by 5 feet.")]
   }),
   heritage({
     name: "Quaerelin", sourceRace: "Minoth",

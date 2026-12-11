@@ -71,7 +71,7 @@
       "disabled": false,
       "changes": [
         {
-          "key": "system.combat.movement.land",
+          "key": "system.combat.movement.land.base",
           "mode": 2,
           "value": "5",
           "priority": 20
