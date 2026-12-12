@@ -333,25 +333,32 @@ export async function onWeaponFumbleB10b(ctx = {}) {
 /* ------------------------------------------------------------------ */
 
 export const CLEAR_JAM_ACTION = Object.freeze({
-  key: "eosClearJam", name: "Clear Jam", traits: "Manipulate", apCost: "2", checkType: "none",
+  key: "eosClearJam", hiddenByDefault: true, name: "Clear Jam", traits: "Manipulate", apCost: "2", checkType: "none",
   requirements: BOOK_B10B.clearJam[1].replace(/^Action 2 AP; Requirements\s*/, ""),
   description: `${BOOK_B10B.clearJam[2]} A Severe Jam takes 3 AP: the third is taken as the jam is cleared.`
 });
 export const CYCLE_ACTION = Object.freeze({
-  key: "eosCycleAction", name: "Cycle the Action", traits: "Manipulate", apCost: "1", checkType: "none",
+  key: "eosCycleAction", hiddenByDefault: true, name: "Cycle the Action", traits: "Manipulate", apCost: "1", checkType: "none",
   requirements: "You are wielding a firearm whose cycle was interrupted.",
   description: "Interrupted Cycle (Firearm Fumble/Misfire table): the firearm cannot be fired again until you expend 1 AP (Manipulate). Remaining ammunition is unaffected."
 });
 export const SCATTER_SHOT_ACTION = Object.freeze({
-  key: "eosScatterShot", name: "Scatter Shot", traits: "Attack", apCost: "0", checkType: "none",
+  key: "eosScatterShot", hiddenByDefault: true, name: "Scatter Shot", traits: "Attack", apCost: "0", checkType: "none",
   requirements: "You are wielding a loaded firearm with the Spread trait. Target a creature first.",
   description: "Spread: loaded with scatter loads, the weapon attacks all targets within a cone equal to half its first range increment. Target one creature to aim the cone; every creature in it, friend or foe, is attacked with one roll, and a single scatter load is expended. The Strike itself is paid for as any Strike is."
 });
 export const REPAIRED_ACTION = Object.freeze({
-  key: "eosFirearmRepaired", name: "Firearm Repaired", traits: "", apCost: "0", checkType: "none",
+  key: "eosFirearmRepaired", hiddenByDefault: true, name: "Firearm Repaired", traits: "", apCost: "0", checkType: "none",
   requirements: "A firearm you carry has been successfully repaired (Repair, with the Gunsmithing specialist skill).",
   description: "Marks a firearm that needed repair as working again, once the Repair check has been made and passed. A destroyed firearm cannot be repaired."
 });
+/*
+ * HIDDEN UNTIL CHOSEN (0.21.2; Graham, 12 December 2026: "any basic action
+ * that involves firearms should be hidden by default and only show if the
+ * character selects it to"). `hiddenByDefault` keeps each off a character's
+ * Actions tab until that character shows it with Choose actions (core
+ * 3.721.45; an older core ignores the field and shows them, as before).
+ */
 export const ACTIONS_10B = Object.freeze([CLEAR_JAM_ACTION, CYCLE_ACTION, SCATTER_SHOT_ACTION, REPAIRED_ACTION]);
 
 const firearmsOf = (actor) => Array.from(actor?.items ?? []).filter((i) => i.type === "weapon" && isFirearm(i));

@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.21.2 — 12 December 2026: firearm actions hidden until chosen
+
+Needs TRG Prime 3.721.33 or later; hiding them needs 3.721.45 (an older core shows them, as before). Full notes: `docs/ECHOES_OF_STEEL_RELEASE_NOTES_0.21.2.md`.
+
+- Clear Jam, Cycle the Action, Scatter Shot and Firearm Repaired are registered `hiddenByDefault`: off a character's Actions tab until that character shows them with Choose actions.
+
 ## 0.21.1 — 11 December 2026: Speed on the pooled key
 
 Needs TRG Prime 3.721.33 or later. Full notes: `docs/ECHOES_OF_STEEL_RELEASE_NOTES_0.21.1.md`.
