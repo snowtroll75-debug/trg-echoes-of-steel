@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.21.3 — 14 December 2026: the compendiums in one folder
+
+Needs TRG Prime 3.721.33 or later. No content changes.
+
+- The eighteen Echoes of Steel compendiums now sit in an **Echoes of Steel** folder in the Compendium sidebar, like Eldritch Arts, Inner Tempest and Pillars of Faith (Graham, 14 Dec 2026). Order: races, heritages, backgrounds, classes, abilities, feats, spells, companions, then the weapons, armour, gear and magic items.
+- `tools/verify-pack-folder.mjs` checks every compendium is in the folder exactly once.
+
 ## 0.21.2 — 12 December 2026: firearm actions hidden until chosen
 
 Needs TRG Prime 3.721.33 or later; hiding them needs 3.721.45 (an older core shows them, as before). Full notes: `docs/ECHOES_OF_STEEL_RELEASE_NOTES_0.21.2.md`.

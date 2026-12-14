@@ -2,10 +2,10 @@
   "id": "trg-echoes-of-steel",
   "title": "TRG Prime: Echoes of Steel",
   "description": "The Echoes of Steel sourcebook for TRG Prime. Block 1 (0.1.0): the five races (Astoriath, Drazhkarin, Kyraxi, Minoth, Mithgarim), their twenty-two heritages and racial abilities, the fourteen backgrounds and the feats they grant. Classes, the remaining feats, gear, firearms, the Grimoire, magic items and Mass Combat follow in later blocks.",
-  "version": "0.21.2",
+  "version": "0.21.3",
   "url": "https://github.com/snowtroll75-debug/trg-echoes-of-steel",
   "manifest": "https://raw.githubusercontent.com/snowtroll75-debug/trg-echoes-of-steel/main/module.json",
-  "download": "https://github.com/snowtroll75-debug/trg-echoes-of-steel/releases/download/v0.21.2/trg-echoes-of-steel.zip",
+  "download": "https://github.com/snowtroll75-debug/trg-echoes-of-steel/releases/download/v0.21.3/trg-echoes-of-steel.zip",
   "compatibility": {
     "minimum": "14",
     "verified": "14.367"
@@ -247,6 +247,32 @@
           "extends": "gear"
         }
       }
+    }
+  ],
+  "packFolders": [
+    {
+      "name": "Echoes of Steel",
+      "sorting": "m",
+      "packs": [
+        "eos-races",
+        "eos-heritages",
+        "eos-backgrounds",
+        "eos-classes",
+        "eos-abilities",
+        "eos-feats",
+        "eos-spells",
+        "eos-companions",
+        "eos-weapons",
+        "eos-firearms",
+        "eos-ammunition",
+        "eos-siege-weapons",
+        "eos-armour",
+        "eos-shields",
+        "eos-gear",
+        "eos-runes",
+        "eos-specific-items",
+        "eos-wondrous"
+      ]
     }
   ]
 }
