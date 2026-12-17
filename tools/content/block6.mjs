@@ -51,8 +51,8 @@ export function featRaces(line) {
 export const NAME_FIXES = Object.freeze({ "SUBROUTINE OVERRRIDE": "Subroutine Override" });
 
 /**
- * Formation Fighter's corrected sentence (Graham, 4 December 2026, R6-Q14). The printed one is cut short:
- * "When adjacent to an ally who, you gain …".
+ * Formation Fighter's corrected sentence (Graham, 4 December 2026, R6-Q14). V1.5 printed it cut short
+ * ("When adjacent to an ally who, you gain …"); V1.8 prints this sentence, so the book's text is used.
  */
 export const FORMATION_FIGHTER_TEXT = "When adjacent to an ally, you gain a +1-circumstance bonus to your AB & DB. This bonus does not stack with multiple adjacent allies.";
 
@@ -67,10 +67,8 @@ function featText(printed, extra) {
   if (b.traitsLine) parts.push(`**${b.traitsLine}**`);
   if (b.flavour) parts.push(`*${b.flavour}*`);
   if (b.prerequisites) parts.push(`**Prerequisites** ${b.prerequisites}`);
-  const body = printed === "FORMATION FIGHTER" ? [FORMATION_FIGHTER_TEXT] : b.text;
-  parts.push(...body);
-  const corrected = printed === "FORMATION FIGHTER" ? ["The rule text above is Graham's correction of 4 December 2026; the book's sentence is cut short (\"adjacent to an ally who,\")."] : [];
-  return `${md(parts.join("\n\n"))}\n${applied([...corrected, ...extra])}`;
+  parts.push(...b.text);
+  return `${md(parts.join("\n\n"))}\n${applied(extra)}`;
 }
 
 const note = (label, body) => (id, n) => noteEffect(id, `${n}: ${label}`, body);

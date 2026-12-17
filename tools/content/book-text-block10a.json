@@ -44,11 +44,12 @@
    "rarity": "MITHGARIM UNCOMMON",
    "paragraphs": [
     "Beneath the mountains of the Mithgarim lie seams of ore interlaced with fossilized bones of giants, petrified over ages until bone and metal became one. When smelted, the iron retains the pale streaks of marrow, and tools forged from it resonate with a deep, booming timbre when struck.",
-    "Weapons forged of Giantbone Iron feel heavy in the hand, eager to cleave multiple foes, while armour forged of it bears scars of impossible age, resisting not just battle but the fury of the elements. To the Mithgarim, wielding Giantbone Iron is to walk with the strength of their ancient forebears, carrying echoes of titans in every strike."
+    "Weapons forged of Giantbone Iron feel heavy in the hand, eager to cleave multiple foes, while armour forged of it bears scars of impossible age, resisting not just battle but the fury of the elements. To the Mithgarim, wielding Giantbone Iron is to walk with the strength of their ancient forebears, carrying echoes of titans in every strike.",
+    "-"
    ],
    "bullets": [
     "A giantbone item has its level increased by +2.",
-    "Weapons crafted from Giantbone gain the Cleaving trait.",
+    "Weapons crafted from Giantbone gain AR 1.",
     "Armour grants +1 natural DR and resists environmental damage (heat, cold, storms).",
     "Shields double their HP."
    ]
@@ -149,7 +150,7 @@
     "15",
     "0",
     "5",
-    "Waterproof, +2 Swim"
+    "+2 Swim"
    ]
   },
   {
@@ -365,7 +366,7 @@
    "The Siroc Vestments are lightweight armour designed for survival in the unforgiving heat of the desert. Made from layers of supple, breathable fabric interwoven with hardened leather plates, this armour allows the wearer to move swiftly and stealthily across the sands. The vestments are designed to blend with the desert landscape, and their heat-resistant properties make them indispensable for Bodachi nomads. These vestments provide minimal interference to movement, keeping the wearer cool and protected as they navigate their arid homeland."
   ],
   "SKYRUN HAUBERK": [
-   "Forged from the thick hides of desert drakes, the Ignarok Brigandine is a testament to the resilience and power of the Sundrathar people. Its overlapping layers of scales and hardened leather provide excellent protection against both physical blows and the harsh desert heat. The brigandine is adorned with the bold, fiery colours of the Sundrathar tribes, signifying the wearer's connection to their homeland and their readiness to face the brutal challenges of the desert."
+   "Crafted by the Akindri, the Skyrun Hauberk consists of finely interlocking metal rings layered over an insulated lining, offering protection against both physical attacks and the biting cold of exposed mountain peaks. Its flexible construction distributes weight evenly across the wearer's body, allowing for freedom of movement without sacrificing protection. Favoured by Akindri warriors and travellers, the hauberk is particularly suited to combat in harsh, windswept environments where heavier, more restrictive armour would prove cumbersome."
   ],
   "VALIS": [
    "Valis is a majestic full plate armour crafted by the master smiths of the Numari, embodying the ideals of strength and elegance. Its polished surface gleams in the sunlight, reflecting the status and honour of its wearer. Intricate designs etched into the plates tell the stories of past battles and noble houses. Though heavy, it moves with surprising grace, a symbol of Numari excellence in both diplomacy and warfare. Worn by elite knights, this armour is as much a shield of authority as it is of defence."
@@ -770,7 +771,7 @@
     "10",
     "5 lbs",
     "Sword",
-    "Numari, Agile, Versatile P-"
+    "Numari, Agile, Versatile P"
    ]
   },
   {
@@ -910,7 +911,7 @@
     "18",
     "12 lbs",
     "Crossbow",
-    "Drazhkarin, AR 2, Reload 2, Piercing, Powerful +3"
+    "Drazhkarin, AR 2, Load 2, Penetrating, Powerful +3, Range 80"
    ]
   },
   {
@@ -924,7 +925,7 @@
     "16",
     "6 lbs",
     "Dart",
-    "Kyraxi, Adaptive, Reload 1, Agile, Range 40"
+    "Kyraxi, Adaptive, Load 1, Agile, Range 40"
    ]
   }
  ],
@@ -976,6 +977,9 @@
   ],
   "SABRE": [
    "The sabre is a lightweight, curved sword designed for swift, slashing attacks. Its single-edged blade is ideal for both mounted combat and close duels. A favourite weapon among cavalry units and duellists, it strikes a balance between speed and precision. The sabre's finesse makes it effective for dexterous fighters, while its parrying edge provides some defensive utility in the heat of battle."
+  ],
+  "SCYTHARIS": [
+   "A traditional weapon of the Bodachi, the Scytharis is a broad, crescent-shaped sword with a finely honed cutting edge. Its distinctive curvature and forward-weighted blade lend themselves to sweeping strikes, allowing a skilled wielder to engage multiple opponents in rapid succession. Though capable of delivering devastating cuts, its unusual balance makes it difficult to master. Bodachi warriors favour the Scytharis for its fluid, sweeping fighting style, particularly when facing numerous opponents upon the open desert plains."
   ],
   "SEREXIS": [
    "The Serexis Blade is a finely balanced longsword, crafted by the renowned smiths of Numari and designed for both precision and elegance. It is a symbol of status and nobility, often passed down through generations as a family heirloom. Its polished surface gleams in the sunlight, and its sharp edge is perfect for both cutting and thrusting, making it as effective in battle as it is in ceremonial duels. The intricate detailing along the hilt and blade tells of its craftsmanship, marking its bearer as a person of high standing and refined skill."

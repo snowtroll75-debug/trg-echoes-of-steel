@@ -31,7 +31,7 @@ const traitsOf = (line) => String(line ?? "").split(" ").filter(Boolean).map(tit
 const text = (l) => (typeof l === "string" ? l : l.italic);
 const ROMAN = ["I", "II", "III", "IV", "V"];
 
-/** The Feathered Cap as Graham rewrote it on 8 December 2026 (the book printed the Rage Amulet's italic line, and "Swashbuckler"). */
+/** The Feathered Cap as Graham rewrote it on 8 December 2026, which V1.8 prints (V1.5 printed the Rage Amulet's italic line, and "Swashbuckler"). */
 export const FEATHERED_CAP_TEXT = Object.freeze([
   "Adorned with a magnificent feather that sways gracefully even in the stillest air, this finely crafted cap lends its wearer an almost supernatural sense of poise and elegance.",
   "A stylish feathered cap that not only enhances the wearer's charm but also aids in their acrobatic endeavours, perfect for a Bravo.",
@@ -43,7 +43,7 @@ export const PRINTED_NOTES = Object.freeze({
   ABSORPTION: "As printed: \"base upon its level\" reads \"based upon its level\".",
   "WARDING LIGHT": "As printed: \"Usage 3/day\" is its Frequency.",
   SHADOWMELD: "As printed, with two Activate lines: Command (1 AP), 3/day, for the invisibility.",
-  TOXIC: "The book prints \"a severity of -2\" and \"-1\". Ruled by Graham on 8 December 2026: −40 and −20, as the core's energy runes."
+  TOXIC: "At −40 and −20, as V1.8 prints it (Graham, 8 December 2026), as the core's energy runes."
 });
 
 /* ------------------------------------------------------------------ */

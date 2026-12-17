@@ -196,7 +196,7 @@ export const RUNE_SPECS = Object.freeze({
     note: "A Command button (1 AP; press again to end it, free). While on, the weapon's potency is taken off its attack rolls, and allies within its reach when it is switched on, and again at the start of each of your turns, carry the bonus to DB. Allies who move in or out between those moments are the table's to adjust."
   },
   eosSpellshot: { book: "SPELLSHOT", on: ["weapon"], usage: { ranged: true, text: "any ranged weapon" }, note: "Asked before each attack roll with the weapon when the wielder has the PP: spend them for the extra base dice on that attack." },
-  eosToxic: { book: "TOXIC", on: ["weapon"], declares: { energy: { type: "poison", tiers: TOXIC_TIERS.map((t) => ({ ...t })) } }, note: "Commanded on and off as the core's energy runes are (1 AP on, free off). The book prints \"a severity of -2\" and \"-1\": ruled −40 and −20 on 8 December 2026." }
+  eosToxic: { book: "TOXIC", on: ["weapon"], declares: { energy: { type: "poison", tiers: TOXIC_TIERS.map((t) => ({ ...t })) } }, note: "Commanded on and off as the core's energy runes are (1 AP on, free off). Its secondary critical at −40 and −20, as V1.8 prints it (Graham, 8 December 2026)." }
 });
 
 /** The book's entry for a rune. */
@@ -204,7 +204,7 @@ export function bookRune(name, book = BOOK_B11) {
   return [...(book.armourRunes ?? []), ...(book.weaponRunes ?? [])].find((e) => e.name === name) ?? null;
 }
 
-/** A tier's own lines, its Usage among them (Stoneguard's differ by tier). Toxic's as ruled; every other as printed. */
+/** A tier's own lines, its Usage among them (Stoneguard's differ by tier), as printed. V1.5 printed Toxic's "a severity of -2" and "-1", rewritten to the ruled −40 and −20; V1.8 prints those (the rewrite then finds nothing to change). */
 export function tierText(key, tier, index) {
   const printed = plain(tier.lines).map((l) => (/^Usage /i.test(l) ? `${l.replace(/\.$/, "")}.` : l)).join(" ");
   if (key !== "eosToxic" || index === 0) return printed;

@@ -54,7 +54,7 @@ const MUTATIONS = {
   "a weapon's description is lost": (d) => { W(d, "Vorath").system.description = ""; },
   "a weapon's description is cut": (d) => desc(W(d, "Kragblade"), "unyielding, dangerous, and eternal.", "unyielding."),
   "the Scytharis has no description": (d) => { W(d, "Scytharis").system.description = ""; },
-  "the Scytharis's supplied description is reworded": (d) => desc(W(d, "Scytharis"), "A traditional weapon of the Bodachi", "A weapon of the Bodachi"),
+  "the Scytharis's description is reworded": (d) => desc(W(d, "Scytharis"), "A traditional weapon of the Bodachi", "A weapon of the Bodachi"),
   "an id is duplicated": (d) => { W(d, "Sabre")._id = W(d, "Talion")._id; },
   "a weapon ships equipped": (d) => { W(d, "Sabre").system.equipped = true; },
 
@@ -66,6 +66,7 @@ const MUTATIONS = {
   "the Hornbow is swung": (d) => { W(d, "Hornbow").system.attackMode = "melee"; },
   "a range increment is wrong": (d) => { W(d, "Hornbow").system.rangeIncrement = 100; },
   "a range line is wrong": (d) => { W(d, "Thurnock").system.range = "60 ft"; },
+  "the Ashrake's Range 80 is added twice": (d) => { W(d, "Ashrake").system.traits = `${W(d, "Ashrake").system.traits}, Range 80`; },
   "the Ashrake has no range": (d) => { W(d, "Ashrake").system.rangeIncrement = 0; },
   "the Ashrake's range is 120": (d) => { W(d, "Ashrake").system.rangeIncrement = 120; W(d, "Ashrake").system.range = "120 ft"; trait(W(d, "Ashrake"), "Range 80", "Range 120"); },
   "another weapon's row is amended": (d) => { d.content = { ...d.content, TABLE_CHANGES_10A: { ...base.content.TABLE_CHANGES_10A, Hornbow: { addTraits: [] } } }; },
@@ -97,7 +98,7 @@ const MUTATIONS = {
   "Waterproof comes back": (d) => { A(d, "Marea").system.traits = "Waterproof"; },
   "an armour's description is cut": (d) => desc(A(d, "Astrilion Veil"), A(d, "Astrilion Veil").system.description.slice(0, 60), ""),
   "the Skyrun Hauberk keeps the Ignarok text": (d) => { A(d, "Skyrun Hauberk").system.description = A(d, "Ignarok").system.description; },
-  "the Skyrun Hauberk's supplied text is reworded": (d) => desc(A(d, "Skyrun Hauberk"), "Crafted by the Akindri", "Made by the Akindri"),
+  "the Skyrun Hauberk's text is reworded": (d) => desc(A(d, "Skyrun Hauberk"), "Crafted by the Akindri", "Made by the Akindri"),
   "a suit does not cover the torso": (d) => { A(d, "Lunaris").system.coversTorso = false; },
   "a suit is a helmet": (d) => { A(d, "Valis").system.isHelmet = true; },
   "a Full suit does not cover the arms": (d) => { A(d, "Drakthar").system.coversArms = false; },
@@ -349,8 +350,8 @@ const MUTATIONS = {
   "the book's level increase for a material changes": (d) => { d.book.materials.HORNSTONE.bullets[0] = "A hornstone item has its level increased by +3."; },
   "the book's rarity for a material changes": (d) => { d.book.materials.BLOODIRON.rarity = "RARE"; },
   "the book's trait for a material changes": (d) => { d.book.materials.BLACKIRON.bullets[1] = "Weapons crafted from Blackiron gain the Keen trait."; },
-  "the book prints a Scytharis description after all": (d) => { d.book.weaponDescriptions.SCYTHARIS = ["A curved sword."]; },
-  "the book's Skyrun Hauberk text is no longer Ignarok's": (d) => { d.book.armourDescriptions["SKYRUN HAUBERK"] = ["Mail."]; },
+  "the book drops the Scytharis description": (d) => { delete d.book.weaponDescriptions.SCYTHARIS; },
+  "the book's Skyrun Hauberk text is Ignarok's again": (d) => { d.book.armourDescriptions["SKYRUN HAUBERK"] = [...d.book.armourDescriptions.IGNAROK]; },
   "the book's Adaptive definition changes": (d) => { d.book.traits.Adaptive[0] = d.book.traits.Adaptive[0].replace("1 AP manipulate action", "2 AP manipulate action"); },
   "the book's Brutal definition changes": (d) => { d.book.traits.Brutal[0] = d.book.traits.Brutal[0].replace("+2 base damage", "+3 base damage"); }
 };

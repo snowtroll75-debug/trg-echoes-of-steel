@@ -43,10 +43,10 @@ export const NAME_FIXES_7 = Object.freeze({ "PACK INSTINCT": "Pack Mentality" })
 
 /** Rule text Graham replaced (Q4, Q7, Order of Celerity) or corrected (Q3). */
 export const TEXT_FIXES_7 = Object.freeze({
-  "COMMANDERS ORDERS": { from: "-   **Order of Celerity**: You expend a conviction point which allows you to grant any one target that can hear you within 30 feet a bonus to their speed equal to your Charisma ability score. This bonus lasts until the end of their next turn.", to: "-   **Order of Celerity**: You expend a conviction point which allows you to grant any one target that can hear you within 30 feet a bonus to their speed equal to five times your Charisma ability score, in feet. This bonus lasts until the end of their next turn.", note: "Order of Celerity's bonus is Graham's of 4 December 2026: five times your Charisma in feet. The printed \"equal to your Charisma ability score\" would be lost to the 5-foot grid." },
-  "FORTUNATE ONE": { from: "You can use a point of conviction to reroll a check that results in an UM 01, 66 or 100.", to: "You can use a point of conviction to reroll any d20 check that is not an unmodified 1, 20 or chaos result (if that option is being used).", note: "The rule text above is Graham's of 4 December 2026; the printed sentence was left from an earlier d100 version (\"an UM 01, 66 or 100\")." },
-  "FURIOUS RESILIENCE": { from: "You may use your Furious Resolve ability to force an opponent to reroll a critical check against you.", to: "You may use a point of conviction to force an opponent to reroll an injury roll against you. You must take the result of the second check.", note: "The rule text above is Graham's of 4 December 2026, in place of the printed \"You may use your Furious Resolve ability to force an opponent to reroll a critical check against you.\"" },
-  "STEEL ADVANCE": { from: "**Fumble** The creature is pushed 10 feet and falls prone.", to: "**Blunder** The creature is pushed 10 feet and falls prone.", note: "The last row is printed as a second Fumble; Graham, 4 December 2026: it is the Blunder." }
+  "COMMANDERS ORDERS": { note: "Order of Celerity: Charisma ×5 feet of Speed, as V1.8 prints it (Graham, 4 December 2026). V1.8 adds that the feat may be taken again \"selecting a different armour\", read as a different order, as built." },
+  "FORTUNATE ONE": { note: "As V1.8 prints it (Graham's rule of 4 December 2026)." },
+  "FURIOUS RESILIENCE": { note: "As V1.8 prints it (Graham's rule of 4 December 2026)." },
+  "STEEL ADVANCE": { note: "The last row is the Blunder, as V1.8 prints it (Graham, 4 December 2026)." }
 });
 
 const TRAIT_WORDS = Object.freeze({ "SIGNATURE-ACT": "Signature Act", "FOLLOW-THROUGH": "Follow-Through" });

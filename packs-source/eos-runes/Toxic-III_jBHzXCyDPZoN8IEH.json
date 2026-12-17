@@ -14,7 +14,7 @@
       "max": 0
     },
     "traits": "Invested, Invocation, Poison",
-    "description": "Usage any weapon\n\nInfused with the essence of a venomous wyvern, this rune seethes with a deadly toxin.\n\nActivate Command (1 AP)\n\nWhen active, the weapon inflicts secondary poison damage based upon its level.\n\nToxic III. The weapon inflicts 3d6 damage and a secondary critical with a severity of −20.\n\nCommanded on and off as the core's energy runes are (1 AP on, free off). The book prints \"a severity of -2\" and \"-1\": ruled −40 and −20 on 8 December 2026.\n\nThe book prints \"a severity of -2\" and \"-1\". Ruled by Graham on 8 December 2026: −40 and −20, as the core's energy runes.",
+    "description": "Usage any weapon\n\nInfused with the essence of a venomous wyvern, this rune seethes with a deadly toxin.\n\nActivate Command (1 AP)\n\nWhen active, the weapon inflicts secondary poison damage based upon its level.\n\nToxic III. The weapon inflicts 3d6 damage and a secondary critical at -20.\n\nCommanded on and off as the core's energy runes are (1 AP on, free off). Its secondary critical at −40 and −20, as V1.8 prints it (Graham, 8 December 2026).\n\nAt −40 and −20, as V1.8 prints it (Graham, 8 December 2026), as the core's energy runes.",
     "slot": "",
     "uses": {
       "value": 0,

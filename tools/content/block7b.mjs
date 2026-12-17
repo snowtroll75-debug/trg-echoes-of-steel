@@ -57,9 +57,9 @@ export const NAME_FIXES_7B = Object.freeze({ "HARDENED BY EXPERIENCE": "Hardened
 
 /** Rule text Graham corrected (Q2, Q3, Q5). */
 export const TEXT_FIXES_7B = Object.freeze({
-  "BULWARK STANCE": { from: "-   Your Shield CR increases by +1", to: "-   Your Shield DR increases by +1", note: "The shield's DR, Graham's of 4 December 2026: \"CR should be DR\" (printed \"Your Shield CR increases by +1\")." },
+  "BULWARK STANCE": { note: "The shield's DR, as V1.8 prints it (Graham, 4 December 2026: \"CR should be DR\")." },
   "AEGIS OF LEGEND": { append: "legendaryDefender", note: "Legendary Defender is printed in a text box below Aegis of Legend (Graham, 4 December 2026)." },
-  "STRONGBOW": { prerequisites: "Str +3, Bow proficiency, Weapon Focus (Bow)", note: "Prerequisite Strength 3, Graham's of 4 December 2026 (printed \"Strength 15\", left from an earlier d100 version)." }
+  "STRONGBOW": { prerequisites: "Str +3, Bow proficiency, Weapon Focus (Bow)", note: "Prerequisite Strength 3, as V1.8 prints it (Graham, 4 December 2026)." }
 });
 
 /** A printed prerequisite as the core's picker reads it: a stray comma dropped. */

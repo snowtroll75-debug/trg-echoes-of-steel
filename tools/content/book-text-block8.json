@@ -236,7 +236,7 @@
   "MARSHAL": {
    "printedName": "MARSHAL",
    "traitsLine": "",
-   "prerequisites": "non-warlord, Diplomacy 2 ranks, Charisma 15",
+   "prerequisites": "non-warlord, Diplomacy 2 ranks, Charisma 3",
    "flavour": "",
    "text": [
     "Though not a warlord, you have developed the ability inspire and command your allies. You gain the Commanding Presence class ability.",
@@ -353,7 +353,7 @@
    "printedName": "BOASTFUL DECLARATION",
    "traitsLine": "CONCENTRATE EMOTION LINGUITIC MENTAL",
    "text": [
-    "Action 1 AP; Trigger You are struck for HP damage.",
+    "Action R; Trigger You are struck for HP damage.",
     "Choose a target that is within 30 feet of you that can hear your words. The target must make a Will Saving throw against your Perform DC:",
     "Critical The target is so angered by your words that they gain advantage on their next attack check.",
     "Success The target realises that you are simply full of hot air and ignores you.",

@@ -318,9 +318,9 @@
      "italic": "Legend tells of the Cyclone Shield being forged by an ancient wind deity as a gift to a mortal hero who saved their temple from destruction."
     },
     "This round shield hums with a faint, almost imperceptible vibration when held. Upon activation, the shield's surface patterns animate, swirling like a fierce storm. The shield's ability to manipulate wind makes it a formidable tool in battle, offering both defence and the capability to control the battlefield.",
-    "ACP -1; DB +4; HP 35; CR 3; Traits Metal, Balanced, Air Walk (special), Elemental Form (air/special), Gust (special), Misty Step (special)",
+    "ACP -1; DB +4; HP 35; CR 3; Traits Metal, Balanced, Air Walk (special), Shape of the Elemental (air/special), Gust (special), Misty Step (special)",
     "Activate Cast a Spell (2 AP); Frequency see below",
-    "The shield grants the wearer ability to cast Air Walk (3/day), Elemental Form (1/day), Gust (at will) and Misty Step (3/day)."
+    "The shield grants the wearer ability to cast Air Walk (3/day), Shape of the Elemental (1/day), Gust (at will) and Misty Step (3/day)."
    ],
    "tiers": [],
    "level": 14,
@@ -335,7 +335,7 @@
      "italic": "Forged from a fallen star, these greaves were the prized possession of the warrior-mage Astron, who was famed for his unshakeable stance in battle."
     },
     "These steel greaves are inlaid with meteoric iron and glow faintly with celestial energy, enhancing the wearer's mobility and stability.",
-    "ACP -1; DB +1; HP 274; Traits Metal, Rigid, Expert, Lightweight, Potency I, Striding, Special (see below).",
+    "ACP -1; DB +1; HP 27; Traits Metal, Rigid, Expert, Lightweight, Potency I, Striding, Special (see below).",
     "Activate Command (1 AP); Frequency 3/day.",
     "Whilst you are stood on a solid surface, all attempts to knock you prone are made at disadvantage for 10 minutes."
    ],
@@ -372,7 +372,7 @@
     },
     "This fine-meshed full chain mail is black as the night sky and absorbs sounds around it, perfect for assassins and scouts needing to move silently.",
     "ACP 0; MAX DEX 8; DR 4; DB +2; HP 146; Traits Master, Mithril, Lightweight, Potency II, Shadow III (+3 to stealth).",
-    "Activate Cast a Spell (2 AP); Frequency 3/day."
+    "Activate Cast a Spell (2 AP); Frequency 3/day, Invisibility"
    ],
    "tiers": [],
    "level": 15,
@@ -552,7 +552,7 @@
      "level": 11,
      "price": 8000,
      "lines": [
-      "The weapon inflicts 2d6 damage and a secondary critical with a severity of -2."
+      "The weapon inflicts 2d6 damage and a secondary critical at -40."
      ]
     },
     {
@@ -560,7 +560,7 @@
      "level": 16,
      "price": 60000,
      "lines": [
-      "The weapon inflicts 3d6 damage and a secondary critical with a severity of -1."
+      "The weapon inflicts 3d6 damage and a secondary critical at -20."
      ]
     }
    ],
@@ -642,7 +642,7 @@
      "italic": "This elegantly crafted longbow sings a faint, melodic tone when drawn, its string vibrating with arcane energy."
     },
     "The weapon has the following statistics:",
-    "AB +10; Damage 1d8+1 P; Size L; FDC 11",
+    "AB +2; Damage 1d8+1 P; Size L; FDC 11",
     "Traits Densewood, Expert, Balanced, Deadly, Keen, Load 1, Range 100, Potency II, Spellshot II, Breeze Strike (special)",
     "Activate Command (1 AP); Frequency 3/day.",
     "The weapon casts a Breeze Strike spell."
@@ -660,7 +660,7 @@
      "italic": "The sabre is keen and swift, designed for rapid, consecutive strikes to overwhelm bleeding foes."
     },
     "The weapon has the following statistics:",
-    "AB +15; Damage 1d6+2 S; Size M; FDC 12",
+    "AB +3; Damage 1d6+2 S; Size M; FDC 12",
     "Traits Finesse, Mighty +2, Parry, Cold Iron, Master, Serrated, Potency III, Feral Fury"
    ],
    "tiers": [],
@@ -801,9 +801,9 @@
    "lines": [
     "Usage worn; Weight 1 lb",
     {
-     "italic": "Said to be forged from the remains of a mythical beast that could fight for days without tiring, this amulet stokes the fires of fury within its wearer."
+     "italic": "Adorned with a magnificent feather that sways gracefully even in the stillest air, this finely crafted cap lends its wearer an almost supernatural sense of poise and elegance."
     },
-    "A stylish feathered cap that not only enhances the wearer's charm but also aids in their acrobatic endeavours, perfect for a Swashbuckler.",
+    "A stylish feathered cap that not only enhances the wearer's charm but also aids in their acrobatic endeavours, perfect for a Bravo.",
     "Provides a +2-item bonus to all Acrobatics and Perform checks, essential for manoeuvring with flair and engaging in dramatic escapades."
    ],
    "tiers": [],

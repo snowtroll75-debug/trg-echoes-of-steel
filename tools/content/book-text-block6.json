@@ -402,7 +402,7 @@
    "prerequisites": "",
    "flavour": "A Drazhkarin alone is dangerous. A line of Drazhkarin is death made disciplined.",
    "text": [
-    "When adjacent to an ally who, you gain a +1-circumstance bonus to your AB & DB. This bonus does not stack with multiple adjacent allies."
+    "When adjacent to an ally, you gain a +1-circumstance bonus to your AB & DB. This bonus does not stack with multiple adjacent allies."
    ]
   },
   "FROST WALKER": {
@@ -438,7 +438,7 @@
    "prerequisites": "Lightwoven or Seraphel, Celestial Bloodline, Level 15",
    "flavour": "Your ability to tap into your celestial heritage has reached epic proportions.",
    "text": [
-    "You gain an additional daily use of your Ancient Bloodline ability. Furthermore, you may utilise one of your uses of this ability to gain advantage on critical injury roll."
+    "You gain an additional daily use of your Ancient Bloodline ability. Furthermore, you may utilise one of your uses of this ability to gain advantage on a critical injury roll."
    ]
   },
   "GUARDIAN'S ARROW": {

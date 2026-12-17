@@ -35,7 +35,7 @@ export const SCOPE_8B = Object.freeze([
 /** The archetype's printed trait as the archetype's name, which the core's picker gates on. */
 const ARCHETYPE_TRAITS = Object.freeze({ "HURLING MASTER": "Hurling Master", "GHOSTWOOD-STALKER": "Ghostwood Stalker", "IRON-VEIL-DISCIPLE": "Iron Veil Disciple", "LONGARM-DISCIPLE": "Longarm Disciple", BRUISER: "Bruiser" });
 /** Traits Graham added (Q1). */
-export const ADDED_TRAITS_8B = Object.freeze({ "MOBILE THROWER": ["Stance"] });
+export const ADDED_TRAITS_8B = Object.freeze({}); // Mobile Thrower's Stance (Graham, 6 December 2026) is printed in V1.8
 
 /** The printed trait line as the system's comma list, the archetype first. */
 export function archetypeFeatTraits8b(printed, line) {
@@ -65,13 +65,9 @@ export const PREREQUISITES_8B = Object.freeze({
 /** Rule text Graham changed on 6 December 2026 (Q1, Q4). */
 export const TEXT_FIXES_8B = Object.freeze({
   "PERFECT HUNTER": {
-    replace: {
-      "**Failure** The target is immediately reduced to 0 HP and gains the dying condition.": "**Failure** The target is immediately reduced to 1 HP.",
-      "**Fumble** The target is immediately reduced to an amount of negative HP which takes it to Death's Door.": "**Fumble** The target is immediately reduced to 0 HP and gains the dying condition."
-    },
-    note: "Failure and Fumble as Graham rewrote them on 6 December 2026 (printed: Failure 0 HP and dying; Fumble \"Death's Door\")."
+    note: "Failure and Fumble as V1.8 prints them (Graham, 6 December 2026)."
   },
-  "MOBILE THROWER": { note: "A stance of its own: Graham added the Stance trait on 6 December 2026." }
+  "MOBILE THROWER": { note: "A stance of its own (V1.8's Stance trait; Graham, 6 December 2026)." }
 });
 
 const prerequisiteOf = (printed, b) => PREREQUISITES_8B[printed] ?? cleanPrerequisite(b.prerequisites).replace(/,\s*$/, "").trim();

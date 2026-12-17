@@ -47,7 +47,7 @@ export const SPECIFIC_11B = Object.freeze({
     activationAP: 2,
     spells: [["Air Walk", "3/day"], ["Shape of the Elemental", "1/day"], ["Gust", "At Will"], ["Misty Step", "3/day"]],
     notes: [
-      "Ruled by Graham on 8 December 2026: the book's \"Elemental Form\" is Shape of the Elemental, in its air form only; the shield's \"CR 3\" is its DR; DB +4, HP 35 and DR 3 stand as printed.",
+      "Shape of the Elemental, as V1.8 prints it, in its air form only (Graham, 8 December 2026); the shield's \"CR 3\" is its DR; DB +4, HP 35 and DR 3 stand as printed.",
       "Built as a heavy metal shield (15 lbs, as a Heavy Steel Shield; its bash is that shield's). Held, its four spells appear among your innate spells, each cast at 2 AP."
     ]
   },
@@ -58,7 +58,7 @@ export const SPECIFIC_11B = Object.freeze({
     traits: ["Metal", "Rigid", "Expert", "Lightweight", "Potency I", "Striding", "Special (see below)"],
     runes: "Potency I, Striding",
     notes: [
-      "Ruled by Graham on 8 December 2026: HP 27 (the book prints 274); no DR and no Max Dex, as the core's greaves (which lower a suit's Max Dex by 1).",
+      "HP 27, as V1.8 prints it (Graham, 8 December 2026); no DR and no Max Dex, as the core's greaves (which lower a suit's Max Dex by 1).",
       "Worn, they give you the Grounded Greaves (Command) ability: press Use (1 AP, 3/day). For 10 minutes a Trip against you is rolled at disadvantage; whether you stand on a solid surface is yours and the GM's to say."
     ]
   },
@@ -81,7 +81,7 @@ export const SPECIFIC_11B = Object.freeze({
     activationAP: 2,
     spells: [["Invisibility", "3/day"]],
     after: "The armour grants the wearer ability to cast Invisibility as an innate spell.",
-    notes: ["The book prints the activation and no spell. Ruled by Graham on 8 December 2026: Invisibility."]
+    notes: ["Invisibility, as V1.8 prints it (Graham, 8 December 2026)."]
   },
   "STORM SCALE": {
     type: "armour", img: core("armour", "scale"), kind: "stormScale",
@@ -138,7 +138,7 @@ export const SPECIFIC_11B = Object.freeze({
     runes: "Potency II, Spellshot II, Spell Effect (Breeze Strike, 3/day)",
     activationAP: 1,
     spells: [["Breeze Strike", "3/day"]],
-    notes: ["Ruled by Graham on 8 December 2026: AB +2 (the book prints +10), and the bow keeps a longbow's Volley, which the printed trait line leaves out."]
+    notes: ["AB +2, as V1.8 prints it (Graham, 8 December 2026); the bow keeps a longbow's Volley, which the printed trait line leaves out."]
   },
   "WOLF'S CLAW": {
     type: "weapon", img: core("weapons", "scimitar"), kind: "wolfsClaw",
@@ -146,7 +146,7 @@ export const SPECIFIC_11B = Object.freeze({
     stat: "AB +3; Damage 1d6+2 S; Size M; FDC 12",
     traits: ["Finesse", "Mighty +2", "Parry", "Cold Iron", "Master", "Serrated", "Potency III", "Feral Fury"],
     runes: "Potency III, Feral Fury",
-    notes: ["Ruled by Graham on 8 December 2026: AB +3 (the book prints +15)."]
+    notes: ["AB +3, as V1.8 prints it (Graham, 8 December 2026)."]
   }
 });
 

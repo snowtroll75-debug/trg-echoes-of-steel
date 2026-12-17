@@ -33,6 +33,10 @@
    "BONUS FEATS": [
     "At 1st level you gain one bonus class feat. You must meet its prerequisites or match the appropriate class traits (Warmage or Martial). You gain an additional bonus class feat at 3rd level and every 3 levels thereafter."
    ],
+   "SPECIALIST SPELLS": [
+    "At 1st level you may select any one PP 1 Warmage Specialist Spell. You may learn additional Warmage Specialist Spells by purchasing the Specialist Spell feat.",
+    "Warmage Specialist Spells are detailed in Chapter 9 − Grimoire."
+   ],
    "MAGICAL TRADITION": [
     "You are an arcane, instinctive spell caster and draw your spells from the Arcane tradition.",
     "Unlike other arcane casters, your magical talent is extremely narrow. You may only select Warmage spells belonging to one of the following schools:",

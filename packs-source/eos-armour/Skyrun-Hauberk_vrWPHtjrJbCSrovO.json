@@ -14,7 +14,7 @@
       "max": 40
     },
     "traits": "Akindri, Metal, Insulated",
-    "description": "Crafted by the Akindri, the Skyrun Hauberk consists of finely interlocking metal rings layered over an insulated lining, offering protection against both physical attacks and the biting cold of exposed mountain peaks. Its flexible construction distributes weight evenly across the wearer’s body, allowing for freedom of movement without sacrificing protection. Favoured by Akindri warriors and travellers, the hauberk is particularly suited to combat in harsh, windswept environments where heavier, more restrictive armour would prove cumbersome.\n\nInsulated: +1 DR against electricity damage.",
+    "description": "Crafted by the Akindri, the Skyrun Hauberk consists of finely interlocking metal rings layered over an insulated lining, offering protection against both physical attacks and the biting cold of exposed mountain peaks. Its flexible construction distributes weight evenly across the wearer's body, allowing for freedom of movement without sacrificing protection. Favoured by Akindri warriors and travellers, the hauberk is particularly suited to combat in harsh, windswept environments where heavier, more restrictive armour would prove cumbersome.\n\nInsulated: +1 DR against electricity damage.",
     "category": "Medium",
     "material": "Metal",
     "isHelmet": false,

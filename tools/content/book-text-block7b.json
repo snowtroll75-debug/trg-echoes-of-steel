@@ -4,7 +4,7 @@
   "STRONGBOW": {
    "printedName": "STRONGBOW",
    "traitsLine": "",
-   "prerequisites": "Strength 15, Bow proficiency, Weapon Focus (Bow)",
+   "prerequisites": "Strength 3, Bow proficiency, Weapon Focus (Bow)",
    "flavour": "With each draw of the string, your raw power infuses the flight of your arrows, turning each shot into a thunderous bolt.",
    "text": [
     "You may use your Strength modifier instead of Dexterity for attack rolls when using longbows and shortbows (not crossbows)."

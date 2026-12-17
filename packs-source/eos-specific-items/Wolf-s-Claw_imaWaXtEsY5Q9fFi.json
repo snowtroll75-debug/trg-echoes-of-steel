@@ -9,7 +9,7 @@
     "equipped": false,
     "invested": false,
     "traits": "Finesse, Mighty +2, Parry, Cold Iron, Master, Serrated, Potency III, Feral Fury",
-    "description": "<p><strong>Invested, Invocation</strong></p>\n<p>Usage held weapon; Weight 2 lbs</p>\n<p><em>The sabre is keen and swift, designed for rapid, consecutive strikes to overwhelm bleeding foes.</em></p>\n<p>The weapon has the following statistics:</p>\n<p>AB +3; Damage 1d6+2 S; Size M; FDC 12</p>\n<p>Traits Finesse, Mighty +2, Parry, Cold Iron, Master, Serrated, Potency III, Feral Fury</p>\n<p>Ruled by Graham on 8 December 2026: AB +3 (the book prints +15).</p>",
+    "description": "<p><strong>Invested, Invocation</strong></p>\n<p>Usage held weapon; Weight 2 lbs</p>\n<p><em>The sabre is keen and swift, designed for rapid, consecutive strikes to overwhelm bleeding foes.</em></p>\n<p>The weapon has the following statistics:</p>\n<p>AB +3; Damage 1d6+2 S; Size M; FDC 12</p>\n<p>Traits Finesse, Mighty +2, Parry, Cold Iron, Master, Serrated, Potency III, Feral Fury</p>\n<p>AB +3, as V1.8 prints it (Graham, 8 December 2026).</p>",
     "proficiency": "",
     "itemLevel": 12,
     "superiorTraits": "",

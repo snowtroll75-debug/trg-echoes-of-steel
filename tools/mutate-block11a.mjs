@@ -60,9 +60,9 @@ const MUTATIONS = {
   "a rune does not say what is applied": (d) => desc(Rn(d, "Guardian"), d.specs.eosGuardian.note, ""),
   "an item does not say what is applied": (d) => desc(W(d, "Rage Amulet II"), d.items["RAGE AMULET"].applied, ""),
   "a rune's note is a stub": (d) => { d.specs.eosCelerity.note = "Applied."; },
-  "Toxic II prints the old severity": (d) => desc(Rn(d, "Toxic II"), "a severity of −40", "a severity of -2"),
-  "Toxic III prints the old severity": (d) => desc(Rn(d, "Toxic III"), "a severity of −20", "a severity of -1"),
-  "Toxic's ruling is not said": (d) => desc(Rn(d, "Toxic II"), "The book prints \"a severity of -2\" and \"-1\". Ruled by Graham on 8 December 2026: −40 and −20, as the core's energy runes.", "As ruled."),
+  "Toxic II prints the old severity": (d) => desc(Rn(d, "Toxic II"), "a secondary critical at -40", "a secondary critical with a severity of -2"),
+  "Toxic III prints the old severity": (d) => desc(Rn(d, "Toxic III"), "a secondary critical at -20", "a secondary critical with a severity of -1"),
+  "Toxic's ruling is not said": (d) => desc(Rn(d, "Toxic II"), "At −40 and −20, as V1.8 prints it (Graham, 8 December 2026), as the core's energy runes.", "As ruled."),
   "the book loses a section's entry": (d) => { d.book.specificWeapons.pop(); },
 
   /* 2. through the core's readers */

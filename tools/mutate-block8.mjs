@@ -51,7 +51,7 @@ const MUTATIONS = {
   "an ability loses its box text": (d) => desc(ab(d, "Mobile Strike"), "your target is considered to be flanked", "your target is surprised"),
   "Invoke Mindless Rage loses a row": (d) => desc(ab(d, "Invoke Mindless Rage"), "You are immune to stun.", ""),
   "LINGUITIC kept": (d) => { ab(d, "Boastful Declaration").system.traits = "Concentrate, Emotion, Linguitic, Mental"; },
-  "Boastful Declaration's ruling is unsaid": (d) => desc(ab(d, "Boastful Declaration"), "A reaction (Graham, 5 December 2026", "An action (printed"),
+  "Boastful Declaration's ruling is unsaid": (d) => desc(ab(d, "Boastful Declaration"), "A reaction, as V1.8 prints it (Graham, 5 December 2026", "An action (printed"),
   "a grant names nothing": (d) => { ft(d, "Bashkar").system.grantedFeats = "Frenzied"; },
   "a granted ability is missing": (d) => { ft(d, "Carnivaleur").system.grantedAbilities = "Mobile Strikes"; },
   "Marshal is not given Commanding Presence": (d) => { ft(d, "Marshal").system.grantedAbilities = ""; },

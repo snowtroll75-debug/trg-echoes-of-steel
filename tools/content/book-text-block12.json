@@ -263,7 +263,7 @@
    "flavour": "Whether court or tavern, you know how to command attention.",
    "prerequisites": "Perform 3 ranks",
    "text": [
-    "When using Social Leverage, you may use Perform in place of one of the required Knowledge skills (GM discretion). In addition, if successful, one creature who observed your performance is Fascinated for 1 round."
+    "When using Social Leverage, you may use Perform in place of one of the required Knowledge skills (GM discretion). In addition, if successful, one creature who observed your performance is Fixated for 1 round."
    ]
   },
   "STILL AS STONE": {
@@ -290,7 +290,7 @@
    "flavour": "You move with such precision and awareness that enemies find no opening to exploit.",
    "prerequisites": "Culture 5 ranks, Warfare Lore",
    "text": [
-    "You can move away from an enemy as if using the Tumble (Acrobatics) action, using your Culture skill modified by Warfare Lore.",
+    "You can move away from an enemy as if using the Tumble (Acrobatics) action, using either your Culture skill or Warfare Lore specialist skill.",
     "Be aware that this use of the Tumble action only allows you to move out of a threatened area and not through their space or into a threatened area."
    ]
   }

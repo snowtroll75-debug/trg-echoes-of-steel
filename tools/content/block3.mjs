@@ -113,7 +113,7 @@ export const CLASS_ABILITIES = [
   /* ---- Berserker ---- */
   classAbility({
     name: "Pain Resistance", sourceClass: "Berserker",
-    description: abilityText("Berserker", "Pain Resistance", "applied by the module: natural DR equal to your Wisdom (at least 1), kept in step as your Wisdom changes, and switched off while you wear armour with an Armour Check Penalty (Graham, 30 November 2026: \"encumbrance penalty\" means ACP)."),
+    description: abilityText("Berserker", "Pain Resistance", "applied by the module: natural DR equal to your Wisdom (at least 1), kept in step as your Wisdom changes, and switched off while you wear armour with an Armour Check Penalty (V1.8 prints ACP; Graham, 30 November 2026)."),
     flags: { eosPainResistance: true },
     effects: [(id, n) => changesEffect(id, `${n}: natural DR`, [{ key: NATURAL_DR, mode: 5, value: "1", priority: 20 }], "Natural DR equal to your Wisdom (minimum 1), without armour that has an Armour Check Penalty.", { eosPainResistanceRow: true })]
   }),

@@ -9,7 +9,7 @@
     "equipped": false,
     "invested": false,
     "traits": "Master, Mithril, Lightweight, Potency II, Shadow III (+3 to stealth)",
-    "description": "<p><strong>Invested, Shadow</strong></p>\n<p>Usage worn armour; Weight 17 lbs</p>\n<p><em>Rumoured to have been created by a guild of shadow thieves, this armour has passed through the hands of the most notorious spies in history.</em></p>\n<p>This fine-meshed full chain mail is black as the night sky and absorbs sounds around it, perfect for assassins and scouts needing to move silently.</p>\n<p>ACP 0; MAX DEX 8; DR 4; DB +2; HP 146; Traits Master, Mithril, Lightweight, Potency II, Shadow III (+3 to stealth).</p>\n<p>Activate Cast a Spell (2 AP); Frequency 3/day.</p>\n<p>The armour grants the wearer ability to cast Invisibility as an innate spell.</p>\n<p>The book prints the activation and no spell. Ruled by Graham on 8 December 2026: Invisibility.</p>",
+    "description": "<p><strong>Invested, Shadow</strong></p>\n<p>Usage worn armour; Weight 17 lbs</p>\n<p><em>Rumoured to have been created by a guild of shadow thieves, this armour has passed through the hands of the most notorious spies in history.</em></p>\n<p>This fine-meshed full chain mail is black as the night sky and absorbs sounds around it, perfect for assassins and scouts needing to move silently.</p>\n<p>ACP 0; MAX DEX 8; DR 4; DB +2; HP 146; Traits Master, Mithril, Lightweight, Potency II, Shadow III (+3 to stealth).</p>\n<p>Activate Cast a Spell (2 AP); Frequency 3/day, Invisibility</p>\n<p>The armour grants the wearer ability to cast Invisibility as an innate spell.</p>\n<p>Invisibility, as V1.8 prints it (Graham, 8 December 2026).</p>",
     "proficiency": "",
     "itemLevel": 15,
     "superiorTraits": "",

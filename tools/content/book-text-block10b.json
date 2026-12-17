@@ -382,7 +382,7 @@
   ],
   "REPAIR": [
    "Repairing a firearm works in the same way as repairing any other object and requires a Repair (Crafting) check. Some results on the Firearm Fumble/Mishap table may have specific rules around repair of the weapon.",
-   "Be aware that repairing a firearm requires the Gunsmithing general feat."
+   "Be aware that repairing a firearm requires the Gunsmithing specialist skill."
   ],
   "AMMUNITION": [
    "Ammunition is defined by calibre and construction, and it must match the weapon precisely. A round that fits poorly risks damaging the weapon or causing misfire. Using incorrect or improvised ammunition imposes a –2 penalty to Attack Bonus and also makes all rolls on the Firearm Mishap table have disadvantage.",

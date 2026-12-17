@@ -58,7 +58,7 @@ export const PREREQUISITES_8 = Object.freeze({
   "HURLING MASTER": { text: "BAB +2, Weapon Focus (thrown weapon)", why: "Weapon Focus in a weapon group that has thrown weapons, checked by the module." },
   "LONGARM DISCIPLE": { text: "BAB +2, Str +2 or Dex +2", why: "Strength or Dexterity, checked by the module." },
   "GHOSTWOOD STALKER": { text: "Stealth 2 ranks, Hunt Prey", why: "Hunt Prey checked by the module." },
-  MARSHAL: { text: "Non-Warlord, Diplomacy 2 ranks, Cha +3", why: "Charisma +3, Graham's of 5 December 2026 (printed \"Charisma 15\", left from an earlier d100 version)." },
+  MARSHAL: { text: "Non-Warlord, Diplomacy 2 ranks, Cha +3", why: "Charisma 3, as V1.8 prints it (Graham, 5 December 2026)." },
   "PRIMAL RAGER": { text: "BAB +2, Verdant Tradition", why: "Verdant must be your tradition, from your class or as your tradition pick if you are not a caster (Graham, 5 December 2026); checked by the module." },
   WILDHEART: { text: "Non-Beastwalker, Level 2", why: "Open to every class but the Beastwalker (Graham, 5 December 2026)." }
 });
@@ -253,7 +253,7 @@ export const ABILITIES_B8 = [
   ability({ name: "Mobile Strike", traits: boxTraits(BOOK.boxes["MOBILE STRIKE"].traitsLine), flags: { eosGranted: "Carnivaleur" },
     description: grantedText("MOBILE STRIKE", [useLine("2 AP. Target the creature, press Use, move your token (the move provokes nothing), then confirm: a melee Strike against it, treated as flanked.")]) }),
   ability({ name: "Boastful Declaration", traits: boxTraits(BOOK.boxes["BOASTFUL DECLARATION"].traitsLine), flags: { eosGranted: "Demagogue" },
-    description: grantedText("BOASTFUL DECLARATION", ["A reaction (Graham, 5 December 2026; printed \"Action 1 AP; Trigger …\").", offerLine("when a Strike deals you HP damage: your reaction. The creatures you have targeted within 30 feet (the attacker, if you have targeted none) each make a Will save against your Perform DC, +4 for each target after the first. Critical: advantage on its next attack. Failure: disadvantage on its next attack. Fumble: disadvantage on all attacks until the end of its next turn.")]) }),
+    description: grantedText("BOASTFUL DECLARATION", ["A reaction, as V1.8 prints it (Graham, 5 December 2026).", offerLine("when a Strike deals you HP damage: your reaction. The creatures you have targeted within 30 feet (the attacker, if you have targeted none) each make a Will save against your Perform DC, +4 for each target after the first. Critical: advantage on its next attack. Failure: disadvantage on its next attack. Fumble: disadvantage on all attacks until the end of its next turn.")]) }),
   ability({ name: "Inspiring Tale", traits: "", flags: { eosGranted: "Demagogue" },
     description: grantedText("INSPIRING TALE", [useLine("Inspire Courage as an innate spell, cast at your level's PP (Graham, 1 and 5 December 2026); it spends your Signature Act's use and is refocused with it. Not magical: damage asks no Spell Concentration check for it (Graham, 5 December 2026; TRG Prime 3.721.21).")]) }),
   ability({ name: "Reactive Rage", traits: boxTraits(BOOK.boxes["REACTIVE RAGE"].traitsLine), flags: { eosGranted: "Furious Rager" },

@@ -54,16 +54,17 @@ export const PEOPLES = Object.freeze(["Akindri", "Astoriath", "Bodachi", "Drazhk
 /* ------------------------------------------------------------------ */
 
 /**
- * The book as Graham has since amended it (7 December 2026): "Range 80, have
- * amended the rulebook". The supplied text still prints the Ashrake's row
- * without it.
+ * The book as Graham amended it (7 December 2026): "Range 80, have amended the
+ * rulebook". V1.8 prints the Ashrake's Range 80, so nothing is added now.
  */
-export const TABLE_CHANGES_10A = Object.freeze({ Ashrake: Object.freeze({ addTraits: Object.freeze(["Range 80"]) }) });
+export const TABLE_CHANGES_10A = Object.freeze({});
 
-export const SUPPLIED_10A = Object.freeze({
-  "SKYRUN HAUBERK": "Crafted by the Akindri, the Skyrun Hauberk consists of finely interlocking metal rings layered over an insulated lining, offering protection against both physical attacks and the biting cold of exposed mountain peaks. Its flexible construction distributes weight evenly across the wearer’s body, allowing for freedom of movement without sacrificing protection. Favoured by Akindri warriors and travellers, the hauberk is particularly suited to combat in harsh, windswept environments where heavier, more restrictive armour would prove cumbersome.",
-  SCYTHARIS: "A traditional weapon of the Bodachi, the Scytharis is a broad, crescent-shaped sword with a finely honed cutting edge. Its distinctive curvature and forward-weighted blade lend themselves to sweeping strikes, allowing a skilled wielder to engage multiple opponents in rapid succession. Though capable of delivering devastating cuts, its unusual balance makes it difficult to master. Bodachi warriors favour the Scytharis for its fluid, sweeping fighting style, particularly when facing numerous opponents upon the open desert plains."
-});
+/**
+ * Graham supplied the Skyrun Hauberk's and the Scytharis's descriptions on
+ * 7 December 2026 (Q17); V1.8 prints them, so the book's text is used and
+ * nothing is supplied now.
+ */
+export const SUPPLIED_10A = Object.freeze({});
 
 /** The book's description of an entry, or Graham's where he supplied one. */
 export function describe(kind, name) {

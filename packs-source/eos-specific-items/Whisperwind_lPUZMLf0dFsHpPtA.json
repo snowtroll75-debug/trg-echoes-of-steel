@@ -9,7 +9,7 @@
     "equipped": false,
     "invested": false,
     "traits": "Densewood, Expert, Balanced, Deadly, Keen, Volley, Load 1, Range 100, Potency II, Spellshot II, Breeze Strike (special)",
-    "description": "<p><strong>Invested, Invocation, Translocation</strong></p>\n<p>Usage held weapon; Weight 3 lbs</p>\n<p><em>This elegantly crafted longbow sings a faint, melodic tone when drawn, its string vibrating with arcane energy.</em></p>\n<p>The weapon has the following statistics:</p>\n<p>AB +2; Damage 1d8+1 P; Size L; FDC 11</p>\n<p>Traits Densewood, Expert, Balanced, Deadly, Keen, Volley, Load 1, Range 100, Potency II, Spellshot II, Breeze Strike (special)</p>\n<p>Activate Command (1 AP); Frequency 3/day.</p>\n<p>The weapon casts a Breeze Strike spell.</p>\n<p>Ruled by Graham on 8 December 2026: AB +2 (the book prints +10), and the bow keeps a longbow's Volley, which the printed trait line leaves out.</p>",
+    "description": "<p><strong>Invested, Invocation, Translocation</strong></p>\n<p>Usage held weapon; Weight 3 lbs</p>\n<p><em>This elegantly crafted longbow sings a faint, melodic tone when drawn, its string vibrating with arcane energy.</em></p>\n<p>The weapon has the following statistics:</p>\n<p>AB +2; Damage 1d8+1 P; Size L; FDC 11</p>\n<p>Traits Densewood, Expert, Balanced, Deadly, Keen, Volley, Load 1, Range 100, Potency II, Spellshot II, Breeze Strike (special)</p>\n<p>Activate Command (1 AP); Frequency 3/day.</p>\n<p>The weapon casts a Breeze Strike spell.</p>\n<p>AB +2, as V1.8 prints it (Graham, 8 December 2026); the bow keeps a longbow's Volley, which the printed trait line leaves out.</p>",
     "proficiency": "",
     "itemLevel": 11,
     "superiorTraits": "",

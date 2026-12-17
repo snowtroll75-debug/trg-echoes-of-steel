@@ -10,7 +10,7 @@
     "level": 1,
     "prerequisites": "Berserker 1st level",
     "active": true,
-    "description": "<p>You possess extraordinary mental fortitude, allowing you to endure and persevere through strikes that would incapacitate a lesser individual. At 1st level you gain a base natural DR equal to your Wisdom ability score (minimum 1). You gain no benefit from this ability if you are wearing armour that gives you an encumbrance penalty.</p>\n<p><em>In Foundry:</em> applied by the module: natural DR equal to your Wisdom (at least 1), kept in step as your Wisdom changes, and switched off while you wear armour with an Armour Check Penalty (Graham, 30 November 2026: \"encumbrance penalty\" means ACP).</p>",
+    "description": "<p>You possess extraordinary mental fortitude, allowing you to endure and persevere through strikes that would incapacitate a lesser individual. At 1st level you gain a base natural DR equal to your Wisdom ability score (minimum 1). You gain no benefit from this ability if you are wearing armour that gives you an Armour Check Penalty (ACP).</p>\n<p><em>In Foundry:</em> applied by the module: natural DR equal to your Wisdom (at least 1), kept in step as your Wisdom changes, and switched off while you wear armour with an Armour Check Penalty (V1.8 prints ACP; Graham, 30 November 2026).</p>",
     "usesPerDay": "",
     "bonusUses": 0,
     "usesValue": 0,

@@ -116,7 +116,7 @@ export const SPECS_13 = Object.freeze({
     "In Foundry: in an encounter, the first Signalling each round costs 1 AP; the card reminds you it is for a message of 3 words or fewer. An ally you signal who is flat-footed or surprised may attempt a Perception check to act (the GM sets the DC)."
   ] },
   "TACTICAL RETREAT": { extra: [
-    "As Graham reworded it (9 December 2026): \"You can move away from an enemy as if using the Tumble (Acrobatics) action, using either your Culture skill or Warfare Lore specialist skill.\" The printed text said \"using your Culture skill modified by Warfare Lore\".",
+    "As V1.8 prints it (Graham, 9 December 2026): Culture, or the Warfare Lore specialist skill.",
     "In Foundry: Tumble is offered under Culture; Use asks Culture or your Warfare Lore and makes the Tumble with it. The card repeats the limit: out of a threatened area only, never through the enemy's space or into a threatened area."
   ] }
 });

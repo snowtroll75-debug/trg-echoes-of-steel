@@ -45,7 +45,7 @@
    "Natural Aspect": {
     "traitsLine": "CONCENTRATE FOCUS",
     "text": [
-     "Action 1 AP; Requirement You are in human form.",
+     "Action varies; Requirement You are in human form.",
      "You call upon your primal bond to manifest a singular trait of your chosen animal form while remaining otherwise humanoid. To use this ability, you must make a Shifting (Meditation) check.",
      "If successful, you gain one of the following benefits for 10 minutes:",
      "Natural Attack gain either a bite or claw attack appropriate to your size.",
@@ -274,7 +274,7 @@
    "Pain Resistance": {
     "traitsLine": "",
     "text": [
-     "You possess extraordinary mental fortitude, allowing you to endure and persevere through strikes that would incapacitate a lesser individual. At 1st level you gain a base natural DR equal to your Wisdom ability score (minimum 1). You gain no benefit from this ability if you are wearing armour that gives you an encumbrance penalty."
+     "You possess extraordinary mental fortitude, allowing you to endure and persevere through strikes that would incapacitate a lesser individual. At 1st level you gain a base natural DR equal to your Wisdom ability score (minimum 1). You gain no benefit from this ability if you are wearing armour that gives you an Armour Check Penalty (ACP)."
     ]
    },
    "Careless Strike": {

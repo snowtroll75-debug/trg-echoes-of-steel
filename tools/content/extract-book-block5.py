@@ -14,7 +14,7 @@ def plain(text):
     text = re.sub(r"^-\s+", "", text)
     return text.replace("---", "—").replace("--", "−").strip()
 
-LABELS = ["CLASS TYPE", "DESCRIPTION", "KEY ABILITY SCORES", "PROFICIENCIES", "CLASS SKILLS", "SKILL POINTS", "HIT POINTS", "CLASS ABILITIES", "BONUS FEATS", "MAGICAL TRADITION", "MAGICAL ABILITY SCORE"]
+LABELS = ["CLASS TYPE", "DESCRIPTION", "KEY ABILITY SCORES", "PROFICIENCIES", "CLASS SKILLS", "SKILL POINTS", "HIT POINTS", "CLASS ABILITIES", "BONUS FEATS", "SPECIALIST SPELLS", "MAGICAL TRADITION", "MAGICAL ABILITY SCORE"]
 CAPS = re.compile(r"^[A-Z][A-Z' ]+$")
 ROW = re.compile(r"^\s*(\d+)(\^?(st|nd|rd|th)\^?)\s+((?:-?\d+\s+){8}-?\d+)\s*$")
 
@@ -34,7 +34,7 @@ for raw in body:
     if s in LABELS:
         section, ability = s, None
         # MAGICAL TRADITION and MAGICAL ABILITY SCORE follow the abilities in this class: they are the class's, not an ability's.
-        in_abilities = s == "CLASS ABILITIES" or (in_abilities and s not in ("BONUS FEATS", "MAGICAL TRADITION", "MAGICAL ABILITY SCORE"))
+        in_abilities = s == "CLASS ABILITIES" or (in_abilities and s not in ("BONUS FEATS", "SPECIALIST SPELLS", "MAGICAL TRADITION", "MAGICAL ABILITY SCORE"))
         data["sections"].setdefault(section, [])
         continue
     if in_abilities and CAPS.match(s):

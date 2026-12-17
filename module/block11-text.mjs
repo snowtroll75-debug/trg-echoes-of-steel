@@ -451,7 +451,7 @@ export const BOOK_B11 = Object.freeze({
      "level": 11,
      "price": 8000,
      "lines": [
-      "The weapon inflicts 2d6 damage and a secondary critical with a severity of -2."
+      "The weapon inflicts 2d6 damage and a secondary critical at -40."
      ]
     },
     {
@@ -459,7 +459,7 @@ export const BOOK_B11 = Object.freeze({
      "level": 16,
      "price": 60000,
      "lines": [
-      "The weapon inflicts 3d6 damage and a secondary critical with a severity of -1."
+      "The weapon inflicts 3d6 damage and a secondary critical at -20."
      ]
     }
    ],

@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.22.0 — 17 December 2026: rulebook V1.8
+
+Needs TRG Prime 3.721.33 or later. Item text only; no migration. Full notes: `docs/ECHOES_OF_STEEL_RELEASE_NOTES_0.22.0.md`. Audit: `docs/ECHOES_OF_STEEL_V18_AUDIT.md`.
+
+- Built from rulebook V1.8, which is authoritative for the whole book (Graham, 17 Dec 2026). V1.8 prints the rulings already made, so 29 items now carry the printed text, with their notes updated. No rules data changes.
+- The Ashrake's Range 80 is now printed, so the module no longer adds it.
+- Every suite runs against V1.8; two Block 1 mutations that broke in 0.21.1 now run.
+
 ## 0.21.4 — 17 December 2026: a test brought up to date
 
 Needs TRG Prime 3.721.33 or later. No content or behaviour changes.

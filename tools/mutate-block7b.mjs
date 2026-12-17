@@ -37,7 +37,7 @@ const MUTATIONS = {
   "a feat has no line saying what the module does": (d) => { const f = ft(d, "Encircled Guard"); f.system.description = f.system.description.split("Applied automatically")[0]; },
   "Bulwark prints Shield CR": (d) => desc(d, "Bulwark Stance", "Your Shield DR increases by +1", "Your Shield CR increases by +1"),
   "Aegis of Legend loses Legendary Defender": (d) => desc(d, "Aegis of Legend", "the attack is then resolved against you instead of them", "the attack misses"),
-  "Strongbow's ruling is unsaid": (d) => desc(d, "Strongbow", "Graham's of 4 December 2026", "printed"),
+  "Strongbow's ruling is unsaid": (d) => desc(d, "Strongbow", "as V1.8 prints it (Graham, 4 December 2026)", "printed"),
   "a compiled feat is stale": (d) => { d.compiled.find((f) => f.name === "Plate Rebound").system.prerequisites = "BAB +2"; },
   "a feat is unmarked": (d) => { delete fl(ft(d, "Encircled Guard")).eosArchetypeFeat; },
   /* the declarations */

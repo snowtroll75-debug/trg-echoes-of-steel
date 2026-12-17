@@ -275,7 +275,7 @@
     "**Action** 1 AP",
     "While in this stance you gain the following benefits:",
     "-   Your Shield DB increases by +1",
-    "-   Your Shield CR increases by +1",
+    "-   Your Shield DR increases by +1",
     "-   Allies adjacent to you gain a +2-dodge bonus to DB as long as they remain adjacent and you are not flat-footed",
     "This stance ends if you are knocked prone, drop your shield, or choose to exit it (free action)."
    ]
@@ -337,10 +337,11 @@
    "text": [
     "You have developed a specialist tactical action. When you select this feat you may add any one of the following actions to the list of those available to you when using conviction:",
     "-   **Order of Aid**: You expend a conviction point which allows you to make an Aid Defensive or Aid Offensive check against any one target that can hear you within 30 feet.",
-    "-   **Order of Celerity**: You expend a conviction point which allows you to grant any one target that can hear you within 30 feet a bonus to their speed equal to your Charisma ability score. This bonus lasts until the end of their next turn.",
+    "-   **Order of Celerity**: You expend a conviction point which allows you to grant any one target that can hear you within 30 feet a bonus to their speed equal to your Charisma ability score x5. This bonus lasts until the end of their next turn.",
     "-   **Order of Striking**: You make a Strike action but instead of attacking, you expend a conviction point to allow an ally that you can hear you within 30 feet, to make any one action that has the Attack trait and which costs no more than 1 AP. This action uses your multiple attack penalty. This action is still considered an attack for your and increases your multiple attack penalty normally.",
     "-   **Order of Violence**: You expend a conviction point which allows you to grant any one target that can hear you within 30 feet an additional die of base damage to all of their attacks until the end of their next turn.",
-    "-   **Unselfish Order**: You use a conviction point to grant any one ally that can hear you within 30 feet a core conviction use. This is treated as a 1 AP action with the Auditory trait for you."
+    "-   **Unselfish Order**: You use a conviction point to grant any one ally that can hear you within 30 feet a core conviction use. This is treated as a 1 AP action with the Auditory trait for you.",
+    "You may select this feat multiple times, on each occasion selecting a different armour."
    ]
   },
   "CRITICAL RAGER": {
@@ -349,7 +350,7 @@
    "prerequisites": "BAB +10",
    "flavour": "",
    "text": [
-    "Whilst raging you really know how to make those attacks hurt. You add a +5 bonus to all critical rolls. At BAB +20 this increases to +10."
+    "Whilst raging you really know how to make those attacks hurt. You add a +5 bonus to all injury rolls. At BAB +20 this increases to +10."
    ]
   },
   "CRUSHING LEVERAGE": {
@@ -599,7 +600,7 @@
    "flavour": "",
    "text": [
     "**Requirements** You have at least 1 conviction",
-    "You can use a point of conviction to reroll a check that results in an UM 01, 66 or 100."
+    "You can use a point of conviction to reroll any d20 check that is not an unmodified 1, 20 or chaos result (if that option is being used)."
    ]
   },
   "FRENZIED ATTACK": {
@@ -637,7 +638,7 @@
    "prerequisites": "BAB +8",
    "flavour": "",
    "text": [
-    "You may use your Furious Resolve ability to force an opponent to reroll a critical check against you."
+    "You may use a point of conviction to force an opponent to reroll an injury roll against you. You must take the result of the second check."
    ]
   },
   "GUARDING": {
@@ -774,7 +775,7 @@
   },
   "KNIGHT'S RALLY": {
    "printedName": "KNIGHT'S RALLY",
-   "traitsLine": "CAVALIER CLASS CONCCENTRATE FOCUS",
+   "traitsLine": "CAVALIER CLASS CONCENTRATE FOCUS",
    "prerequisites": "Diplomacy 12 ranks",
    "flavour": "Your presence on the battlefield inspires your allies and reinforces your steed's courage alike.",
    "text": [
@@ -828,7 +829,7 @@
   },
   "MOBILE THROWER": {
    "printedName": "MOBILE THROWER",
-   "traitsLine": "HURLING MASTER",
+   "traitsLine": "HURLING MASTER STANCE",
    "prerequisites": "BAB +8",
    "flavour": "Your opponent just cannot react quickly enough when your throw a weapon.",
    "text": [
@@ -903,8 +904,8 @@
     "If you hit your Hunted Prey with a ranged weapon Strike while you are undetected, and the target is Flat-Footed, the target must make a Fortitude saving throw with the following results against your Attack DC:",
     "**Success** The attack is resolved normally.",
     "**Partial** The damage of your attack is increased by 50%.",
-    "**Failure** The target is immediately reduced to 0 HP and gains the dying condition.",
-    "**Fumble** The target is immediately reduced to an amount of negative HP which takes it to Death's Door.",
+    "**Failure** The target is immediately reduced to 1 HP.",
+    "**Fumble** The target is immediately reduced to 0 HP and gains the dying condition.",
     "**Blunder** The attack kills the target instantly. Treat as an UM 100 on the critical roll."
    ]
   },
@@ -1006,7 +1007,7 @@
    "flavour": "Your shield is not just for defence—it strikes with punishing force when least expected.",
    "text": [
     "**Action** R; **Trigger** An attack fails to inflict damage to you due to missing by your Shield DB.",
-    "You may make a shield bash against the triggering creature. This attack does not provoke and deals 1d6 bludgeoning damage + your Strength modifier. If the target is Medium or smaller, your bash is also treated as a Shove action."
+    "You may make a shield bash against the triggering creature. This attack does not provoke and deals usual shield bash damage. If the target is Medium or smaller, your bash is also treated as a Shove action."
    ]
   },
   "RESOLUTE WARD": {
@@ -1165,7 +1166,7 @@
     "You may immediately take a Step action and force the target to make a Fortitude save against your Attack DC with the following results:",
     "**Failure** The creature is pushed 5 feet.",
     "**Fumble** The creature is pushed 10 feet.",
-    "**Fumble** The creature is pushed 10 feet and falls prone."
+    "**Blunder** The creature is pushed 10 feet and falls prone."
    ]
   },
   "SUDDEN REPOSITION": {
@@ -1279,7 +1280,7 @@
    "flavour": "",
    "text": [
     "**Action** R; **Trigger** A creature within reach misses you with a melee Strike.",
-    "You may make a single melee Strike in return as a Reaction. If your Strike hits, the target takes −10 feet to its movement speed until the start of your next turn, and cannot Step."
+    "You may make a single melee Strike in return as a Reaction. If your Strike hits, the target takes −10 feet to its movement speed until the start of your next turn and cannot Step."
    ]
   },
   "VERY TOUGH MUDDER": {
