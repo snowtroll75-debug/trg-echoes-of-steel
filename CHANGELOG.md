@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.21.4 — 17 December 2026: a test brought up to date
+
+Needs TRG Prime 3.721.33 or later. No content or behaviour changes.
+
+- `tools/verify-block12a.mjs` check 4.5 read the core's `criticalSeverity` signature as it stood before TRG Prime 3.721.57 added a `deadlyShift` parameter (default 0), and failed against current cores. It now accepts either signature. Found in Dreams & Shadows' Block 12 regression (Graham, 17 Dec 2026).
+
 ## 0.21.3 — 14 December 2026: the compendiums in one folder
 
 Needs TRG Prime 3.721.33 or later. No content changes.
