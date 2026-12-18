@@ -768,6 +768,30 @@ export const B7_REACTION_STEPS = Object.freeze({
     await card(actor, "Tactical Presence", [allies.length ? `${allies.map((a) => esc(a.name)).join(", ")}: ${cha * 5} temporary HP.` : "No ally is within 30 feet.", "<em>1 Conviction spent.</em>"]);
     return true;
   },
+  // A SKILL ACTION AS THE REACTION (0.22.2). Graham, 18 December 2026, of the
+  // "After the Strike" card's Menacing Swordplay and Shatter the Guard: "These
+  // are not triggering in anyway". The card only named them. Now the reaction
+  // is spent and the core's own action is run at 0 AP against the creature
+  // struck: Demoralise, and a Feint "using your Intimidate skill instead of
+  // Deception". A Flourish (Menacing Swordplay) is once a turn, through the
+  // core's own record.
+  async "eos-b7-skill-reaction"(actor, _answer, data) {
+    const name = String(data?.name ?? "Reaction");
+    const { traitGate, recordTraitUsage } = await S().core("traits-workflow.mjs");
+    const gate = { key: data?.gateKey ?? "", name, traits: String(data?.gateTraits ?? "") };
+    if (gate.traits && !traitGate(actor, gate, name)) return false;
+    const { SKILL_ACTIONS } = await S().core("data/skill-actions.mjs");
+    const core = SKILL_ACTIONS.find((a) => a.key === data?.actionKey);
+    if (!core) { warn(`${name}: the core's ${data?.actionKey ?? "action"} was not found.`); return false; }
+    if (!(await h().spendReaction(actor, name))) return false;
+    if (gate.traits) await recordTraitUsage(actor, gate);
+    const foe = await globalThis.fromUuid(data?.foeUuid).catch(() => null);
+    const token = foe?.token?.object ?? foe?.getActiveTokens?.()?.[0];
+    token?.setTarget?.(true, { releaseOthers: true, groupSelection: false });
+    const skill = String(data?.skill ?? core.skills?.[0] ?? "");
+    await h().resolveAction(actor, { ...core, skills: [skill], apCost: "0", name: `${core.name} (${name})` }, { invokedSkillKey: skill });
+    return true;
+  },
   async "eos-b7-mocking-counter"(actor, _answer, data) {
     if (!(await h().spendReaction(actor, "Mocking Counter"))) return false;
     const foe = await globalThis.fromUuid(data?.foeUuid);
@@ -837,8 +861,21 @@ export async function onStrikeResolvedB7(ctx = {}) {
   }
   const offers = [];
   if (hits && melee && featOf(attacker, "Clawed Grapple") && inShiftForm(attacker) && /\b(claw|bite)\b/i.test(weapon?.name ?? "")) offers.push(["Clawed Grapple", "a Grapple for 0 AP (a Fumble on it is read as a Failure)"]);
-  if (hits && melee && Number(damageTaken) > 0 && featOf(attacker, "Menacing Swordplay")) offers.push(["Menacing Swordplay", "a Demoralise against it as your reaction"]);
-  if (critical && melee && featOf(attacker, "Shatter the Guard")) offers.push(["Shatter the Guard", "a Feint with Intimidate as your reaction"]);
+  // MENACING SWORDPLAY AND SHATTER THE GUARD ARE ASKED AND RUN (0.22.2), not
+  // listed: see "eos-b7-skill-reaction". One reaction, so once one is taken
+  // the other is not asked.
+  const skillReactions = [];
+  if (hits && melee && Number(damageTaken) > 0 && featOf(attacker, "Menacing Swordplay")) skillReactions.push({ name: "Menacing Swordplay", actionKey: "demoralise", skill: "intimidate", gateKey: "menacingSwordplay", gateTraits: "Flourish", what: "a Demoralise against it" });
+  if (critical && melee && featOf(attacker, "Shatter the Guard")) skillReactions.push({ name: "Shatter the Guard", actionKey: "feint", skill: "intimidate", what: "a Feint against it, using Intimidate instead of Deception" });
+  for (const r of skillReactions) {
+    const { what, ...data } = r;
+    const { answer, result } = await h().askReactor(attacker, {
+      title: r.name,
+      content: `<p>Your melee Strike ${critical ? "critically hits" : "damages"} ${esc(target.name)}.</p><p><strong>${r.name}</strong>: your reaction for ${what}?</p>`,
+      step: "eos-b7-skill-reaction", data: { ...data, foeUuid: target.uuid }
+    });
+    if (answer && answer !== "no" && result === true) break;
+  }
   if (critical && featOf(attacker, "Shifting Riposte")) offers.push(["Shifting Riposte", "Natural Aspect for 0 AP, even while transformed, replacing your current aspect"]);
   if (critical && /\b(agile|finesse)\b/.test(traits) && featOf(attacker, "Blade Waltz")) offers.push(["Blade Waltz", "a 10-foot move that provokes no attacks of opportunity"]);
   if (hits && isReaction && featOf(attacker, "Flourish of Steel") && Array.from(attacker.effects ?? []).some((e) => /riposte flourish/i.test(e.name))) offers.push(["Flourish of Steel", "a 5-foot Step; next to a different enemy, +1 circumstance on your next attack at it before the end of your next turn"]);

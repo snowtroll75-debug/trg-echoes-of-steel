@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.22.2 — 18 December 2026: Menacing Swordplay and Shatter the Guard are used, not listed
+
+Needs TRG Prime 3.721.33 or later. Code only; no migration.
+
+- The "After the Strike" card named Menacing Swordplay and Shatter the Guard but did nothing (Graham, 18 Dec 2026: "These are not triggering in anyway"). Each is now asked of the attacker's player when it applies: yes spends the reaction and runs the core's own action at 0 AP against the creature struck. Menacing Swordplay (melee damage dealt) is a Demoralise; Shatter the Guard (a melee critical hit) is a Feint using Intimidate instead of Deception.
+- Menacing Swordplay is a Flourish, so once a turn, through the core's own record. One reaction: when both apply, the second is not asked once the first is taken.
+- The card still lists the other reminders (Clawed Grapple, Shifting Riposte, Blade Waltz, Flourish of Steel, Bloodlust). New checks `verify-block7` 7.13b–e and nine mutations.
+
 ## 0.22.1 — 18 December 2026: Fighter class feats offered to a Fighter
 
 Needs TRG Prime 3.721.33 or later. Feat data only; no migration.
