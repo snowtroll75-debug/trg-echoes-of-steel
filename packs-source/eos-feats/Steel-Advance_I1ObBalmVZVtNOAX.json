@@ -15,7 +15,7 @@
     "bonusUses": 0,
     "usesValue": 0,
     "sourceRace": "",
-    "sourceClass": "Warlord",
+    "sourceClass": "Warlord, Fighter",
     "sourceArchetype": "",
     "traits": "Fighter, Flourish, Warlord",
     "repeatable": false,

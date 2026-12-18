@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.22.1 — 18 December 2026: Fighter class feats offered to a Fighter
+
+Needs TRG Prime 3.721.33 or later. Feat data only; no migration.
+
+- Menacing Swordplay (traits Bravo, Fighter, Flourish) was not offered to a Fighter who met its prerequisite (Graham, 18 Dec 2026). The build tagged it for the Bravo only, and the core's class-feat picker refuses a feat whose class tag names none of the character's classes before it reads the traits. Six Warlord feats that also carry the Fighter trait were hidden the same way: Anchor the Advance, Cage of Iron, Hampering Strike, Hold the Line, Steel Advance and Vigilant Stance.
+- A feat whose trait line names an Echoes class and a core class is now tagged for both ("Bravo, Fighter", "Warlord, Fighter"). Chapter 5: "you must satisfy at least one of these traits". A line that names no Echoes class stays untagged, as before.
+- New check `verify-block7` 1.5b and two mutations.
+
 ## 0.22.0 — 17 December 2026: rulebook V1.8
 
 Needs TRG Prime 3.721.33 or later. Item text only; no migration. Full notes: `docs/ECHOES_OF_STEEL_RELEASE_NOTES_0.22.0.md`. Audit: `docs/ECHOES_OF_STEEL_V18_AUDIT.md`.

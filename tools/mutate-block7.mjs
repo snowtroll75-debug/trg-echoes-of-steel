@@ -29,6 +29,8 @@ const MUTATIONS = {
   "a feat is General": (d) => { ft(d, "Bloodlust").system.category = "General"; },
   "CLASS is left in the traits": (d) => { ft(d, "Defender").system.traits = "Class, Warlord"; },
   "a feat goes to the wrong class": (d) => { ft(d, "Defender").system.sourceClass = "Bravo"; },
+  "Menacing Swordplay loses its Fighter tag": (d) => { ft(d, "Menacing Swordplay").system.sourceClass = "Bravo"; },
+  "a Warlord feat loses its Fighter tag": (d) => { ft(d, "Hold the Line").system.sourceClass = "Warlord"; },
   "a prerequisite is reworded": (d) => { ft(d, "Very Tough Mudder").system.prerequisites = "BDB +4"; },
   "a description loses its book text": (d) => { const f = ft(d, "Bloodlust"); f.system.description = f.system.description.replace(/You can make one additional melee attack/, "You can make one melee attack"); },
   "Fortunate One prints the d100 sentence": (d) => { const f = ft(d, "Fortunate One"); f.system.description = f.system.description.replace(/You can use a point of conviction to reroll any d20 check that is not an unmodified 1, 20 or chaos result \(if that option is being used\)\./, "You can use a point of conviction to reroll a check that results in an UM 01, 66 or 100."); },

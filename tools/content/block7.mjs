@@ -58,8 +58,21 @@ export function classFeatTraits(line) {
 }
 
 /** The Echoes classes a printed trait line names. */
+/** The core classes a class feat's trait line can name beside an Echoes class. */
+const CORE_CLASSES = Object.freeze({ BARD: "Bard", CLERIC: "Cleric", CRUSADER: "Crusader", DRUID: "Druid", FIGHTER: "Fighter", RANGER: "Ranger", ROGUE: "Rogue", WIZARD: "Wizard" });
+
+// A CORE CLASS ON THE LINE IS ONE OF THE FEAT'S CLASSES TOO (0.22.1). The
+// core's class-feat picker refuses a feat whose sourceClass names none of the
+// character's classes, before it reads the traits, so "Bravo" alone hid
+// Menacing Swordplay ("BRAVO FIGHTER FLOURISH") from a Fighter, and "Warlord"
+// hid six Fighter Warlord feats the same way. Chapter 5: "you must satisfy at
+// least one of these traits". A line naming no Echoes class stays untagged, as
+// before: the picker's trait gate already handles it, archetypes included.
 export function classFeatClasses(line) {
-  return String(line ?? "").split(/\s+/).filter((w) => EOS_CLASSES[w]).map((w) => EOS_CLASSES[w]);
+  const words = String(line ?? "").split(/\s+/);
+  const own = words.filter((w) => EOS_CLASSES[w]).map((w) => EOS_CLASSES[w]);
+  if (!own.length) return own;
+  return [...own, ...words.filter((w) => CORE_CLASSES[w]).map((w) => CORE_CLASSES[w])];
 }
 
 const applied = (lines) => md(lines.map((l) => `*${l}*`).join("\n\n"));

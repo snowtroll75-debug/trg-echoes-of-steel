@@ -15,7 +15,7 @@
     "bonusUses": 0,
     "usesValue": 0,
     "sourceRace": "",
-    "sourceClass": "Bravo",
+    "sourceClass": "Bravo, Fighter",
     "sourceArchetype": "",
     "traits": "Bravo, Fighter, Flourish",
     "repeatable": false,
