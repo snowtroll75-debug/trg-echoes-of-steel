@@ -206,14 +206,14 @@ export const HERITAGES = [
     description: heritageText("Numari", ["Applied automatically: +2 racial Culture, +1 racial Wisdom and the Low Tongue language.", "Chosen with the heritage's Use button: your specialist skill (Legal Lore, Theology or Warfare)."]),
     abilityModifiers: "Wis +1", coreLanguages: "Low Tongue",
     effects: [racialSkill(["Culture"], 2)],
-    flags: { specialistChoice: { label: "Legal Lore, Theology or Warfare", prompt: "Your Numari specialist skill", placeholder: "Legal Lore, Theology or Warfare" } }
+    flags: { specialistChoice: { label: "Legal Lore, Theology or Warfare", prompt: "Your Numari specialist skill", placeholder: "Legal Lore, Theology or Warfare", from: ["Legal Lore", "Theology", "Warfare"] } }
   }),
   heritage({
     name: "Undgar", sourceRace: "Astoriath",
     description: heritageText("Undgar", ["Applied automatically: +2 racial Crafting (Create is a use of Crafting) and +1 racial Wisdom.", "Chosen with the heritage's Use button: your specialist skill (Theology or Warfare).", "One extra language slot: choose Aelvish, Dengaris or Sharuk in the language manager."]),
     abilityModifiers: "Wis +1", languageChoices: "1 common|uncommon",
     effects: [racialSkill(["Crafting"], 2)],
-    flags: { specialistChoice: { label: "Theology or Warfare", prompt: "Your Undgar specialist skill", placeholder: "Theology or Warfare" } }
+    flags: { specialistChoice: { label: "Theology or Warfare", prompt: "Your Undgar specialist skill", placeholder: "Theology or Warfare", from: ["Theology", "Warfare"] } }
   }),
   // DRAZHKARIN
   heritage({

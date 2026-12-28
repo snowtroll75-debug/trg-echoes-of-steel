@@ -255,6 +255,14 @@ export function runChecks(data) {
   eq(one("eos-heritages", "Numari")?.system.coreLanguages, "Low Tongue", "Numari: Low Tongue");
   ok(/^1 /.test(one("eos-heritages", "Undgar")?.system.languageChoices ?? ""), "Undgar: one extra language slot");
   for (const n of ["Numari", "Undgar"]) ok(typeof one("eos-heritages", n)?.flags?.[SYS]?.specialistChoice?.label === "string", `${n}: its specialist skill is asked for`);
+  // 0.22.3: from the printed list, on the pack's heritage and on a character's made before it.
+  for (const [n, want] of [["Numari", ["Legal Lore", "Theology", "Warfare"]], ["Undgar", ["Theology", "Warfare"]]]) {
+    const h = one("eos-heritages", n); const from = h?.flags?.[SYS]?.specialistChoice?.from;
+    eq(JSON.stringify(from), JSON.stringify(want), `${n}: picked from the book's list`);
+    const old = structuredClone(h ?? {}); delete old.flags?.[SYS]?.specialistChoice?.from;
+    eq(JSON.stringify(automations.missingSpecialistList(old)), JSON.stringify(want), `${n}: an older character's is given the list`);
+    eq(automations.missingSpecialistList(h), null, `${n}: one that has it is left alone`);
+  }
   const taurin = one("eos-heritages", "Taurin")?.flags?.[SYS] ?? {};
   ok(taurin.spellChoice?.tradition === "verdant" && taurin.spellChoice?.ppCost === 0 && taurin.spellChoice?.innate === true, "Taurin: one Verdant cantrip is chosen, innate");
   for (const h of source["eos-heritages"]) ok(h.flags?.[SYS]?.grantedSpellAbility === undefined && h.flags?.[SYS]?.spellChoice?.castingAbility === undefined, `${h.name}: no casting ability is invented (the book names none)`);

@@ -112,7 +112,11 @@
       "specialistChoice": {
         "label": "Theology or Warfare",
         "prompt": "Your Undgar specialist skill",
-        "placeholder": "Theology or Warfare"
+        "placeholder": "Theology or Warfare",
+        "from": [
+          "Theology",
+          "Warfare"
+        ]
       }
     }
   },

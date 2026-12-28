@@ -50,6 +50,8 @@ const MUTATIONS = {
   "Taurin cantrip from the wrong tradition": (d) => { doc(d, "eos-heritages", "Taurin").flags[SYS].spellChoice.tradition = "arcane"; },
   "Taurin cantrip not innate": (d) => { delete doc(d, "eos-heritages", "Taurin").flags[SYS].spellChoice.innate; },
   "Voltcore given an invented casting ability": (d) => { doc(d, "eos-heritages", "Voltcore").flags[SYS].grantedSpellAbility = "intelligence"; },
+  "Numari list drops Legal Lore": (d) => { doc(d, "eos-heritages", "Numari").flags[SYS].specialistChoice.from.shift(); },
+  "older characters are not given the list": (d) => { d.automations = { ...d.automations, missingSpecialistList: () => null }; },
   "Numari choice removed": (d) => { delete doc(d, "eos-heritages", "Numari").flags[SYS].specialistChoice; },
   "a heritage dropped": (d) => { d.source["eos-heritages"] = d.source["eos-heritages"].filter((x) => x.name !== "Tundaroth"); },
   "a heritage written to an unknown key": (d) => { change(d, "eos-heritages", "Jungaliath", "system.skills.climbing.racial").key = "system.skills.climb.bonus"; },

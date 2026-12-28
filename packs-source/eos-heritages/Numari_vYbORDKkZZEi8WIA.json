@@ -112,7 +112,12 @@
       "specialistChoice": {
         "label": "Legal Lore, Theology or Warfare",
         "prompt": "Your Numari specialist skill",
-        "placeholder": "Legal Lore, Theology or Warfare"
+        "placeholder": "Legal Lore, Theology or Warfare",
+        "from": [
+          "Legal Lore",
+          "Theology",
+          "Warfare"
+        ]
       }
     }
   },

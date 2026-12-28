@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.22.3 — 28 December 2026: Numari and Undgar pick from a list
+
+Needs TRG Prime 3.721.33 or later; the Use button and the list need 3.721.108.
+
+- A Numari picks Legal Lore, Theology or Warfare, and an Undgar Theology or Warfare, from a list (Graham, 28 Dec 2026: "Should be a pick list"). It was a text box that took anything, behind a Use button the sheet did not draw until TRG Prime 3.721.108.
+- A character who already has either heritage is given the list when the Gamesmaster loads the world. A skill already chosen is kept.
+
 ## 0.22.2 — 18 December 2026: Menacing Swordplay and Shatter the Guard are used, not listed
 
 Needs TRG Prime 3.721.33 or later. Code only; no migration.

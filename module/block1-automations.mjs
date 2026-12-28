@@ -133,8 +133,34 @@ export async function repairSpeedKeys(actor) {
   return moved;
 }
 
+/* ------------------------------------------------------------------ */
+/* The specialist skill's pick list (0.22.3; Graham, 28 December 2026)  */
+/* ------------------------------------------------------------------ */
+
+/** The skills the book lets each heritage choose from, as the pack's heritages carry them. */
+export const HERITAGE_SPECIALISTS = Object.freeze({
+  Numari: Object.freeze(["Legal Lore", "Theology", "Warfare"]),
+  Undgar: Object.freeze(["Theology", "Warfare"])
+});
+
+/** PURE: the list a character's heritage was made without, or null when it has one or needs none. */
+export function missingSpecialistList(item) {
+  if (item?.type !== "heritage" || String(item.system?.source ?? "") !== "Echoes of Steel") return null;
+  const choice = item.flags?.[SYSTEM_ID]?.specialistChoice;
+  const names = HERITAGE_SPECIALISTS[item.name];
+  if (!names || !choice || Array.isArray(choice.from)) return null;
+  return [...names];
+}
+
+export async function repairSpecialistLists(actor) {
+  for (const item of actor?.items ?? []) {
+    const from = missingSpecialistList(item);
+    if (from) await item.update({ [`flags.${SYSTEM_ID}.specialistChoice.from`]: from });
+  }
+}
+
 export async function reconcileAllB1() {
-  const both = async (actor) => { await repairSpeedKeys(actor); await reconcileCombatHardened(actor); await reconcileRacialHitPoints(actor); };
+  const both = async (actor) => { await repairSpeedKeys(actor); await repairSpecialistLists(actor); await reconcileCombatHardened(actor); await reconcileRacialHitPoints(actor); };
   for (const actor of game.actors ?? []) await both(actor);
   for (const scene of game.scenes ?? []) for (const token of scene.tokens ?? []) if (!token.actorLink && token.actor) await both(token.actor);
 }
