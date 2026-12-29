@@ -1,7 +1,7 @@
 {
   "_id": "pLicuEi1wg9dQBS9",
   "name": "Sundrathar",
-  "img": "icons/svg/mystery-man.svg",
+  "img": "modules/trg-echoes-of-steel/assets/heritages/sundrathar.png",
   "type": "heritage",
   "system": {
     "source": "Echoes of Steel",

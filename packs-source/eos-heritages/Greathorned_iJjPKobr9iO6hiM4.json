@@ -1,7 +1,7 @@
 {
   "_id": "iJjPKobr9iO6hiM4",
   "name": "Greathorned",
-  "img": "icons/svg/mystery-man.svg",
+  "img": "modules/trg-echoes-of-steel/assets/heritages/greathorned.png",
   "type": "heritage",
   "system": {
     "source": "Echoes of Steel",

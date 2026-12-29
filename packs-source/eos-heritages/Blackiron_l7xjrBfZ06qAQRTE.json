@@ -1,7 +1,7 @@
 {
   "_id": "l7xjrBfZ06qAQRTE",
   "name": "Blackiron",
-  "img": "icons/svg/mystery-man.svg",
+  "img": "modules/trg-echoes-of-steel/assets/heritages/blackiron.png",
   "type": "heritage",
   "system": {
     "source": "Echoes of Steel",

@@ -1,7 +1,7 @@
 {
   "_id": "l9c4ph2MC8FIEenl",
   "name": "Montarim",
-  "img": "icons/svg/mystery-man.svg",
+  "img": "modules/trg-echoes-of-steel/assets/heritages/montarim.png",
   "type": "heritage",
   "system": {
     "source": "Echoes of Steel",

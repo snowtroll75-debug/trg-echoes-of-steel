@@ -1,7 +1,7 @@
 {
   "_id": "N6g0j6fnPsozafcO",
   "name": "Skuldiran",
-  "img": "icons/svg/mystery-man.svg",
+  "img": "modules/trg-echoes-of-steel/assets/heritages/skuldiran.png",
   "type": "heritage",
   "system": {
     "source": "Echoes of Steel",

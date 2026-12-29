@@ -1,7 +1,7 @@
 {
   "_id": "WZIcNBkHKEVW40tx",
   "name": "Aelori",
-  "img": "icons/svg/mystery-man.svg",
+  "img": "modules/trg-echoes-of-steel/assets/heritages/aelori.png",
   "type": "heritage",
   "system": {
     "source": "Echoes of Steel",

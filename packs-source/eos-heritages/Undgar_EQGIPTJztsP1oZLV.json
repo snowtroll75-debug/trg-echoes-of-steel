@@ -1,7 +1,7 @@
 {
   "_id": "EQGIPTJztsP1oZLV",
   "name": "Undgar",
-  "img": "icons/svg/mystery-man.svg",
+  "img": "modules/trg-echoes-of-steel/assets/heritages/undgar.png",
   "type": "heritage",
   "system": {
     "source": "Echoes of Steel",

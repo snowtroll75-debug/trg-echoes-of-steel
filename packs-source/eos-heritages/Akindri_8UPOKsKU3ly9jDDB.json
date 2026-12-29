@@ -1,7 +1,7 @@
 {
   "_id": "8UPOKsKU3ly9jDDB",
   "name": "Akindri",
-  "img": "icons/svg/mystery-man.svg",
+  "img": "modules/trg-echoes-of-steel/assets/heritages/akindri.png",
   "type": "heritage",
   "system": {
     "source": "Echoes of Steel",

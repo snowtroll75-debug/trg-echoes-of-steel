@@ -1,7 +1,7 @@
 {
   "_id": "2s07G9OoOGB8AFoJ",
   "name": "Phantomline",
-  "img": "icons/svg/mystery-man.svg",
+  "img": "modules/trg-echoes-of-steel/assets/heritages/phantomline.png",
   "type": "heritage",
   "system": {
     "source": "Echoes of Steel",

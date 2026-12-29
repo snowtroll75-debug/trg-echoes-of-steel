@@ -1,7 +1,7 @@
 {
   "_id": "8bqvRpUcIfBHzEt7",
   "name": "Vokh-tar",
-  "img": "icons/svg/mystery-man.svg",
+  "img": "modules/trg-echoes-of-steel/assets/heritages/vokh-tar.png",
   "type": "heritage",
   "system": {
     "source": "Echoes of Steel",

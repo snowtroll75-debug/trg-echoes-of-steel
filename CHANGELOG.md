@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.22.10 — 29 December 2026: heritage portraits
+
+- **The 22 heritages have their own portraits** (Graham, 29 December 2026): Aelori, Akindri, Ashmarcher, Blackiron, Bodachi, Greathorned, Gunwright, Ironvow, Jungaliath, Montarim, Numari, Phantomline, Quaerelin, Sileth, Skuldiran, Sundrathar, Taurin, Tundaroth, Undgar, Vokh-tar, Voltcore and Warborn. They were the grey figure.
+- **So do the Heritage feats** Lightwoven and Seraphel. Every other feat keeps this book's hue.
+- A character who already has one takes the portrait when the GM opens the world on TRG Prime 3.721.129, or through Refresh Items on any version. Nothing else in any entry changed.
+
 ## 0.22.9 — 29 December 2026: archetype portraits
 
 - **The 24 archetypes have their own portraits** (Graham, 29 December 2026), on the feat that begins each: Adagio, Arcane Juggernaut, Bashkar, Bravura, Bruiser, Carnivaleur, Constable, Demagogue, Dervish, Feral Reprisal, Furious Rager, Ghostwood Stalker, Gunslinger, Hurling Master, Iron Veil Disciple, Knight of the Sacred Order, Longarm Disciple, Marshal, Mindless Rager, Primal Rager, Tactical Commander, Warstorm, Wildheart and Wildling.

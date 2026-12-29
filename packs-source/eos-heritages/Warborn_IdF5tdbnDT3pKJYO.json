@@ -1,7 +1,7 @@
 {
   "_id": "IdF5tdbnDT3pKJYO",
   "name": "Warborn",
-  "img": "icons/svg/mystery-man.svg",
+  "img": "modules/trg-echoes-of-steel/assets/heritages/warborn.png",
   "type": "heritage",
   "system": {
     "source": "Echoes of Steel",
