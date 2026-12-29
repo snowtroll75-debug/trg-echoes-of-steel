@@ -1,7 +1,7 @@
 {
   "_id": "Qnmnz6AbYQyhw9XK",
   "name": "Furious Resolve",
-  "img": "icons/svg/book.svg",
+  "img": "modules/trg-echoes-of-steel/assets/classes/fighter.png",
   "type": "ability",
   "system": {
     "source": "Echoes of Steel",

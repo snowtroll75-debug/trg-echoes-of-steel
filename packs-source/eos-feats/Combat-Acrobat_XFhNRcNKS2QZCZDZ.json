@@ -1,7 +1,7 @@
 {
   "_id": "XFhNRcNKS2QZCZDZ",
   "name": "Combat Acrobat",
-  "img": "icons/svg/upgrade.svg",
+  "img": "modules/trg-echoes-of-steel/assets/feats/general.png",
   "type": "feat",
   "system": {
     "source": "Echoes of Steel",

@@ -1,7 +1,7 @@
 {
   "_id": "8noRkSKdCaE9zAia",
   "name": "Interposing Veil",
-  "img": "icons/svg/holy-symbol.svg",
+  "img": "modules/trg-echoes-of-steel/assets/spells/warding.svg",
   "type": "spell",
   "system": {
     "tradition": "arcane, divinity",

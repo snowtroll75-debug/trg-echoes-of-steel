@@ -1,7 +1,7 @@
 {
   "_id": "JGQcV84MHz0GB9Sf",
   "name": "Arcane Brace",
-  "img": "icons/svg/holy-symbol.svg",
+  "img": "modules/trg-echoes-of-steel/assets/spells/warding.svg",
   "type": "spell",
   "system": {
     "tradition": "arcane",

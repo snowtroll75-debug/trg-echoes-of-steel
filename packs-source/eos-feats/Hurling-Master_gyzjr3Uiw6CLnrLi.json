@@ -1,7 +1,7 @@
 {
   "_id": "gyzjr3Uiw6CLnrLi",
   "name": "Hurling Master",
-  "img": "icons/svg/upgrade.svg",
+  "img": "modules/trg-echoes-of-steel/assets/feats/archetype.png",
   "type": "feat",
   "system": {
     "source": "Echoes of Steel",

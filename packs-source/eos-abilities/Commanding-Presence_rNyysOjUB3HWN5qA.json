@@ -1,7 +1,7 @@
 {
   "_id": "rNyysOjUB3HWN5qA",
   "name": "Commanding Presence",
-  "img": "icons/svg/book.svg",
+  "img": "modules/trg-echoes-of-steel/assets/classes/crusader.png",
   "type": "ability",
   "system": {
     "source": "Echoes of Steel",

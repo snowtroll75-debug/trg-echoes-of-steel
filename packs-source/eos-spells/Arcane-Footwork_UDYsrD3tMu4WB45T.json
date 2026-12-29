@@ -1,7 +1,7 @@
 {
   "_id": "UDYsrD3tMu4WB45T",
   "name": "Arcane Footwork",
-  "img": "icons/svg/holy-symbol.svg",
+  "img": "modules/trg-echoes-of-steel/assets/spells/alteration.svg",
   "type": "spell",
   "system": {
     "tradition": "arcane",

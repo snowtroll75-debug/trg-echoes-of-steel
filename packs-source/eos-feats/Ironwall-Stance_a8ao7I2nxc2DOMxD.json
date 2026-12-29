@@ -1,7 +1,7 @@
 {
   "_id": "a8ao7I2nxc2DOMxD",
   "name": "Ironwall Stance",
-  "img": "icons/svg/upgrade.svg",
+  "img": "modules/trg-echoes-of-steel/assets/feats/class.png",
   "type": "feat",
   "system": {
     "source": "Echoes of Steel",

@@ -1,7 +1,7 @@
 {
   "_id": "MLDPB1uhmS3OA14U",
   "name": "Blade Waltz",
-  "img": "icons/svg/upgrade.svg",
+  "img": "modules/trg-echoes-of-steel/assets/feats/class.png",
   "type": "feat",
   "system": {
     "source": "Echoes of Steel",

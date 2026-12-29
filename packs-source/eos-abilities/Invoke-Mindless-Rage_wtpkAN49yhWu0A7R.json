@@ -1,7 +1,7 @@
 {
   "_id": "wtpkAN49yhWu0A7R",
   "name": "Invoke Mindless Rage",
-  "img": "icons/svg/aura.svg",
+  "img": "modules/trg-echoes-of-steel/assets/feats/racial.png",
   "type": "ability",
   "system": {
     "source": "Echoes of Steel",

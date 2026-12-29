@@ -1,7 +1,7 @@
 {
   "_id": "N6EOejDgLl4A3VGC",
   "name": "Seraphic Ascendance",
-  "img": "icons/svg/upgrade.svg",
+  "img": "modules/trg-echoes-of-steel/assets/feats/racial.png",
   "type": "feat",
   "system": {
     "source": "Echoes of Steel",

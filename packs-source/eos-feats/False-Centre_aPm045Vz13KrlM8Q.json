@@ -1,7 +1,7 @@
 {
   "_id": "aPm045Vz13KrlM8Q",
   "name": "False Centre",
-  "img": "icons/svg/upgrade.svg",
+  "img": "modules/trg-echoes-of-steel/assets/feats/general.png",
   "type": "feat",
   "system": {
     "source": "Echoes of Steel",

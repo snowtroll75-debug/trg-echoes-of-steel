@@ -1,7 +1,7 @@
 {
   "_id": "8GrEvs8eOkK4dfVm",
   "name": "Battlefield Intuition",
-  "img": "icons/svg/upgrade.svg",
+  "img": "modules/trg-echoes-of-steel/assets/feats/general.png",
   "type": "feat",
   "system": {
     "source": "Echoes of Steel",

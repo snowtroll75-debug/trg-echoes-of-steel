@@ -1,7 +1,7 @@
 {
   "_id": "eNICsdhyeG5QlAzr",
   "name": "Mighty Throw",
-  "img": "icons/svg/upgrade.svg",
+  "img": "modules/trg-echoes-of-steel/assets/feats/racial.png",
   "type": "feat",
   "system": {
     "source": "Echoes of Steel",

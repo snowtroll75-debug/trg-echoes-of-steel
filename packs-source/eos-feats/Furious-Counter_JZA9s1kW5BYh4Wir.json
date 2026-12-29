@@ -1,7 +1,7 @@
 {
   "_id": "JZA9s1kW5BYh4Wir",
   "name": "Furious Counter",
-  "img": "icons/svg/upgrade.svg",
+  "img": "modules/trg-echoes-of-steel/assets/feats/class.png",
   "type": "feat",
   "system": {
     "source": "Echoes of Steel",

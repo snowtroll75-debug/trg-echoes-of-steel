@@ -1,7 +1,7 @@
 {
   "_id": "FJgEbR7E1MGC1QMA",
   "name": "Echoes of the Earth",
-  "img": "icons/svg/upgrade.svg",
+  "img": "modules/trg-echoes-of-steel/assets/feats/racial.png",
   "type": "feat",
   "system": {
     "source": "Echoes of Steel",

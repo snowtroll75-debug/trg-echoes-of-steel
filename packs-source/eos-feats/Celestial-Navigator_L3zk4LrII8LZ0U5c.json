@@ -1,7 +1,7 @@
 {
   "_id": "L3zk4LrII8LZ0U5c",
   "name": "Celestial Navigator",
-  "img": "icons/svg/upgrade.svg",
+  "img": "modules/trg-echoes-of-steel/assets/feats/racial.png",
   "type": "feat",
   "system": {
     "source": "Echoes of Steel",

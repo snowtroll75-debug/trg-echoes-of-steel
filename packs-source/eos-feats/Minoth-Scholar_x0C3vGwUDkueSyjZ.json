@@ -1,7 +1,7 @@
 {
   "_id": "x0C3vGwUDkueSyjZ",
   "name": "Minoth Scholar",
-  "img": "icons/svg/upgrade.svg",
+  "img": "modules/trg-echoes-of-steel/assets/feats/racial.png",
   "type": "feat",
   "system": {
     "source": "Echoes of Steel",

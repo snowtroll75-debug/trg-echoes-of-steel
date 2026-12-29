@@ -1,7 +1,7 @@
 {
   "_id": "ytvGdEGkUqqA9y8k",
   "name": "Bravura",
-  "img": "icons/svg/upgrade.svg",
+  "img": "modules/trg-echoes-of-steel/assets/feats/archetype.png",
   "type": "feat",
   "system": {
     "source": "Echoes of Steel",

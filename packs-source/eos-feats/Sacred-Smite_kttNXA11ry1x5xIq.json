@@ -1,7 +1,7 @@
 {
   "_id": "kttNXA11ry1x5xIq",
   "name": "Sacred Smite",
-  "img": "icons/svg/upgrade.svg",
+  "img": "modules/trg-echoes-of-steel/assets/feats/class.png",
   "type": "feat",
   "system": {
     "source": "Echoes of Steel",

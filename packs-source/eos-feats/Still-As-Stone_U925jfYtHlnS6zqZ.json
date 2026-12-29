@@ -1,7 +1,7 @@
 {
   "_id": "U925jfYtHlnS6zqZ",
   "name": "Still As Stone",
-  "img": "icons/svg/upgrade.svg",
+  "img": "modules/trg-echoes-of-steel/assets/feats/general.png",
   "type": "feat",
   "system": {
     "source": "Echoes of Steel",

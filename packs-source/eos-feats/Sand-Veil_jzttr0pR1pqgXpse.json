@@ -1,7 +1,7 @@
 {
   "_id": "jzttr0pR1pqgXpse",
   "name": "Sand Veil",
-  "img": "icons/svg/upgrade.svg",
+  "img": "modules/trg-echoes-of-steel/assets/feats/racial.png",
   "type": "feat",
   "system": {
     "source": "Echoes of Steel",

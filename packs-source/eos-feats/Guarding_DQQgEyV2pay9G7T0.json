@@ -1,7 +1,7 @@
 {
   "_id": "DQQgEyV2pay9G7T0",
   "name": "Guarding",
-  "img": "icons/svg/upgrade.svg",
+  "img": "modules/trg-echoes-of-steel/assets/feats/class.png",
   "type": "feat",
   "system": {
     "source": "Echoes of Steel",

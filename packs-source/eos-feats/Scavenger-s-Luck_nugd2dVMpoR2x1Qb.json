@@ -1,7 +1,7 @@
 {
   "_id": "nugd2dVMpoR2x1Qb",
   "name": "Scavenger's Luck",
-  "img": "icons/svg/upgrade.svg",
+  "img": "modules/trg-echoes-of-steel/assets/feats/general.png",
   "type": "feat",
   "system": {
     "source": "Echoes of Steel",

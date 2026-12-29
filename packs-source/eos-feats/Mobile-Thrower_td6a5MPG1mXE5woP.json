@@ -1,7 +1,7 @@
 {
   "_id": "td6a5MPG1mXE5woP",
   "name": "Mobile Thrower",
-  "img": "icons/svg/upgrade.svg",
+  "img": "modules/trg-echoes-of-steel/assets/feats/class.png",
   "type": "feat",
   "system": {
     "source": "Echoes of Steel",

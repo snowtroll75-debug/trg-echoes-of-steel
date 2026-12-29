@@ -1,7 +1,7 @@
 {
   "_id": "6984iZBImmo7b9W6",
   "name": "Minoth Resilience",
-  "img": "icons/svg/upgrade.svg",
+  "img": "modules/trg-echoes-of-steel/assets/feats/racial.png",
   "type": "feat",
   "system": {
     "source": "Echoes of Steel",

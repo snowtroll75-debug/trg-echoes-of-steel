@@ -1,7 +1,7 @@
 {
   "_id": "B1oyJBKkh9z68vaN",
   "name": "Voice of the Wild",
-  "img": "icons/svg/upgrade.svg",
+  "img": "modules/trg-echoes-of-steel/assets/feats/racial.png",
   "type": "feat",
   "system": {
     "source": "Echoes of Steel",

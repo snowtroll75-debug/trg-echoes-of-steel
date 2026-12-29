@@ -1,7 +1,7 @@
 {
   "_id": "mokQARRyGMS9QMsG",
   "name": "Minoth Horns",
-  "img": "icons/svg/aura.svg",
+  "img": "modules/trg-echoes-of-steel/assets/feats/racial.png",
   "type": "ability",
   "system": {
     "source": "Echoes of Steel",

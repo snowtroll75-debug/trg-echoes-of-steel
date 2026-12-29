@@ -1,7 +1,7 @@
 {
   "_id": "ppE39fr72U58HT5V",
   "name": "Cure (Celestial Resonance)",
-  "img": "systems/trg-prime/assets/spells/soul.svg",
+  "img": "modules/trg-echoes-of-steel/assets/spells/soul.svg",
   "type": "spell",
   "system": {
     "tradition": "divinity, verdant",

@@ -1,7 +1,7 @@
 {
   "_id": "hnaOch3K2h6Gfu4v",
   "name": "Mounted Archer",
-  "img": "icons/svg/upgrade.svg",
+  "img": "modules/trg-echoes-of-steel/assets/feats/general.png",
   "type": "feat",
   "system": {
     "source": "Echoes of Steel",

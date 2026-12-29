@@ -1,7 +1,7 @@
 {
   "_id": "cnTjH1ixHgNUaRPU",
   "name": "Strategic Mind",
-  "img": "icons/svg/book.svg",
+  "img": "modules/trg-echoes-of-steel/assets/classes/crusader.png",
   "type": "ability",
   "system": {
     "source": "Echoes of Steel",

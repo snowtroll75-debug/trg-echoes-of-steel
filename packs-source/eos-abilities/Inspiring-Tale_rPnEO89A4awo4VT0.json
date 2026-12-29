@@ -1,7 +1,7 @@
 {
   "_id": "rPnEO89A4awo4VT0",
   "name": "Inspiring Tale",
-  "img": "icons/svg/aura.svg",
+  "img": "modules/trg-echoes-of-steel/assets/feats/racial.png",
   "type": "ability",
   "system": {
     "source": "Echoes of Steel",

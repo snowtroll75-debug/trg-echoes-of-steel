@@ -1,7 +1,7 @@
 {
   "_id": "nVk5o4ts5AUMJuw0",
   "name": "Acrobatic Hero",
-  "img": "icons/svg/upgrade.svg",
+  "img": "modules/trg-echoes-of-steel/assets/feats/general.png",
   "type": "feat",
   "system": {
     "source": "Echoes of Steel",

@@ -1,7 +1,7 @@
 {
   "_id": "KCK9VoLvWRv7yVZx",
   "name": "Concussive Wave",
-  "img": "icons/svg/holy-symbol.svg",
+  "img": "modules/trg-echoes-of-steel/assets/spells/invocation.svg",
   "type": "spell",
   "system": {
     "tradition": "arcane",

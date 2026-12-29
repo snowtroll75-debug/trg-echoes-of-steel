@@ -1,7 +1,7 @@
 {
   "_id": "wKE5I6ITpwGFsunP",
   "name": "Giant's Resilience",
-  "img": "icons/svg/aura.svg",
+  "img": "modules/trg-echoes-of-steel/assets/feats/racial.png",
   "type": "ability",
   "system": {
     "source": "Echoes of Steel",

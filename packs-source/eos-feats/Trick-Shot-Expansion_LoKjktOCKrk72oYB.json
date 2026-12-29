@@ -1,7 +1,7 @@
 {
   "_id": "LoKjktOCKrk72oYB",
   "name": "Trick Shot Expansion",
-  "img": "icons/svg/upgrade.svg",
+  "img": "modules/trg-echoes-of-steel/assets/feats/class.png",
   "type": "feat",
   "system": {
     "source": "Echoes of Steel",

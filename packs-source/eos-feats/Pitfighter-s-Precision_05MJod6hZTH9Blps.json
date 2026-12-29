@@ -1,7 +1,7 @@
 {
   "_id": "05MJod6hZTH9Blps",
   "name": "Pitfighter's Precision",
-  "img": "icons/svg/upgrade.svg",
+  "img": "modules/trg-echoes-of-steel/assets/feats/class.png",
   "type": "feat",
   "system": {
     "source": "Echoes of Steel",

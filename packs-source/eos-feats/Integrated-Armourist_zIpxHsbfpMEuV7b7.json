@@ -1,7 +1,7 @@
 {
   "_id": "zIpxHsbfpMEuV7b7",
   "name": "Integrated Armourist",
-  "img": "icons/svg/upgrade.svg",
+  "img": "modules/trg-echoes-of-steel/assets/feats/class.png",
   "type": "feat",
   "system": {
     "source": "Echoes of Steel",

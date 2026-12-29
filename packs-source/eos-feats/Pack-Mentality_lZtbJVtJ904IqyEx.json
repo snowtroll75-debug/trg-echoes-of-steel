@@ -1,7 +1,7 @@
 {
   "_id": "lZtbJVtJ904IqyEx",
   "name": "Pack Mentality",
-  "img": "icons/svg/upgrade.svg",
+  "img": "modules/trg-echoes-of-steel/assets/feats/class.png",
   "type": "feat",
   "system": {
     "source": "Echoes of Steel",

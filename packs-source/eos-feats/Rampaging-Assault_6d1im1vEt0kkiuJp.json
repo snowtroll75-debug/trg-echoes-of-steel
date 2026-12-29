@@ -1,7 +1,7 @@
 {
   "_id": "6d1im1vEt0kkiuJp",
   "name": "Rampaging Assault",
-  "img": "icons/svg/upgrade.svg",
+  "img": "modules/trg-echoes-of-steel/assets/feats/class.png",
   "type": "feat",
   "system": {
     "source": "Echoes of Steel",

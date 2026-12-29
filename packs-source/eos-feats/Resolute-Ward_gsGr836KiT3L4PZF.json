@@ -1,7 +1,7 @@
 {
   "_id": "gsGr836KiT3L4PZF",
   "name": "Resolute Ward",
-  "img": "icons/svg/upgrade.svg",
+  "img": "modules/trg-echoes-of-steel/assets/feats/class.png",
   "type": "feat",
   "system": {
     "source": "Echoes of Steel",

@@ -1,7 +1,7 @@
 {
   "_id": "Bq0iQxuv8ZC2qktH",
   "name": "Knight of the Sacred Order",
-  "img": "icons/svg/upgrade.svg",
+  "img": "modules/trg-echoes-of-steel/assets/feats/archetype.png",
   "type": "feat",
   "system": {
     "source": "Echoes of Steel",

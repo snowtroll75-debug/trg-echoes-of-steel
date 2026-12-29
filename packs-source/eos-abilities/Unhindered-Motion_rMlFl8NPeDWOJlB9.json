@@ -1,7 +1,7 @@
 {
   "_id": "rMlFl8NPeDWOJlB9",
   "name": "Unhindered Motion",
-  "img": "icons/svg/book.svg",
+  "img": "modules/trg-echoes-of-steel/assets/classes/fighter.png",
   "type": "ability",
   "system": {
     "source": "Echoes of Steel",

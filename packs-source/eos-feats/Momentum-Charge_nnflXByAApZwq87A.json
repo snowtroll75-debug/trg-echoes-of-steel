@@ -1,7 +1,7 @@
 {
   "_id": "nnflXByAApZwq87A",
   "name": "Momentum Charge",
-  "img": "icons/svg/upgrade.svg",
+  "img": "modules/trg-echoes-of-steel/assets/feats/class.png",
   "type": "feat",
   "system": {
     "source": "Echoes of Steel",

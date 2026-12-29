@@ -1,7 +1,7 @@
 {
   "_id": "T7BytIsTdEX2dsLM",
   "name": "En Garde",
-  "img": "icons/svg/book.svg",
+  "img": "modules/trg-echoes-of-steel/assets/classes/rogue.png",
   "type": "ability",
   "system": {
     "source": "Echoes of Steel",

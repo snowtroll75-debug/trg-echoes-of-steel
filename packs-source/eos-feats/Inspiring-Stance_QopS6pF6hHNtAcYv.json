@@ -1,7 +1,7 @@
 {
   "_id": "QopS6pF6hHNtAcYv",
   "name": "Inspiring Stance",
-  "img": "icons/svg/upgrade.svg",
+  "img": "modules/trg-echoes-of-steel/assets/feats/class.png",
   "type": "feat",
   "system": {
     "source": "Echoes of Steel",

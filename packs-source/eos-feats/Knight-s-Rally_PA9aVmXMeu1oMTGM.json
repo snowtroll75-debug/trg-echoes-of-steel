@@ -1,7 +1,7 @@
 {
   "_id": "PA9aVmXMeu1oMTGM",
   "name": "Knight's Rally",
-  "img": "icons/svg/upgrade.svg",
+  "img": "modules/trg-echoes-of-steel/assets/feats/class.png",
   "type": "feat",
   "system": {
     "source": "Echoes of Steel",

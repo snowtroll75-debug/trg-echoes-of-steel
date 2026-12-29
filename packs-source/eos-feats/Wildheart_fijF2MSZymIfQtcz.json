@@ -1,7 +1,7 @@
 {
   "_id": "fijF2MSZymIfQtcz",
   "name": "Wildheart",
-  "img": "icons/svg/upgrade.svg",
+  "img": "modules/trg-echoes-of-steel/assets/feats/archetype.png",
   "type": "feat",
   "system": {
     "source": "Echoes of Steel",

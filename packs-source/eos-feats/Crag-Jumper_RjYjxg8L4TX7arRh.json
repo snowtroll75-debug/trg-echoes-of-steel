@@ -1,7 +1,7 @@
 {
   "_id": "RjYjxg8L4TX7arRh",
   "name": "Crag Jumper",
-  "img": "icons/svg/upgrade.svg",
+  "img": "modules/trg-echoes-of-steel/assets/feats/racial.png",
   "type": "feat",
   "system": {
     "source": "Echoes of Steel",

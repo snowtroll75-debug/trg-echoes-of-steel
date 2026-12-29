@@ -1,7 +1,7 @@
 {
   "_id": "qwhxYXVew2FzQMh2",
   "name": "Punitive Precision",
-  "img": "icons/svg/upgrade.svg",
+  "img": "modules/trg-echoes-of-steel/assets/feats/racial.png",
   "type": "feat",
   "system": {
     "source": "Echoes of Steel",
