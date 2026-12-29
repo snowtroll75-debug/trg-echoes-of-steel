@@ -1,7 +1,7 @@
 {
   "_id": "dgilWY5xBqBOy7K7",
   "name": "Wasteland Survivor",
-  "img": "icons/svg/book.svg",
+  "img": "modules/trg-echoes-of-steel/assets/backgrounds/wasteland-survivor.png",
   "type": "background",
   "system": {
     "source": "Echoes of Steel",

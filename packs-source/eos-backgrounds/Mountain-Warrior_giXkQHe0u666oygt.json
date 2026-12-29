@@ -1,7 +1,7 @@
 {
   "_id": "giXkQHe0u666oygt",
   "name": "Mountain Warrior",
-  "img": "icons/svg/book.svg",
+  "img": "modules/trg-echoes-of-steel/assets/backgrounds/mountain-warrior.png",
   "type": "background",
   "system": {
     "source": "Echoes of Steel",

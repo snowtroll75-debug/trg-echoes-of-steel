@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.22.8 — 29 December 2026: background portraits
+
+- **14 backgrounds have their own portraits** (Graham, 29 December 2026): Corsair, Court Whisperer, Forester, Highland Raider, Mercenary, Mountain Warrior, Nomad, Norsca, Royal Guard, Sandstrider, Siegeborn, Steppes Horseman, Wasteland Survivor and Wayfarer Scout. They were a plain book.
+- A character who already has one takes the portrait when the GM opens the world on TRG Prime 3.721.127, or through Refresh Items on any version. Nothing else in any entry changed.
+
 ## 0.22.7 — 29 December 2026: class portraits
 
 - **Beastwalker, Berserker, Bravo, Warlord and Warmage have their own portraits** (Graham, 29 December 2026), in the compendium and wherever the class is picked. They were a plain book.

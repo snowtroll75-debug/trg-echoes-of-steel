@@ -1,7 +1,7 @@
 {
   "_id": "o2DvXDIVk3cLcu3H",
   "name": "Forester",
-  "img": "icons/svg/book.svg",
+  "img": "modules/trg-echoes-of-steel/assets/backgrounds/forester.png",
   "type": "background",
   "system": {
     "source": "Echoes of Steel",

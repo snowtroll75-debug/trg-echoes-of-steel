@@ -1,7 +1,7 @@
 {
   "_id": "IokDOtPc7CaiErvy",
   "name": "Highland Raider",
-  "img": "icons/svg/book.svg",
+  "img": "modules/trg-echoes-of-steel/assets/backgrounds/highland-raider.png",
   "type": "background",
   "system": {
     "source": "Echoes of Steel",
