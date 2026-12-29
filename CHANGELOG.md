@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.22.6 — 29 December 2026: race portraits
+
+- **Astoriath, Drazhkarin, Kyraxi, Minoth and Mithgarim have their own portraits** (Graham, 29 December 2026), in the compendium and wherever the race is picked. They were the grey figure.
+- A character already of one of these races takes the portrait when the GM opens the world on TRG Prime 3.721.125, or through Refresh Items on any version. A picture you chose yourself is left alone when the world opens. Nothing else in any entry changed.
+
 ## 0.22.5 — 29 December 2026: Magic Conduit on the Casting DC line
 
 - Magic Conduit tells the Casting Conditions box what it takes off the Casting DC, for the DC TRG Prime 3.721.113 shows there. The rule is unchanged, and it runs on earlier cores as before.

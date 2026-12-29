@@ -1,7 +1,7 @@
 {
   "_id": "yBjQNiyVc5pKJOzt",
   "name": "Minoth",
-  "img": "icons/svg/mystery-man.svg",
+  "img": "modules/trg-echoes-of-steel/assets/races/minoth.png",
   "type": "race",
   "system": {
     "source": "Echoes of Steel",

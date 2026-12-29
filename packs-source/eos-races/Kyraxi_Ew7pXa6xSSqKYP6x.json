@@ -1,7 +1,7 @@
 {
   "_id": "Ew7pXa6xSSqKYP6x",
   "name": "Kyraxi",
-  "img": "icons/svg/mystery-man.svg",
+  "img": "modules/trg-echoes-of-steel/assets/races/kyraxi.png",
   "type": "race",
   "system": {
     "source": "Echoes of Steel",

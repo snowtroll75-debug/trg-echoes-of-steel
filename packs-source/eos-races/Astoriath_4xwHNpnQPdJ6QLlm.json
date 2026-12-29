@@ -1,7 +1,7 @@
 {
   "_id": "4xwHNpnQPdJ6QLlm",
   "name": "Astoriath",
-  "img": "icons/svg/mystery-man.svg",
+  "img": "modules/trg-echoes-of-steel/assets/races/astoriath.png",
   "type": "race",
   "system": {
     "source": "Echoes of Steel",
