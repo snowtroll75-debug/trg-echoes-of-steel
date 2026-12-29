@@ -1,11 +1,13 @@
 # Changelog
 
-## 0.22.4 — 29 December 2026: icons in steel blue
+## 0.22.4 — 29 December 2026: icons in steel blue, grip, and three spell copies
 
 Needs TRG Prime 3.721.33 or later. TRG Prime 3.721.112 also gives them to the items characters already have.
 
 - **Feats, spells and abilities show the core's own artwork in steel blue**, this book's hue, as Pillars of Faith's do in gold (Graham, 29 December 2026). Its 287 feats, 19 spells and 52 class and racial abilities had Foundry's plain symbols.
-- A class of this book borrows the core class picture nearest to it (`tools/content/art.mjs`). Nothing else in any entry changed.
+- A class of this book borrows the core class picture nearest to it (`tools/content/art.mjs`).
+- **Change Grip and the core's new grip button share the one free change a round** (Graham: "change grip should be free once per round"). Needs TRG Prime 3.721.112.
+- **Cure (Celestial Resonance), Entangle (Rockbinder) and Concealing Terrain (Sand Veil)** are no longer offered when a caster chooses spells; only their feats grant them. Needs TRG Prime 3.721.112.
 
 ## 0.22.3 — 28 December 2026: Numari and Undgar pick from a list
 

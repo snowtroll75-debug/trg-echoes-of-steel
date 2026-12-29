@@ -486,7 +486,7 @@ function variant(base, featName, change, quote) {
     folder: null,
     sort: 0,
     ownership: { default: 0 },
-    flags: { "trg-prime": { eosVariantOf: base, eosVariantFor: featName } },
+    flags: { "trg-prime": { eosVariantOf: base, eosVariantFor: featName, grantOnly: true } },
     _stats: structuredClone(spell({ name: "_", description: "", tradition: "" })._stats)
   };
 }

@@ -175,7 +175,7 @@ const MUTATIONS = {
   "the basic actions are not registered": (d) => wire(d, "registration", "  api.registerBasicActions(BASIC_ACTIONS.map((action) => ({ ...action })), moduleId);\n", ""),
   "Release still offers the change of grip": (d) => wire(d, "registration", '  api.registerGripChangeRule("eos-change-grip", { label: "Change Grip" }, moduleId);\n', ""),
   "the second change of a round is not charged": (d) => wire(d, "source", "      if (cost) ctx.apCost = cost;\n", ""),
-  "a refused change is recorded as the round's free one": (d) => wire(d, "source", "if (result.changed && combat) await actor.setFlag(MODULE_ID, GRIP_USED_FLAG", "if (combat) await actor.setFlag(MODULE_ID, GRIP_USED_FLAG"),
+  "a refused change is recorded as the round's free one": (d) => wire(d, "source", "if (result.changed && combat) await actor.setFlag("trg-prime", GRIP_USED_FLAG", "if (combat) await actor.setFlag("trg-prime", GRIP_USED_FLAG"),
   "the grip is written by the module itself": (d) => wire(d, "source", "const result = await h.changeWeaponGrip(actor, weapon);", "await weapon.update({ 'system.twoHandedGrip': !weapon.system.twoHandedGrip }); const result = { changed: true };"),
   "a stance is charged twice": (d) => wire(d, "source", "{ name: stance.name, apCost: 0, waiveWait: true,", "{ name: stance.name, apCost: 1, waiveWait: true,"),
   "a stance is refused by its own action's stamp": (d) => wire(d, "source", "{ name: stance.name, apCost: 0, waiveWait: true,", "{ name: stance.name, apCost: 0,"),

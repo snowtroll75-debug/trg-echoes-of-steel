@@ -78,7 +78,8 @@
   "flags": {
     "trg-prime": {
       "eosVariantOf": "Concealing Terrain",
-      "eosVariantFor": "Sand Veil"
+      "eosVariantFor": "Sand Veil",
+      "grantOnly": true
     }
   },
   "_stats": {

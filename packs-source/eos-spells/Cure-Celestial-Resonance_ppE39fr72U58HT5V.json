@@ -97,7 +97,8 @@
   "flags": {
     "trg-prime": {
       "eosVariantOf": "Cure",
-      "eosVariantFor": "Celestial Resonance"
+      "eosVariantFor": "Celestial Resonance",
+      "grantOnly": true
     }
   },
   "_stats": {

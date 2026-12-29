@@ -54,7 +54,8 @@ export const RAGE_EFFECT_NAME = "Raging";
 /** On an effect: removed as this actor's turn ENDS ({uuid, combatId, round}). */
 export const UNTIL_TURN_END_OF_FLAG = "untilTurnEndOf";
 /** On the actor: the combat and round Change Grip was last used in. */
-export const GRIP_USED_FLAG = "changeGripUsed";
+/** On the core's scope (0.22.4): its grip button and this action share the round's one free change. */
+export const GRIP_USED_FLAG = "gripChanged";
 /** The core's marks on a stance effect. */
 export const FEAT_STANCE_FLAG = "featStance";
 export const FEAT_SOURCE_FLAG = "featSource";
@@ -582,7 +583,7 @@ export function onActionAttemptB2(ctx = {}) {
     if (key === "eosChangeGrip") {
       if (!heldHandAndAHalf(actor.items).length) return warn("Change Grip: you hold no weapon with the Hand & a Half trait.");
       const combat = combatFor(actor);
-      const cost = changeGripCost(actor.getFlag?.(MODULE_ID, GRIP_USED_FLAG), combat ? { combatId: combat.id, round: combat.round } : null);
+      const cost = changeGripCost(actor.getFlag?.("trg-prime", GRIP_USED_FLAG), combat ? { combatId: combat.id, round: combat.round } : null);
       if (cost) ctx.apCost = cost;
     }
     if (key === "eosDirtyTrick" && !targetActor) return warn("Dirty Trick: target the creature first.");
@@ -665,7 +666,7 @@ async function onBasicActionUsed({ actor, action, degree, targetActor }) {
     if (!weapon) { await h.postCard(actor, "Change Grip", [h.line("No weapon was chosen: the grip is unchanged.")]); return; }
     const result = await h.changeWeaponGrip(actor, weapon);
     const combat = combatFor(actor);
-    if (result.changed && combat) await actor.setFlag(MODULE_ID, GRIP_USED_FLAG, { combatId: combat.id, round: combat.round });
+    if (result.changed && combat) await actor.setFlag("trg-prime", GRIP_USED_FLAG, { combatId: combat.id, round: combat.round });
     await h.postCard(actor, "Change Grip", [h.line(result.changed
       ? `<em>${weapon.name} is now held <strong>${result.grip}</strong>${result.twoHanded ? " (die one size larger, ×1.5 Strength to melee damage)" : ""}.</em>${combat ? " A further change this round costs 1 AP." : ""}`
       : `<em>The grip is not changed: ${result.reason}</em>`)]);
