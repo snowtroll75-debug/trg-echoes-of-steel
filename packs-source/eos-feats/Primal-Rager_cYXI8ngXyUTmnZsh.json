@@ -1,7 +1,7 @@
 {
   "_id": "cYXI8ngXyUTmnZsh",
   "name": "Primal Rager",
-  "img": "modules/trg-echoes-of-steel/assets/feats/archetype.png",
+  "img": "modules/trg-echoes-of-steel/assets/archetypes/primal-rager.png",
   "type": "feat",
   "system": {
     "source": "Echoes of Steel",

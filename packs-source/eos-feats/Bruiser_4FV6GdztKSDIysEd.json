@@ -1,7 +1,7 @@
 {
   "_id": "4FV6GdztKSDIysEd",
   "name": "Bruiser",
-  "img": "modules/trg-echoes-of-steel/assets/feats/archetype.png",
+  "img": "modules/trg-echoes-of-steel/assets/archetypes/bruiser.png",
   "type": "feat",
   "system": {
     "source": "Echoes of Steel",

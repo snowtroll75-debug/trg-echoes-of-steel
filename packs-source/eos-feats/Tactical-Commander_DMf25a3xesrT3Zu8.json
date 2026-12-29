@@ -1,7 +1,7 @@
 {
   "_id": "DMf25a3xesrT3Zu8",
   "name": "Tactical Commander",
-  "img": "modules/trg-echoes-of-steel/assets/feats/archetype.png",
+  "img": "modules/trg-echoes-of-steel/assets/archetypes/tactical-commander.png",
   "type": "feat",
   "system": {
     "source": "Echoes of Steel",

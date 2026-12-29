@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.22.9 — 29 December 2026: archetype portraits
+
+- **The 24 archetypes have their own portraits** (Graham, 29 December 2026), on the feat that begins each: Adagio, Arcane Juggernaut, Bashkar, Bravura, Bruiser, Carnivaleur, Constable, Demagogue, Dervish, Feral Reprisal, Furious Rager, Ghostwood Stalker, Gunslinger, Hurling Master, Iron Veil Disciple, Knight of the Sacred Order, Longarm Disciple, Marshal, Mindless Rager, Primal Rager, Tactical Commander, Warstorm, Wildheart and Wildling.
+- Every other feat keeps this book's hue, as before.
+- A character who already has one takes the portrait when the GM opens the world on TRG Prime 3.721.128, or through Refresh Items on any version. Nothing else in any entry changed.
+
 ## 0.22.8 — 29 December 2026: background portraits
 
 - **14 backgrounds have their own portraits** (Graham, 29 December 2026): Corsair, Court Whisperer, Forester, Highland Raider, Mercenary, Mountain Warrior, Nomad, Norsca, Royal Guard, Sandstrider, Siegeborn, Steppes Horseman, Wasteland Survivor and Wayfarer Scout. They were a plain book.
