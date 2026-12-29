@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.22.7 — 29 December 2026: class portraits
+
+- **Beastwalker, Berserker, Bravo, Warlord and Warmage have their own portraits** (Graham, 29 December 2026), in the compendium and wherever the class is picked. They were a plain book.
+- Class abilities keep this book's own hue, as before.
+- A character already of one of these classes takes the portrait when the GM opens the world on TRG Prime 3.721.126, or through Refresh Items on any version. Nothing else in any entry changed.
+
 ## 0.22.6 — 29 December 2026: race portraits
 
 - **Astoriath, Drazhkarin, Kyraxi, Minoth and Mithgarim have their own portraits** (Graham, 29 December 2026), in the compendium and wherever the race is picked. They were the grey figure.

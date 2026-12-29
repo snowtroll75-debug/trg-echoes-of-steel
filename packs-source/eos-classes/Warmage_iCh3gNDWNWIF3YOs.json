@@ -1,7 +1,7 @@
 {
   "_id": "iCh3gNDWNWIF3YOs",
   "name": "Warmage",
-  "img": "icons/svg/book.svg",
+  "img": "modules/trg-echoes-of-steel/assets/class-portraits/warmage.png",
   "type": "class",
   "system": {
     "source": "Echoes of Steel",
