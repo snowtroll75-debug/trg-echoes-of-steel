@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.22.5 — 29 December 2026: Magic Conduit on the Casting DC line
+
+- Magic Conduit tells the Casting Conditions box what it takes off the Casting DC, for the DC TRG Prime 3.721.113 shows there. The rule is unchanged, and it runs on earlier cores as before.
+
 ## 0.22.4 — 29 December 2026: icons in steel blue, grip, and three spell copies
 
 Needs TRG Prime 3.721.33 or later. TRG Prime 3.721.112 also gives them to the items characters already have.

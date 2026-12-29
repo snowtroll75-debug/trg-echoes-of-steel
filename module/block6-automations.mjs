@@ -914,7 +914,7 @@ export function magicConduitOption(extra) {
     offer(ctx = {}) {
       if (!featOf(ctx.actor, "Magic Conduit") || ctx.innate || ctx.itemCast || ctx.ritual || !globalThis.game?.combat?.started) return null;
       if (conduitExtraAP(ctx.spellData?.system?.castAP ?? ctx.spell?.system?.castAP) < extra) return null;
-      return { label: `Magic Conduit: spend ${extra} more AP (+${extra} racial)`, hint: "Never more than 3 AP; not carried into the next round." };
+      return { label: `Magic Conduit: spend ${extra} more AP (+${extra} racial)`, hint: "Never more than 3 AP; not carried into the next round.", castingDC: -extra };
     },
     apply() {
       return { ap: extra, castingDC: -extra, label: `Magic Conduit (+${extra})`, lines: [`<strong>Magic Conduit</strong>: ${extra} more AP, +${extra} racial on the Spell Casting check.`] };
