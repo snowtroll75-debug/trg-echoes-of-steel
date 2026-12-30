@@ -23,6 +23,7 @@ export const SKILL_SUBSTITUTIONS = Object.freeze({
   "Stage Presence": [{ action: "socialLeverage", skill: "perform" }]
 });
 
+import { registerContainers } from "./containers.mjs";
 import { SKILL_ACTIONS } from "./skill-actions.mjs";
 import { BASIC_ACTIONS } from "./basic-actions.mjs";
 import { SHIFTING_ACTION, BLOCK3_AUTOMATIONS, druidShiftingPrelude } from "./block3-automations.mjs";
@@ -164,6 +165,8 @@ export const CLASS_REGISTRATIONS = Object.freeze({
 
 export function registerContent(api, moduleId) {
   if (!api || typeof api !== "object") throw new Error(`${moduleId}: TRG Prime module API missing`);
+  // What holds things (TRG Prime 3.721.132).
+  registerContainers(api, moduleId);
   api.registerSourcebook?.(moduleId, "Echoes of Steel", moduleId);
   for (const [name, spec] of Object.entries(LANGUAGES)) api.registerLanguage(name, spec, moduleId);
   for (const [name, per] of Object.entries(RACIAL_PP)) api.registerRacialPP(name, per, moduleId);

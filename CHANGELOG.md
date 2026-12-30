@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.22.11 — 30 December 2026: containers
+
+- **The Never Ending Sawbones Satchel holds things**: anything Small or Tiny. It prints no limit, so there is none until a GM sets one. Its Healer's Bounty uses are as before.
+- **The Aquasteel Canteen counts its water**, up to the gallon it holds, in quarts.
+- These need TRG Prime 3.721.132. On an older version they are plain gear, as before. No entry in any compendium changed.
+
 ## 0.22.10 — 29 December 2026: heritage portraits
 
 - **The 22 heritages have their own portraits** (Graham, 29 December 2026): Aelori, Akindri, Ashmarcher, Blackiron, Bodachi, Greathorned, Gunwright, Ironvow, Jungaliath, Montarim, Numari, Phantomline, Quaerelin, Sileth, Skuldiran, Sundrathar, Taurin, Tundaroth, Undgar, Vokh-tar, Voltcore and Warborn. They were the grey figure.
