@@ -186,6 +186,8 @@ export function runChecks(d) {
 
   /* 5. the other decisions */
   const arm = (penalty, equipped = true, type = "armor") => ({ type, system: { equipped, penalty } });
+  const worn = (acp) => ({ items: [arm(-1)], system: { combat: { acp } } });
+  ok("5.1b the core's worn figure decides, not the printed one or a shield's", !A.hinderedByArmour(worn({ total: 0, armour: 0 })) && !A.hinderedByArmour(worn({ total: 2, armour: 0 })) && A.hinderedByArmour(worn({ total: 1, armour: 1 })) && A.hinderedByArmour(worn({ total: 0 })));
   ok("5.1 armour with an ACP, worn", A.wearsAcpArmour([arm(-2)]) && A.wearsAcpArmour([arm(1)]) && !A.wearsAcpArmour([arm(0)]) && !A.wearsAcpArmour([arm(-2, false)]) && !A.wearsAcpArmour([arm(-2, true, "shield")]) && !A.wearsAcpArmour([]));
   ok("5.2 Pain Resistance: Wisdom, at least 1", same([-1, 0, 1, 3].map(A.painResistanceDR), [1, 1, 1, 3]) && A.painResistanceDR(undefined) === 1);
   ok("5.3 Natural Aspect: the book's seven benefits", same(d.aspects.map((a) => a.key), ["bite", "claw", "scent", "nightvision", "climb", "burrow", "swim"]) && same(d.aspects.filter((a) => a.movement).map((a) => [a.movement.key, a.movement.feet]), [["climb", 20], ["burrow", 15], ["swim", 30]]) && /climb 20 ft\., burrow 15 ft\., or swim 30 ft/.test(d.fresh.Beastwalker.abilities["Natural Aspect"].text.join(" ")));

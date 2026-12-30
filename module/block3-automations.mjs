@@ -260,7 +260,18 @@ export function effectIdsOfCast(effects, castId) {
   return Array.from(effects ?? []).filter((e) => String(e?.flags?.[SYSTEM_ID]?.castId ?? "") === String(castId)).map((e) => e.id ?? e._id);
 }
 
-/** Whether any worn armour has an Armour Check Penalty (a shield is carried, not worn). */
+/**
+ * Whether worn armour has an Armour Check Penalty (a shield is carried, not worn).
+ * The core's figure, after quality, Lightweight, material and feats: an item
+ * keeps its printed one (0.22.12: Lightweight Full Leather, -1 printed, 0 worn).
+ * A core before 3.721.134 has no such figure, and the printed ones are read.
+ */
+export function hinderedByArmour(actor) {
+  const worn = actor?.system?.combat?.acp?.armour;
+  return Number.isFinite(worn) ? worn > 0 : wearsAcpArmour(actor?.items);
+}
+
+/** The same from the printed figures alone. */
 export function wearsAcpArmour(items) {
   return Array.from(items ?? []).some((i) => (i?.type === "armor" || i?.type === "armour") && Boolean(i.system?.equipped) && Math.abs(Number(i.system?.penalty) || 0) > 0);
 }
@@ -680,7 +691,7 @@ function effectFlagged(actor, flag) {
 /** Natural Fighter, Pain Resistance and Unhindered Motion, brought into step with the actor. */
 export async function reconcileB3(actor) {
   if (!actor?.items) return;
-  const acp = wearsAcpArmour(actor.items);
+  const acp = hinderedByArmour(actor);
   const fighter = effectFlagged(actor, "eosNaturalFighterRow");
   if (fighter) {
     const on = inAnimalForm(grantedTraits(actor));

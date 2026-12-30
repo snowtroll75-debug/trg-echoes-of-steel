@@ -132,6 +132,7 @@ const MUTATIONS = {
   "one trait is enough for a form": (d) => fn(d, "inAnimalForm", (t) => Array.from(t ?? []).map((x) => String(x).toLowerCase()).includes("animal")),
   "a form's traits are read case-sensitively": (d) => fn(d, "inAnimalForm", (t) => Array.from(t ?? []).includes("animal") && Array.from(t ?? []).includes("polymorph")),
   "a beast's form is not an Animal Shift form (Beast Shift)": (d) => fn(d, "inAnimalForm", (t) => { const x = Array.from(t ?? []).map((v) => String(v).toLowerCase()); return x.includes("animal") && x.includes("polymorph"); }),
+  "Lightweight armour still hinders": (d) => fn(d, "hinderedByArmour", (actor) => actor.items.some((i) => Number(i.system?.penalty))),
   "unworn armour counts": (d) => fn(d, "wearsAcpArmour", (items) => Array.from(items ?? []).some((i) => i.type === "armor" && Math.abs(Number(i.system?.penalty) || 0) > 0)),
   "a shield's penalty counts": (d) => fn(d, "wearsAcpArmour", (items) => Array.from(items ?? []).some((i) => i.system?.equipped && Math.abs(Number(i.system?.penalty) || 0) > 0)),
   "only a negative ACP counts": (d) => fn(d, "wearsAcpArmour", (items) => Array.from(items ?? []).some((i) => i.type === "armor" && i.system?.equipped && Number(i.system?.penalty) < 0)),

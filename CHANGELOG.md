@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.22.12 — 30 December 2026: Pain Resistance and Unhindered Motion in light armour
+
+- **Both now go by the armour's penalty as worn** (Graham, 30 December 2026: Pain Resistance's natural DR did not add to Lightweight Full Leather). They read the penalty printed on the item, -1, and switched themselves off, although Lightweight brings it to 0. Quality, material, runes and feats that change the penalty count too, and so does an increase.
+- Needs TRG Prime 3.721.134; on an older version the printed figure is still read. A character already in a world is put right when the world is next opened.
+
 ## 0.22.11 — 30 December 2026: containers
 
 - **The Never Ending Sawbones Satchel holds things**: anything Small or Tiny. It prints no limit, so there is none until a GM sets one. Its Healer's Bounty uses are as before.
